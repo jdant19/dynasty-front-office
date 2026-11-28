@@ -1,6 +1,6 @@
 # Start/sit, Week 12 vs Qasim
 
-Projections made 2026-11-28T18:50:58+00:00 (stats through 2026-11-28T12:44:30+00:00).
+Projections made 2026-11-28T21:46:00+00:00 (stats through 2026-11-28T12:44:30+00:00).
 Win probability 84%: our median 146.9 (sd 18.2) vs Qasim 119.7 (sd 20.0).
 
 | Slot | Player | Team | Median | 80% range | Status |
