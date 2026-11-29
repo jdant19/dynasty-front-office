@@ -1,7 +1,7 @@
 # Start/sit, Week 12 vs Qasim
 
-Projections made 2026-11-28T21:46:00+00:00 (stats through 2026-11-28T12:44:30+00:00).
-Win probability 84%: our median 146.9 (sd 18.2) vs Qasim 119.7 (sd 20.0).
+Projections made 2026-11-29T12:46:16+00:00 (stats through 2026-11-29T12:44:53+00:00).
+Win probability 85%: our median 146.9 (sd 18.2) vs Qasim 119.2 (sd 19.9).
 
 | Slot | Player | Team | Median | 80% range | Status |
 |---|---|---|---|---|---|
@@ -24,6 +24,6 @@ Close calls (swap the bench player in):
 
 | Slot | Starter | Bench | Median change | Win prob change |
 |---|---|---|---|---|
-| TE | Harold Fannin Jr. (8.2) | George Kittle (7.8) | -0.4 | -0.4% |
+| TE | Harold Fannin Jr. (8.2) | George Kittle (7.8) | -0.4 | -0.3% |
 | TE | Harold Fannin Jr. (8.2) | Brenton Strange (6.5) | -1.7 | -1.3% |
 | TE | Harold Fannin Jr. (8.2) | Mike Gesicki (6.3) | -1.9 | -1.5% |

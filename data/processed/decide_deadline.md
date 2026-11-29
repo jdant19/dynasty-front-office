@@ -1,25 +1,25 @@
 # Trade deadline: Week 12 (3 weeks until the Week 14 deadline)
 
-Inputs: projections and simulator as of 2026-11-28; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
+Inputs: projections and simulator as of 2026-11-29; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
 
-**Jordan: PUSH.** A lineup point is worth $0.93 to you this season, 1.8x what it is worth later. 1st 70%, top 4 100%, title 33%, expected payout $425.
+**Jordan: PUSH.** A lineup point is worth $0.93 to you this season, 1.8x what it is worth later. 1st 68%, top 4 100%, title 34%, expected payout $421.
 
-Since 2026-11-28: 1st +0%, title +0%, expected payout +0.
+Since 2026-11-28: 1st -2%, title +1%, expected payout -4.
 
 ## Every team's posture
 
 | Team | Posture | This season vs later | Wins | 1st | Top 4 | Title | Expected payout |
 |---|---|---|---|---|---|---|---|
-| Jordan | push | 1.76x | 14.2 | 70% | 100% | 33% | $425 |
-| Johnny | push | 2.13x | 13.6 | 22% | 100% | 24% | $285 |
-| Russ | push | 1.91x | 12.6 | 8% | 100% | 24% | $225 |
-| Zach | hold | 1.06x | 9.7 | 0% | 66% | 13% | $44 |
-| Matt | build | 0.70x | 8.9 | 0% | 18% | 4% | $12 |
-| Max | build | 0.28x | 8.2 | 0% | 8% | 1% | $4 |
-| Qasim | build | 0.21x | 7.6 | 0% | 4% | 1% | $2 |
-| Ryan | build | 0.15x | 7.5 | 0% | 4% | 1% | $2 |
+| Jordan | push | 1.76x | 14.2 | 68% | 100% | 34% | $421 |
+| Johnny | push | 2.12x | 13.7 | 23% | 100% | 23% | $287 |
+| Russ | push | 1.90x | 12.6 | 9% | 100% | 24% | $227 |
+| Zach | hold | 1.04x | 9.7 | 0% | 66% | 12% | $43 |
+| Matt | build | 0.62x | 8.9 | 0% | 18% | 4% | $13 |
+| Max | build | 0.24x | 8.2 | 0% | 8% | 1% | $4 |
+| Qasim | build | 0.19x | 7.6 | 0% | 5% | 1% | $3 |
+| Ryan | build | 0.16x | 7.5 | 0% | 4% | 1% | $2 |
 | Ben | build | 0.05x | 6.3 | 0% | 0% | 0% | $0 |
-| Mike | build | 0.00x | 1.3 | 0% | 0% | 0% | $0 |
+| Mike | build | 0.00x | 1.4 | 0% | 0% | 0% | $0 |
 
 Competing buyers: Johnny, Russ. Sellers: Matt, Max, Qasim, Ryan, Ben, Mike.
 
@@ -36,7 +36,7 @@ Competing buyers: Johnny, Russ. Sellers: Matt, Max, Qasim, Ryan, Ben, Mike.
 
 - Justin Jefferson (WR, Qasim, $92): +20 lineup points, about $19 of payout to you
 - Nico Collins (WR, Max, $91): +19 lineup points, about $18 of payout to you
-- DeVonta Smith (WR, Ryan, $51): +14 lineup points, about $13 of payout to you
+- DeVonta Smith (WR, Ryan, $51): +16 lineup points, about $15 of payout to you
 - Cam Little (K, Qasim, $1): +2 lineup points, about $2 of payout to you
 - Jalen Coker (WR, Matt, $2): +2 lineup points, about $2 of payout to you
 - Ka'imi Fairbairn (K, Max, $2): +2 lineup points, about $1 of payout to you
@@ -51,14 +51,14 @@ Competing buyers: Johnny, Russ. Sellers: Matt, Max, Qasim, Ryan, Ben, Mike.
 | Harold Fannin Jr. | 0 | $-6 |
 | Ollie Gordon II | 0 | $-4 |
 | Chris Brazzell II | 0 | $-4 |
-| Kenny Gainwell | 0 | $0 |
 | Courtland Sutton | 0 | $0 |
+| Kenny Gainwell | 0 | $0 |
 | Mike Gesicki | 0 | $0 |
-| Jordan Love | 1 | $0 |
 | Brenton Strange | 0 | $0 |
+| Jordan Love | 1 | $0 |
 | Wan'Dale Robinson | 0 | $5 |
-| 2029 round 2 | 0 | $18 |
 | 2029 round 3 | 0 | $18 |
+| 2029 round 2 | 0 | $18 |
 | 2028 round 3 | 0 | $21 |
 | 2028 round 2 | 0 | $21 |
 | 2027 round 2 | 0 | $23 |
@@ -69,4 +69,4 @@ Competing buyers: Johnny, Russ. Sellers: Matt, Max, Qasim, Ryan, Ben, Mike.
 | 2028 round 1 | 0 | $65 |
 | 2028 round 1 (Max's) | 0 | $65 |
 
-Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-11-28).
+Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-11-29).
