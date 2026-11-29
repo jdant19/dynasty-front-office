@@ -1,6 +1,6 @@
 # Start/sit, Week 12 vs Qasim
 
-Projections made 2026-11-29T21:46:05+00:00 (stats through 2026-11-29T12:44:53+00:00).
+Projections made 2026-11-29T22:13:16+00:00 (stats through 2026-11-29T12:44:53+00:00).
 Win probability 85%: our median 146.9 (sd 18.2) vs Qasim 119.2 (sd 19.9).
 
 | Slot | Player | Team | Median | 80% range | Status |
@@ -18,4 +18,4 @@ Win probability 85%: our median 146.9 (sd 18.2) vs Qasim 119.2 (sd 19.9).
 
 Assumed started (the last recommendation, games already played): Dominic Zvada 9.2, Patrick Mahomes 7.2, Jahmyr Gibbs 45.7, Ja'Marr Chase 16.2, CeeDee Lamb 16.9, Deebo Samuel Sr. 7.0. If you started someone else, tell me and the rest re-optimizes around them.
 
-Already played, not in this lineup: Jordan Love (QB), Jaxson Dart (QB), Ollie Gordon II (RB), George Kittle (TE), Brenton Strange (TE), Mike Gesicki (TE), Courtland Sutton (WR), Wan'Dale Robinson (WR), Parker Washington (WR), Zachariah Branch (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.
+Already played, not in this lineup: Jordan Love (QB), Jaxson Dart (QB), Ollie Gordon II (RB), George Kittle (TE), Brenton Strange (TE), Mike Gesicki (TE), Courtland Sutton (WR), Parker Washington (WR), Zachariah Branch (WR), Wan'Dale Robinson (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.
