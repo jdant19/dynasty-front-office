@@ -1,6 +1,6 @@
 {
  "table": "rookie_prospects",
- "as_of": "2026-11-29T01:14:49+00:00",
+ "as_of": "2026-11-29T12:42:41+00:00",
  "rows": [
   {
    "id": "0087ff16-4b1c-4d47-8825-a4cf4b526857",
@@ -3087,11 +3087,11 @@
    "sleeper_id": "13744",
    "name": "Cameron Ross",
    "position": "WR",
-   "nfl_team": "FA",
+   "nfl_team": "KC",
    "years_exp": 0,
    "status": "Active",
    "created_at": "2026-04-28T07:00:23.008327+00:00",
-   "synced_at": "2026-11-05T07:00:06.647+00:00",
+   "synced_at": "2026-11-29T07:00:10.467+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
