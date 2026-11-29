@@ -49,21 +49,21 @@ Competing buyers: Johnny, Russ. Sellers: Matt, Max, Qasim, Ryan, Ben, Mike.
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
 | Harold Fannin Jr. | 0 | $-6 |
-| Ollie Gordon II | 0 | $-4 |
 | Chris Brazzell II | 0 | $-4 |
+| Ollie Gordon II | 0 | $-4 |
+| Mike Gesicki | 0 | $0 |
+| Brenton Strange | 0 | $0 |
+| Kenny Gainwell | 0 | $0 |
 | Jordan Love | 1 | $0 |
 | Courtland Sutton | 0 | $0 |
-| Kenny Gainwell | 0 | $0 |
-| Brenton Strange | 0 | $0 |
-| Mike Gesicki | 0 | $0 |
 | Wan'Dale Robinson | 0 | $5 |
 | 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |
-| 2028 round 2 | 0 | $21 |
 | 2028 round 3 | 0 | $21 |
-| 2027 round 2 (Max's) | 0 | $23 |
+| 2028 round 2 | 0 | $21 |
 | 2027 round 2 | 0 | $23 |
 | 2027 round 3 | 0 | $23 |
+| 2027 round 2 (Max's) | 0 | $23 |
 | Patrick Mahomes | 2 | $28 |
 | 2029 round 1 | 0 | $57 |
 | 2028 round 1 | 0 | $65 |
