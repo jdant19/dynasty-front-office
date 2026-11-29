@@ -1,5 +1,5 @@
 {
- "made_at": "2026-11-29T12:49:02+00:00",
+ "made_at": "2026-11-29T19:11:09+00:00",
  "week": 12,
  "decisions": [
   {
@@ -7,16 +7,16 @@
    "kind": "Start/sit",
    "deadline": "first kickoff of each game window",
    "title": "Week 12 lineup vs Qasim",
-   "recommendation": "QB Patrick Mahomes, RB Jahmyr Gibbs, RB Bucky Irving, WR CeeDee Lamb, WR Ja'Marr Chase, WR Deebo Samuel Sr., TE Harold Fannin Jr., FLEX Chuba Hubbard, K Dominic Zvada, DEF Buccaneers",
+   "recommendation": "QB Patrick Mahomes, RB Jahmyr Gibbs, RB Bucky Irving, WR Ja'Marr Chase, WR Deebo Samuel Sr., WR CeeDee Lamb, TE Harold Fannin Jr., FLEX Chuba Hubbard, K Dominic Zvada, DEF Buccaneers",
    "value": "win probability 85%",
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
    "change": "An injury or inactive report, or a rank jump flagged below.",
-   "made_at": "2026-11-29T12:46:16+00:00",
+   "made_at": "2026-11-29T19:09:15+00:00",
    "headline": "Win chance 85%",
    "detail": {
     "type": "lineup",
-    "note": "Assumed started (the last recommendation, games already played): Patrick Mahomes 7.2, Jahmyr Gibbs 45.7, CeeDee Lamb 16.9. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Jordan Love (QB), Courtland Sutton (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
+    "note": "Assumed started (the last recommendation, games already played): Dominic Zvada 9.2, Patrick Mahomes 7.2, Jahmyr Gibbs 45.7, Ja'Marr Chase 16.2, CeeDee Lamb 16.9. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Jordan Love (QB), Jaxson Dart (QB), Ollie Gordon II (RB), Brenton Strange (TE), Mike Gesicki (TE), Courtland Sutton (WR), Parker Washington (WR), Zachariah Branch (WR), Wan'Dale Robinson (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
     "starters": [
      {
       "slot": "QB",
@@ -56,18 +56,6 @@
      },
      {
       "slot": "WR",
-      "player": "CeeDee Lamb",
-      "pos": "WR",
-      "team": "DAL",
-      "opp": "PHI",
-      "proj": 16.9,
-      "low": 16.9,
-      "high": 16.9,
-      "inj": "",
-      "played": true
-     },
-     {
-      "slot": "WR",
       "player": "Ja'Marr Chase",
       "pos": "WR",
       "team": "CIN",
@@ -76,7 +64,7 @@
       "low": 4.9,
       "high": 26.3,
       "inj": "",
-      "played": false
+      "played": true
      },
      {
       "slot": "WR",
@@ -89,6 +77,18 @@
       "high": 15.7,
       "inj": "",
       "played": false
+     },
+     {
+      "slot": "WR",
+      "player": "CeeDee Lamb",
+      "pos": "WR",
+      "team": "DAL",
+      "opp": "PHI",
+      "proj": 16.9,
+      "low": 16.9,
+      "high": 16.9,
+      "inj": "",
+      "played": true
      },
      {
       "slot": "TE",
@@ -124,7 +124,7 @@
       "low": 4.0,
       "high": 15.9,
       "inj": "",
-      "played": false
+      "played": true
      },
      {
       "slot": "DEF",
@@ -152,7 +152,7 @@
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-11-29T12:42:41+00:00",
+   "made_at": "2026-11-29T13:21:22+00:00",
    "headline": "Add Commanders, drop Buccaneers",
    "detail": {
     "type": "waivers",
@@ -307,10 +307,10 @@
   "mean_wins": 14.2,
   "stance": "push",
   "moved": {
-   "since": "2026-11-28",
-   "p_first": -0.019,
-   "p_title": 0.012,
-   "payout": -4
+   "since": "2026-11-29",
+   "p_first": 0.0,
+   "p_title": 0.0,
+   "payout": 0
   },
   "league": [
    {
@@ -502,8 +502,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-11-29T12:42:41+00:00",
-   "age_hours": 0.1,
+   "as_of": "2026-11-29T13:21:22+00:00",
+   "age_hours": 5.8,
    "limit": "24h",
    "stale": false
   },
@@ -517,22 +517,22 @@
   {
    "source": "nflverse",
    "as_of": "2026-11-29T12:44:53+00:00",
-   "age_hours": 0.1,
+   "age_hours": 6.4,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 13 (scraped 2026-11-29)",
-   "age_hours": 12.8,
+   "age_hours": 19.2,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-11-28T21:47:24+00:00",
-   "age_hours": 15.0,
+   "as_of": "2026-11-29T12:49:02+00:00",
+   "age_hours": 6.4,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -729,11 +729,11 @@
     "note": "Kenneth Walker III, Puka Nacua, Jaxson Dart, Kyler Murray"
    }
   ],
-  "made_at": "2026-11-29T12:46:21+00:00",
+  "made_at": "2026-11-29T19:09:20+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-11-29T12:49:01+00:00",
+  "made_at": "2026-11-29T19:11:08+00:00",
   "weeks_left": [
    12,
    13,
@@ -1391,6 +1391,13 @@
      "p_first": 0.679,
      "p_title": 0.342,
      "exp_payout": 421
+    },
+    {
+     "at": "2026-11-29T19:10",
+     "week": 12,
+     "p_first": 0.679,
+     "p_title": 0.342,
+     "exp_payout": 421
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1399,7 +1406,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-11-29T12:49:01+00:00",
+  "made_at": "2026-11-29T19:11:08+00:00",
   "years": [
    {
     "season": 2027,
