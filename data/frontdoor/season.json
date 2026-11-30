@@ -1,5 +1,5 @@
 {
- "made_at": "2026-11-30T12:47:47+00:00",
+ "made_at": "2026-11-30T21:47:25+00:00",
  "weeks_left": [
   12,
   13,
@@ -80,8 +80,8 @@
    "wins": 14.3,
    "p_first": 0.681,
    "p_top4": 1.0,
-   "p_title": 0.363,
-   "exp_payout": 428,
+   "p_title": 0.362,
+   "exp_payout": 426,
    "posture": "push"
   },
   {
@@ -94,8 +94,8 @@
    "wins": 13.8,
    "p_first": 0.243,
    "p_top4": 1.0,
-   "p_title": 0.218,
-   "exp_payout": 292,
+   "p_title": 0.223,
+   "exp_payout": 293,
    "posture": "push"
   },
   {
@@ -108,8 +108,8 @@
    "wins": 12.6,
    "p_first": 0.076,
    "p_top4": 0.996,
-   "p_title": 0.238,
-   "exp_payout": 218,
+   "p_title": 0.233,
+   "exp_payout": 219,
    "posture": "push"
   },
   {
@@ -121,7 +121,7 @@
    "pf": 1394.6,
    "wins": 9.8,
    "p_first": 0.0,
-   "p_top4": 0.709,
+   "p_top4": 0.708,
    "p_title": 0.129,
    "exp_payout": 44,
    "posture": "hold"
@@ -136,7 +136,7 @@
    "wins": 8.8,
    "p_first": 0.0,
    "p_top4": 0.168,
-   "p_title": 0.031,
+   "p_title": 0.035,
    "exp_payout": 11,
    "posture": "build"
   },
@@ -163,8 +163,8 @@
    "pf": 1226.4,
    "wins": 7.5,
    "p_first": 0.0,
-   "p_top4": 0.037,
-   "p_title": 0.006,
+   "p_top4": 0.038,
+   "p_title": 0.005,
    "exp_payout": 2,
    "posture": "build"
   },
@@ -175,9 +175,9 @@
    "l": 7,
    "t": 0,
    "pf": 1218.9,
-   "wins": 7.4,
+   "wins": 7.5,
    "p_first": 0.0,
-   "p_top4": 0.032,
+   "p_top4": 0.031,
    "p_title": 0.005,
    "exp_payout": 2,
    "posture": "build"
@@ -283,7 +283,7 @@
     "week": 11,
     "p_first": 0.681,
     "p_top4": 1.0,
-    "p_title": 0.363
+    "p_title": 0.362
    }
   ],
   "as_run": [
@@ -678,6 +678,13 @@
     "p_first": 0.681,
     "p_title": 0.363,
     "exp_payout": 428
+   },
+   {
+    "at": "2026-11-30T21:47",
+    "week": 12,
+    "p_first": 0.681,
+    "p_title": 0.362,
+    "exp_payout": 426
    }
   ],
   "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
