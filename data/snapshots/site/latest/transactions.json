@@ -1,6 +1,6 @@
 {
  "table": "transactions",
- "as_of": "2026-12-01T16:02:05+00:00",
+ "as_of": "2026-12-01T21:42:34+00:00",
  "rows": [
   {
    "id": "001dc00c-702e-4ece-b524-5dd7acc95662",
@@ -665,6 +665,25 @@
    },
    "source_id": null,
    "created_at": "2026-11-13T21:39:11.669072+00:00"
+  },
+  {
+   "id": "12788359-623f-4eb1-93c5-806107d2694a",
+   "occurred_at": "2026-12-01T16:41:27.6501+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-9228",
+   "player_name": "Bryce Young",
+   "from_team_id": null,
+   "to_team_id": "team-7",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "QB",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-01T16:41:27.6501+00:00"
   },
   {
    "id": "131d4d74-a064-4b85-a74a-d3de9d486551",
@@ -1794,6 +1813,24 @@
    "created_at": "2026-08-05T21:33:26.453873+00:00"
   },
   {
+   "id": "3dce5470-a735-4cbd-84b6-99d9a831b3e5",
+   "occurred_at": "2026-12-01T16:37:57.333015+00:00",
+   "type": "drop",
+   "player_id": "def-TB",
+   "player_name": "Tampa Bay Buccaneers D/ST",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "DEF",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-01T16:37:57.333015+00:00"
+  },
+  {
    "id": "3e3b9c34-b985-4ecc-b75e-f7d6fe061e42",
    "occurred_at": "2026-08-21T21:08:08.150805+00:00",
    "type": "rfa",
@@ -2708,6 +2745,25 @@
    "created_at": "2026-08-18T04:09:26.333446+00:00"
   },
   {
+   "id": "63f15470-d1ef-4eea-87c3-b79ec1902993",
+   "occurred_at": "2026-12-01T16:42:31.30583+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-13394",
+   "player_name": "Josh Cameron",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "WR",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-01T16:42:31.30583+00:00"
+  },
+  {
    "id": "64dbcf52-aa74-495b-9df2-f18ae62cc70a",
    "occurred_at": "2026-08-05T07:15:11.94047+00:00",
    "type": "rookie_pick",
@@ -2724,6 +2780,25 @@
    },
    "source_id": null,
    "created_at": "2026-08-05T21:33:26.453873+00:00"
+  },
+  {
+   "id": "653d74cb-d708-40ce-9990-2814a40cd2d4",
+   "occurred_at": "2026-12-01T16:38:25.917358+00:00",
+   "type": "fa_signing",
+   "player_id": "def-WAS",
+   "player_name": "Washington Commanders D/ST",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "DEF",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-01T16:38:25.917358+00:00"
   },
   {
    "id": "66a4d54c-6d25-42ab-a245-20da66c5562e",
@@ -5206,6 +5281,24 @@
    "created_at": "2026-10-16T02:29:58.641414+00:00"
   },
   {
+   "id": "bfaa26ae-b628-4b3f-870e-16d8e7fee8da",
+   "occurred_at": "2026-12-01T16:38:47.777315+00:00",
+   "type": "drop",
+   "player_id": "sl-5022",
+   "player_name": "Dallas Goedert",
+   "from_team_id": "team-7",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "TE",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-01T16:38:47.777315+00:00"
+  },
+  {
    "id": "c0df991d-ae8f-4bc0-9465-f0a54a569a9c",
    "occurred_at": "2026-10-16T20:55:33.77833+00:00",
    "type": "fa_signing",
@@ -6216,6 +6309,24 @@
    },
    "source_id": null,
    "created_at": "2026-10-21T20:48:55.856075+00:00"
+  },
+  {
+   "id": "eaf8afff-d9d3-4984-b163-a7c417567f75",
+   "occurred_at": "2026-12-01T16:42:01.036222+00:00",
+   "type": "drop",
+   "player_id": "sl-5045",
+   "player_name": "Courtland Sutton",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "WR",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-01T16:42:01.036222+00:00"
   },
   {
    "id": "eb320c1f-c8a4-4aff-aeac-9b631ad16a9f",
