@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-01T12:48:48+00:00",
+ "made_at": "2026-12-01T21:46:55+00:00",
  "years": [
   {
    "season": 2027,
@@ -230,10 +230,23 @@
    "pts2027": 159
   },
   {
-   "player": "Tampa Bay Buccaneers",
+   "player": "Washington Commanders",
    "pos": "DEF",
    "s2026": 1,
    "slot": "BN",
+   "s2027": 0,
+   "d2027": "",
+   "s2028": 0,
+   "d2028": "",
+   "s2029": 0,
+   "d2029": "",
+   "pts2027": null
+  },
+  {
+   "player": "Josh Cameron",
+   "pos": "WR",
+   "s2026": 1,
+   "slot": null,
    "s2027": 0,
    "d2027": "",
    "s2028": 0,
@@ -267,19 +280,6 @@
    "s2029": 0,
    "d2029": "",
    "pts2027": 76
-  },
-  {
-   "player": "Courtland Sutton",
-   "pos": "WR",
-   "s2026": 1,
-   "slot": "BN",
-   "s2027": 0,
-   "d2027": "",
-   "s2028": 0,
-   "d2028": "",
-   "s2029": 0,
-   "d2029": "",
-   "pts2027": 94
   },
   {
    "player": "Deebo Samuel",
@@ -425,8 +425,8 @@
    "year": 2027,
    "round": 2,
    "original": "Max",
-   "slot": 4.6,
-   "overall": 14.6,
+   "slot": 4.5,
+   "overall": 14.5,
    "tier": "10-30",
    "points": 44
   },

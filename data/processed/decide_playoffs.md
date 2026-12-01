@@ -24,7 +24,7 @@ Likely seeds: 1. Jordan, 2. Johnny, 3. Russ, 4. Zach (simulator's most likely to
 | Bills | DEF | BUF | draft | 2.1 | 15 |
 | Chuba Hubbard | RB | CAR | keep | 1.5 | 21 |
 
-Your players by playoff value (whose NFL teams go deep): Jahmyr Gibbs 35, Ja'Marr Chase 29, Patrick Mahomes 29, Parker Washington 24, Chuba Hubbard 21, Deebo Samuel Sr. 17, George Kittle 17, Jaxson Dart 14, Mike Gesicki 13, Brenton Strange 13, Courtland Sutton 12, Dominic Zvada 12.
+Your players by playoff value (whose NFL teams go deep): Jahmyr Gibbs 35, Ja'Marr Chase 29, Patrick Mahomes 29, Parker Washington 24, Chuba Hubbard 21, Deebo Samuel Sr. 17, George Kittle 17, Jaxson Dart 14, Josh Cameron 14, Mike Gesicki 13, Brenton Strange 13, Dominic Zvada 12.
 
 ## Who is worth adding before the end of the regular season
 
