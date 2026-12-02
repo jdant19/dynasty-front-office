@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-01T21:46:55+00:00",
+ "made_at": "2026-12-02T08:50:42+00:00",
  "weeks_left": [
   12,
   13,
@@ -16,7 +16,7 @@
  },
  "projected": {
   "wins": 14.1,
-  "p_win_out": 0.724
+  "p_win_out": 0.725
  },
  "path": [
   {
@@ -29,9 +29,9 @@
   {
    "week": 13,
    "opp": "Russ",
-   "p_win": 0.622,
-   "me": 130.5,
-   "them": 120.3
+   "p_win": 0.628,
+   "me": 130.2,
+   "them": 119.5
   },
   {
    "week": 14,
@@ -78,9 +78,9 @@
    "t": 0,
    "pf": 1604.8,
    "wins": 14.1,
-   "p_first": 0.678,
+   "p_first": 0.68,
    "p_top4": 1.0,
-   "p_title": 0.382,
+   "p_title": 0.381,
    "exp_payout": 430,
    "posture": "push"
   },
@@ -94,8 +94,8 @@
    "wins": 13.3,
    "p_first": 0.194,
    "p_top4": 0.997,
-   "p_title": 0.221,
-   "exp_payout": 269,
+   "p_title": 0.241,
+   "exp_payout": 274,
    "posture": "push"
   },
   {
@@ -106,10 +106,10 @@
    "t": 0,
    "pf": 1547.9,
    "wins": 12.6,
-   "p_first": 0.127,
+   "p_first": 0.124,
    "p_top4": 0.992,
-   "p_title": 0.228,
-   "exp_payout": 236,
+   "p_title": 0.214,
+   "exp_payout": 233,
    "posture": "push"
   },
   {
@@ -121,9 +121,9 @@
    "pf": 1394.6,
    "wins": 9.6,
    "p_first": 0.001,
-   "p_top4": 0.59,
-   "p_title": 0.093,
-   "exp_payout": 37,
+   "p_top4": 0.588,
+   "p_title": 0.091,
+   "exp_payout": 36,
    "posture": "hold"
   },
   {
@@ -136,8 +136,8 @@
    "wins": 9.3,
    "p_first": 0.0,
    "p_top4": 0.269,
-   "p_title": 0.054,
-   "exp_payout": 20,
+   "p_title": 0.049,
+   "exp_payout": 19,
    "posture": "hold"
   },
   {
@@ -149,8 +149,8 @@
    "pf": 1213.6,
    "wins": 8.3,
    "p_first": 0.0,
-   "p_top4": 0.08,
-   "p_title": 0.013,
+   "p_top4": 0.082,
+   "p_title": 0.01,
    "exp_payout": 4,
    "posture": "build"
   },
@@ -164,7 +164,7 @@
    "wins": 7.2,
    "p_first": 0.0,
    "p_top4": 0.02,
-   "p_title": 0.003,
+   "p_title": 0.005,
    "exp_payout": 1,
    "posture": "build"
   },
@@ -177,8 +177,8 @@
    "pf": 1218.9,
    "wins": 7.6,
    "p_first": 0.0,
-   "p_top4": 0.047,
-   "p_title": 0.006,
+   "p_top4": 0.046,
+   "p_title": 0.008,
    "exp_payout": 2,
    "posture": "build"
   },
@@ -193,7 +193,7 @@
    "p_first": 0.0,
    "p_top4": 0.006,
    "p_title": 0.002,
-   "exp_payout": 1,
+   "exp_payout": 0,
    "posture": "build"
   },
   {
@@ -281,9 +281,9 @@
    },
    {
     "week": 11,
-    "p_first": 0.678,
+    "p_first": 0.68,
     "p_top4": 1.0,
-    "p_title": 0.382
+    "p_title": 0.381
    }
   ],
   "as_run": [
@@ -705,6 +705,13 @@
     "week": 13,
     "p_first": 0.678,
     "p_title": 0.382,
+    "exp_payout": 430
+   },
+   {
+    "at": "2026-12-02T08:50",
+    "week": 13,
+    "p_first": 0.68,
+    "p_title": 0.381,
     "exp_payout": 430
    }
   ],

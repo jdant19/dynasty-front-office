@@ -1,24 +1,24 @@
 # Trade deadline: Week 13 (2 weeks until the Week 14 deadline)
 
-Inputs: projections and simulator as of 2026-12-01; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
+Inputs: projections and simulator as of 2026-12-02; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
 
-**Jordan: PUSH.** A lineup point is worth $0.94 to you this season, 1.8x what it is worth later. 1st 68%, top 4 100%, title 38%, expected payout $430.
+**Jordan: PUSH.** A lineup point is worth $0.95 to you this season, 1.8x what it is worth later. 1st 68%, top 4 100%, title 38%, expected payout $430.
 
-Since 2026-12-01: 1st +0%, title -0%, expected payout +1.
+Since 2026-12-01: 1st +0%, title -0%, expected payout -1.
 
 ## Every team's posture
 
 | Team | Posture | This season vs later | Wins | 1st | Top 4 | Title | Expected payout |
 |---|---|---|---|---|---|---|---|
-| Jordan | push | 1.78x | 14.1 | 68% | 100% | 38% | $430 |
-| Johnny | push | 2.18x | 13.3 | 19% | 100% | 22% | $269 |
-| Russ | push | 2.06x | 12.6 | 13% | 99% | 23% | $236 |
-| Zach | hold | 1.15x | 9.6 | 0% | 59% | 9% | $37 |
-| Matt | hold | 0.84x | 9.3 | 0% | 27% | 5% | $20 |
+| Jordan | push | 1.79x | 14.1 | 68% | 100% | 38% | $430 |
+| Johnny | push | 2.14x | 13.3 | 19% | 100% | 24% | $274 |
+| Russ | push | 2.12x | 12.6 | 12% | 99% | 21% | $233 |
+| Zach | hold | 1.16x | 9.6 | 0% | 59% | 9% | $36 |
+| Matt | hold | 0.82x | 9.3 | 0% | 27% | 5% | $19 |
 | Max | build | 0.31x | 8.3 | 0% | 8% | 1% | $4 |
-| Qasim | build | 0.20x | 7.6 | 0% | 5% | 1% | $2 |
-| Ryan | build | 0.13x | 7.2 | 0% | 2% | 0% | $1 |
-| Ben | build | 0.08x | 6.5 | 0% | 1% | 0% | $1 |
+| Qasim | build | 0.23x | 7.6 | 0% | 5% | 1% | $2 |
+| Ryan | build | 0.10x | 7.2 | 0% | 2% | 0% | $1 |
+| Ben | build | 0.08x | 6.5 | 0% | 1% | 0% | $0 |
 | Mike | build | 0.00x | 1.5 | 0% | 0% | 0% | $0 |
 
 Competing buyers: Johnny, Russ. Sellers: Max, Qasim, Ryan, Ben, Mike.
@@ -49,12 +49,12 @@ Competing buyers: Johnny, Russ. Sellers: Max, Qasim, Ryan, Ben, Mike.
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
 | Harold Fannin Jr. | 1 | $-6 |
-| Chris Brazzell II | 0 | $-4 |
 | Ollie Gordon II | 0 | $-4 |
+| Chris Brazzell II | 0 | $-4 |
 | Brenton Strange | 0 | $0 |
+| Commanders | 0 | $0 |
 | Jordan Love | 1 | $0 |
 | Mike Gesicki | 0 | $0 |
-| Commanders | 0 | $0 |
 | Kenny Gainwell | 0 | $0 |
 | Wan'Dale Robinson | 0 | $5 |
 | 2029 round 3 | 0 | $18 |
@@ -69,4 +69,4 @@ Competing buyers: Johnny, Russ. Sellers: Max, Qasim, Ryan, Ben, Mike.
 | 2028 round 1 | 0 | $65 |
 | 2028 round 1 (Max's) | 0 | $65 |
 
-Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-12-01).
+Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-12-02).
