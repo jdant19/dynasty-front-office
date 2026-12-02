@@ -223,3 +223,33 @@ waivers-12@2026-11-25T05:33:00Z@sync,waivers-12,sync,"Re-ran the league-site ref
 adhoc-20261128-sync-review@2026-11-28T13:40:00Z@you,adhoc-20261128-sync-review,you,There were some issues with our sync today. Can we review and correct?,2026-11-28T13:40:00Z,answered
 adhoc-20261128-sync-review@2026-11-28T14:05:00Z@sync,adhoc-20261128-sync-review,sync,"Reviewed the 2026-11-28 sync (all engine steps ran ok, but three outputs were wrong once Week 12's Wednesday-Friday games were played). 1) Lineup: after those games the module kept Thursday's card (74%, Gibbs, Lamb and Mahomes still at projections, Parker Washington starting though now Out). Fixed: kickoff times from the NFL schedule; starters in played games count at actual points, assumed from the last recommendation (Mahomes 7.2, Gibbs 45.7, Lamb 16.9) unless you say otherwise; the opponent's played games count too. New card: 84% (146.9 vs Qasim 119.7), Deebo Samuel for Washington, Harold Fannin over Kittle at TE (8.2 vs 7.8). 2) Waivers: Max Hurleman was the top add at +11.7 points because rest-of-season rates ignored games already played this week (he kept 15.1 a game from his one game after a 0-target Friday). Fixed: finished games this week now count; he is 8.1 a game and a marginal +0.6 over Sutton. Top claim is now Commanders for Buccaneers (+0.6, $0 add). Sources: proj_week/proj_ros 2026-11-28 13:52 UTC, points_2026 (nflverse through Friday), site rosters 12:42 UTC. Commits 9ae942a, b2bfd50.",2026-11-28T14:05:00Z,answered
 waivers-12@2026-11-28T14:05:00Z@sync,waivers-12,sync,"Saturday update: Max Hurleman for Sutton (+11.7) was an error: his rate ignored Friday's 0-target game. Fixed; he is now +0.6, a coin flip. Top claim: Commanders for Buccaneers (+0.6, $0 add, by waiver priority). Details in the 'Sync review, Nov 28' discussion.",2026-11-28T14:05:00Z,answered
+strat-20261119180000@2026-12-02T05:22:44.773Z@you,strat-20261119180000,you,"This doesnt make sense because all 13 deals were winners when they were first run. Or at least that was my unrderstanding.
+
+Why did the Gibbs and Lamb plan drop so much, Im not following.",2026-12-02T05:22:44.773Z,answered
+strat-20261119180000@2026-12-02T05:45:00Z@analyst,strat-20261119180000,analyst,"Re-checked both on today's data: site snapshot 2026-12-02 04:57 UTC, trades.State.evaluate at 6,000 sims, decide.offseason re-run 05:31 UTC. Table: data/processed/analyst_strat-20261119180000_rerun_20261202.csv.
+
+**1. Were the 13 deals winners?** Not in the models. They hadn't been run when we listed them.
+- The positive column you saw (11-24 04:04) was **2027 gain in lineup points**, the benefit side only. Every deal is still positive there: +22 to +141 points.
+- The model score nets that against the cost: the picks' value in 2027-29, plus the 2028 salary and points the players bring. To you a 2027 point is worth about $0.45-0.50 of expected payout.
+- Example, Nabers for two 2nds: +67 points (about +$31) and +$12 this season, against two 2nds (about $44) and -33 points in 2028 (his RFA year). Net -$14.
+- The only earlier model run (11-19) had Olave +$4, Wilson +$4, Nabers +$2 at a 3rd or less, so cheaper prices. Before the 11-24 fix, even deal 1 scored -$21. No deal flipped from winner to loser. The fix is what made Max's deal a winner.
+- **Today:** 1c Olave + Warren for Dart + 2027 R2 **+$22**. 1 for a 2027 R3 **+$13**. Jeanty + Olave -$7, Wilson -$9, Odunze -$13, Nabers -$14, Jeanty -$34, Nabers + Concepcion -$53.
+- The Olave deals now add about +20 points this season, since Olave would start at WR3 with Sutton gone. Your 1st-place odds go 68% -> 72%. The drops would be Gainwell/Gesicki.
+- **Position held:** Max's Olave + Warren is the deal. The 1st-round deals buy 2027 points at more than they're worth to you.
+
+**2. Why tag Lamb + match Gibbs fell**
+- Gibbs's match price is fixed by the rules at $138 at minimum (110% of his $125 salary). With Lamb's $96 tag you'd be **$60 over the $300 cap**, so you can't buy at the auction, only $0 leftovers after it.
+- Your 2027 holes are WR3 (Robinson 115) and flex (Kittle 124). The best $0 leftovers are about WR 118 and RB 99, so the holes stay holes. Lineup 1715, 8th of 10.
+- The bug: the old outlook still filled an over-cap team's weak slots at auction level (WR 159, RB 162, TE 158) for free. That was about +140 points this plan could never actually get, and it put the plan first ($319).
+- The other plans keep cap room, and the model expects a cheap 2027 auction because most teams are short of cap. It prices Jefferson about $21 and Jonathan Taylor about $61.
+  - Letting Gibbs go turns his $138 into Taylor (203 pts vs Gibbs 232) with room to spare.
+  - Sending Lamb to auction turns his $96 into Jefferson + Watson ($36).
+- **Today, three years:** Match Gibbs, Lamb to auction **$355**. Tag Lamb, let Gibbs go **$351**. Let both go $333. Tag + match **$262** (2027 $54 vs about $150; 2028 is the best of the four at $119 because you keep Gibbs to tag in 2028).
+- The top two are a tie within the noise. The page card now shows ""Match Gibbs, Lamb to the auction"", low confidence. **Your plan stands until you decide.**
+
+**What would change it**
+- **Auction prices.** This is the biggest uncertainty. The model scales past prices down to the cap money it expects teams to have. If teams clear room and stars go near market (Jefferson $36, not $21), keeping both looks better.
+- **The Max deal.** Olave + Warren adds about 92 points to tag + match, closing about two-thirds of the 145-point gap to first.
+- **Injuries** to Lamb or Gibbs.
+
+These are model reads, not offers.",2026-12-02T05:45:00Z,answered
