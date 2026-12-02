@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-01T21:48:21+00:00",
+ "made_at": "2026-12-02T04:58:54+00:00",
  "week": 13,
  "decisions": [
   {
@@ -7,24 +7,32 @@
    "kind": "Waivers",
    "deadline": "Tuesday 11:59pm Pacific",
    "title": "Waiver claims",
-   "recommendation": "add Xavier Hutchinson, drop Mike Gesicki; add Devaughn Vele, drop Mike Gesicki; add Jake Bates, drop Dominic Zvada",
-   "value": "+0.6 pts, $0.59; +0.6 pts, $0.58; +0.5 pts, $0.47",
+   "recommendation": "add Jake Bates, drop Dominic Zvada; add Cairo Santos, drop Dominic Zvada; add Devaughn Vele, drop Mike Gesicki",
+   "value": "+0.8 pts, $0.76; +0.6 pts, $0.57; +0.6 pts, $0.58",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
    "made_at": "2026-12-01T21:42:34+00:00",
-   "headline": "Add Xavier Hutchinson, drop Mike Gesicki",
+   "headline": "Add Jake Bates, drop Dominic Zvada",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "rows": [
      {
-      "add": "Xavier Hutchinson",
-      "add_pos": "WR",
-      "drop": "Mike Gesicki",
-      "drop_pos": "TE",
+      "add": "Jake Bates",
+      "add_pos": "K",
+      "drop": "Dominic Zvada",
+      "drop_pos": "K",
+      "pts": 0.8,
+      "net": 0.76
+     },
+     {
+      "add": "Cairo Santos",
+      "add_pos": "K",
+      "drop": "Dominic Zvada",
+      "drop_pos": "K",
       "pts": 0.6,
-      "net": 0.59
+      "net": 0.57
      },
      {
       "add": "Devaughn Vele",
@@ -35,20 +43,12 @@
       "net": 0.58
      },
      {
-      "add": "Jake Bates",
-      "add_pos": "K",
-      "drop": "Dominic Zvada",
-      "drop_pos": "K",
+      "add": "Xavier Hutchinson",
+      "add_pos": "WR",
+      "drop": "Mike Gesicki",
+      "drop_pos": "TE",
       "pts": 0.5,
-      "net": 0.47
-     },
-     {
-      "add": "Cairo Santos",
-      "add_pos": "K",
-      "drop": "Dominic Zvada",
-      "drop_pos": "K",
-      "pts": 0.4,
-      "net": 0.38
+      "net": 0.5
      },
      {
       "add": "Buccaneers",
@@ -57,6 +57,14 @@
       "drop_pos": "DEF",
       "pts": 0.4,
       "net": 0.38
+     },
+     {
+      "add": "Jason Myers",
+      "add_pos": "K",
+      "drop": "Dominic Zvada",
+      "drop_pos": "K",
+      "pts": 0.3,
+      "net": 0.28
      }
     ]
    }
@@ -379,7 +387,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-01T21:42:34+00:00",
-   "age_hours": 0.1,
+   "age_hours": 7.3,
    "limit": "24h",
    "stale": false
   },
@@ -392,15 +400,15 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-01T12:44:52+00:00",
-   "age_hours": 9.1,
+   "as_of": "2026-12-02T04:56:02+00:00",
+   "age_hours": 0.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 13 (scraped 2026-12-01)",
-   "age_hours": 21.8,
+   "age_hours": 29.0,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -408,7 +416,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-01T21:46:56+00:00",
-   "age_hours": 0.0,
+   "age_hours": 7.2,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -603,7 +611,7 @@
     "note": "Kenneth Walker III, Puka Nacua, Puka Nacua, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-01T21:45:48+00:00",
+  "made_at": "2026-12-02T04:57:34+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
