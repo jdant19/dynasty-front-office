@@ -1,27 +1,30 @@
 owner,player,pos,salary_2026,your_lineup_gain,payout_now,rental,later_value_to_him
-Qasim,Justin Jefferson,WR,92,21.3,21,True,0
-Qasim,Malik Nabers,WR,7,20.8,20,False,37
-Max,Chris Olave,WR,15,20.3,19,False,9
-Ryan,George Pickens,WR,71,18.0,17,False,-22
-Max,Nico Collins,WR,91,17.4,17,True,0
-Ryan,DeVonta Smith,WR,51,14.3,14,True,0
-Ryan,Dak Prescott,QB,2,12.9,12,False,-4
-Qasim,Trevor Lawrence,QB,1,12.3,12,False,0
-Qasim,Garrett Wilson,WR,51,9.4,9,False,-8
-Mike,DJ Moore,WR,22,8.3,8,False,-23
-Ryan,Carnell Tate,WR,5,7.8,7,False,52
-Max,Jayden Daniels,QB,5,6.1,6,False,33
-Ryan,Rome Odunze,WR,7,6.0,6,False,34
-Ben,Kenneth Walker III,RB,67,5.7,5,False,7
-Qasim,KC Concepcion,WR,5,5.7,6,False,55
-Ben,Emeka Egbuka,WR,6,4.0,4,False,33
-Max,Jordyn Tyson,WR,5,3.9,4,False,17
-Qasim,Cam Little,K,1,3.0,3,True,0
-Max,Ka'imi Fairbairn,K,2,2.9,3,True,0
-Ryan,Jaylen Waddle,WR,29,2.3,2,False,-32
-Mike,Khalil Shakir,WR,5,2.2,2,False,-3
+Max,Chris Olave,WR,15,24.5,23,False,9
+Qasim,Justin Jefferson,WR,92,24.4,23,True,0
+Ryan,DeVonta Smith,WR,51,22.1,21,True,0
+Max,Nico Collins,WR,91,21.7,20,True,0
+Qasim,Malik Nabers,WR,7,21.6,20,False,37
+Ryan,George Pickens,WR,71,20.2,19,False,-22
+Ryan,Carnell Tate,WR,5,15.3,14,False,52
+Qasim,Garrett Wilson,WR,51,14.2,13,False,-8
+Mike,DJ Moore,WR,22,12.6,12,False,-23
+Ryan,Rome Odunze,WR,7,11.6,11,False,34
+Ben,Emeka Egbuka,WR,6,10.3,10,False,33
+Qasim,KC Concepcion,WR,5,8.3,8,False,55
+Qasim,DK Metcalf,WR,3,7.5,7,False,-3
+Mike,Khalil Shakir,WR,5,6.2,6,False,-3
+Ryan,Jaylen Waddle,WR,29,6.2,6,False,-32
+Ben,Adonai Mitchell,WR,5,5.9,5,False,-5
+Ryan,Dak Prescott,QB,2,5.0,5,False,-4
+Max,Jordyn Tyson,WR,5,4.8,4,False,17
+Max,Tre Tucker,WR,1,3.9,4,True,0
+Qasim,Trevor Lawrence,QB,1,2.8,3,False,0
+Max,Jayden Daniels,QB,5,2.5,2,False,33
 Mike,Spencer Shrader,K,1,1.9,2,True,0
-Ben,Adonai Mitchell,WR,5,1.7,2,False,-5
-Qasim,DK Metcalf,WR,3,1.2,1,False,-3
+Qasim,Bengals,DEF,1,1.6,2,True,0
+Qasim,Cam Little,K,1,1.4,1,True,0
+Max,Ka'imi Fairbairn,K,2,1.4,1,True,0
+Ryan,Malachi Fields,WR,1,1.2,1,False,-4
 Mike,Chase McLaughlin,K,1,1.0,1,True,0
-Qasim,Antonio Williams,WR,3,1.0,1,False,-7
+Ben,49ers,DEF,1,1.0,1,True,0
+Max,Omar Cooper Jr.,WR,5,1.0,1,False,-4

@@ -2,45 +2,48 @@
 
 Inputs: projections and simulator as of 2026-12-02; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
 
-**Jordan: PUSH.** A lineup point is worth $0.96 to you this season, 1.8x what it is worth later. 1st 68%, top 4 100%, title 37%, expected payout $430.
+**Jordan: PUSH.** A lineup point is worth $0.93 to you this season, 1.8x what it is worth later. 1st 70%, top 4 100%, title 36%, expected payout $432.
 
-Since 2026-12-02: 1st +0%, title -1%, expected payout +0.
+Since 2026-12-02: 1st +2%, title -1%, expected payout +2.
 
 ## Every team's posture
 
 | Team | Posture | This season vs later | Wins | 1st | Top 4 | Title | Expected payout |
 |---|---|---|---|---|---|---|---|
-| Jordan | push | 1.81x | 14.1 | 68% | 100% | 37% | $430 |
-| Johnny | push | 2.15x | 13.3 | 19% | 100% | 25% | $273 |
-| Russ | push | 2.07x | 12.6 | 12% | 99% | 22% | $234 |
-| Zach | hold | 1.17x | 9.6 | 0% | 59% | 8% | $36 |
-| Matt | hold | 0.84x | 9.3 | 0% | 27% | 5% | $19 |
-| Max | build | 0.30x | 8.3 | 0% | 8% | 1% | $4 |
-| Qasim | build | 0.21x | 7.6 | 0% | 5% | 1% | $2 |
-| Ryan | build | 0.12x | 7.2 | 0% | 2% | 0% | $1 |
-| Ben | build | 0.08x | 6.5 | 0% | 1% | 0% | $0 |
+| Jordan | push | 1.76x | 14.0 | 70% | 100% | 36% | $432 |
+| Johnny | push | 2.11x | 13.1 | 20% | 99% | 25% | $272 |
+| Russ | push | 2.21x | 12.3 | 10% | 98% | 18% | $210 |
+| Zach | push | 1.43x | 10.1 | 0% | 69% | 15% | $62 |
+| Matt | hold | 0.81x | 9.3 | 0% | 22% | 4% | $18 |
+| Max | build | 0.28x | 8.5 | 0% | 7% | 1% | $3 |
+| Qasim | build | 0.15x | 7.5 | 0% | 2% | 1% | $2 |
+| Ryan | build | 0.14x | 7.5 | 0% | 2% | 0% | $1 |
+| Ben | build | 0.04x | 6.3 | 0% | 0% | 0% | $0 |
 | Mike | build | 0.00x | 1.5 | 0% | 0% | 0% | $0 |
 
-Competing buyers: Johnny, Russ. Sellers: Max, Qasim, Ryan, Ben, Mike.
+Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 
 ## Where you would gain most (best player a selling team has at each position)
 
 | Pos | Player | Team | Your lineup gain, rest of season | Salary | Rental |
 |---|---|---|---|---|---|
-| WR | Justin Jefferson | Qasim | +21 | $92 | yes |
-| QB | Dak Prescott | Ryan | +13 | $2 |  |
-| RB | Kenneth Walker III | Ben | +6 | $67 |  |
-| K | Cam Little | Qasim | +3 | $1 | yes |
+| WR | Chris Olave | Max | +24 | $15 |  |
+| QB | Dak Prescott | Ryan | +5 | $2 |  |
+| K | Spencer Shrader | Mike | +2 | $1 | yes |
+| DEF | Bengals | Qasim | +2 | $1 | yes |
 
 ## Rentals (contract ends this season and his owner is not expected to designate him)
 
-- Justin Jefferson (WR, Qasim, $92): +21 lineup points, about $21 of payout to you
-- Nico Collins (WR, Max, $91): +17 lineup points, about $17 of payout to you
-- DeVonta Smith (WR, Ryan, $51): +14 lineup points, about $14 of payout to you
-- Cam Little (K, Qasim, $1): +3 lineup points, about $3 of payout to you
-- Ka'imi Fairbairn (K, Max, $2): +3 lineup points, about $3 of payout to you
+- Justin Jefferson (WR, Qasim, $92): +24 lineup points, about $23 of payout to you
+- DeVonta Smith (WR, Ryan, $51): +22 lineup points, about $21 of payout to you
+- Nico Collins (WR, Max, $91): +22 lineup points, about $20 of payout to you
+- Tre Tucker (WR, Max, $1): +4 lineup points, about $4 of payout to you
 - Spencer Shrader (K, Mike, $1): +2 lineup points, about $2 of payout to you
+- Bengals (DEF, Qasim, $1): +2 lineup points, about $2 of payout to you
+- Cam Little (K, Qasim, $1): +1 lineup points, about $1 of payout to you
+- Ka'imi Fairbairn (K, Max, $2): +1 lineup points, about $1 of payout to you
 - Chase McLaughlin (K, Mike, $1): +1 lineup points, about $1 of payout to you
+- 49ers (DEF, Ben, $1): +1 lineup points, about $1 of payout to you
 
 ## What you can spend (no cost to this season)
 
@@ -48,22 +51,22 @@ Competing buyers: Johnny, Russ. Sellers: Max, Qasim, Ryan, Ben, Mike.
 |---|---|---|
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
-| Harold Fannin Jr. | 1 | $-6 |
-| Ollie Gordon II | 0 | $-4 |
+| Harold Fannin Jr. | 0 | $-6 |
 | Chris Brazzell II | 0 | $-4 |
-| Mike Gesicki | 0 | $0 |
+| Ollie Gordon II | 0 | $-4 |
 | Brenton Strange | 0 | $0 |
+| Mike Gesicki | 0 | $0 |
 | Commanders | 0 | $0 |
 | Kenny Gainwell | 0 | $0 |
-| Jordan Love | 1 | $0 |
 | Wan'Dale Robinson | 0 | $5 |
-| 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |
+| 2029 round 3 | 0 | $18 |
 | 2028 round 2 | 0 | $21 |
 | 2028 round 3 | 0 | $21 |
 | 2027 round 2 (Max's) | 0 | $23 |
 | 2027 round 2 | 0 | $23 |
 | 2027 round 3 | 0 | $23 |
+| Parker Washington | 0 | $25 |
 | Patrick Mahomes | 0 | $28 |
 | 2029 round 1 | 0 | $57 |
 | 2028 round 1 | 0 | $65 |
