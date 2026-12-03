@@ -69,7 +69,8 @@ class Auction:
         return float(self._fc.get(pid, 0.0)) * 1000 + float(self.p.auction_cost_2027.get(pid, 0) or 0)
 
     def play(self, keep: dict[str, float], jordan_rfa: dict[str, bool] | None = None, star_premium: float = 1.0,
-             not_available: tuple[str, ...] = (), rng: np.random.Generator | None = None) -> dict:
+             not_available: tuple[str, ...] = (), rng: np.random.Generator | None = None,
+             rfa_price: dict[str, float] | None = None) -> dict:
         """`keep`: Jordan's tagged players -> tag cost. `jordan_rfa`: his RFAs -> match (True) or not.
         Other owners follow decide/owner_plans.py (Jordan's corrections first).
 
@@ -80,7 +81,8 @@ class Auction:
         a player of his rank has gone for (final / model value by positional rank, history), never more
         than the richest other team's room at that moment. The original owner matches (Jordan by
         `jordan_rfa`; others with their historical chance, drawn with `rng`) or the player signs with
-        that team. A match may go over the cap."""
+        that team. A match may go over the cap. `rfa_price` fixes chosen RFAs' winning bids (scenario
+        grid, e.g. Gibbs at $60/$85/$110/$135); the opening bid always comes from the stored salary."""
         from dfo.decide.owner_plans import predict
         from dfo.rules.contracts import rfa_starting_bid
         jordan_rfa = jordan_rfa or {}
@@ -108,6 +110,8 @@ class Auction:
         pts = p[f"proj_points_{Y}"]
         posrank = pts.groupby(p.pos).rank(ascending=False)
         start = {i: rfa_starting_bid(int(p.salary_2026.get(i, 0) or 0)) for i, _, _ in rfas}
+        check_opening_bids(start, p.salary_2026)
+        rfa_price = rfa_price or {}
         for i, o, _ in rfas:
             committed[o] += start[i]
         rfa_paid, rfa_winner = {}, {}
@@ -116,6 +120,7 @@ class Auction:
         need_under = load_config("league")["designations"]["rfa"].get("match_requires_under_cap", False)
         pending = {o: sum(start[i] for i, oo, _ in rfas if oo == o) for o in self.owners}
         self.blocked_matches = []
+        self.rfa_trace = []
         for i, o, pk in sorted(rfas, key=lambda x: -self.order_value(x[0])):
             pending[o] -= start[i]
             if need_under and committed[o] - start[i] - pending[o] > 300:
@@ -131,7 +136,13 @@ class Auction:
             price = float(max(start[i], min(round(market * ratio), top_room)))
             if top_room < start[i]:
                 price = float(start[i])                        # nobody can bid: kept at the opening price
+            if i in rfa_price:
+                price = float(max(start[i], rfa_price[i]))     # scenario: this winning bid
             kept = (rng.random() < pk) if (rng is not None and o != ME and pk > 0) else (pk >= 0.5)
+            self.rfa_trace.append(dict(player=self.name[i], owner=o, salary_2026=int(p.salary_2026.get(i, 0) or 0),
+                                       opening_bid=start[i], model_value=market, ratio=round(ratio, 2),
+                                       top_bidder=bidder, top_bidder_room=round(top_room), price=price,
+                                       kept=bool(kept or top_room < start[i])))
             rfa_paid[i] = price
             if kept or top_room < start[i]:
                 committed[o] += price - start[i]
@@ -151,31 +162,36 @@ class Auction:
         pool.loc[pool.base >= 50, "base"] *= star_premium          # sensitivity: stars go for more
         pool = pool.sort_values(["base", f"proj_points_{Y}"], ascending=False)
         spots = sum(max(0, ROSTER - len(r)) for r in roster.values())
-        money = sum(max(0.0, room[o]) + max(0, ROSTER - len(roster[o])) for o in self.owners if room[o] >= 0)
-        sold = pool.head(spots)
-        f = float(np.clip((money - len(sold)) / max(1.0, (sold.base - 1).sum()), 0.4, 3.0))
-        pool["price"] = (1 + f * (pool.base - 1)).round()
-        # stars sell at their market price at least (past auctions sold $50+ players at 0.89-1.02 of the
-        # model's price), unless no team that needs players has that much: then at what the richest can pay
-        pool.loc[pool.base >= 50, "price"] = np.maximum(pool.loc[pool.base >= 50, "price"], pool.loc[pool.base >= 50, "base"].round())
+        # Prices are set player by player by the money of the teams that can bid (Jordan 2026-12-03: a star's
+        # price is set by the two teams with the most room, not by league money spread over open spots).
+        # Each player sells at his market price (prices.csv), at most what the second-richest team that
+        # still needs players can pay; money that runs short squeezes the players sold later (cheaper),
+        # never the stars first. The old rule scaled every sub-$50 player by league money / market prices.
+        pool["price"] = pool.base.round()
         by_pos = lambda ids: {pos: [float(pts[i]) for i in ids if p.pos[i] == pos] for pos in SLOTS}
         budget = {o: max(0.0, room[o]) + max(0, ROSTER - len(roster[o])) if room[o] >= 0 else 0.0 for o in self.owners}
         bought = {o: [] for o in self.owners}
         avail = list(pool.index[: spots + 40])
         price = pool.price.to_dict()
 
-        def richest(exclude=(ME,)):
+        def can_pay(exclude=(ME,)):
             need = {o: ROSTER - len(roster[o]) - len(bought[o]) for o in self.owners}
-            return max([budget[o] - (need[o] - 1) for o in self.owners if o not in exclude and need[o] > 0] + [1.0])
+            return sorted([budget[o] - (need[o] - 1) for o in self.owners if o not in exclude and need[o] > 0],
+                          reverse=True) + [1.0, 1.0]
+
+        def richest(exclude=(ME,)):
+            return max(can_pay(exclude)[0], 1.0)
 
         # Jordan only has to outbid the richest other team for each player
         cap0 = richest()
-        for i in avail:
-            price[i] = float(min(price[i], max(1.0, cap0 + 1)))
+        jprice = {i: float(min(price[i], max(1.0, cap0 + 1))) for i in avail}
 
         def gain(o, i, extra=()):
             ids = roster[o] + bought[o] + list(extra)
-            r = self.o.locked_repl if room[o] < 0 else self.repl      # over the cap: $0 leftovers only
+            # purchases are explicit here, so every team's empty or weak slots take the $0 leftovers after
+            # the auction (2026-12-03: crediting auction-level players free to any team with $0+ of room
+            # made a $1 swing in room worth ~150 points)
+            r = self.o.locked_repl
             return _lineup(by_pos(ids + [i]), r) - _lineup(by_pos(ids), r)
 
         # Jordan first: the set that adds most to his lineup within budget (greedy by points per dollar,
@@ -184,25 +200,25 @@ class Auction:
             def fill(rule):
                 got, left, need = [], budget[ME], max(0, ROSTER - len(roster[ME]))
                 while need > 0:
-                    cands = [(gain(ME, i, got), i) for i in avail if i not in got and price[i] <= left - (need - 1)]
+                    cands = [(gain(ME, i, got), i) for i in avail if i not in got and jprice[i] <= left - (need - 1)]
                     cands = [(g, i) for g, i in cands if g > 0.5]
                     if not cands:
                         break
-                    g, i = max(cands, key=(lambda c: c[0] / price[c[1]]) if rule == "ratio" else (lambda c: c[0]))
+                    g, i = max(cands, key=(lambda c: c[0] / jprice[c[1]]) if rule == "ratio" else (lambda c: c[0]))
                     got.append(i)
-                    left -= price[i]
+                    left -= jprice[i]
                     need -= 1
                 return got
-            value = lambda got: _lineup(by_pos(roster[ME] + got), self.repl)
+            value = lambda got: _lineup(by_pos(roster[ME] + got), self.o.locked_repl)
             best = max((fill("ratio"), fill("points")), key=value)
             improved = True
             while improved:
                 improved = False
-                spent = sum(price[i] for i in best)
+                spent = sum(jprice[i] for i in best)
                 need_after = max(0, ROSTER - len(roster[ME]) - len(best))
                 for out_i in list(best):
                     for in_i in avail:
-                        if in_i in best or price[in_i] - price[out_i] > budget[ME] - spent - need_after:
+                        if in_i in best or jprice[in_i] - jprice[out_i] > budget[ME] - spent - need_after:
                             continue
                         trial = [x for x in best if x != out_i] + [in_i]
                         if value(trial) > value(best) + 0.5:
@@ -211,15 +227,16 @@ class Auction:
                     if improved:
                         break
             bought[ME] = best
+            for i in best:
+                price[i] = jprice[i]
             budget[ME] -= sum(price[i] for i in best)
             avail = [i for i in avail if i not in best]
         # everyone else, in price order
         left_over = []
         for i in avail:
             need = {o: ROSTER - len(roster[o]) - len(bought[o]) for o in self.owners}
-            top = richest()
-            if top < price[i] and top >= 2:
-                price[i] = top                                  # sold at what the richest needy team can pay
+            second = can_pay()[1]                                # the second-highest bid sets the price
+            price[i] = float(max(1.0, min(price[i], second)))
             can = [o for o in self.owners if o != ME and need[o] > 0 and budget[o] - (need[o] - 1) >= price[i]]
             if not can:
                 left_over.append(i)
@@ -243,19 +260,32 @@ class Auction:
         for o in self.owners:
             ids = roster[o] + bought[o] + free[o]
             own = [(int(r.draft_year), int(r.round)) for r in self.o.picks[self.o.picks.owner == o].itertuples()]
-            r = self.o.locked_repl if room[o] < 0 else self.repl
+            r = self.o.locked_repl
             rows.append(dict(owner=o, room=round(room[o]), lineup=round(_lineup(by_pos(ids), r), 1),
                              rookies=round(self.o._rookies(own, Y), 1)))
         t = pd.DataFrame(rows)
         t["strength"] = t.lineup + t.rookies
         nm = lambda ids: ", ".join(f"{self.name[i]} (${int(price.get(i, 0))})" if i in price and i in bought[ME]
                                    else str(self.name[i]) for i in ids)
+        sold_ids = [i for o in self.owners for i in bought[o]]
+        pool["price"] = pd.Series(price).reindex(pool.index).fillna(pool.price)
+        f = sum(price[i] for i in sold_ids) / max(1.0, float(pool.base.reindex(sold_ids).sum()))
         return dict(teams=t, price_factor=round(f, 2), jordan_room=round(room[ME]), rfa_paid=rfa_paid,
                     rfa_winner=rfa_winner, leftover_levels=leftover_levels,
                     richest_other_room=round(max(room[o] for o in self.owners if o != ME)),
                     jordan_bought=nm(bought[ME]), jordan_free=nm(free[ME]),
                     jordan_spent=int(sum(price[i] for i in bought[ME])),
                     prices=pool[["player", "pos", f"proj_points_{Y}", "base", "price"]].head(60))
+
+
+def check_opening_bids(start: dict, salary_2026: pd.Series) -> None:
+    """Every RFA opening bid must be the league rule applied to the stored 2026 contract salary
+    (Jordan 2026-12-03). An owner's guess at the final price is never a salary or a floor."""
+    from dfo.rules.contracts import rfa_starting_bid
+    bad = {i: (b, salary_2026.get(i)) for i, b in start.items()
+           if pd.isna(salary_2026.get(i)) or b != rfa_starting_bid(int(salary_2026.get(i) or 0))}
+    if bad:
+        raise ValueError(f"RFA opening bids not built from the stored salary: {bad}")
 
 
 def locked_out_levels(a: "Auction | None" = None) -> pd.DataFrame:
@@ -270,8 +300,20 @@ def locked_out_levels(a: "Auction | None" = None) -> pd.DataFrame:
             keep[r.player_id] = float(r.salary_2027)
     rfa = {r.player_id: True for r in pd.read_csv(PROCESSED / "designation_plan.csv")
            .query("owner == @ME and offseason == @Y and type == 'rfa'").itertuples()}
-    lv = a.play(keep, rfa)["leftover_levels"]
+    r = a.play(keep, rfa)
+    lv = r["leftover_levels"]
     out = pd.DataFrame([dict(pos=k, points=round(v, 1)) for k, v in sorted(lv.items())])
+    # what lifting a weak slot from the leftovers to the auction replacement level costs: players sold
+    # between the two levels, $ paid per point above the leftovers (future.floor_and_fill)
+    pr = r["prices"].rename(columns={f"proj_points_{Y}": "pts"})
+    pr = pr[pr.pos.isin(list(lv)) & pr.pos.isin(["QB", "RB", "WR", "TE"])]
+    lo, hi = pr.pos.map(lv), pr.pos.map(a.repl)
+    mid = pr[(pr.pts > lo) & (pr.pts <= hi)]
+    gain = float((mid.pts - mid.pos.map(lv)).sum())
+    # at market prices (base): what Jordan pays when he buys early, as in Auction.play; late-auction
+    # bargains are not counted on
+    out["fill_cost_per_point"] = round(float(mid.base.sum()) / gain, 3) if gain > 0 else None
+    out["fill_players"] = len(mid)
     out["made_at"] = pd.Timestamp.now(tz="UTC").isoformat(timespec="seconds")
     out["source"] = "decide.offseason auction, likely path, Jordan's plan; top 3 unsold by position"
     out.to_csv(PROCESSED / "locked_out_levels.csv", index=False)
@@ -332,6 +374,52 @@ def scenarios(draws: int = 16) -> pd.DataFrame:
     return out
 
 
+GIBBS_GRID = (60, 85, 110, 135)
+
+
+def price_grid(prices: tuple[int, ...] = GIBBS_GRID) -> pd.DataFrame:
+    """The four Gibbs/Lamb plans with Gibbs's RFA winning bid fixed at each price (Jordan 2026-12-03: his
+    price is a range, not one number; his opening bid is $9 from the stored $8 salary). Likely path; 2027
+    payout from the ten simulated strengths, 2028-29 from the outlook."""
+    o = Outlook()
+    a = Auction(o)
+    p = a.p
+    gid = p.index[p.player == "Jahmyr Gibbs"][0]
+    lid = p.index[p.player == "CeeDee Lamb"][0]
+    tag = float(p.loc[lid, f"salary_{Y}"])
+    base = F.strengths()
+    cases = [("Tag Lamb + match Gibbs", {lid: tag}, {gid: True}, True, True),
+             ("Match Gibbs, Lamb to the auction", {}, {gid: True}, True, False),
+             ("Tag Lamb, let Gibbs go", {lid: tag}, {gid: False}, False, True),
+             ("Let both go", {}, {gid: False}, False, False)]
+    rows = []
+    for label, keep, rfa_out, gibbs, lamb in cases:
+        gone = tuple(i for i, kept in ((gid, gibbs), (lid, lamb)) if not kept)
+        later = o.team(ME, remove=gone)
+        for gp in prices:
+            r = a.play(keep, rfa_out, rfa_price={gid: gp})
+            st = base.copy()
+            for x in r["teams"].itertuples():
+                st.loc[(st.owner == x.owner) & (st.season == Y), "strength"] = x.strength
+            for x in later.itertuples():
+                if x.season > Y:
+                    st.loc[(st.owner == ME) & (st.season == x.season), "strength"] = x.strength
+            od = F.odds(st, n=6000).query("owner == @ME").set_index("season")
+            me = r["teams"].set_index("owner").loc[ME]
+            rows.append(dict(scenario=label, gibbs_price=gp, gibbs_opening_bid=a.rfa_trace[0]["opening_bid"]
+                             if a.rfa_trace and a.rfa_trace[0]["player"] == "Jahmyr Gibbs" else None,
+                             gibbs_goes_to=r["rfa_winner"].get(gid, ME), room_2027=r["jordan_room"],
+                             bought=r["jordan_bought"], spent=r["jordan_spent"], lineup_2027=me.lineup,
+                             rank_2027=int((r["teams"].strength > me.strength).sum() + 1),
+                             payout_2027=round(od.exp_payout[Y]), p_first_2027=round(od.p_first[Y], 3),
+                             payout_2028=round(od.exp_payout[2028]), payout_2029=round(od.exp_payout[2029]),
+                             payout_3yr=round(od.exp_payout[Y] + od.exp_payout[2028] + od.exp_payout[2029])))
+    out = pd.DataFrame(rows)
+    out.insert(0, "made_at", pd.Timestamp.now(tz="UTC").isoformat(timespec="seconds"))
+    out.to_csv(PROCESSED / "decide_offseason_2027_gibbs_grid.csv", index=False)
+    return out
+
+
 def to_markdown(d: pd.DataFrame) -> str:
     L = ["# 2027 offseason plan scenarios (Jordan)", "", f"Built {d.made_at.iloc[0]}. Expected payout in $; 2028-29 from the three-year outlook.", "",
          "| Scenario | Gibbs price (range) | Room | 2027 lineup | League rank | Payout 2027 (range) | 1st | Top 4 | Payout 2028 | 2029 | Three years |",
@@ -351,6 +439,8 @@ if __name__ == "__main__":
     pd.set_option("display.width", 250)
     pd.set_option("display.max_colwidth", 150)
     d = scenarios()
-    md = to_markdown(d)
+    g = price_grid()
+    md = to_markdown(d) + "\n\n## Gibbs's RFA price as a range (opening bid $9 from his stored $8 salary)\n\n" + \
+        g.pivot(index="scenario", columns="gibbs_price", values="payout_3yr").to_markdown()
     (PROCESSED / "decide_offseason_2027.md").write_text(md)
     print(md)

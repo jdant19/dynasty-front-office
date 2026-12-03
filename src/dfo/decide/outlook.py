@@ -70,6 +70,7 @@ class Outlook:
         # a team over the cap can only make $0 adds (league.yaml cap.at_or_over_cap), so its empty or weak
         # slots take the best $0 leftovers after the auction, not the auction's $1 replacement level
         self.locked_repl = F.locked_levels(self.repl)
+        self.fill_cost = F.fill_cost()
         self._cache = {}
 
     def rfa_rank(self, pid: str) -> float:
@@ -152,8 +153,8 @@ class Outlook:
             g = g.drop(pid)
             committed -= freed
             room = room_of(g, committed)
-        lineup = F.lineup_points(g, self.locked_repl if room < 0 else self.repl)
-        bought = max(room, 0.0) / price
+        lineup, left = F.floor_and_fill(g, room, self.repl, self.locked_repl, self.fill_cost)
+        bought = left / price
         rook = self._rookies(own, y)
         note = ("over the cap through the last RFA match (allowed); nothing bought at auction, $0 leftovers only"
                 if room < 0 else "")

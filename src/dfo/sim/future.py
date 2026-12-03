@@ -242,11 +242,40 @@ def locked_levels(repl: dict[str, float]) -> dict[str, float]:
     return out
 
 
+FILL_COST_DEFAULT = 0.25
+
+
+def fill_cost() -> float:
+    """$ per season point to lift a weak slot from the $0 leftovers to the auction replacement level: fit
+    from the simulated 2027 auction (locked_out_levels.csv, decide/offseason.py; fit date in made_at)."""
+    f = PROCESSED / "locked_out_levels.csv"
+    if f.exists():
+        d = pd.read_csv(f)
+        if "fill_cost_per_point" in d and d.fill_cost_per_point.notna().any():
+            return float(d.fill_cost_per_point.dropna().iloc[0])
+    return FILL_COST_DEFAULT
+
+
+def floor_and_fill(g: pd.DataFrame, room: float, repl: dict[str, float], locked: dict[str, float],
+                   cost: float) -> tuple[float, float]:
+    """(lineup points, room left). Empty or weak slots start at the $0 leftovers; room first pays to lift
+    them toward the auction replacement level at `cost` $ per point, and only what is left buys points
+    above it. 2026-12-03: crediting the replacement level free to any team with $0+ of room made the
+    last dollar of room worth ~150 points (a cliff at the cap line that drove plan and trade scores)."""
+    lo = lineup_points(g, locked)
+    if room <= 0:
+        return lo, 0.0
+    gap = max(0.0, lineup_points(g, repl) - lo)
+    spend = min(room, gap * cost)
+    return lo + (spend / cost if cost > 0 else gap), room - spend
+
+
 def strengths() -> pd.DataFrame:
     shift, lam, _ = market_params()
     ev = ExpectedValue("auction", shift=shift, horizons=(0,))
     repl = dict(ev.replacement[0])
     locked = locked_levels(repl)
+    cost = fill_cost()
     prices = contracts()
     cap = _cap_by_year()
     dist = pd.read_csv(PROCESSED / "val_picks_distribution.csv")
@@ -264,8 +293,7 @@ def strengths() -> pd.DataFrame:
             g = g.rename(columns={f"proj_points_{y}": "points"}).dropna()
             n_players = len(g)
             room = 300 - cap.get(o, {}).get(y, 0.0) - max(0, 18 - n_players)            # $1 fillers
-            base = lineup_points(g, locked if room < 0 else repl)    # over the cap: $0 leftovers only
-            bought = max(room, 0.0)                                                   # converted below
+            base, left = floor_and_fill(g, room, repl, locked, cost)   # over the cap: $0 leftovers only
             rookies = sum(by_round[int(r.round)].iloc[min(y - r.draft_year, 2)]
                           for r in picks[(picks.owner == o) & (picks.draft_year <= y)].itertuples()
                           if int(r.round) in by_round)
@@ -273,18 +301,20 @@ def strengths() -> pd.DataFrame:
             starters = g.sort_values("points", ascending=False).head(9)
             sd_players = np.sqrt(sum((0.12 + 0.05 * k) ** 2 * p ** 2 for p in starters.points))
             rows.append(dict(season=y, owner=o, contracted_players=n_players, lineup_points=round(base, 1),
-                             cap_room=round(room), rookie_points=round(rookies, 1), _sd_players=sd_players))
+                             cap_room=round(room), room_after_fill=left, rookie_points=round(rookies, 1),
+                             _sd_players=sd_players))
     out = pd.DataFrame(rows)
     # each auction clears: all teams' room against the talent not under contract that season
     for y in FUTURE:
         pool = prices[(prices[f"salary_{y}"].fillna(0) == 0) & (prices[f"por_market_{y}"] > 0)][f"por_market_{y}"].sum()
         m = out.season == y
-        money = out.loc[m, "cap_room"].clip(lower=0).sum()
+        money = out.loc[m, "room_after_fill"].clip(lower=0).sum()
         price = max(money / pool, 0.5) if pool > 0 else lam
         out.loc[m, "price_per_point"] = round(price, 3)
-        out.loc[m, "points_bought"] = (out.loc[m, "cap_room"].clip(lower=0) / price).round(1)
+        out.loc[m, "points_bought"] = (out.loc[m, "room_after_fill"].clip(lower=0) / price).round(1)
     out["strength"] = (out.lineup_points + out.points_bought + out.rookie_points).round(1)
     out["strength_sd"] = np.sqrt(out._sd_players ** 2 + (0.15 * out.points_bought) ** 2 + 20 ** 2).round(1)
+    out["room_after_fill"] = out.room_after_fill.round()
     return out.drop(columns="_sd_players")
 
 

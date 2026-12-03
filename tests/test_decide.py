@@ -289,3 +289,47 @@ def test_rest_of_season_rate_counts_a_game_played_this_week():
     out = through_this_week(wk, {"PIT"})
     assert out.points_std.tolist() == [7.55, 10.0] and out.games_std.tolist() == [2.0, 3.0]
     assert out.xfp_std.tolist() == [8.6, 9.0]          # expected points not in yet: left as it was
+
+
+def test_rfa_opening_bid_comes_from_stored_salary_and_price_grid_holds():
+    """Jordan 2026-12-03: Gibbs's opening bid is $9 (1.1 x his stored $8); his own $125 guess is never a salary."""
+    import pandas as pd
+    import pytest
+    from dfo.decide.offseason import Auction, check_opening_bids
+    a = Auction()
+    p = a.p
+    gid, lid = p.index[p.player == "Jahmyr Gibbs"][0], p.index[p.player == "CeeDee Lamb"][0]
+    assert int(p.salary_2026[gid]) == 8
+    r = a.play({lid: 96}, {gid: True}, rfa_price={gid: 60})
+    t = next(x for x in a.rfa_trace if x["player"] == "Jahmyr Gibbs")
+    assert t["opening_bid"] == 9 and r["rfa_paid"][gid] == 60
+    with pytest.raises(ValueError):
+        check_opening_bids({gid: 138}, pd.Series({gid: 8}))   # $138 is not 1.1 x the stored $8
+
+
+def test_auction_stars_priced_by_the_bidders_not_squeezed_by_league_money():
+    """A player sells at his market price unless the second-richest needy team cannot pay it; the squeeze
+    from a short-money league falls on players sold later, never a uniform cut (Jefferson $21 for $36)."""
+    from dfo.decide.offseason import Auction
+    a = Auction()
+    p = a.p
+    gid, lid = p.index[p.player == "Jahmyr Gibbs"][0], p.index[p.player == "CeeDee Lamb"][0]
+    r = a.play({lid: 96}, {gid: False})
+    pr = r["prices"]
+    top = pr.sort_values("base", ascending=False).head(5)
+    assert (top.price >= 0.8 * top.base).all()
+    assert (pr.price <= pr.base + 1e-9).all()
+
+
+def test_room_above_zero_is_not_free_auction_players():
+    """Purchases are explicit in the auction simulation: a $1 change in room must not swing the lineup by
+    the gap between the auction replacement level and the $0 leftovers."""
+    from dfo.decide.offseason import ME, Auction
+    a = Auction()
+    p = a.p
+    gid, lid = p.index[p.player == "Jahmyr Gibbs"][0], p.index[p.player == "CeeDee Lamb"][0]
+    a_lo = a.play({lid: 96}, {gid: True}, rfa_price={gid: 70})
+    a_hi = a.play({lid: 96}, {gid: True}, rfa_price={gid: 90})
+    lo, hi = (x["teams"].set_index("owner").lineup[ME] for x in (a_lo, a_hi))
+    assert a_lo["jordan_room"] >= 0 > a_hi["jordan_room"]
+    assert lo - hi < 60

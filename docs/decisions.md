@@ -366,3 +366,29 @@ outputs were wrong once Week 12's Wednesday-Friday games were played:
   Now finished games this week are folded in. A general shrink for unranked small-sample players was
   tested on 2021-2025 (813 player-weeks) and did not help (best MAE with no shrink), so none was added.
 Both are code faults (no rule, principle or parameter changed); tests in tests/test_decide.py.
+
+## 2027 auction, RFA price and the cap line (2026-12-03 correction, `decide/offseason.py`, `sim/future.py`, `decide/outlook.py`)
+Jordan (strategy conversation strat-20261119180000): Jefferson cannot go for $21 when a few teams hold
+big room; Gibbs's $138 cannot come from his own $125 guess (salary $8). Findings and fixes:
+- Gibbs: the opening bid was already the rule on the stored salary ($9 = 1.1 x $8). The $138 is the
+  model's expected winning bid: his 2027 market value $95 x 1.45, what top-3 RFAs at their position have
+  gone for against the model (2020-26; Chase $9 -> $135, Taylor $9 -> $93, London $9 -> $88). His $125
+  is stored nowhere. The earlier analyst reply that called it "110% of a $125 salary" was wrong. Now:
+  a run fails if any opening bid is not the rule on the stored salary (`check_opening_bids`), the
+  bidding is traced per RFA (`Auction.rfa_trace`), and the plan is shown at Gibbs prices $60/$85/$110/
+  $135 (`price_grid`, decide_offseason_2027_gibbs_grid.csv), since his price is a range.
+- Auction prices (code fault): every player under $50 was scaled by league money / market prices
+  (0.57 this year), so Jefferson's $36 market value became $21. Now each player sells at his market
+  price unless the second-richest team still needing players cannot pay it; a short-money year squeezes
+  the players sold later, never a uniform cut. Jefferson: $36 everywhere (player page and plan).
+- The cap line (code fault): the plan simulation and the three-year outlook gave any team with $0+ of
+  room the auction replacement level (RB 162, WR 159, TE 158 season points) in its weak slots for free.
+  In 2027 projections those players are priced $20+ (Hubbard $21, DeVonta Smith $20); the $1 level is
+  about where the $0 leftovers are (RB 77, WR 92). So $1 of room was worth ~150 points. Now weak slots
+  start at the leftovers and room pays to lift them at the auction's price per point (parameter
+  `fill_cost_per_point` in locked_out_levels.csv, fit from the simulated 2027 auction at market prices,
+  with its made_at). Applies to every team and every season, so all future payouts and trade scores
+  moved. Tests: tests/test_decide.py (opening bid, star prices, no cliff at the cap line).
+- Not changed, flagged: the RFA phase prices every RFA at the historical ratio independently, which
+  puts 2027's RFA spending at about $956 against $447-662 in every year 2020-26. That drains the
+  auction's money. It is the largest open uncertainty in the 2027 plan numbers.
