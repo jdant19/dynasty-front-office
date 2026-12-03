@@ -253,3 +253,158 @@ strat-20261119180000@2026-12-02T05:45:00Z@analyst,strat-20261119180000,analyst,"
 - **Injuries** to Lamb or Gibbs.
 
 These are model reads, not offers.",2026-12-02T05:45:00Z,answered
+strat-20261119180000@2026-12-03T03:54:39.735Z@you,strat-20261119180000,you,"1) Something is off with the auction model then, because there is no way that Jefferson is going to go for only $21. Even if we look at what teams will have left. If you look at the makeup of salaries most teams are anchored by a few huge $ players + rookie deal players + $1-$5 players...right? Or am I missing something?
+
+2) I also dont understand what Gibbs $138 number is coming from. His salary is $8 now. $125 is my personal, completely subjective, projection of what we will go for, not a known thing",2026-12-03T03:54:39.735Z,answered
+strat-20261119180000@2026-12-03T03:54:59.535Z@claude,strat-20261119180000,claude,"You're right on both points, and both errors push the same way: they make your tag + match plan look worse than it probably is. So the 12-02 result that dropped it to last isn't reliable. Your plan still stands.
+
+**1) Auction prices: your read matches the rosters**
+- The two teams with the most 2027 cap room are built just as you describe:
+  - **Qasim:** Jefferson $92, Garrett Wilson $51, Kyren Williams $45, then almost all $1–8.
+  - **Mike:** Barkley $71, Dell $45, Montgomery $39, Kamara $33, DJ Moore $22, then $1–7.
+- When those big contracts expire, the money comes free in large chunks. Projected 2027 room (outlook, 12-02): Qasim $158, Mike $131, Matt $98, Johnny $75, Ryan $74, Max $67, Ben $67, Zach $55, Russ −$9. That's about $660 across the league.
+- A star's price is set by the two teams with the most money that want him, not by average dollars per open roster spot. Any two of Qasim, Mike or Matt could push Jefferson well past $36. The model has said $21 and $36 at different times. The second figure is the ""expected price"" on Jefferson's own page today.
+- My read: the model scales old prices down to total league money, so it underprices stars. Mike and Qasim usually pay about 0.8× league prices (2014–25 history), but that's 0.8× of a real star price, not a third of it.
+- One thing I can't check: whether those room figures already take out tags. Qasim is expected to tag Kyren at about $75, which would cut his room roughly in half.
+
+**2) Gibbs's $138: that was wrong**
+- His salary is $8. By the rules, his RFA bidding starts at max(round(1.1 × $8), $9) = **$9**. The final price is whatever the top bidder offers, and a bid can't exceed that team's cap room.
+- $138 is 1.1 × $125, so the model treated your personal $125 guess as his salary. The earlier answer calling it ""fixed by the rules at $138 minimum"" was wrong. The plan's $135 and the $116–138 range come from the same guess.
+- Why it matters: without Gibbs you're at $215 of 2027 commitments, Lamb's tag included.
+  - If Gibbs goes for less than $85, you're under the cap after matching. You can then buy at the auction, and your second RFA match is usable again.
+  - If he goes above $85, you're locked out, which is the case the model assumed.
+- How high could he go? Mike has $131 of room and puts 67% of his spending into RBs. Qasim has $158 and spends 50% on RBs. Gibbs has the top dynasty value I've seen in this data (11,472). So $100+ is believable, but it's a range, not a fixed number.
+
+**What it means**
+- The ranking that put tag + match last ($262 vs $355) rested on cheap auction stars plus a $138 Gibbs price. Both look wrong, so don't act on it.
+- The Max deal (Olave + Warren) probably still holds. But if Gibbs comes in under $85, you could buy a WR3 and flex at auction, and the trade is worth less. That needs a re-run too.
+
+**Run it in the models:**
+1. Check the auction model against the 2026 auction's actual prices for the top 10 players. Price stars from each team's own budget, after expected tags and RFA matches, not from total league money.
+2. Make Gibbs's RFA price a range: starting bid $9, bids capped by each bidder's room, and test $60 / $85 / $110 / $135. Then re-rank the four Gibbs/Lamb plans at each price.
+3. Re-score the Olave + Warren deal under the fixed models.
+
+All of the above is my read of today's data (rosters and outlook from 12-02 21:42 UTC), not a model result. Want me to save ""Gibbs RFA starts at $9; $125 is only my estimate""?",2026-12-03T03:54:59.535Z,answered
+strat-20261119180000@2026-12-03T04:04:30.972Z@you,strat-20261119180000,you,"You dont need to remember it, the model should be built to not allow these things to happen. The existing salary must be stored. Additionally, the model needs to review all the things you just answered and ensure its fixed to address these at its core.",2026-12-03T04:04:30.972Z,answered
+strat-20261119180000@2026-12-03T04:04:37.695Z@claude,strat-20261119180000,claude,"Understood, nothing saved. I can't change or re-run the models from here, so this needs the Code session: **Run it in the models.** Here's the fix list to give it, built so these problems can't come back.
+
+**What the data shows now (snapshot 2026-12-02 21:42 UTC)**
+- Gibbs's salary is stored correctly: $8 in 2026, and his rights are RFA plus franchise tag. So the stored data is right. The RFA logic took your $125 estimate and used it as his salary.
+
+**Core fixes**
+
+1. **RFA pricing uses the stored salary only**
+   - Opening bid = max(round(1.1 × stored current salary), $9). For Gibbs that's $9.
+   - Final price is the expected winning bid. Each bidder is limited by his own cap room after his tags and earlier matches, and by how much he wants the player (positional spending history, dynasty value).
+   - Owner estimates (your $125) are stored separately and labeled as estimates. They can be used as a test scenario but never as salary or a floor.
+   - Add a check that fails the run if any RFA opening bid isn't built from the stored contract salary.
+
+2. **Over-cap matching**
+   - match_requires_under_cap is already in league.yaml. The plan needs to be checked against the actual Gibbs price: under about $85 you stay under the cap, so the second RFA match and auction buying stay open. Over $85 you're locked out. Model it as a range of prices, not one number.
+
+3. **Auction pricing driven by each team's budget**
+   - A star's price comes from the two or three teams with the most room that want him (second-highest willingness to pay). Spreading total league money across open roster spots understates it.
+   - Team room is net of expected tags, RFA matches and rookie salaries. Example: Qasim's $158 before a roughly $75 Kyren tag.
+   - Keep the roster shape you described: a few anchor contracts, rookie deals, and lots of $1–5 players. The model should fill rosters that way instead of spreading money evenly.
+   - Owner price habits (Mike/Qasim around 0.8×) apply to a real star price.
+   - Back-test against the 2026 auction's top 10 to 20 prices. The run fails if stars come out far below what actually happened. Jefferson at $21 should never pass.
+
+4. **One consistent price per player**
+   - Jefferson showed $21 in one place and $36 in another. Every output (player page, outlook, plan scenarios, trade scores) should read from one auction-price source.
+
+5. **Over-cap replacement level**
+   - Keep the 11-24 fix: a locked-out team only gets $0 leftovers. It should be tied to the cap state that comes out of the RFA price range in fix 2, not assumed.
+
+**Re-run after the fixes**
+- The four Gibbs/Lamb plans at Gibbs prices of $60, $85, $110 and $135.
+- The Max deal (Olave + Warren, deals 1 and 1c) under each Gibbs outcome. It's worth less if you end up under the cap and can buy at auction.
+- The other 11 deals, quickly, to confirm they're still negative.
+
+**Ask the Code session to report back:**
+- what it changed
+- the back-test results
+- which earlier answers change (12-02 plan ranking, the $138, Jefferson's price)
+
+Until then, your plan stands (tag Lamb, match Gibbs). The 12-02 ranking that put it last shouldn't be relied on.",2026-12-03T04:04:37.695Z,answered
+strat-20261119180000@2026-12-03T04:06:44.871Z@you,strat-20261119180000,you,"**What the data shows now (snapshot 2026-12-02 21:42 UTC)**
+- Gibbs's salary is stored correctly: $8 in 2026, and his rights are RFA plus franchise tag. So the stored data is right. The RFA logic took your $125 estimate and used it as his salary.
+
+**Core fixes**
+
+1. **RFA pricing uses the stored salary only**
+   - Opening bid = max(round(1.1 × stored current salary), $9). For Gibbs that's $9.
+   - Final price is the expected winning bid. Each bidder is limited by his own cap room after his tags and earlier matches, and by how much he wants the player (positional spending history, dynasty value).
+   - Owner estimates (your $125) are stored separately and labeled as estimates. They can be used as a test scenario but never as salary or a floor.
+   - Add a check that fails the run if any RFA opening bid isn't built from the stored contract salary.
+
+2. **Over-cap matching**
+   - match_requires_under_cap is already in league.yaml. The plan needs to be checked against the actual Gibbs price: under about $85 you stay under the cap, so the second RFA match and auction buying stay open. Over $85 you're locked out. Model it as a range of prices, not one number.
+
+3. **Auction pricing driven by each team's budget**
+   - A star's price comes from the two or three teams with the most room that want him (second-highest willingness to pay). Spreading total league money across open roster spots understates it.
+   - Team room is net of expected tags, RFA matches and rookie salaries. Example: Qasim's $158 before a roughly $75 Kyren tag.
+   - Keep the roster shape you described: a few anchor contracts, rookie deals, and lots of $1–5 players. The model should fill rosters that way instead of spreading money evenly.
+   - Owner price habits (Mike/Qasim around 0.8×) apply to a real star price.
+   - Back-test against the 2026 auction's top 10 to 20 prices. The run fails if stars come out far below what actually happened. Jefferson at $21 should never pass.
+
+4. **One consistent price per player**
+   - Jefferson showed $21 in one place and $36 in another. Every output (player page, outlook, plan scenarios, trade scores) should read from one auction-price source.
+
+5. **Over-cap replacement level**
+   - Keep the 11-24 fix: a locked-out team only gets $0 leftovers. It should be tied to the cap state that comes out of the RFA price range in fix 2, not assumed.
+
+**Re-run after the fixes**
+- The four Gibbs/Lamb plans at Gibbs prices of $60, $85, $110 and $135.
+- The Max deal (Olave + Warren, deals 1 and 1c) under each Gibbs outcome. It's worth less if you end up under the cap and can buy at auction.
+- The other 11 deals, quickly, to confirm they're still negative.
+
+**Ask the Code session to report back:**
+- what it changed
+- the back-test results
+- which earlier answers change (12-02 plan ranking, the $138, Jefferson's price)
+
+Until then, your plan stands (tag Lamb, match Gibbs). The 12-02 ranking that put it last shouldn't be relied on.",2026-12-03T04:06:44.871Z,answered
+strat-20261119180000@2026-12-03T04:55:00Z@analyst,strat-20261119180000,analyst,"Fixed in the models and re-run. Inputs: site snapshot 2026-12-02 21:42 UTC; plans re-run 12-03 04:36 UTC; trades at 6,000 sims; engine daily re-run 04:46 UTC on the fixed code. Files: decide_offseason_2027.md, decide_offseason_2027_gibbs_grid.csv, analyst_strat-20261119180000_gibbs_grid_20261203.csv. Why each fix was made: docs/decisions.md, ""2027 auction, RFA price and the cap line"".
+
+**1. Gibbs's $138: not your $125, but the 12-02 explanation was wrong**
+- Your $125 isn't stored anywhere. His opening bid was already $9, from the stored $8 salary.
+- The $138 is the model's expected winning bid: his 2027 market value ($95) × 1.45. The 1.45 is how top-3 RFAs at a position have sold against the model in 2020-26 (Chase $9 -> $135, Taylor $9 -> $93, London $9 -> $88).
+- Zach has $138 of room when Gibbs comes up first. ""110% of a $125 salary"" was my error, and the page repeated it.
+- Added: a run now fails if any opening bid isn't the rule applied to the stored salary. Every RFA's bidding is logged. Gibbs is now shown at $60, $85, $110 and $135.
+
+**2. Jefferson $21: you were right, it was a code fault**
+- Every player under $50 was multiplied by league money ÷ market prices (0.57 this year).
+- Now each player sells at his market price unless the second-richest team that still needs players can't pay it. When money runs short, the cut falls on the mid-tier players sold later ($2-10), which is the roster shape you described.
+- Jefferson is now $36 on his player page and in every plan.
+- $36 is for WR8 on our 2027 projection (178 pts). In 2025, A.J. Brown went for $46 as about WR10. Jefferson's $92 in 2026 was as a top-3 WR. If you see him as top-5 next year, we disagree on the projection, not the auction.
+- Back-test: I can't replay past auctions because team room going in isn't stored. In 2020-25, price ÷ model value was flat by tier (0.78-0.92), so stars were never discounted more than the mid-tier.
+
+**3. A bigger fault the price grid exposed**
+- Any team with $0 or more of room got auction-level players (RB 162, WR 159 pts) in its weak slots for free. Those players cost $20+ in 2027 (Hubbard $21, DeVonta Smith $20). So $1 of room was worth about 150 points. **This is what put tag + match last on 12-02.**
+- Now weak slots start at the $0 leftovers (RB 77, WR 92), and room pays to lift them at about $0.34 a point, fit from the auction.
+- This changes every future payout and trade score. The engine has been re-run.
+
+**Plans, three-year payout by Gibbs price**
+| | $60 | $85 | $110 | $135 |
+|---|---|---|---|---|
+| Tag Lamb, let Gibbs go | $267 | $267 | $267 | $267 |
+| Tag Lamb + match Gibbs | $228 | $220 | $220 | $220 |
+| Match Gibbs, Lamb to the auction | $294 | $263 | $237 | $192 |
+| Let both go | $207 | $207 | $207 | $207 |
+- Likely Gibbs price: $138 (range $116-138). There, tag + let Gibbs go is first: 2027 rank 2, 16% 1st. Tag + match is 2nd at $220: 2027 rank 5, 12% 1st, about 1,703 points.
+- If Gibbs comes in at $85 or less, match Gibbs + Lamb to the auction ties or wins.
+- Tag + match is flat across prices. Below about $78 you'd stay under the cap, but $18 of room buys little.
+
+**Confidence: low.**
+- The biggest open item: the model has 2027 RFAs costing $956 in total. Every year 2020-26 was $447-662. That spending drains the auction.
+- With RFAs priced at model value ($733 total): let both go $272, tag + let go $251, match + Lamb to auction $227 (Gibbs $110), tag + match $207.
+- In both versions, letting Gibbs go is top two and tag + match isn't first.
+- In ""let both go"", the model has you winning Puka Nacua at $135, because Russ is over the cap and can't match. That's your call, not automatic.
+
+**Max's deal holds and gets stronger**
+- 1c, Olave + Warren for Dart + 2027 R2: **+$59** if Gibbs costs $85 or more, +$34 at $60.
+- 1, for a 2027 R3: +$38, or +$13 at $60.
+- 1st-place odds go from 69% to 76%. The model drops Gainwell (plus Deebo Samuel for deal 1).
+- The others at $135: Jeanty + Olave +$26, Wilson for a 3rd +$14, Odunze +$1, Jeanty -$4, Nabers -$44, Nabers + Concepcion -$53.
+
+**What would change it:** the RFA spending level, Gibbs's actual price, a top-5 projection for Jefferson, and injuries to Lamb or Gibbs. Your plan (tag Lamb, match Gibbs) stands until you decide. The page card now reads ""Tag Lamb, let Gibbs go"", low confidence. These are model reads, not offers.",2026-12-03T04:55:00Z,answered
