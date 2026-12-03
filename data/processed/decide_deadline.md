@@ -4,7 +4,7 @@ Inputs: projections and simulator as of 2026-12-03; league results through the l
 
 **Jordan: PUSH.** A lineup point is worth $0.93 to you this season, 1.8x what it is worth later. 1st 69%, top 4 100%, title 36%, expected payout $429.
 
-Since 2026-12-03: 1st -1%, title -0%, expected payout -5.
+Since 2026-12-03: 1st +0%, title +0%, expected payout +0.
 
 ## Every team's posture
 
@@ -27,7 +27,7 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Ryan, Qasim, Ben, Mike.
 
 | Pos | Player | Team | Your lineup gain, rest of season | Salary | Rental |
 |---|---|---|---|---|---|
-| WR | Chris Olave | Max | +24 | $15 |  |
+| WR | Justin Jefferson | Qasim | +24 | $92 | yes |
 | QB | Dak Prescott | Ryan | +5 | $2 |  |
 | K | Spencer Shrader | Mike | +2 | $1 | yes |
 | DEF | Bengals | Qasim | +2 | $1 | yes |
@@ -40,8 +40,8 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Ryan, Qasim, Ben, Mike.
 - Tre Tucker (WR, Max, $1): +3 lineup points, about $3 of payout to you
 - Spencer Shrader (K, Mike, $1): +2 lineup points, about $2 of payout to you
 - Bengals (DEF, Qasim, $1): +2 lineup points, about $2 of payout to you
-- Cam Little (K, Qasim, $1): +1 lineup points, about $1 of payout to you
 - Ka'imi Fairbairn (K, Max, $2): +1 lineup points, about $1 of payout to you
+- Cam Little (K, Qasim, $1): +1 lineup points, about $1 of payout to you
 - 49ers (DEF, Ben, $1): +1 lineup points, about $1 of payout to you
 
 ## What you can spend (no cost to this season)
@@ -55,17 +55,17 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Ryan, Qasim, Ben, Mike.
 | Ollie Gordon II | 0 | $-4 |
 | Kenny Gainwell | 0 | $0 |
 | Brenton Strange | 0 | $0 |
-| Deebo Samuel Sr. | 0 | $0 |
-| Mike Gesicki | 0 | $0 |
 | Commanders | 0 | $0 |
+| Mike Gesicki | 0 | $0 |
+| Deebo Samuel Sr. | 0 | $0 |
 | Wan'Dale Robinson | 0 | $5 |
 | 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |
 | 2028 round 3 | 0 | $21 |
 | 2028 round 2 | 0 | $21 |
+| 2027 round 2 (Max's) | 0 | $23 |
 | 2027 round 2 | 0 | $23 |
 | 2027 round 3 | 0 | $23 |
-| 2027 round 2 (Max's) | 0 | $23 |
 | Parker Washington | 0 | $25 |
 | Patrick Mahomes | 0 | $28 |
 | 2029 round 1 | 0 | $57 |

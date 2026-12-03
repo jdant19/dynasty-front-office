@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-03T12:50:02+00:00",
+ "made_at": "2026-12-03T13:18:58+00:00",
  "week": 13,
  "decisions": [
   {
@@ -192,9 +192,9 @@
   "stance": "push",
   "moved": {
    "since": "2026-12-03",
-   "p_first": -0.014,
-   "p_title": -0.003,
-   "payout": -5
+   "p_first": 0.0,
+   "p_title": 0.0,
+   "payout": 0
   },
   "league": [
    {
@@ -306,20 +306,20 @@
  },
  "market": [
   {
-   "player": "Chris Olave",
-   "owner": "Max",
-   "pos": "WR",
-   "gain": 24.0,
-   "salary": 15,
-   "rental": false
-  },
-  {
    "player": "Justin Jefferson",
    "owner": "Qasim",
    "pos": "WR",
    "gain": 24.0,
    "salary": 92,
    "rental": true
+  },
+  {
+   "player": "Chris Olave",
+   "owner": "Max",
+   "pos": "WR",
+   "gain": 24.0,
+   "salary": 15,
+   "rental": false
   },
   {
    "player": "Nico Collins",
@@ -387,7 +387,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-03T12:42:48+00:00",
-   "age_hours": 0.1,
+   "age_hours": 0.6,
    "limit": "24h",
    "stale": false
   },
@@ -401,14 +401,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-03T12:45:10+00:00",
-   "age_hours": 0.1,
+   "age_hours": 0.6,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 13 (scraped 2026-12-02)",
-   "age_hours": 36.8,
+   "age_hours": 37.3,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -416,7 +416,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-03T12:48:24+00:00",
-   "age_hours": 0.0,
+   "age_hours": 0.5,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -611,11 +611,11 @@
     "note": "Kenneth Walker III, Puka Nacua, Puka Nacua, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-03T12:46:22+00:00",
+  "made_at": "2026-12-03T13:17:18+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-03T12:48:23+00:00",
+  "made_at": "2026-12-03T13:18:57+00:00",
   "weeks_left": [
    12,
    13,
@@ -1357,6 +1357,13 @@
      "p_first": 0.688,
      "p_title": 0.359,
      "exp_payout": 429
+    },
+    {
+     "at": "2026-12-03T13:18",
+     "week": 13,
+     "p_first": 0.688,
+     "p_title": 0.359,
+     "exp_payout": 429
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1365,7 +1372,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-03T12:48:23+00:00",
+  "made_at": "2026-12-03T13:18:57+00:00",
   "years": [
    {
     "season": 2027,
