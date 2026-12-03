@@ -1,10 +1,10 @@
 {
- "made_at": "2026-12-03T13:18:57+00:00",
+ "made_at": "2026-12-03T15:29:36+00:00",
  "years": [
   {
    "season": 2027,
    "contracted": 11,
-   "committed": 350,
+   "committed": 314,
    "cap_room": -60,
    "strength": 1710,
    "rank": 5,
@@ -18,13 +18,13 @@
   {
    "season": 2028,
    "contracted": 8,
-   "committed": 169,
-   "cap_room": 121,
-   "strength": 1808,
-   "rank": 6,
-   "league_median": 1832,
-   "p_first": 0.043,
-   "p_top4": 0.296,
+   "committed": 174,
+   "cap_room": 116,
+   "strength": 1811,
+   "rank": 9,
+   "league_median": 1897,
+   "p_first": 0.031,
+   "p_top4": 0.221,
    "exp_payout": 58,
    "note": "",
    "released": "",
@@ -33,13 +33,13 @@
   {
    "season": 2029,
    "contracted": 5,
-   "committed": 108,
-   "cap_room": 179,
-   "strength": 1829,
-   "rank": 8,
-   "league_median": 1930,
-   "p_first": 0.039,
-   "p_top4": 0.233,
+   "committed": 111,
+   "cap_room": 176,
+   "strength": 1831,
+   "rank": 9,
+   "league_median": 1941,
+   "p_first": 0.038,
+   "p_top4": 0.217,
    "exp_payout": 50,
    "note": "",
    "released": "",
@@ -52,13 +52,26 @@
    "pos": "RB",
    "s2026": 8,
    "slot": "RB",
-   "s2027": 135,
+   "s2027": 99,
    "d2027": "rfa",
    "s2028": 75,
    "d2028": "tag",
    "s2029": 0,
    "d2029": "",
    "pts2027": 232
+  },
+  {
+   "player": "Parker Washington",
+   "pos": "WR",
+   "s2026": 26,
+   "slot": "WR",
+   "s2027": 27,
+   "d2027": "",
+   "s2028": 36,
+   "d2028": "rfa",
+   "s2029": 38,
+   "d2029": "planned",
+   "pts2027": 162
   },
   {
    "player": "CeeDee Lamb",
@@ -71,20 +84,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 215
-  },
-  {
-   "player": "Parker Washington",
-   "pos": "WR",
-   "s2026": 26,
-   "slot": "WR",
-   "s2027": 27,
-   "d2027": "",
-   "s2028": 33,
-   "d2028": "rfa",
-   "s2029": 35,
-   "d2029": "planned",
-   "pts2027": 162
+   "pts2027": 209
   },
   {
    "player": "Jaxson Dart",
@@ -110,7 +110,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 129
+   "pts2027": 132
   },
   {
    "player": "Zachariah Branch",
@@ -123,7 +123,7 @@
    "d2028": "",
    "s2029": 6,
    "d2029": "",
-   "pts2027": 60
+   "pts2027": 58
   },
   {
    "player": "Chris Brazzell",
@@ -149,7 +149,7 @@
    "d2028": "",
    "s2029": 4,
    "d2029": "",
-   "pts2027": 276
+   "pts2027": 284
   },
   {
    "player": "Wan'Dale Robinson",
@@ -162,7 +162,20 @@
    "d2028": "",
    "s2029": 4,
    "d2029": "",
-   "pts2027": 108
+   "pts2027": 106
+  },
+  {
+   "player": "George Kittle",
+   "pos": "TE",
+   "s2026": 1,
+   "slot": "BN",
+   "s2027": 2,
+   "d2027": "",
+   "s2028": 6,
+   "d2028": "rfa",
+   "s2029": 0,
+   "d2029": "",
+   "pts2027": 128
   },
   {
    "player": "Ollie Gordon",
@@ -178,19 +191,6 @@
    "pts2027": 80
   },
   {
-   "player": "George Kittle",
-   "pos": "TE",
-   "s2026": 1,
-   "slot": "BN",
-   "s2027": 2,
-   "d2027": "",
-   "s2028": 4,
-   "d2028": "rfa",
-   "s2029": 0,
-   "d2029": "",
-   "pts2027": 127
-  },
-  {
    "player": "Bucky Irving",
    "pos": "RB",
    "s2026": 3,
@@ -201,7 +201,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 199
+   "pts2027": 204
   },
   {
    "player": "Ja'Marr Chase",
@@ -214,7 +214,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 220
+   "pts2027": 226
   },
   {
    "player": "Chuba Hubbard",
@@ -227,7 +227,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 159
+   "pts2027": 174
   },
   {
    "player": "Washington Commanders",
@@ -253,7 +253,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": null
+   "pts2027": 73
   },
   {
    "player": "Dominic Zvada",
@@ -279,7 +279,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 76
+   "pts2027": 73
   },
   {
    "player": "Deebo Samuel",
@@ -292,7 +292,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 80
+   "pts2027": 78
   },
   {
    "player": "Jordan Love",
@@ -305,7 +305,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 249
+   "pts2027": 261
   },
   {
    "player": "Kenneth Gainwell",
@@ -318,7 +318,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 84
+   "pts2027": 85
   },
   {
    "player": "Brenton Strange",
@@ -331,7 +331,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 97
+   "pts2027": 96
   }
  ],
  "offseason": {
@@ -340,7 +340,7 @@
     "offseason": 2027,
     "action": "Match the RFA bid on",
     "player": "Jahmyr Gibbs",
-    "salary": 135
+    "salary": 99
    },
    {
     "offseason": 2027,
@@ -359,13 +359,13 @@
     "offseason": 2028,
     "action": "Match the RFA bid on",
     "player": "George Kittle",
-    "salary": 4
+    "salary": 6
    },
    {
     "offseason": 2028,
     "action": "Match the RFA bid on",
     "player": "Parker Washington",
-    "salary": 33
+    "salary": 36
    },
    {
     "offseason": 2028,

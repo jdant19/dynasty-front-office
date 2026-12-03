@@ -15680,7 +15680,7 @@ season,owner,week,slot,player_id,channel,event,tagged,points,over_waiver
 2023,Johnny,1,WR,00-0037239,rookie_draft,D2022-6,False,15.2,12.399999999999999
 2023,Johnny,1,TE,00-0033881,auction,A2023-00-0033881,False,7.4,2.71
 2023,Johnny,1,K,00-0034161,auction,A2023-00-0034161,False,5.0,-2.6100000000000003
-2023,Johnny,1,DEF,DEF-DAL,auction,A2023-DEF-DAL,False,37.0,30.95
+2023,Johnny,1,DEF,DEF-PHI,auction,A2023-DEF-PHI,False,13.0,6.95
 2023,Johnny,1,FLEX,00-0031376,auction,A2023-00-0031376,False,1.5,-0.4099999999999999
 2023,Johnny,2,QB,00-0036442,rookie_draft,D2020-18,False,16.38,7.809999999999999
 2023,Johnny,2,RB,00-0032764,auction,A2023-00-0032764,False,17.0,15.09
