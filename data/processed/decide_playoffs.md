@@ -1,30 +1,30 @@
-# Playoff prep (built 2026-12-03)
+# Playoff prep (built 2026-12-04)
 
 Likely seeds: 1. Jordan, 2. Johnny, 3. Russ, 4. Zach (simulator's most likely top four). Each keeps his own players, then drafts in seed order; one starting lineup, total points through the Super Bowl.
 
 | Team | Title | 2nd | Expected playoff payout | Lineup expected points |
 |---|---|---|---|---|
-| Jordan | 35% | 32% | $102 | 238 |
-| Johnny | 24% | 23% | $72 | 218 |
-| Russ | 22% | 19% | $64 | 209 |
-| Zach | 18% | 26% | $62 | 209 |
+| Jordan | 37% | 34% | $109 | 239 |
+| Johnny | 26% | 23% | $74 | 216 |
+| Russ | 16% | 21% | $54 | 206 |
+| Zach | 21% | 21% | $63 | 210 |
 
 ## Your playoff lineup if the seeds hold
 
 | Player | Pos | NFL | Keep or draft | Expected playoff games | Expected points |
 |---|---|---|---|---|---|
-| Caleb Williams | QB | CHI | draft | 1.9 | 32 |
+| Caleb Williams | QB | CHI | draft | 2.0 | 32 |
 | Jahmyr Gibbs | RB | DET | keep | 1.7 | 34 |
-| Kenneth Walker III | RB | KC | draft | 1.9 | 29 |
-| Ja'Marr Chase | WR | CIN | keep | 2.0 | 28 |
-| DJ Moore | WR | BUF | draft | 2.1 | 20 |
-| Parker Washington | WR | JAX | keep | 2.0 | 17 |
+| Kenneth Walker III | RB | KC | draft | 1.9 | 30 |
+| Ja'Marr Chase | WR | CIN | keep | 2.0 | 27 |
+| DJ Moore | WR | BUF | draft | 2.0 | 20 |
+| Khalil Shakir | WR | BUF | draft | 2.0 | 17 |
 | George Kittle | TE | SF | keep | 2.0 | 19 |
-| Cam Little | K | JAX | draft | 2.0 | 20 |
-| Bills | DEF | BUF | draft | 2.1 | 16 |
-| Chuba Hubbard | RB | CAR | keep | 1.5 | 22 |
+| Tyler Bass | K | BUF | draft | 2.0 | 20 |
+| Bills | DEF | BUF | draft | 2.0 | 15 |
+| Chuba Hubbard | RB | CAR | keep | 1.6 | 23 |
 
-Your players by playoff value (whose NFL teams go deep): Jahmyr Gibbs 34, Patrick Mahomes 29, Ja'Marr Chase 27, Chuba Hubbard 22, George Kittle 19, Parker Washington 17, Josh Cameron 15, Deebo Samuel Sr. 15, Jaxson Dart 14, Mike Gesicki 14, Brenton Strange 12, Dominic Zvada 12.
+Your players by playoff value (whose NFL teams go deep): Jahmyr Gibbs 34, Patrick Mahomes 29, Ja'Marr Chase 27, Chuba Hubbard 23, George Kittle 19, Parker Washington 17, Josh Cameron 16, Deebo Samuel Sr. 15, Jaxson Dart 14, Mike Gesicki 14, Dominic Zvada 12, Brenton Strange 12.
 
 ## Who is worth adding before the end of the regular season
 
@@ -32,20 +32,20 @@ Change in your title chance and expected playoff payout if he is on your roster 
 
 | Player | Pos | NFL | Now with | NFL playoff chance | Expected games | Title change | Payout change |
 |---|---|---|---|---|---|---|---|
-| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 89% | 1.7 | +7.9% | $+11 |
-| Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.1 | +8.3% | $+8 |
-| Joe Burrow | QB | CIN | Russ (playoff rival) | 99% | 2.0 | +4.8% | $+7 |
-| Tee Higgins | WR | CIN | Russ (playoff rival) | 99% | 2.0 | +3.0% | $+6 |
-| Mike Evans | WR | SF | Russ (playoff rival) | 100% | 2.0 | +2.6% | $+5 |
-| Christian McCaffrey | RB | SF | Johnny (playoff rival) | 100% | 2.0 | +1.9% | $+5 |
-| Puka Nacua | WR | LA | Russ (playoff rival) | 60% | 1.2 | +2.7% | $+4 |
-| Jaguars | DEF | JAX | Johnny (playoff rival) | 99% | 2.0 | +0.9% | $+3 |
-| Broncos | DEF | DEN | Zach (playoff rival) | 100% | 1.9 | +1.2% | $+3 |
-| Isaiah Likely | TE | NYG | Zach (playoff rival) | 78% | 1.2 | +1.6% | $+3 |
-| Travis Kelce | TE | KC | Qasim | 99% | 1.9 | +2.1% | $+2 |
-| Trevor Lawrence | QB | JAX | Qasim | 99% | 2.0 | +2.4% | $+2 |
-| Bears | DEF | CHI | Matt | 97% | 1.9 | +0.4% | $+2 |
-| 49ers | DEF | SF | Ben | 100% | 2.0 | +0.4% | $+2 |
-| Chiefs | DEF | KC | free agent | 99% | 1.9 | +0.4% | $+2 |
+| Mike Evans | WR | SF | Russ (playoff rival) | 100% | 2.0 | +7.4% | $+8 |
+| Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.0 | +7.3% | $+8 |
+| Joe Burrow | QB | CIN | Russ (playoff rival) | 99% | 2.0 | +6.9% | $+6 |
+| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 90% | 1.7 | +8.3% | $+6 |
+| Vikings | DEF | MIN | Johnny (playoff rival) | 89% | 1.6 | +4.4% | $+6 |
+| Chiefs | DEF | KC | free agent | 100% | 1.9 | +4.4% | $+6 |
+| Bears | DEF | CHI | Matt | 98% | 2.0 | +4.4% | $+6 |
+| 49ers | DEF | SF | Ben | 100% | 2.0 | +4.4% | $+6 |
+| Bengals | DEF | CIN | Qasim | 99% | 2.0 | +4.4% | $+6 |
+| DJ Moore | WR | BUF | Mike | 100% | 2.0 | +3.9% | $+6 |
+| Cam Little | K | JAX | Qasim | 99% | 2.1 | +3.9% | $+6 |
+| Bills | DEF | BUF | Ryan | 100% | 2.0 | +3.9% | $+6 |
+| Kenneth Walker III | RB | KC | Ben | 100% | 1.9 | +3.9% | $+6 |
+| Jaguars | DEF | JAX | Johnny (playoff rival) | 99% | 2.1 | +2.7% | $+5 |
+| Broncos | DEF | DEN | Zach (playoff rival) | 99% | 1.8 | +6.1% | $+5 |
 
 Known limits: the seeds are the most likely four in the most likely order; trades and waivers by other teams before Week 18 are not modeled; the league's injury replacement (next player on the depth chart) is not, so injured starters score 0 here.

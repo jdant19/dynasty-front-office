@@ -1,29 +1,27 @@
 owner,player,pos,salary_2026,your_lineup_gain,payout_now,rental,later_value_to_him
-Max,Chris Olave,WR,15,24.0,23,False,11
-Qasim,Justin Jefferson,WR,92,24.0,23,True,0
-Max,Nico Collins,WR,91,21.2,20,True,0
+Qasim,Justin Jefferson,WR,92,24.4,24,True,0
+Max,Chris Olave,WR,15,24.4,24,False,11
+Ryan,DeVonta Smith,WR,51,22.5,22,True,0
+Max,Nico Collins,WR,91,21.0,20,True,0
 Ryan,George Pickens,WR,71,20.2,19,False,-22
-Ryan,DeVonta Smith,WR,51,20.0,19,True,0
-Qasim,Garrett Wilson,WR,51,13.7,13,False,-8
-Mike,DJ Moore,WR,22,12.1,11,False,-22
-Qasim,Malik Nabers,WR,7,11.3,11,False,37
-Ryan,Rome Odunze,WR,7,11.2,11,False,37
-Ben,Emeka Egbuka,WR,6,9.9,9,False,33
-Ryan,Carnell Tate,WR,5,7.1,7,False,52
-Ryan,Jaylen Waddle,WR,29,5.8,5,False,-30
-Mike,Khalil Shakir,WR,5,5.7,5,False,-3
-Ben,Adonai Mitchell,WR,5,5.4,5,False,-5
+Qasim,Garrett Wilson,WR,51,14.1,14,False,-8
+Mike,DJ Moore,WR,22,12.7,12,False,-22
+Qasim,Malik Nabers,WR,7,11.7,11,False,37
+Ryan,Rome Odunze,WR,7,11.6,11,False,37
+Ben,Emeka Egbuka,WR,6,10.4,10,False,33
+Ryan,Carnell Tate,WR,5,7.6,7,False,52
+Mike,Khalil Shakir,WR,5,6.2,6,False,-3
+Ryan,Jaylen Waddle,WR,29,6.2,6,False,-30
+Ben,Adonai Mitchell,WR,5,5.8,6,False,-5
 Ryan,Dak Prescott,QB,2,5.0,5,False,-4
-Max,Jordyn Tyson,WR,5,4.3,4,False,15
-Max,Tre Tucker,WR,1,3.4,3,True,0
-Qasim,Trevor Lawrence,QB,1,3.0,3,False,0
-Qasim,Caleb Williams,QB,5,3.0,3,False,-5
-Max,Jayden Daniels,QB,5,2.7,3,False,9
+Max,Tre Tucker,WR,1,3.8,4,True,0
+Qasim,Trevor Lawrence,QB,1,2.6,2,False,0
+Max,Jayden Daniels,QB,5,2.2,2,False,9
 Mike,Spencer Shrader,K,1,1.9,2,True,0
-Qasim,Bengals,DEF,1,1.6,2,True,0
-Qasim,KC Concepcion,WR,5,1.4,1,False,57
+Qasim,KC Concepcion,WR,5,1.8,2,False,57
+Max,Jordyn Tyson,WR,5,1.7,2,False,15
+Qasim,Bengals,DEF,1,1.4,1,True,0
+Qasim,Caleb Williams,QB,5,1.2,1,False,-5
 Max,Ka'imi Fairbairn,K,2,1.2,1,True,0
-Qasim,DK Metcalf,WR,3,1.2,1,False,-3
-Qasim,Cam Little,K,1,1.2,1,True,0
+Ryan,Malachi Fields,WR,1,1.1,1,False,-1
 Max,Omar Cooper Jr.,WR,5,1.0,1,False,8
-Ben,49ers,DEF,1,1.0,1,True,0
