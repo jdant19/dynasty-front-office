@@ -1,11 +1,11 @@
 team,player,pos,nfl,how,playoff_value,exp_games
 Jordan,Caleb Williams,QB,CHI,draft,32.3,1.98
 Jordan,Jahmyr Gibbs,RB,DET,keep,34.5,1.72
-Jordan,Kenneth Walker III,RB,KC,draft,30.3,1.94
+Jordan,Kenneth Walker III,RB,KC,draft,30.0,1.94
 Jordan,Ja'Marr Chase,WR,CIN,keep,27.4,1.97
 Jordan,DJ Moore,WR,BUF,draft,19.9,2.03
 Jordan,Khalil Shakir,WR,BUF,draft,17.4,2.03
-Jordan,George Kittle,TE,SF,keep,18.6,1.96
+Jordan,George Kittle,TE,SF,keep,18.5,1.96
 Jordan,Tyler Bass,K,BUF,draft,20.2,2.03
 Jordan,Bills,DEF,BUF,draft,15.1,2.03
 Jordan,Chuba Hubbard,RB,CAR,keep,22.9,1.56
@@ -18,14 +18,14 @@ Johnny,Tetairoa McMillan,WR,CAR,keep,16.7,1.56
 Johnny,Travis Kelce,TE,KC,draft,15.1,1.94
 Johnny,Evan McPherson,K,CIN,draft,18.9,1.97
 Johnny,Jaguars,DEF,JAX,keep,15.2,2.08
-Johnny,Emmett Johnson,RB,KC,keep,16.8,1.94
+Johnny,Emmett Johnson,RB,KC,keep,16.7,1.94
 Russ,Joe Burrow,QB,CIN,keep,36.0,1.97
-Russ,D'Andre Swift,RB,CHI,keep,26.4,1.98
+Russ,D'Andre Swift,RB,CHI,keep,26.3,1.98
 Russ,Chris Rodriguez Jr.,RB,JAX,keep,17.3,2.08
 Russ,Mike Evans,WR,SF,keep,21.5,1.96
 Russ,Rome Odunze,WR,CHI,draft,19.0,1.98
 Russ,Tee Higgins,WR,CIN,keep,18.8,1.97
-Russ,Dalton Kincaid,TE,BUF,draft,13.9,2.03
+Russ,Dalton Kincaid,TE,BUF,draft,13.8,2.03
 Russ,Cam Little,K,JAX,draft,20.7,2.08
 Russ,Bengals,DEF,CIN,draft,14.9,1.97
 Russ,Rashee Rice,WR,KC,draft,17.8,1.94
@@ -35,7 +35,7 @@ Zach,Chase Brown,RB,CIN,draft,21.3,1.97
 Zach,Luther Burden III,WR,CHI,draft,20.9,1.98
 Zach,Jakobi Meyers,WR,JAX,keep,19.2,2.08
 Zach,Jaxon Smith-Njigba,WR,SEA,keep,16.5,1.01
-Zach,T.J. Hockenson,TE,MIN,draft,13.6,1.65
+Zach,T.J. Hockenson,TE,MIN,draft,13.5,1.65
 Zach,Cairo Santos,K,CHI,draft,18.5,1.98
 Zach,49ers,DEF,SF,draft,14.7,1.96
 Zach,Kyle Monangai,RB,CHI,keep,19.1,1.98
