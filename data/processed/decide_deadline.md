@@ -4,7 +4,7 @@ Inputs: projections and simulator as of 2026-12-04; league results through the l
 
 **Jordan: PUSH.** A lineup point is worth $0.96 to you this season, 1.8x what it is worth later. 1st 68%, top 4 100%, title 38%, expected payout $429.
 
-Since 2026-12-03: 1st -1%, title +2%, expected payout -1.
+Since 2026-12-04: 1st +0%, title +0%, expected payout +0.
 
 ## Every team's posture
 
@@ -27,7 +27,7 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 
 | Pos | Player | Team | Your lineup gain, rest of season | Salary | Rental |
 |---|---|---|---|---|---|
-| WR | Justin Jefferson | Qasim | +24 | $92 | yes |
+| WR | Chris Olave | Max | +24 | $15 |  |
 | QB | Dak Prescott | Ryan | +5 | $2 |  |
 | K | Spencer Shrader | Mike | +2 | $1 | yes |
 | DEF | Bengals | Qasim | +1 | $1 | yes |
@@ -51,11 +51,11 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 | Ollie Gordon II | 0 | $-4 |
 | Chris Brazzell II | 0 | $-4 |
 | Harold Fannin Jr. | 0 | $-3 |
-| Commanders | 0 | $0 |
 | Brenton Strange | 0 | $0 |
-| Kenny Gainwell | 0 | $0 |
-| Deebo Samuel Sr. | 0 | $0 |
+| Commanders | 0 | $0 |
 | Mike Gesicki | 0 | $0 |
+| Deebo Samuel Sr. | 0 | $0 |
+| Kenny Gainwell | 0 | $0 |
 | Wan'Dale Robinson | 0 | $2 |
 | 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |

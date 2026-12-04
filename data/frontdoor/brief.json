@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-04T12:46:44+00:00",
+ "made_at": "2026-12-04T12:48:58+00:00",
  "week": 13,
  "decisions": [
   {
@@ -514,10 +514,10 @@
   "mean_wins": 13.9,
   "stance": "push",
   "moved": {
-   "since": "2026-12-03",
-   "p_first": -0.009,
-   "p_title": 0.016,
-   "payout": -1
+   "since": "2026-12-04",
+   "p_first": 0.0,
+   "p_title": 0.0,
+   "payout": 0
   },
   "league": [
    {
@@ -629,20 +629,20 @@
  },
  "market": [
   {
-   "player": "Justin Jefferson",
-   "owner": "Qasim",
-   "pos": "WR",
-   "gain": 24.4,
-   "salary": 92,
-   "rental": true
-  },
-  {
    "player": "Chris Olave",
    "owner": "Max",
    "pos": "WR",
    "gain": 24.4,
    "salary": 15,
    "rental": false
+  },
+  {
+   "player": "Justin Jefferson",
+   "owner": "Qasim",
+   "pos": "WR",
+   "gain": 24.4,
+   "salary": 92,
+   "rental": true
   },
   {
    "player": "DeVonta Smith",
@@ -724,7 +724,7 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-04T08:45:36+00:00",
-   "age_hours": 4.0,
+   "age_hours": 4.1,
    "limit": "36h",
    "stale": false
   },
@@ -738,8 +738,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-04T08:46:39+00:00",
-   "age_hours": 4.0,
+   "as_of": "2026-12-04T12:46:44+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -938,7 +938,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-04T12:46:43+00:00",
+  "made_at": "2026-12-04T12:48:54+00:00",
   "weeks_left": [
    12,
    13,
@@ -1701,6 +1701,13 @@
      "p_first": 0.677,
      "p_title": 0.383,
      "exp_payout": 429
+    },
+    {
+     "at": "2026-12-04T12:48",
+     "week": 13,
+     "p_first": 0.677,
+     "p_title": 0.383,
+     "exp_payout": 429
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1709,7 +1716,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-04T12:46:44+00:00",
+  "made_at": "2026-12-04T12:48:55+00:00",
   "years": [
    {
     "season": 2027,
