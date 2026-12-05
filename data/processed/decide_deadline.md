@@ -27,7 +27,7 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 
 | Pos | Player | Team | Your lineup gain, rest of season | Salary | Rental |
 |---|---|---|---|---|---|
-| WR | Justin Jefferson | Qasim | +20 | $92 | yes |
+| WR | Chris Olave | Max | +20 | $15 |  |
 | QB | Dak Prescott | Ryan | +5 | $2 |  |
 | K | Spencer Shrader | Mike | +2 | $1 | yes |
 | DEF | Bengals | Qasim | +1 | $1 | yes |
@@ -39,9 +39,9 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 - Nico Collins (WR, Max, $91): +17 lineup points, about $15 of payout to you
 - Tre Tucker (WR, Max, $1): +3 lineup points, about $3 of payout to you
 - Spencer Shrader (K, Mike, $1): +2 lineup points, about $2 of payout to you
+- Konata Mumpfield (WR, Ben, $1): +1 lineup points, about $1 of payout to you
 - Tank Dell (WR, Mike, $45): +1 lineup points, about $1 of payout to you
 - Bengals (DEF, Qasim, $1): +1 lineup points, about $1 of payout to you
-- Konata Mumpfield (WR, Ben, $1): +1 lineup points, about $1 of payout to you
 
 ## What you can spend (no cost to this season)
 
@@ -49,17 +49,17 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 |---|---|---|
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
-| Ollie Gordon II | 0 | $-4 |
 | Chris Brazzell II | 0 | $-4 |
+| Ollie Gordon II | 0 | $-4 |
 | Harold Fannin Jr. | 0 | $-3 |
+| Deebo Samuel Sr. | 0 | $0 |
+| Commanders | 0 | $0 |
 | Kenny Gainwell | 0 | $0 |
 | Mike Gesicki | 0 | $0 |
-| Commanders | 0 | $0 |
 | Brenton Strange | 0 | $0 |
-| Deebo Samuel Sr. | 0 | $0 |
 | Wan'Dale Robinson | 0 | $2 |
-| 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |
+| 2029 round 3 | 0 | $18 |
 | 2028 round 3 | 0 | $21 |
 | 2028 round 2 | 0 | $21 |
 | 2027 round 2 | 0 | $23 |

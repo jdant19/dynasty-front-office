@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-05T19:13:56+00:00",
+ "made_at": "2026-12-05T21:46:08+00:00",
  "week": 13,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-05T17:12:05+00:00",
+   "made_at": "2026-12-05T21:42:06+00:00",
    "headline": "Add Devaughn Vele, drop Mike Gesicki",
    "detail": {
     "type": "waivers",
@@ -629,20 +629,20 @@
  },
  "market": [
   {
-   "player": "Justin Jefferson",
-   "owner": "Qasim",
-   "pos": "WR",
-   "gain": 19.9,
-   "salary": 92,
-   "rental": true
-  },
-  {
    "player": "Chris Olave",
    "owner": "Max",
    "pos": "WR",
    "gain": 19.9,
    "salary": 15,
    "rental": false
+  },
+  {
+   "player": "Justin Jefferson",
+   "owner": "Qasim",
+   "pos": "WR",
+   "gain": 19.9,
+   "salary": 92,
+   "rental": true
   },
   {
    "player": "DeVonta Smith",
@@ -709,8 +709,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-05T17:12:05+00:00",
-   "age_hours": 2.0,
+   "as_of": "2026-12-05T21:42:06+00:00",
+   "age_hours": 0.1,
    "limit": "24h",
    "stale": false
   },
@@ -724,22 +724,22 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-05T12:44:11+00:00",
-   "age_hours": 6.5,
+   "age_hours": 9.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 13 (scraped 2026-12-05)",
-   "age_hours": 19.2,
+   "age_hours": 21.8,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-05T12:46:24+00:00",
-   "age_hours": 6.5,
+   "as_of": "2026-12-05T19:13:57+00:00",
+   "age_hours": 2.5,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -934,11 +934,11 @@
     "note": "Kenneth Walker III, Puka Nacua, Puka Nacua, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-05T19:12:34+00:00",
+  "made_at": "2026-12-05T21:44:58+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-05T19:13:56+00:00",
+  "made_at": "2026-12-05T21:46:07+00:00",
   "weeks_left": [
    12,
    13,
@@ -1750,6 +1750,13 @@
      "p_first": 0.713,
      "p_title": 0.399,
      "exp_payout": 443
+    },
+    {
+     "at": "2026-12-05T21:45",
+     "week": 13,
+     "p_first": 0.713,
+     "p_title": 0.399,
+     "exp_payout": 443
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1758,7 +1765,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-05T19:13:56+00:00",
+  "made_at": "2026-12-05T21:46:07+00:00",
   "years": [
    {
     "season": 2027,
