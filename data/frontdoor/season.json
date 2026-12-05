@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-04T21:49:37+00:00",
+ "made_at": "2026-12-05T12:46:23+00:00",
  "weeks_left": [
   12,
   13,
@@ -15,58 +15,58 @@
   "t": 0
  },
  "projected": {
-  "wins": 13.9,
-  "p_win_out": 0.693
+  "wins": 14.1,
+  "p_win_out": 0.728
  },
  "path": [
   {
    "week": 12,
    "opp": "Qasim",
-   "p_win": 0.735,
-   "me": 143.4,
-   "them": 121.9
+   "p_win": 0.746,
+   "me": 143.2,
+   "them": 121.4
   },
   {
    "week": 13,
    "opp": "Russ",
-   "p_win": 0.618,
-   "me": 131.9,
-   "them": 122.0
+   "p_win": 0.654,
+   "me": 133.8,
+   "them": 120.5
   },
   {
    "week": 14,
    "opp": "Max",
-   "p_win": 0.647,
-   "me": 130.2,
-   "them": 117.8
+   "p_win": 0.705,
+   "me": 134.7,
+   "them": 117.0
   },
   {
    "week": 15,
    "opp": "Johnny",
-   "p_win": 0.647,
-   "me": 137.6,
-   "them": 125.4
+   "p_win": 0.673,
+   "me": 141.8,
+   "them": 126.3
   },
   {
    "week": 16,
    "opp": "Matt",
-   "p_win": 0.723,
-   "me": 136.8,
-   "them": 117.7
+   "p_win": 0.755,
+   "me": 141.5,
+   "them": 119.1
   },
   {
    "week": 17,
    "opp": "Zach",
-   "p_win": 0.594,
-   "me": 136.8,
-   "them": 129.4
+   "p_win": 0.65,
+   "me": 141.5,
+   "them": 129.2
   },
   {
    "week": 18,
    "opp": "Mike",
-   "p_win": 0.889,
-   "me": 136.9,
-   "them": 97.1
+   "p_win": 0.91,
+   "me": 141.0,
+   "them": 97.0
   }
  ],
  "standings": [
@@ -77,11 +77,11 @@
    "l": 2,
    "t": 0,
    "pf": 1604.8,
-   "wins": 13.8,
-   "p_first": 0.659,
+   "wins": 14.1,
+   "p_first": 0.713,
    "p_top4": 0.999,
-   "p_title": 0.39,
-   "exp_payout": 426,
+   "p_title": 0.399,
+   "exp_payout": 443,
    "posture": "push"
   },
   {
@@ -92,10 +92,10 @@
    "t": 0,
    "pf": 1434.5,
    "wins": 13.1,
-   "p_first": 0.199,
-   "p_top4": 0.993,
-   "p_title": 0.237,
-   "exp_payout": 265,
+   "p_first": 0.159,
+   "p_top4": 0.992,
+   "p_title": 0.227,
+   "exp_payout": 248,
    "posture": "push"
   },
   {
@@ -106,10 +106,10 @@
    "t": 0,
    "pf": 1547.9,
    "wins": 12.5,
-   "p_first": 0.14,
-   "p_top4": 0.986,
-   "p_title": 0.184,
-   "exp_payout": 227,
+   "p_first": 0.127,
+   "p_top4": 0.989,
+   "p_title": 0.198,
+   "exp_payout": 235,
    "posture": "push"
   },
   {
@@ -119,11 +119,11 @@
    "l": 5,
    "t": 0,
    "pf": 1394.6,
-   "wins": 10.1,
-   "p_first": 0.002,
-   "p_top4": 0.678,
-   "p_title": 0.124,
-   "exp_payout": 58,
+   "wins": 10.0,
+   "p_first": 0.001,
+   "p_top4": 0.662,
+   "p_title": 0.12,
+   "exp_payout": 52,
    "posture": "push"
   },
   {
@@ -133,11 +133,11 @@
    "l": 5,
    "t": 0,
    "pf": 1227.1,
-   "wins": 9.3,
+   "wins": 9.4,
    "p_first": 0.0,
-   "p_top4": 0.224,
-   "p_title": 0.049,
-   "exp_payout": 18,
+   "p_top4": 0.244,
+   "p_title": 0.04,
+   "exp_payout": 17,
    "posture": "hold"
   },
   {
@@ -149,9 +149,9 @@
    "pf": 1213.6,
    "wins": 8.4,
    "p_first": 0.0,
-   "p_top4": 0.071,
-   "p_title": 0.011,
-   "exp_payout": 4,
+   "p_top4": 0.069,
+   "p_title": 0.008,
+   "exp_payout": 3,
    "posture": "build"
   },
   {
@@ -163,7 +163,7 @@
    "pf": 1226.4,
    "wins": 7.3,
    "p_first": 0.0,
-   "p_top4": 0.02,
+   "p_top4": 0.017,
    "p_title": 0.002,
    "exp_payout": 1,
    "posture": "build"
@@ -175,9 +175,9 @@
    "l": 7,
    "t": 0,
    "pf": 1218.9,
-   "wins": 7.5,
+   "wins": 7.4,
    "p_first": 0.0,
-   "p_top4": 0.026,
+   "p_top4": 0.024,
    "p_title": 0.004,
    "exp_payout": 1,
    "posture": "build"
@@ -191,8 +191,8 @@
    "pf": 1157.0,
    "wins": 6.4,
    "p_first": 0.0,
-   "p_top4": 0.004,
-   "p_title": 0.0,
+   "p_top4": 0.003,
+   "p_title": 0.001,
    "exp_payout": 0,
    "posture": "build"
   },
@@ -281,9 +281,9 @@
    },
    {
     "week": 11,
-    "p_first": 0.659,
+    "p_first": 0.713,
     "p_top4": 0.999,
-    "p_title": 0.39
+    "p_title": 0.399
    }
   ],
   "as_run": [
@@ -790,6 +790,13 @@
     "p_first": 0.659,
     "p_title": 0.39,
     "exp_payout": 426
+   },
+   {
+    "at": "2026-12-05T12:46",
+    "week": 13,
+    "p_first": 0.713,
+    "p_title": 0.399,
+    "exp_payout": 443
    }
   ],
   "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
