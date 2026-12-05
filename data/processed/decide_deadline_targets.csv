@@ -1,6 +1,6 @@
 owner,player,pos,salary_2026,your_lineup_gain,payout_now,rental,later_value_to_him
-Max,Chris Olave,WR,15,19.9,18,False,11
 Qasim,Justin Jefferson,WR,92,19.9,18,True,0
+Max,Chris Olave,WR,15,19.9,18,False,11
 Ryan,DeVonta Smith,WR,51,17.8,16,True,0
 Max,Nico Collins,WR,91,16.8,15,True,0
 Ryan,George Pickens,WR,71,14.2,13,False,-22
@@ -11,7 +11,7 @@ Qasim,Malik Nabers,WR,7,7.3,7,False,37
 Ben,Emeka Egbuka,WR,6,6.3,6,False,33
 Ryan,Carnell Tate,WR,5,6.1,6,False,52
 Qasim,KC Concepcion,WR,5,5.3,5,False,57
-Ryan,Dak Prescott,QB,2,5.0,5,False,-4
+Ryan,Dak Prescott,QB,2,5.0,4,False,-4
 Ryan,Jaylen Waddle,WR,29,4.4,4,False,-30
 Max,Jayden Daniels,QB,5,4.4,4,False,9
 Mike,Khalil Shakir,WR,5,4.3,4,False,-3
@@ -22,8 +22,8 @@ Max,Jordyn Tyson,WR,5,2.3,2,False,15
 Ryan,Malachi Fields,WR,1,2.2,2,False,-1
 Mike,Makai Lemon,WR,5,2.0,2,False,55
 Mike,Spencer Shrader,K,1,1.9,2,True,0
+Ryan,Denzel Boston,WR,3,1.3,1,False,52
 Ben,Konata Mumpfield,WR,1,1.3,1,True,0
 Mike,Tank Dell,WR,45,1.3,1,True,0
-Ryan,Denzel Boston,WR,3,1.3,1,False,52
 Qasim,Bengals,DEF,1,1.3,1,True,0
 Qasim,Caleb Williams,QB,5,1.2,1,False,-5

@@ -2,20 +2,20 @@
 
 Inputs: projections and simulator as of 2026-12-05; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
 
-**Jordan: PUSH.** A lineup point is worth $0.91 to you this season, 1.7x what it is worth later. 1st 71%, top 4 100%, title 40%, expected payout $443.
+**Jordan: PUSH.** A lineup point is worth $0.90 to you this season, 1.7x what it is worth later. 1st 71%, top 4 100%, title 40%, expected payout $443.
 
-Since 2026-12-05: 1st +0%, title +0%, expected payout +0.
+Since 2026-12-05: 1st +0%, title -0%, expected payout +0.
 
 ## Every team's posture
 
 | Team | Posture | This season vs later | Wins | 1st | Top 4 | Title | Expected payout |
 |---|---|---|---|---|---|---|---|
-| Jordan | push | 1.71x | 14.1 | 71% | 100% | 40% | $443 |
+| Jordan | push | 1.70x | 14.1 | 71% | 100% | 40% | $443 |
 | Johnny | push | 2.11x | 13.1 | 16% | 99% | 23% | $248 |
-| Russ | push | 1.93x | 12.5 | 13% | 99% | 20% | $235 |
-| Zach | push | 1.36x | 10.0 | 0% | 66% | 12% | $52 |
-| Matt | hold | 0.77x | 9.4 | 0% | 24% | 4% | $17 |
-| Max | build | 0.28x | 8.4 | 0% | 7% | 1% | $3 |
+| Russ | push | 1.92x | 12.5 | 13% | 99% | 20% | $234 |
+| Zach | push | 1.35x | 10.0 | 0% | 66% | 12% | $53 |
+| Matt | hold | 0.77x | 9.4 | 0% | 24% | 4% | $16 |
+| Max | build | 0.29x | 8.4 | 0% | 7% | 1% | $3 |
 | Qasim | build | 0.12x | 7.4 | 0% | 2% | 0% | $1 |
 | Ryan | build | 0.12x | 7.3 | 0% | 2% | 0% | $1 |
 | Ben | build | 0.04x | 6.4 | 0% | 0% | 0% | $0 |
@@ -27,7 +27,7 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 
 | Pos | Player | Team | Your lineup gain, rest of season | Salary | Rental |
 |---|---|---|---|---|---|
-| WR | Chris Olave | Max | +20 | $15 |  |
+| WR | Justin Jefferson | Qasim | +20 | $92 | yes |
 | QB | Dak Prescott | Ryan | +5 | $2 |  |
 | K | Spencer Shrader | Mike | +2 | $1 | yes |
 | DEF | Bengals | Qasim | +1 | $1 | yes |
@@ -49,22 +49,22 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 |---|---|---|
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
-| Chris Brazzell II | 0 | $-4 |
 | Ollie Gordon II | 0 | $-4 |
+| Chris Brazzell II | 0 | $-4 |
 | Harold Fannin Jr. | 0 | $-3 |
+| Mike Gesicki | 0 | $0 |
 | Deebo Samuel Sr. | 0 | $0 |
 | Commanders | 0 | $0 |
 | Kenny Gainwell | 0 | $0 |
-| Mike Gesicki | 0 | $0 |
 | Brenton Strange | 0 | $0 |
 | Wan'Dale Robinson | 0 | $2 |
-| 2029 round 2 | 0 | $18 |
 | 2029 round 3 | 0 | $18 |
-| 2028 round 3 | 0 | $21 |
+| 2029 round 2 | 0 | $18 |
 | 2028 round 2 | 0 | $21 |
+| 2028 round 3 | 0 | $21 |
+| 2027 round 2 (Max's) | 0 | $23 |
 | 2027 round 2 | 0 | $23 |
 | 2027 round 3 | 0 | $23 |
-| 2027 round 2 (Max's) | 0 | $23 |
 | Patrick Mahomes | 0 | $31 |
 | 2029 round 1 | 0 | $57 |
 | 2028 round 1 | 0 | $65 |
