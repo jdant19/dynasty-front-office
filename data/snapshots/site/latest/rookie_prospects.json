@@ -1,6 +1,6 @@
 {
  "table": "rookie_prospects",
- "as_of": "2026-12-06T01:40:43+00:00",
+ "as_of": "2026-12-06T12:41:59+00:00",
  "rows": [
   {
    "id": "0087ff16-4b1c-4d47-8825-a4cf4b526857",
@@ -1073,9 +1073,9 @@
    "position": "WR",
    "nfl_team": "LAC",
    "years_exp": 0,
-   "status": "Active",
+   "status": "Inactive",
    "created_at": "2026-04-16T03:03:34.656103+00:00",
-   "synced_at": "2026-04-16T03:03:31.858+00:00",
+   "synced_at": "2026-12-06T07:00:09.455+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
