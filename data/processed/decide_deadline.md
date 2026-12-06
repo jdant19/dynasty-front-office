@@ -4,7 +4,7 @@ Inputs: projections and simulator as of 2026-12-06; league results through the l
 
 **Jordan: PUSH.** A lineup point is worth $0.90 to you this season, 1.7x what it is worth later. 1st 73%, top 4 100%, title 37%, expected payout $445.
 
-Since 2026-12-06: 1st +0%, title -0%, expected payout -1.
+Since 2026-12-06: 1st +0%, title +0%, expected payout +0.
 
 ## Every team's posture
 
@@ -40,8 +40,8 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 - Tre Tucker (WR, Max, $1): +3 lineup points, about $3 of payout to you
 - Spencer Shrader (K, Mike, $1): +2 lineup points, about $2 of payout to you
 - Konata Mumpfield (WR, Ben, $1): +1 lineup points, about $1 of payout to you
-- Bengals (DEF, Qasim, $1): +1 lineup points, about $1 of payout to you
 - Tank Dell (WR, Mike, $45): +1 lineup points, about $1 of payout to you
+- Bengals (DEF, Qasim, $1): +1 lineup points, about $1 of payout to you
 
 ## What you can spend (no cost to this season)
 
@@ -53,10 +53,10 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Max, Qasim, Ryan, Ben, Mike.
 | Ollie Gordon II | 0 | $-4 |
 | Harold Fannin Jr. | 0 | $-3 |
 | Kenny Gainwell | 0 | $0 |
-| Deebo Samuel Sr. | 0 | $0 |
-| Mike Gesicki | 0 | $0 |
-| Brenton Strange | 0 | $0 |
 | Commanders | 0 | $0 |
+| Deebo Samuel Sr. | 0 | $0 |
+| Brenton Strange | 0 | $0 |
+| Mike Gesicki | 0 | $0 |
 | Wan'Dale Robinson | 0 | $2 |
 | 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |
