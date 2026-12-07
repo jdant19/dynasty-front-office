@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-07T12:48:46+00:00",
+ "made_at": "2026-12-07T21:47:27+00:00",
  "week": 13,
  "decisions": [
   {
@@ -8,11 +8,11 @@
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
    "recommendation": "add Buccaneers, drop Commanders; add Jason Myers, drop Dominic Zvada; add Drew Stevens, drop Dominic Zvada",
-   "value": "+1.4 pts, $1.19; +0.9 pts, $0.76; +0.8 pts, $0.68",
+   "value": "+1.4 pts, $1.19; +0.9 pts, $0.77; +0.8 pts, $0.68",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-07T12:42:14+00:00",
+   "made_at": "2026-12-07T21:42:20+00:00",
    "headline": "Add Buccaneers, drop Commanders",
    "detail": {
     "type": "waivers",
@@ -32,7 +32,7 @@
       "drop": "Dominic Zvada",
       "drop_pos": "K",
       "pts": 0.9,
-      "net": 0.76
+      "net": 0.77
      },
      {
       "add": "Drew Stevens",
@@ -48,7 +48,7 @@
       "drop": "Dominic Zvada",
       "drop_pos": "K",
       "pts": 0.7,
-      "net": 0.59
+      "net": 0.6
      },
      {
       "add": "Trey Smack",
@@ -64,7 +64,7 @@
       "drop": "Commanders",
       "drop_pos": "DEF",
       "pts": 0.5,
-      "net": 0.42
+      "net": 0.43
      }
     ]
    }
@@ -77,7 +77,7 @@
    "recommendation": "Offer Jaxson Dart; Patrick Mahomes for Rashee Rice. opening: add no pick -> you +24, him +16; target: add no pick -> you +24, him +16; walk-away: add 2027 round 3 -> you +1, him +39",
    "value": "you +24 (this season -12, later +36), him +16; your 1st place 70% -> 69%, title 36% -> 31%",
    "confidence": "low (stale inputs)",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-03 projections (3 days old); re-run before acting.",
+   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-03 projections (4 days old); re-run before acting.",
    "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
    "made_at": "2026-12-03T15:23:14+00:00",
    "stale": true,
@@ -186,7 +186,7 @@
    "recommendation": "Offer Ollie Gordon II; 2029 round 3 (Jordan) for Chris Olave. opening: add no pick -> you +35, him +11; target: add 2029 round 3 -> you +17, him +29; walk-away: add 2027 round 3 -> you +12, him +34",
    "value": "you +17 (this season +17, later +0), him +29; your 1st place 70% -> 75%, title 36% -> 37%",
    "confidence": "low (stale inputs)",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-03 projections (3 days old); re-run before acting.",
+   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-03 projections (4 days old); re-run before acting.",
    "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
    "made_at": "2026-12-03T15:23:14+00:00",
    "stale": true,
@@ -293,7 +293,7 @@
    "recommendation": "Offer Patrick Mahomes; 2027 round 3 (Jordan) for Luther Burden III. opening: add 2028 round 3 -> you +16, him +6; target: add 2027 round 3 -> you +13, him +9; walk-away: add 2029 round 2 + 2029 round 3 -> you +0, him +22",
    "value": "you +13 (this season +8, later +5), him +9; your 1st place 70% -> 74%, title 36% -> 34%",
    "confidence": "low (stale inputs)",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-03 projections (3 days old); re-run before acting.",
+   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-03 projections (4 days old); re-run before acting.",
    "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
    "made_at": "2026-12-03T15:23:14+00:00",
    "stale": true,
@@ -507,64 +507,64 @@
   }
  ],
  "posture": {
-  "p_first": 0.71,
+  "p_first": 0.707,
   "p_top4": 0.999,
   "p_title": 0.362,
-  "exp_payout": 433,
+  "exp_payout": 432,
   "mean_wins": 14.0,
   "stance": "push",
   "moved": {
-   "since": "2026-12-06",
-   "p_first": -0.023,
-   "p_title": -0.012,
-   "payout": -12
+   "since": "2026-12-07",
+   "p_first": -0.003,
+   "p_title": -0.0,
+   "payout": -1
   },
   "league": [
    {
     "owner": "Jordan",
-    "p_first": 0.71,
+    "p_first": 0.707,
     "p_top4": 0.999,
     "p_title": 0.362,
-    "exp_payout": 433,
+    "exp_payout": 432,
     "posture": "push"
    },
    {
     "owner": "Johnny",
-    "p_first": 0.235,
+    "p_first": 0.237,
     "p_top4": 0.996,
-    "p_title": 0.264,
+    "p_title": 0.258,
     "exp_payout": 291,
     "posture": "push"
    },
    {
     "owner": "Russ",
-    "p_first": 0.052,
+    "p_first": 0.054,
     "p_top4": 0.963,
-    "p_title": 0.141,
-    "exp_payout": 176,
+    "p_title": 0.149,
+    "exp_payout": 177,
     "posture": "push"
    },
    {
     "owner": "Zach",
     "p_first": 0.002,
-    "p_top4": 0.664,
-    "p_title": 0.143,
+    "p_top4": 0.663,
+    "p_title": 0.145,
     "exp_payout": 66,
     "posture": "push"
    },
    {
     "owner": "Matt",
-    "p_first": 0.0,
-    "p_top4": 0.331,
-    "p_title": 0.081,
+    "p_first": 0.001,
+    "p_top4": 0.33,
+    "p_title": 0.079,
     "exp_payout": 31,
     "posture": "hold"
    },
    {
     "owner": "Qasim",
     "p_first": 0.0,
-    "p_top4": 0.015,
-    "p_title": 0.004,
+    "p_top4": 0.016,
+    "p_title": 0.003,
     "exp_payout": 1,
     "posture": "build"
    },
@@ -580,7 +580,7 @@
     "owner": "Max",
     "p_first": 0.0,
     "p_top4": 0.012,
-    "p_title": 0.003,
+    "p_title": 0.002,
     "exp_payout": 1,
     "posture": "build"
    },
@@ -720,7 +720,7 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-07T12:42:14+00:00",
+   "as_of": "2026-12-07T21:42:20+00:00",
    "age_hours": 0.1,
    "limit": "24h",
    "stale": false
@@ -735,14 +735,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-07T12:44:25+00:00",
-   "age_hours": 0.1,
+   "age_hours": 9.1,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-07)",
-   "age_hours": 12.8,
+   "age_hours": 21.8,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -750,7 +750,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-07T12:47:20+00:00",
-   "age_hours": 0.0,
+   "age_hours": 9.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -945,11 +945,11 @@
     "note": "Kenneth Walker III, Puka Nacua, Puka Nacua, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-07T12:45:29+00:00",
+  "made_at": "2026-12-07T21:45:46+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-07T12:47:19+00:00",
+  "made_at": "2026-12-07T21:47:26+00:00",
   "weeks_left": [
    12,
    13,
@@ -966,7 +966,7 @@
   },
   "projected": {
    "wins": 14.0,
-   "p_win_out": 0.711
+   "p_win_out": 0.712
   },
   "path": [
    {
@@ -979,44 +979,44 @@
    {
     "week": 13,
     "opp": "Russ",
-    "p_win": 0.651,
-    "me": 133.4,
-    "them": 120.0
+    "p_win": 0.656,
+    "me": 132.9,
+    "them": 119.6
    },
    {
     "week": 14,
     "opp": "Max",
-    "p_win": 0.725,
-    "me": 134.7,
-    "them": 115.4
+    "p_win": 0.726,
+    "me": 134.4,
+    "them": 115.3
    },
    {
     "week": 15,
     "opp": "Johnny",
-    "p_win": 0.692,
-    "me": 141.7,
-    "them": 125.6
+    "p_win": 0.686,
+    "me": 141.0,
+    "them": 125.0
    },
    {
     "week": 16,
     "opp": "Matt",
-    "p_win": 0.733,
-    "me": 141.7,
-    "them": 120.1
+    "p_win": 0.729,
+    "me": 141.4,
+    "them": 121.1
    },
    {
     "week": 17,
     "opp": "Zach",
-    "p_win": 0.646,
-    "me": 141.6,
-    "them": 129.7
+    "p_win": 0.651,
+    "me": 142.4,
+    "them": 130.0
    },
    {
     "week": 18,
     "opp": "Mike",
-    "p_win": 0.902,
+    "p_win": 0.906,
     "me": 141.0,
-    "them": 97.8
+    "them": 97.9
    }
   ],
   "standings": [
@@ -1028,10 +1028,10 @@
     "t": 0,
     "pf": 1604.8,
     "wins": 14.0,
-    "p_first": 0.71,
+    "p_first": 0.707,
     "p_top4": 0.999,
-    "p_title": 0.362,
-    "exp_payout": 433,
+    "p_title": 0.361,
+    "exp_payout": 432,
     "posture": "push"
    },
    {
@@ -1042,9 +1042,9 @@
     "t": 0,
     "pf": 1434.5,
     "wins": 13.4,
-    "p_first": 0.235,
+    "p_first": 0.237,
     "p_top4": 0.996,
-    "p_title": 0.264,
+    "p_title": 0.258,
     "exp_payout": 291,
     "posture": "push"
    },
@@ -1056,10 +1056,10 @@
     "t": 0,
     "pf": 1547.9,
     "wins": 11.9,
-    "p_first": 0.052,
+    "p_first": 0.054,
     "p_top4": 0.963,
-    "p_title": 0.141,
-    "exp_payout": 176,
+    "p_title": 0.149,
+    "exp_payout": 177,
     "posture": "push"
    },
    {
@@ -1071,8 +1071,8 @@
     "pf": 1394.6,
     "wins": 10.3,
     "p_first": 0.002,
-    "p_top4": 0.664,
-    "p_title": 0.143,
+    "p_top4": 0.663,
+    "p_title": 0.145,
     "exp_payout": 66,
     "posture": "push"
    },
@@ -1084,9 +1084,9 @@
     "t": 0,
     "pf": 1227.1,
     "wins": 10.1,
-    "p_first": 0.0,
-    "p_top4": 0.331,
-    "p_title": 0.081,
+    "p_first": 0.001,
+    "p_top4": 0.33,
+    "p_title": 0.079,
     "exp_payout": 31,
     "posture": "hold"
    },
@@ -1100,7 +1100,7 @@
     "wins": 7.8,
     "p_first": 0.0,
     "p_top4": 0.012,
-    "p_title": 0.003,
+    "p_title": 0.002,
     "exp_payout": 1,
     "posture": "build"
    },
@@ -1127,8 +1127,8 @@
     "pf": 1218.9,
     "wins": 7.5,
     "p_first": 0.0,
-    "p_top4": 0.015,
-    "p_title": 0.004,
+    "p_top4": 0.016,
+    "p_title": 0.003,
     "exp_payout": 1,
     "posture": "build"
    },
@@ -1231,9 +1231,9 @@
     },
     {
      "week": 11,
-     "p_first": 0.71,
+     "p_first": 0.707,
      "p_top4": 0.999,
-     "p_title": 0.362
+     "p_title": 0.361
     }
    ],
    "as_run": [
@@ -1810,6 +1810,13 @@
      "p_first": 0.71,
      "p_title": 0.362,
      "exp_payout": 433
+    },
+    {
+     "at": "2026-12-07T21:47",
+     "week": 13,
+     "p_first": 0.707,
+     "p_title": 0.361,
+     "exp_payout": 432
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1818,7 +1825,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-07T12:47:20+00:00",
+  "made_at": "2026-12-07T21:47:27+00:00",
   "years": [
    {
     "season": 2027,
