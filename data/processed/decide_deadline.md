@@ -48,10 +48,10 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Qasim, Max, Ryan, Ben, Mike.
 | Ollie Gordon II | 0 | $-4 |
 | Chris Brazzell II | 0 | $-4 |
 | Harold Fannin Jr. | 0 | $-3 |
-| Brenton Strange | 0 | $0 |
 | Deebo Samuel Sr. | 0 | $0 |
-| Kenny Gainwell | 0 | $0 |
 | Buccaneers | 1 | $0 |
+| Brenton Strange | 0 | $0 |
+| Kenny Gainwell | 0 | $0 |
 | Wan'Dale Robinson | 0 | $2 |
 | 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |

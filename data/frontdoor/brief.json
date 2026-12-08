@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-08T21:48:26+00:00",
+ "made_at": "2026-12-08T22:20:36+00:00",
  "week": 14,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
    "change": "An injury or inactive report, or a rank jump flagged below.",
-   "made_at": "2026-12-08T21:45:15+00:00",
+   "made_at": "2026-12-08T22:19:25+00:00",
    "headline": "Win chance 82%",
    "detail": {
     "type": "lineup",
@@ -753,20 +753,20 @@
    "rental": false
   },
   {
-   "player": "Malik Nabers",
-   "owner": "Qasim",
-   "pos": "WR",
-   "gain": 15.5,
-   "salary": 7,
-   "rental": false
-  },
-  {
    "player": "Nico Collins",
    "owner": "Max",
    "pos": "WR",
    "gain": 15.5,
    "salary": 91,
    "rental": true
+  },
+  {
+   "player": "Malik Nabers",
+   "owner": "Qasim",
+   "pos": "WR",
+   "gain": 15.5,
+   "salary": 7,
+   "rental": false
   },
   {
    "player": "George Pickens",
@@ -832,7 +832,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-08T21:42:03+00:00",
-   "age_hours": 0.1,
+   "age_hours": 0.6,
    "limit": "24h",
    "stale": false
   },
@@ -846,14 +846,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-08T12:44:28+00:00",
-   "age_hours": 9.1,
+   "age_hours": 9.6,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-08)",
-   "age_hours": 21.8,
+   "age_hours": 22.3,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -861,7 +861,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-08T21:46:39+00:00",
-   "age_hours": 0.0,
+   "age_hours": 0.6,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1070,11 +1070,11 @@
     "note": "Kenneth Walker III, Puka Nacua, Kyler Murray, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-08T21:45:20+00:00",
+  "made_at": "2026-12-08T22:19:30+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-08T21:46:38+00:00",
+  "made_at": "2026-12-08T22:20:35+00:00",
   "weeks_left": [
    12,
    13,
@@ -1963,6 +1963,13 @@
      "p_first": 0.772,
      "p_title": 0.32,
      "exp_payout": 438
+    },
+    {
+     "at": "2026-12-08T22:20",
+     "week": 14,
+     "p_first": 0.772,
+     "p_title": 0.32,
+     "exp_payout": 438
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1971,7 +1978,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-08T21:46:38+00:00",
+  "made_at": "2026-12-08T22:20:36+00:00",
   "years": [
    {
     "season": 2027,
