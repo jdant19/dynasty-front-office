@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-08T12:46:54+00:00",
+ "made_at": "2026-12-08T12:49:04+00:00",
  "week": 14,
  "decisions": [
   {
@@ -815,6 +815,17 @@
    "status": "open",
    "answer": "",
    "answered_at": ""
+  },
+  {
+   "id": "Q2026-12-08-01",
+   "asked_at": "2026-12-08",
+   "topic": "results",
+   "question": "Send the Week 13 scoreboard and your Week 13 matchup page (screenshots via Notes) along with Week 12.",
+   "why_it_matters": "Results are entered only through Week 11; Weeks 12 and 13 are both final and missing, so season odds, seeding and the deadline posture (deadline: end of Week 14) run without them.",
+   "deadline": "2026-12-10",
+   "status": "open",
+   "answer": "",
+   "answered_at": ""
   }
  ],
  "health": [
@@ -835,7 +846,7 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-08T12:44:28+00:00",
-   "age_hours": 0.0,
+   "age_hours": 0.1,
    "limit": "36h",
    "stale": false
   },
@@ -849,8 +860,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-08T00:30:08+00:00",
-   "age_hours": 12.3,
+   "as_of": "2026-12-08T12:46:54+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
