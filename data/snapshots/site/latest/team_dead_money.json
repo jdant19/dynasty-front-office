@@ -1,6 +1,6 @@
 {
  "table": "team_dead_money",
- "as_of": "2026-12-07T21:51:28+00:00",
+ "as_of": "2026-12-08T00:47:28+00:00",
  "rows": [
   {
    "id": "00b07175-4aae-4de1-9f03-59fd63a7adbc",
@@ -351,6 +351,18 @@
    "created_at": "2026-11-05T22:15:39.418033+00:00"
   },
   {
+   "id": "5a5b84ac-9a91-494f-a2bc-8eebb26f8b01",
+   "team_id": "team-8",
+   "label": "New England Patriots D/ST (dropped 2026/2027)",
+   "amount_year1": 1,
+   "amount_year2": 0,
+   "amount_year3": 0,
+   "amount_year4": 0,
+   "amount_year5": 0,
+   "salary_start_year": 2026,
+   "created_at": "2026-12-07T22:52:08.698873+00:00"
+  },
+  {
    "id": "5cb62e1a-8fde-44e9-9b42-fcc8d2c4b13e",
    "team_id": "team-10",
    "label": "Bryce Young",
@@ -531,6 +543,18 @@
    "created_at": "2026-04-05T19:39:28.248552+00:00"
   },
   {
+   "id": "a323e028-62c3-4353-8d44-e75c7555747f",
+   "team_id": "team-2",
+   "label": "Christian Kirk (dropped 2026/2027)",
+   "amount_year1": 10,
+   "amount_year2": 0,
+   "amount_year3": 0,
+   "amount_year4": 0,
+   "amount_year5": 0,
+   "salary_start_year": 2026,
+   "created_at": "2026-12-07T22:48:50.908289+00:00"
+  },
+  {
    "id": "a4a94603-9ca9-4308-992c-b94b5f2d608b",
    "team_id": "team-6",
    "label": "Jaydon Blue (dropped 2026/2027)",
@@ -697,6 +721,18 @@
    "amount_year5": 0,
    "salary_start_year": 2026,
    "created_at": "2026-10-16T20:50:02.885894+00:00"
+  },
+  {
+   "id": "d4d189ba-9625-4586-b339-2d1e00f6da5e",
+   "team_id": "team-2",
+   "label": "Malik Washington (dropped 2026/2027)",
+   "amount_year1": 3,
+   "amount_year2": 3,
+   "amount_year3": 0,
+   "amount_year4": 0,
+   "amount_year5": 0,
+   "salary_start_year": 2026,
+   "created_at": "2026-12-07T22:51:07.860639+00:00"
   },
   {
    "id": "ddf1f271-0ee0-4c85-9124-940136ea3a6a",
