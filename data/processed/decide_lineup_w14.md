@@ -1,6 +1,6 @@
 # Start/sit, Week 14 vs Max
 
-Projections made 2026-12-08T12:45:29+00:00 (stats through 2026-12-08T12:44:28+00:00).
+Projections made 2026-12-08T21:45:15+00:00 (stats through 2026-12-08T12:44:28+00:00).
 Win probability 82%: our median 126.7 (sd 23.7) vs Max 97.2 (sd 21.4).
 
 | Slot | Player | Team | Median | 80% range | Status |

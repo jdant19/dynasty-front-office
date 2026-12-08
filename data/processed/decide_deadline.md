@@ -4,7 +4,7 @@ Inputs: projections and simulator as of 2026-12-08; league results through the l
 
 **Jordan: PUSH.** A lineup point is worth $0.79 to you this season, 1.5x what it is worth later. 1st 77%, top 4 100%, title 32%, expected payout $438.
 
-Since 2026-12-08: 1st +4%, title -8%, expected payout -7.
+Since 2026-12-08: 1st +0%, title +0%, expected payout +0.
 
 ## Every team's posture
 
@@ -45,13 +45,13 @@ Competing buyers: Johnny, Russ, Zach. Sellers: Qasim, Max, Ryan, Ben, Mike.
 |---|---|---|
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
-| Chris Brazzell II | 0 | $-4 |
 | Ollie Gordon II | 0 | $-4 |
+| Chris Brazzell II | 0 | $-4 |
 | Harold Fannin Jr. | 0 | $-3 |
-| Deebo Samuel Sr. | 0 | $0 |
-| Buccaneers | 1 | $0 |
-| Kenny Gainwell | 0 | $0 |
 | Brenton Strange | 0 | $0 |
+| Deebo Samuel Sr. | 0 | $0 |
+| Kenny Gainwell | 0 | $0 |
+| Buccaneers | 1 | $0 |
 | Wan'Dale Robinson | 0 | $2 |
 | 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |
