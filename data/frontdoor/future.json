@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-08T00:30:07+00:00",
+ "made_at": "2026-12-08T12:46:54+00:00",
  "years": [
   {
    "season": 2027,
@@ -230,8 +230,21 @@
    "pts2027": 174
   },
   {
-   "player": "Washington Commanders",
+   "player": "Tampa Bay Buccaneers",
    "pos": "DEF",
+   "s2026": 1,
+   "slot": "BN",
+   "s2027": 0,
+   "d2027": "",
+   "s2028": 0,
+   "d2028": "",
+   "s2029": 0,
+   "d2029": "",
+   "pts2027": null
+  },
+  {
+   "player": "Xavier Hutchinson",
+   "pos": "WR",
    "s2026": 1,
    "slot": "BN",
    "s2027": 0,
@@ -256,7 +269,7 @@
    "pts2027": 73
   },
   {
-   "player": "Dominic Zvada",
+   "player": "Drew Stevens",
    "pos": "K",
    "s2026": 1,
    "slot": "BN",
@@ -267,19 +280,6 @@
    "s2029": 0,
    "d2029": "",
    "pts2027": null
-  },
-  {
-   "player": "Mike Gesicki",
-   "pos": "TE",
-   "s2026": 1,
-   "slot": "BN",
-   "s2027": 0,
-   "d2027": "",
-   "s2028": 0,
-   "d2028": "",
-   "s2029": 0,
-   "d2029": "",
-   "pts2027": 73
   },
   {
    "player": "Deebo Samuel",
