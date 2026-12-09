@@ -1,6 +1,6 @@
 {
  "table": "rookie_prospects",
- "as_of": "2026-12-09T03:16:46+00:00",
+ "as_of": "2026-12-09T11:15:52+00:00",
  "rows": [
   {
    "id": "0087ff16-4b1c-4d47-8825-a4cf4b526857",
@@ -2807,11 +2807,11 @@
    "sleeper_id": "14058",
    "name": "Malick Meiga",
    "position": "WR",
-   "nfl_team": "FA",
+   "nfl_team": "MIA",
    "years_exp": 0,
    "status": "Active",
    "created_at": "2026-06-11T19:19:02.250363+00:00",
-   "synced_at": "2026-11-06T07:00:07.366+00:00",
+   "synced_at": "2026-12-09T07:00:08.969+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
@@ -5035,9 +5035,9 @@
    "position": "TE",
    "nfl_team": "MIA",
    "years_exp": 0,
-   "status": "Active",
+   "status": "Inactive",
    "created_at": "2026-04-16T03:03:34.715812+00:00",
-   "synced_at": "2026-04-16T03:03:31.858+00:00",
+   "synced_at": "2026-12-09T07:00:08.969+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
@@ -5257,11 +5257,11 @@
    "sleeper_id": "13879",
    "name": "Jameson Geers",
    "position": "TE",
-   "nfl_team": "FA",
+   "nfl_team": "MIA",
    "years_exp": 0,
-   "status": "Inactive",
+   "status": "Active",
    "created_at": "2026-04-29T07:00:21.204994+00:00",
-   "synced_at": "2026-10-29T07:00:06.752+00:00",
+   "synced_at": "2026-12-09T07:00:08.969+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
@@ -5299,11 +5299,11 @@
    "sleeper_id": "13630",
    "name": "Evan Svoboda",
    "position": "TE",
-   "nfl_team": "FA",
+   "nfl_team": "NO",
    "years_exp": 0,
    "status": "Active",
    "created_at": "2026-04-27T07:00:26.066983+00:00",
-   "synced_at": "2026-11-12T11:15:06.788+00:00",
+   "synced_at": "2026-12-09T07:00:08.969+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
