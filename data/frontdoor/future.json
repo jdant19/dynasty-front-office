@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-08T22:20:36+00:00",
+ "made_at": "2026-12-09T03:20:53+00:00",
  "years": [
   {
    "season": 2027,
@@ -416,8 +416,8 @@
    "year": 2027,
    "round": 2,
    "original": "Jordan",
-   "slot": 9.7,
-   "overall": 19.7,
+   "slot": 9.9,
+   "overall": 19.9,
    "tier": "10-30",
    "points": 44
   },
@@ -425,8 +425,8 @@
    "year": 2027,
    "round": 2,
    "original": "Max",
-   "slot": 4.2,
-   "overall": 14.2,
+   "slot": 3.3,
+   "overall": 13.3,
    "tier": "10-30",
    "points": 44
   },
@@ -434,8 +434,8 @@
    "year": 2027,
    "round": 3,
    "original": "Jordan",
-   "slot": 9.7,
-   "overall": 29.7,
+   "slot": 9.9,
+   "overall": 29.9,
    "tier": "10-30",
    "points": 44
   },
