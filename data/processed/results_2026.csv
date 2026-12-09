@@ -54,16 +54,16 @@ season,week,team_a,team_b,score_a,score_b,winner,basis,source
 2026,11,Johnny,Russ,129.86,108.0,Johnny,screenshot,screenshots/2026/2026-11-25_N1795582653812_1.png
 2026,11,Zach,Max,74.96,96.66,Max,screenshot,screenshots/2026/2026-11-25_N1795582653812_1.png
 2026,11,Mike,Ben,97.2,119.12,Ben,screenshot,screenshots/2026/2026-11-25_N1795582653812_1.png
-2026,12,Jordan,Qasim,,,,scheduled,screenshots/2026 (repeat of week 3)
-2026,12,Ryan,Mike,,,,scheduled,screenshots/2026 (repeat of week 3)
-2026,12,Johnny,Max,,,,scheduled,screenshots/2026 (repeat of week 3)
-2026,12,Zach,Ben,,,,scheduled,screenshots/2026 (repeat of week 3)
-2026,12,Matt,Russ,,,,scheduled,screenshots/2026 (repeat of week 3)
-2026,13,Jordan,Russ,,,,scheduled,screenshots/2026 (repeat of week 4)
-2026,13,Ryan,Ben,,,,scheduled,screenshots/2026 (repeat of week 4)
-2026,13,Qasim,Mike,,,,scheduled,screenshots/2026 (repeat of week 4)
-2026,13,Johnny,Zach,,,,scheduled,screenshots/2026 (repeat of week 4)
-2026,13,Matt,Max,,,,scheduled,screenshots/2026 (repeat of week 4)
+2026,12,Jordan,Qasim,188.66,113.72,Jordan,screenshot,screenshots/2026/2026-12-09_N1796786042918_2.png
+2026,12,Ryan,Mike,157.04,64.86,Ryan,screenshot,screenshots/2026/2026-12-09_N1796786042918_2.png
+2026,12,Johnny,Max,155.02,106.3,Johnny,screenshot,screenshots/2026/2026-12-09_N1796786042918_2.png
+2026,12,Zach,Ben,151.14,98.3,Zach,screenshot,screenshots/2026/2026-12-09_N1796786042918_2.png
+2026,12,Matt,Russ,150.06,148.54,Matt,screenshot,screenshots/2026/2026-12-09_N1796786042918_2.png
+2026,13,Jordan,Russ,153.66,86.74,Jordan,screenshot,screenshots/2026/2026-12-09_N1796786144441_2.png
+2026,13,Ryan,Ben,121.32,81.58,Ryan,screenshot,screenshots/2026/2026-12-09_N1796786144441_2.png
+2026,13,Qasim,Mike,117.76,116.28,Qasim,screenshot,screenshots/2026/2026-12-09_N1796786144441_2.png
+2026,13,Johnny,Zach,119.22,134.58,Zach,screenshot,screenshots/2026/2026-12-09_N1796786144441_2.png
+2026,13,Matt,Max,98.92,58.1,Matt,screenshot,screenshots/2026/2026-12-09_N1796786144441_2.png
 2026,14,Jordan,Max,,,,scheduled,screenshots/2026 (repeat of week 5)
 2026,14,Ryan,Zach,,,,scheduled,screenshots/2026 (repeat of week 5)
 2026,14,Qasim,Ben,,,,scheduled,screenshots/2026 (repeat of week 5)
