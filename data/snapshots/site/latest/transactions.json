@@ -1,6 +1,6 @@
 {
  "table": "transactions",
- "as_of": "2026-12-09T12:41:49+00:00",
+ "as_of": "2026-12-09T21:42:04+00:00",
  "rows": [
   {
    "id": "001dc00c-702e-4ece-b524-5dd7acc95662",
@@ -216,6 +216,25 @@
    },
    "source_id": "220d7eac-9e7b-49ad-9d2d-0aac74595761",
    "created_at": "2026-08-05T21:33:26.453873+00:00"
+  },
+  {
+   "id": "06ac7485-c6e5-4908-81f0-db5027402fe6",
+   "occurred_at": "2026-12-09T16:52:53.957389+00:00",
+   "type": "fa_signing",
+   "player_id": "def-CLE",
+   "player_name": "Cleveland Browns D/ST",
+   "from_team_id": null,
+   "to_team_id": "team-5",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "DEF",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-09T16:52:53.957389+00:00"
   },
   {
    "id": "06d1a310-f1d3-4abe-9e02-ea9a888a1d4e",
@@ -721,6 +740,25 @@
    },
    "source_id": null,
    "created_at": "2026-12-01T16:41:27.6501+00:00"
+  },
+  {
+   "id": "12a29e04-6068-4b3d-99d0-8dcd35b7fd1c",
+   "occurred_at": "2026-12-09T16:53:43.533019+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-2020",
+   "player_name": "Cairo Santos",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "K",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-09T16:53:43.533019+00:00"
   },
   {
    "id": "131d4d74-a064-4b85-a74a-d3de9d486551",
@@ -2711,6 +2749,24 @@
    "created_at": "2026-09-02T21:37:31.596752+00:00"
   },
   {
+   "id": "5f049683-30f8-4401-ab4b-7d884c8340a5",
+   "occurred_at": "2026-12-09T16:51:16.384153+00:00",
+   "type": "drop",
+   "player_id": "def-CIN",
+   "player_name": "Cincinnati Bengals D/ST",
+   "from_team_id": "team-5",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "DEF",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-09T16:51:16.384153+00:00"
+  },
+  {
    "id": "5f7a8391-c381-4504-bc76-795686b9b6dd",
    "occurred_at": "2026-09-02T20:33:26.974854+00:00",
    "type": "fa_signing",
@@ -3331,6 +3387,24 @@
    "created_at": "2026-08-05T21:33:26.453873+00:00"
   },
   {
+   "id": "73e32c96-505e-4a4f-ad51-59942301f7be",
+   "occurred_at": "2026-12-09T16:53:09.477858+00:00",
+   "type": "drop",
+   "player_id": "sl-13968",
+   "player_name": "Drew Stevens",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "K",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-09T16:53:09.477858+00:00"
+  },
+  {
    "id": "74aaf323-b808-4635-800e-046a2d48a07e",
    "occurred_at": "2026-10-16T20:50:59.724894+00:00",
    "type": "drop",
@@ -3434,6 +3508,25 @@
    },
    "source_id": null,
    "created_at": "2026-10-16T21:00:37.83671+00:00"
+  },
+  {
+   "id": "7781cc43-4c51-4d63-a41c-08217917896c",
+   "occurred_at": "2026-12-09T16:53:50.802866+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-8121",
+   "player_name": "Romeo Doubs",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "WR",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-09T16:53:50.802866+00:00"
   },
   {
    "id": "77d06c15-9b2f-452a-8179-056df427aeca",
@@ -3807,6 +3900,24 @@
    },
    "source_id": null,
    "created_at": "2026-11-27T15:56:33.169013+00:00"
+  },
+  {
+   "id": "8523fb49-f133-4cf2-9777-53a5bf86b586",
+   "occurred_at": "2026-12-09T16:53:22.491959+00:00",
+   "type": "drop",
+   "player_id": "sl-7567",
+   "player_name": "Kenneth Gainwell",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "RB",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-09T16:53:22.491959+00:00"
   },
   {
    "id": "855ae214-853f-4dba-8056-3b1c286397a7",

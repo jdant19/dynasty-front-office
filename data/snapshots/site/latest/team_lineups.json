@@ -1,6 +1,6 @@
 {
  "table": "team_lineups",
- "as_of": "2026-12-09T12:41:49+00:00",
+ "as_of": "2026-12-09T21:42:04+00:00",
  "rows": [
   {
    "id": "0009e24d-af7f-4e3e-b262-abb4c8384ac4",
@@ -102,15 +102,6 @@
    "updated_at": "2026-11-25T22:26:42.658474+00:00"
   },
   {
-   "id": "0d7c963f-d210-45af-8028-faae158db1c7",
-   "team_id": "team-4",
-   "player_id": "sl-13968",
-   "slot": "BN",
-   "slot_index": 12,
-   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
-   "updated_at": "2026-12-07T22:47:50.893653+00:00"
-  },
-  {
    "id": "1037eba4-1dfb-4d8d-ae13-80b28ba85b5d",
    "team_id": "team-1",
    "player_id": "sl-7588",
@@ -195,8 +186,8 @@
    "id": "17a88b1a-fd5b-40b9-b73b-dc11a01f611d",
    "team_id": "team-5",
    "player_id": "sl-7021",
-   "slot": "BN",
-   "slot_index": 8,
+   "slot": "IR",
+   "slot_index": 1,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-09-21T20:41:01.273639+00:00"
   },
@@ -204,7 +195,7 @@
    "id": "19e25ce7-0126-45f9-8899-4e154618e96e",
    "team_id": "team-5",
    "player_id": "sl-9508",
-   "slot": "FLEX",
+   "slot": "IR",
    "slot_index": 0,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-04-20T15:20:23.394135+00:00"
@@ -1128,15 +1119,6 @@
    "updated_at": "2026-04-20T15:19:56.621612+00:00"
   },
   {
-   "id": "93d64b14-5a3f-48c9-aa41-f22426f374e4",
-   "team_id": "team-4",
-   "player_id": "sl-7567",
-   "slot": "BN",
-   "slot_index": 10,
-   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
-   "updated_at": "2026-10-30T04:24:20.721956+00:00"
-  },
-  {
    "id": "94e912fc-4ad2-4067-a6b8-a0af340c2f51",
    "team_id": "team-9",
    "player_id": "sl-11533",
@@ -1855,15 +1837,6 @@
    "slot_index": 0,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-04-20T03:56:34.374496+00:00"
-  },
-  {
-   "id": "f35375a0-1258-4a5e-8938-1c89d418ba9e",
-   "team_id": "team-5",
-   "player_id": "def-CIN",
-   "slot": "BN",
-   "slot_index": 10,
-   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
-   "updated_at": "2026-10-29T21:27:41.090395+00:00"
   },
   {
    "id": "f4615486-5b1d-4444-9102-2c7ed536148d",
