@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-09T03:20:53+00:00",
+ "made_at": "2026-12-09T03:22:21+00:00",
  "week": 14,
  "decisions": [
   {
@@ -848,28 +848,29 @@
    "source": "yahoo_league",
    "as_of": "through Week 13",
    "age_hours": null,
-   "limit": "7d",
-   "stale": false
+   "limit": "every finished week scored",
+   "stale": false,
+   "note": "all finished weeks entered"
   },
   {
    "source": "nflverse",
    "as_of": "2026-12-09T03:19:03+00:00",
-   "age_hours": 0.0,
+   "age_hours": 0.1,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-09)",
-   "age_hours": 3.3,
+   "age_hours": 3.4,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-08T22:20:36+00:00",
-   "age_hours": 5.0,
+   "as_of": "2026-12-09T03:20:53+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1082,7 +1083,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-09T03:20:50+00:00",
+  "made_at": "2026-12-09T03:22:17+00:00",
   "weeks_left": [
    14,
    15,
@@ -1989,7 +1990,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-09T03:20:53+00:00",
+  "made_at": "2026-12-09T03:22:19+00:00",
   "years": [
    {
     "season": 2027,

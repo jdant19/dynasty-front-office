@@ -33,6 +33,12 @@ def _read(name: str) -> pd.DataFrame:
     return pd.read_csv(f) if f.exists() else pd.DataFrame()
 
 
+def missing_results(res: pd.DataFrame, cur_week: int) -> list[int]:
+    """Weeks before `cur_week` (the week being projected) that still have a matchup with no score."""
+    past = res[(res.week < cur_week) & res.score_a.isna()]
+    return sorted(int(w) for w in past.week.unique())
+
+
 def _week() -> int:
     return int(_read("proj_week.csv").week.iloc[0])
 
@@ -257,9 +263,12 @@ def health() -> list[dict]:
     if len(r):
         stamps["league_site"] = r.as_of.max()
     res = _read("results_2026.csv")
+    gap: list[int] = []
     if len(res):
         done = res[res.score_a.notna()]
         stamps["yahoo_league"] = f"through Week {int(done.week.max())}"
+        pw0 = _read("proj_week.csv")
+        gap = missing_results(res, int(pw0.week.iloc[0])) if len(pw0) else []
     pw = _read("proj_week.csv")
     if len(pw):
         stamps["nflverse"] = pw.stats_as_of.iloc[0]
@@ -271,8 +280,17 @@ def health() -> list[dict]:
         lim = lim.get("default") if isinstance(lim, dict) else lim
         hrs = _age_hours(stamps[k]) if not str(stamps[k]).startswith("through") else None
         lim_h = (float(str(lim)[:-1]) * (24 if str(lim).endswith("d") else 1)) if lim else None
-        out.append(dict(source=k, as_of=str(stamps[k]), age_hours=hrs, limit=str(lim),
-                        stale=bool(hrs is not None and lim_h is not None and hrs > lim_h)))
+        row = dict(source=k, as_of=str(stamps[k]), age_hours=hrs, limit=str(lim),
+                   stale=bool(hrs is not None and lim_h is not None and hrs > lim_h))
+        if k == "yahoo_league":
+            # Scores arrive only by screenshot, so a finished week with no score is simulated as if still
+            # ahead (sim.season treats every unscored week as unplayed). Flag it rather than use it silently.
+            row["limit"] = "every finished week scored"
+            row["stale"] = bool(gap)
+            row["note"] = (f"Week {', '.join(map(str, gap))} finished but not entered: the odds simulate "
+                           f"{'it' if len(gap) == 1 else 'them'} as unplayed. Upload the scoreboard and your "
+                           f"matchup page." if gap else "all finished weeks entered")
+        out.append(row)
     # FantasyPros weekly ranks: the projections lean on them (weekly 50%, rest of season 50%). They come out
     # Wednesday to Friday; stale when the coming week has none by Saturday, or the latest is 2+ weeks old.
     ew = _read("ecr_weekly_recent.csv")

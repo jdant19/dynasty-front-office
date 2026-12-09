@@ -67,3 +67,10 @@ def test_scorecard_freezes_until_kickoff():
     new = pd.DataFrame([dict(base, player_id="a", team="MIN", proj=7.0), dict(base, player_id="b", team="DET", proj=9.0)])
     out = scorecard._merge(old, new, pd.Timestamp("2026-11-27 12:00", tz="UTC"), kick).set_index("player_id").proj
     assert out.to_dict() == {"a": 7.0, "b": 5.0}          # Detroit played Thursday: its row stays frozen
+
+
+def test_missing_results_flags_finished_unscored_weeks():
+    from dfo.frontdoor.export import missing_results
+    res = pd.DataFrame(dict(week=[11, 11, 12, 13, 14], score_a=[100.0, 90.0, None, None, None]))
+    assert missing_results(res, 14) == [12, 13]     # weeks 12-13 played but not entered: flagged
+    assert missing_results(res, 12) == []           # week 12 still ahead: not a gap
