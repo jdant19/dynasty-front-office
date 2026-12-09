@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-09T12:47:30+00:00",
+ "made_at": "2026-12-09T21:46:56+00:00",
  "years": [
   {
    "season": 2027,
@@ -269,10 +269,10 @@
    "pts2027": 73
   },
   {
-   "player": "Drew Stevens",
+   "player": "Cairo Santos",
    "pos": "K",
    "s2026": 1,
-   "slot": "BN",
+   "slot": null,
    "s2027": 0,
    "d2027": "",
    "s2028": 0,
@@ -308,17 +308,17 @@
    "pts2027": 261
   },
   {
-   "player": "Kenneth Gainwell",
-   "pos": "RB",
+   "player": "Romeo Doubs",
+   "pos": "WR",
    "s2026": 1,
-   "slot": "BN",
+   "slot": null,
    "s2027": 0,
    "d2027": "",
    "s2028": 0,
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 85
+   "pts2027": null
   },
   {
    "player": "Brenton Strange",
