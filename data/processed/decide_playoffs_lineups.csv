@@ -1,41 +1,41 @@
 team,player,pos,nfl,how,playoff_value,exp_games
 Jordan,Caleb Williams,QB,CHI,draft,32.2,2.0
 Jordan,Kenneth Walker III,RB,KC,draft,32.7,1.94
-Jordan,Jahmyr Gibbs,RB,DET,keep,32.5,1.75
+Jordan,Jahmyr Gibbs,RB,DET,keep,32.6,1.76
 Jordan,Ja'Marr Chase,WR,CIN,keep,27.0,1.89
-Jordan,Rome Odunze,WR,CHI,draft,19.9,2.0
-Jordan,Luther Burden III,WR,CHI,draft,19.8,2.0
+Jordan,DJ Moore,WR,BUF,draft,19.9,2.06
+Jordan,Parker Washington,WR,JAX,keep,18.1,2.07
 Jordan,George Kittle,TE,SF,keep,18.8,1.99
-Jordan,Cairo Santos,K,CHI,keep,18.8,2.0
+Jordan,Tyler Bass,K,BUF,draft,20.5,2.06
 Jordan,Bears,DEF,CHI,draft,15.7,2.0
 Jordan,Chuba Hubbard,RB,CAR,keep,22.8,1.44
 Johnny,Brock Purdy,QB,SF,draft,35.5,1.99
 Johnny,Christian McCaffrey,RB,SF,keep,31.0,1.99
 Johnny,James Cook,RB,BUF,draft,30.0,2.06
-Johnny,Amon-Ra St. Brown,WR,DET,keep,25.1,1.75
+Johnny,Amon-Ra St. Brown,WR,DET,keep,25.2,1.76
 Johnny,Khalil Shakir,WR,BUF,draft,18.0,2.06
 Johnny,Keenan Allen,WR,SF,keep,17.4,1.99
 Johnny,Dalton Kincaid,TE,BUF,draft,14.5,2.06
 Johnny,Cam Little,K,JAX,draft,20.1,2.07
 Johnny,Jaguars,DEF,JAX,keep,15.5,2.07
 Johnny,Rashee Rice,WR,KC,draft,17.2,1.94
-Zach,Josh Allen,QB,BUF,keep,39.4,2.06
-Zach,Jonah Coleman,RB,DEN,draft,23.2,1.86
-Zach,Kyle Monangai,RB,CHI,keep,19.5,2.0
-Zach,Justin Jefferson,WR,MIN,draft,22.2,1.68
-Zach,DJ Moore,WR,BUF,draft,19.9,2.06
-Zach,Jakobi Meyers,WR,JAX,keep,19.5,2.07
-Zach,Sam LaPorta,TE,DET,draft,13.3,1.75
-Zach,Justin Tucker,K,KC,draft,18.2,1.94
-Zach,49ers,DEF,SF,draft,14.7,1.99
-Zach,Jaxon Smith-Njigba,WR,SEA,keep,18.3,1.17
 Russ,Joe Burrow,QB,CIN,keep,33.2,1.89
 Russ,D'Andre Swift,RB,CHI,keep,24.9,2.0
 Russ,Chase Brown,RB,CIN,draft,19.3,1.89
+Russ,Justin Jefferson,WR,MIN,draft,22.2,1.68
 Russ,Mike Evans,WR,SF,keep,21.7,1.99
 Russ,Tee Higgins,WR,CIN,keep,18.0,1.89
-Russ,Jameson Williams,WR,DET,keep,17.6,1.75
 Russ,Travis Kelce,TE,KC,draft,15.0,1.94
-Russ,Tyler Bass,K,BUF,draft,20.5,2.06
+Russ,Justin Tucker,K,KC,draft,18.2,1.94
 Russ,Bills,DEF,BUF,draft,15.0,2.06
 Russ,Bhayshul Tuten,RB,JAX,keep,18.9,2.07
+Zach,Josh Allen,QB,BUF,keep,39.4,2.06
+Zach,Jonah Coleman,RB,DEN,draft,23.3,1.87
+Zach,Kyle Monangai,RB,CHI,keep,19.5,2.0
+Zach,Rome Odunze,WR,CHI,draft,19.9,2.0
+Zach,Luther Burden III,WR,CHI,draft,19.8,2.0
+Zach,Jakobi Meyers,WR,JAX,keep,19.5,2.07
+Zach,Sam LaPorta,TE,DET,draft,13.4,1.76
+Zach,Evan McPherson,K,CIN,draft,17.4,1.89
+Zach,49ers,DEF,SF,draft,14.7,1.99
+Zach,Jaxon Smith-Njigba,WR,SEA,keep,18.4,1.17
