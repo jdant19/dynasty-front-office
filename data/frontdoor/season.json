@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-09T21:46:55+00:00",
+ "made_at": "2026-12-10T01:27:16+00:00",
  "weeks_left": [
   14,
   15,
@@ -13,8 +13,8 @@
   "t": 0
  },
  "projected": {
-  "wins": 14.6,
-  "p_win_out": 0.71
+  "wins": 14.5,
+  "p_win_out": 0.709
  },
  "path": [
   {
@@ -27,30 +27,30 @@
   {
    "week": 15,
    "opp": "Johnny",
-   "p_win": 0.596,
-   "me": 131.4,
-   "them": 123.6
+   "p_win": 0.595,
+   "me": 131.3,
+   "them": 123.5
   },
   {
    "week": 16,
    "opp": "Matt",
-   "p_win": 0.723,
-   "me": 136.1,
+   "p_win": 0.72,
+   "me": 135.9,
    "them": 117.6
   },
   {
    "week": 17,
    "opp": "Zach",
-   "p_win": 0.628,
-   "me": 135.8,
-   "them": 125.4
+   "p_win": 0.627,
+   "me": 135.6,
+   "them": 125.3
   },
   {
    "week": 18,
    "opp": "Mike",
-   "p_win": 0.852,
-   "me": 135.8,
-   "them": 99.0
+   "p_win": 0.851,
+   "me": 135.6,
+   "them": 98.9
   }
  ],
  "standings": [
@@ -62,10 +62,10 @@
    "t": 0,
    "pf": 1947.1,
    "wins": 14.6,
-   "p_first": 0.893,
+   "p_first": 0.892,
    "p_top4": 1.0,
-   "p_title": 0.39,
-   "exp_payout": 484,
+   "p_title": 0.396,
+   "exp_payout": 486,
    "posture": "push"
   },
   {
@@ -78,7 +78,7 @@
    "wins": 13.1,
    "p_first": 0.106,
    "p_top4": 0.994,
-   "p_title": 0.285,
+   "p_title": 0.281,
    "exp_payout": 278,
    "posture": "push"
   },
@@ -91,9 +91,9 @@
    "pf": 1783.2,
    "wins": 10.9,
    "p_first": 0.0,
-   "p_top4": 0.836,
-   "p_title": 0.113,
-   "exp_payout": 109,
+   "p_top4": 0.837,
+   "p_title": 0.123,
+   "exp_payout": 110,
    "posture": "push"
   },
   {
@@ -105,9 +105,9 @@
    "pf": 1680.3,
    "wins": 10.8,
    "p_first": 0.001,
-   "p_top4": 0.728,
-   "p_title": 0.117,
-   "exp_payout": 83,
+   "p_top4": 0.721,
+   "p_title": 0.109,
+   "exp_payout": 80,
    "posture": "push"
   },
   {
@@ -119,9 +119,9 @@
    "pf": 1476.1,
    "wins": 10.4,
    "p_first": 0.0,
-   "p_top4": 0.404,
-   "p_title": 0.09,
-   "exp_payout": 45,
+   "p_top4": 0.411,
+   "p_title": 0.086,
+   "exp_payout": 44,
    "posture": "push"
   },
   {
@@ -131,10 +131,10 @@
    "l": 7,
    "t": 0,
    "pf": 1504.8,
-   "wins": 8.3,
+   "wins": 8.2,
    "p_first": 0.0,
-   "p_top4": 0.031,
-   "p_title": 0.004,
+   "p_top4": 0.028,
+   "p_title": 0.003,
    "exp_payout": 2,
    "posture": "build"
   },
@@ -145,9 +145,9 @@
    "l": 8,
    "t": 0,
    "pf": 1450.4,
-   "wins": 7.6,
+   "wins": 7.7,
    "p_first": 0.0,
-   "p_top4": 0.006,
+   "p_top4": 0.008,
    "p_title": 0.001,
    "exp_payout": 0,
    "posture": "build"
@@ -277,9 +277,9 @@
    },
    {
     "week": 13,
-    "p_first": 0.893,
+    "p_first": 0.892,
     "p_top4": 1.0,
-    "p_title": 0.39
+    "p_title": 0.396
    }
   ],
   "as_run": [
@@ -912,6 +912,13 @@
     "p_first": 0.893,
     "p_title": 0.39,
     "exp_payout": 484
+   },
+   {
+    "at": "2026-12-10T01:27",
+    "week": 14,
+    "p_first": 0.892,
+    "p_title": 0.396,
+    "exp_payout": 486
    }
   ],
   "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."

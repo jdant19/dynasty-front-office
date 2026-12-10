@@ -1,4 +1,4 @@
-# Playoff prep (built 2026-12-09)
+# Playoff prep (built 2026-12-10)
 
 Likely seeds: 1. Jordan, 2. Johnny, 3. Zach, 4. Russ (simulator's most likely top four). Each keeps his own players, then drafts in seed order; one starting lineup, total points through the Super Bowl.
 
@@ -35,15 +35,15 @@ Change in your title chance and expected playoff payout if he is on your roster 
 | Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.1 | +5.5% | $+16 |
 | Vikings | DEF | MIN | Johnny (playoff rival) | 90% | 1.7 | +5.9% | $+14 |
 | Chiefs | DEF | KC | free agent | 100% | 1.9 | +5.9% | $+14 |
-| Kenneth Walker III | RB | KC | Ben | 100% | 1.9 | +7.4% | $+13 |
-| Justin Jefferson | WR | MIN | Qasim | 90% | 1.7 | +7.4% | $+13 |
-| Bears | DEF | CHI | Matt | 99% | 2.0 | +7.4% | $+13 |
-| 49ers | DEF | SF | Ben | 100% | 2.0 | +5.0% | $+13 |
+| Kenneth Walker III | RB | KC | Ben | 100% | 1.9 | +7.4% | $+14 |
+| Justin Jefferson | WR | MIN | Qasim | 90% | 1.7 | +7.4% | $+14 |
+| Bears | DEF | CHI | Matt | 99% | 2.0 | +7.4% | $+14 |
+| 49ers | DEF | SF | Ben | 100% | 2.0 | +5.1% | $+13 |
 | Broncos | DEF | DEN | Zach (playoff rival) | 100% | 1.9 | +7.7% | $+13 |
-| Bills | DEF | BUF | Ryan | 100% | 2.1 | +6.5% | $+13 |
 | James Cook | RB | BUF | Matt | 100% | 2.1 | +4.6% | $+13 |
-| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 93% | 1.8 | +6.8% | $+13 |
-| Mike Evans | WR | SF | Russ (playoff rival) | 100% | 2.0 | +4.2% | $+12 |
+| Bills | DEF | BUF | Ryan | 100% | 2.1 | +6.5% | $+13 |
+| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 93% | 1.8 | +6.7% | $+13 |
+| Mike Evans | WR | SF | Russ (playoff rival) | 100% | 2.0 | +4.1% | $+12 |
 | Jaguars | DEF | JAX | Johnny (playoff rival) | 99% | 2.1 | +5.7% | $+12 |
 | DJ Moore | WR | BUF | Mike | 100% | 2.1 | +4.2% | $+11 |
 | Brock Purdy | QB | SF | Matt | 100% | 2.0 | +4.2% | $+11 |
