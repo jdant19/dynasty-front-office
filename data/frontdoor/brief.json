@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-10T01:27:17+00:00",
+ "made_at": "2026-12-10T03:54:08+00:00",
  "week": 14,
  "decisions": [
   {
@@ -161,21 +161,21 @@
    }
   },
   {
-   "id": "trade-Matt-rasheerice",
+   "id": "trade-Ben-kennethwalkeriii",
    "kind": "Trade idea",
    "deadline": "end of Week 14",
-   "title": "Matt: Rashee Rice",
-   "recommendation": "Offer Jaxson Dart; Patrick Mahomes for Rashee Rice. opening: add no pick -> you +24, him +16; target: add no pick -> you +24, him +16; walk-away: add 2027 round 3 -> you +1, him +39",
-   "value": "you +24 (this season -12, later +36), him +16; your 1st place 70% -> 69%, title 36% -> 31%",
-   "confidence": "low (stale inputs)",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-03 projections (6 days old); re-run before acting.",
+   "title": "Ben: Kenneth Walker III",
+   "recommendation": "Offer Jaxson Dart; Harold Fannin Jr.; Parker Washington; 2027 round 2 (Jordan); 2028 round 2 (Jordan) for Kenneth Walker III. opening: add 2028 round 3 -> you +51, him +6; target: add 2027 round 2 + 2028 round 2 -> you +27, him +29; walk-away: add 2028 round 1 (Max's) -> you +6, him +50",
+   "value": "you +27 (this season +18, later +9), him +29; your 1st place 88% -> 91%, title 38% -> 44%",
+   "confidence": "low",
+   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone.",
    "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
-   "made_at": "2026-12-03T15:23:14+00:00",
-   "stale": true,
-   "headline": "You +$24 \u00b7 title 36%\u219231%",
+   "made_at": "2026-12-10T03:48:04+00:00",
+   "stale": false,
+   "headline": "You +$27 \u00b7 title 38%\u219244%",
    "detail": {
     "type": "trade",
-    "partner": "Matt",
+    "partner": "Ben",
     "give": [
      {
       "kind": "player",
@@ -185,106 +185,120 @@
      },
      {
       "kind": "player",
-      "name": "Patrick Mahomes",
-      "pos": "QB",
-      "salary": 1
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "salary": 21
+     },
+     {
+      "kind": "player",
+      "name": "Parker Washington",
+      "pos": "WR",
+      "salary": 26
+     },
+     {
+      "kind": "pick",
+      "name": "2027 round 2"
+     },
+     {
+      "kind": "pick",
+      "name": "2028 round 2"
      }
     ],
     "get": [
      {
       "kind": "player",
-      "name": "Rashee Rice",
-      "pos": "WR",
-      "salary": 6
+      "name": "Kenneth Walker III",
+      "pos": "RB",
+      "salary": 67
      }
     ],
     "you": {
-     "now": -12,
-     "later": 36,
-     "total": 24
+     "now": 18,
+     "later": 9,
+     "total": 27
     },
     "him": {
-     "now": 3,
-     "later": 13,
-     "total": 16
+     "now": 0,
+     "later": 29,
+     "total": 29
     },
     "first": [
-     "70%",
-     "69%"
+     "88%",
+     "91%"
     ],
     "title": [
-     "36%",
-     "31%"
+     "38%",
+     "44%"
     ],
     "years": [
      {
       "season": 2027,
       "room": [
        -21,
-       54
+       -32
       ],
-      "strength": 73
+      "strength": 14
      },
      {
       "season": 2028,
       "room": [
-       116,
-       96
+       115,
+       163
       ],
-      "strength": -16
+      "strength": 59
      },
      {
       "season": 2029,
       "room": [
-       176,
-       193
+       175,
+       227
       ],
-      "strength": 24
+      "strength": 61
      }
     ],
-    "picks_given_points": 0,
+    "picks_given_points": -83,
     "terms": [
      {
       "label": "opening",
-      "extra": "no pick",
-      "you": 24,
-      "him": 16
+      "extra": "2028 round 3",
+      "you": 51,
+      "him": 6
      },
      {
       "label": "target",
-      "extra": "no pick",
-      "you": 24,
-      "him": 16
+      "extra": "2027 round 2 + 2028 round 2",
+      "you": 27,
+      "him": 29
      },
      {
       "label": "walk-away",
-      "extra": "2027 round 3",
-      "you": 1,
-      "him": 39
+      "extra": "2028 round 1 (Max's)",
+      "you": 6,
+      "him": 50
      }
     ],
-    "salary_rule": "no player over the threshold; matching not required",
-    "forced_drops": "Brock Purdy",
-    "trades_per_season": 0.85,
-    "message": "Matt, would you do Rashee Rice for Jaxson Dart; Patrick Mahomes? Open to tweaking it."
+    "salary_rule": "$58 vs $67: within 25% of the higher side",
+    "forced_drops": "Jerry Jeudy, Chig Okonkwo",
+    "trades_per_season": 1.77,
+    "message": "Ben, would you do Kenneth Walker III for Jaxson Dart; Harold Fannin Jr.; Parker Washington and my 2028 round 3? Open to tweaking it."
    }
   },
   {
-   "id": "trade-Max-chrisolave",
+   "id": "trade-Russ-jamesonwilliams",
    "kind": "Trade idea",
    "deadline": "end of Week 14",
-   "title": "Max: Chris Olave",
-   "recommendation": "Offer Ollie Gordon II; 2029 round 3 (Jordan) for Chris Olave. opening: add no pick -> you +35, him +11; target: add 2029 round 3 -> you +17, him +29; walk-away: add 2027 round 3 -> you +12, him +34",
-   "value": "you +17 (this season +17, later +0), him +29; your 1st place 70% -> 75%, title 36% -> 37%",
-   "confidence": "low (stale inputs)",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-03 projections (6 days old); re-run before acting.",
+   "title": "Russ: Jameson Williams",
+   "recommendation": "Offer Ollie Gordon II; Harold Fannin Jr. for Jameson Williams. opening: add no pick -> you +2, him +36; target: add no pick -> you +2, him +36; walk-away: add no pick -> you +2, him +36",
+   "value": "you +2 (this season +7, later -5), him +36; your 1st place 88% -> 89%, title 38% -> 41%",
+   "confidence": "low",
+   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone.",
    "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
-   "made_at": "2026-12-03T15:23:14+00:00",
-   "stale": true,
-   "headline": "You +$17 \u00b7 title 36%\u219237%",
+   "made_at": "2026-12-10T03:48:04+00:00",
+   "stale": false,
+   "headline": "You +$2 \u00b7 title 38%\u219241%",
    "detail": {
     "type": "trade",
-    "partner": "Max",
+    "partner": "Russ",
     "give": [
      {
       "kind": "player",
@@ -293,194 +307,89 @@
       "salary": 2
      },
      {
-      "kind": "pick",
-      "name": "2029 round 3"
+      "kind": "player",
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "salary": 21
      }
     ],
     "get": [
      {
       "kind": "player",
-      "name": "Chris Olave",
+      "name": "Jameson Williams",
       "pos": "WR",
-      "salary": 15
+      "salary": 27
      }
     ],
     "you": {
-     "now": 17,
-     "later": 0,
-     "total": 17
+     "now": 7,
+     "later": -5,
+     "total": 2
     },
     "him": {
-     "now": 0,
-     "later": 29,
-     "total": 29
+     "now": 8,
+     "later": 28,
+     "total": 36
     },
     "first": [
-     "70%",
-     "75%"
+     "88%",
+     "89%"
     ],
     "title": [
-     "36%",
-     "37%"
+     "38%",
+     "41%"
     ],
     "years": [
      {
       "season": 2027,
       "room": [
        -21,
-       -48
+       -25
       ],
-      "strength": 73
+      "strength": 30
      },
      {
       "season": 2028,
       "room": [
-       116,
-       75
+       115,
+       87
       ],
-      "strength": -38
+      "strength": -46
      },
      {
       "season": 2029,
       "room": [
-       176,
-       176
+       175,
+       175
       ],
       "strength": 0
      }
     ],
-    "picks_given_points": -34,
+    "picks_given_points": 0,
     "terms": [
      {
       "label": "opening",
       "extra": "no pick",
-      "you": 35,
-      "him": 11
+      "you": 2,
+      "him": 36
      },
      {
       "label": "target",
-      "extra": "2029 round 3",
-      "you": 17,
-      "him": 29
+      "extra": "no pick",
+      "you": 2,
+      "him": 36
      },
      {
       "label": "walk-away",
-      "extra": "2027 round 3",
-      "you": 12,
-      "him": 34
+      "extra": "no pick",
+      "you": 2,
+      "him": 36
      }
     ],
-    "salary_rule": "no player over the threshold; matching not required",
-    "forced_drops": "",
-    "trades_per_season": 0.86,
-    "message": "Max, would you do Chris Olave for Ollie Gordon II? Open to tweaking it."
-   }
-  },
-  {
-   "id": "trade-Matt-lutherburdeniii",
-   "kind": "Trade idea",
-   "deadline": "end of Week 14",
-   "title": "Matt: Luther Burden III",
-   "recommendation": "Offer Patrick Mahomes; 2027 round 3 (Jordan) for Luther Burden III. opening: add 2028 round 3 -> you +16, him +6; target: add 2027 round 3 -> you +13, him +9; walk-away: add 2029 round 2 + 2029 round 3 -> you +0, him +22",
-   "value": "you +13 (this season +8, later +5), him +9; your 1st place 70% -> 74%, title 36% -> 34%",
-   "confidence": "low (stale inputs)",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-03 projections (6 days old); re-run before acting.",
-   "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
-   "made_at": "2026-12-03T15:23:14+00:00",
-   "stale": true,
-   "headline": "You +$13 \u00b7 title 36%\u219234%",
-   "detail": {
-    "type": "trade",
-    "partner": "Matt",
-    "give": [
-     {
-      "kind": "player",
-      "name": "Patrick Mahomes",
-      "pos": "QB",
-      "salary": 1
-     },
-     {
-      "kind": "pick",
-      "name": "2027 round 3"
-     }
-    ],
-    "get": [
-     {
-      "kind": "player",
-      "name": "Luther Burden III",
-      "pos": "WR",
-      "salary": 4
-     }
-    ],
-    "you": {
-     "now": 8,
-     "later": 5,
-     "total": 13
-    },
-    "him": {
-     "now": 0,
-     "later": 9,
-     "total": 9
-    },
-    "first": [
-     "70%",
-     "74%"
-    ],
-    "title": [
-     "36%",
-     "34%"
-    ],
-    "years": [
-     {
-      "season": 2027,
-      "room": [
-       -21,
-       -24
-      ],
-      "strength": 18
-     },
-     {
-      "season": 2028,
-      "room": [
-       116,
-       113
-      ],
-      "strength": 52
-     },
-     {
-      "season": 2029,
-      "room": [
-       176,
-       179
-      ],
-      "strength": -4
-     }
-    ],
-    "picks_given_points": -44,
-    "terms": [
-     {
-      "label": "opening",
-      "extra": "2028 round 3",
-      "you": 16,
-      "him": 6
-     },
-     {
-      "label": "target",
-      "extra": "2027 round 3",
-      "you": 13,
-      "him": 9
-     },
-     {
-      "label": "walk-away",
-      "extra": "2029 round 2 + 2029 round 3",
-      "you": 0,
-      "him": 22
-     }
-    ],
-    "salary_rule": "no player over the threshold; matching not required",
-    "forced_drops": "",
-    "trades_per_season": 0.85,
-    "message": "Matt, would you do Luther Burden III for Patrick Mahomes and my 2028 round 3? Open to tweaking it."
+    "salary_rule": "$23 vs $27: within 25% of the higher side",
+    "forced_drops": "Demarcus Robinson",
+    "trades_per_season": 0.31,
+    "message": "Russ, would you do Jameson Williams for Ollie Gordon II; Harold Fannin Jr.? Open to tweaking it."
    }
   },
   {
@@ -800,8 +709,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-09T21:42:04+00:00",
-   "age_hours": 3.8,
+   "as_of": "2026-12-10T02:58:06+00:00",
+   "age_hours": 0.9,
    "limit": "24h",
    "stale": false
   },
@@ -816,22 +725,22 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-09T21:44:27+00:00",
-   "age_hours": 3.7,
+   "age_hours": 6.2,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-09)",
-   "age_hours": 25.5,
+   "age_hours": 27.9,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-09T21:46:57+00:00",
-   "age_hours": 3.7,
+   "as_of": "2026-12-10T01:27:17+00:00",
+   "age_hours": 2.4,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1040,11 +949,11 @@
     "note": "Kenneth Walker III, Puka Nacua, Kyler Murray, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-10T01:26:19+00:00",
+  "made_at": "2026-12-10T03:48:09+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-10T01:27:16+00:00",
+  "made_at": "2026-12-10T03:54:06+00:00",
   "weeks_left": [
    14,
    15,
@@ -1972,7 +1881,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-10T01:27:16+00:00",
+  "made_at": "2026-12-10T03:54:07+00:00",
   "years": [
    {
     "season": 2027,
@@ -1991,13 +1900,13 @@
    {
     "season": 2028,
     "contracted": 8,
-    "committed": 174,
-    "cap_room": 116,
-    "strength": 1811,
-    "rank": 9,
-    "league_median": 1897,
-    "p_first": 0.031,
-    "p_top4": 0.221,
+    "committed": 175,
+    "cap_room": 115,
+    "strength": 1828,
+    "rank": 7,
+    "league_median": 1920,
+    "p_first": 0.034,
+    "p_top4": 0.225,
     "exp_payout": 58,
     "note": "",
     "released": "",
@@ -2006,13 +1915,13 @@
    {
     "season": 2029,
     "contracted": 5,
-    "committed": 111,
-    "cap_room": 176,
-    "strength": 1831,
+    "committed": 112,
+    "cap_room": 175,
+    "strength": 1829,
     "rank": 9,
-    "league_median": 1941,
-    "p_first": 0.038,
-    "p_top4": 0.217,
+    "league_median": 1932,
+    "p_first": 0.032,
+    "p_top4": 0.21,
     "exp_payout": 50,
     "note": "",
     "released": "",
@@ -2040,11 +1949,11 @@
     "slot": "WR",
     "s2027": 27,
     "d2027": "",
-    "s2028": 36,
+    "s2028": 37,
     "d2028": "rfa",
-    "s2029": 38,
+    "s2029": 39,
     "d2029": "planned",
-    "pts2027": 162
+    "pts2027": 161
    },
    {
     "player": "CeeDee Lamb",
@@ -2057,7 +1966,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 209
+    "pts2027": 210
    },
    {
     "player": "Jaxson Dart",
@@ -2096,7 +2005,7 @@
     "d2028": "",
     "s2029": 6,
     "d2029": "",
-    "pts2027": 58
+    "pts2027": 56
    },
    {
     "player": "Chris Brazzell",
@@ -2122,7 +2031,7 @@
     "d2028": "",
     "s2029": 4,
     "d2029": "",
-    "pts2027": 284
+    "pts2027": 283
    },
    {
     "player": "Wan'Dale Robinson",
@@ -2135,7 +2044,7 @@
     "d2028": "",
     "s2029": 4,
     "d2029": "",
-    "pts2027": 106
+    "pts2027": 90
    },
    {
     "player": "George Kittle",
@@ -2161,7 +2070,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 80
+    "pts2027": 107
    },
    {
     "player": "Bucky Irving",
@@ -2174,7 +2083,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 204
+    "pts2027": 205
    },
    {
     "player": "Ja'Marr Chase",
@@ -2187,7 +2096,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 226
+    "pts2027": 227
    },
    {
     "player": "Chuba Hubbard",
@@ -2200,7 +2109,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 174
+    "pts2027": 172
    },
    {
     "player": "Tampa Bay Buccaneers",
@@ -2226,7 +2135,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": null
+    "pts2027": 67
    },
    {
     "player": "Josh Cameron",
@@ -2239,7 +2148,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 73
+    "pts2027": 77
    },
    {
     "player": "Cairo Santos",
@@ -2265,7 +2174,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 78
+    "pts2027": 80
    },
    {
     "player": "Jordan Love",
@@ -2278,7 +2187,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 261
+    "pts2027": 260
    },
    {
     "player": "Romeo Doubs",
@@ -2291,7 +2200,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": null
+    "pts2027": 74
    },
    {
     "player": "Brenton Strange",
@@ -2304,7 +2213,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 96
+    "pts2027": 95
    }
   ],
   "offseason": {
@@ -2338,7 +2247,7 @@
      "offseason": 2028,
      "action": "Match the RFA bid on",
      "player": "Parker Washington",
-     "salary": 36
+     "salary": 37
     },
     {
      "offseason": 2028,
