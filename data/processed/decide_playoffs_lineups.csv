@@ -1,41 +1,41 @@
 team,player,pos,nfl,how,playoff_value,exp_games
-Jordan,Caleb Williams,QB,CHI,draft,32.4,2.01
-Jordan,Jahmyr Gibbs,RB,DET,keep,32.7,1.77
-Jordan,Kenneth Walker III,RB,KC,draft,32.2,1.91
-Jordan,Ja'Marr Chase,WR,CIN,keep,27.0,1.89
-Jordan,Rome Odunze,WR,CHI,draft,19.9,2.01
-Jordan,Khalil Shakir,WR,BUF,draft,18.0,2.06
-Jordan,George Kittle,TE,SF,keep,18.8,1.99
-Jordan,Cairo Santos,K,CHI,keep,18.9,2.01
-Jordan,Bears,DEF,CHI,draft,15.7,2.01
-Jordan,Chuba Hubbard,RB,CAR,keep,22.8,1.44
-Johnny,Brock Purdy,QB,SF,draft,35.5,1.99
-Johnny,Christian McCaffrey,RB,SF,keep,31.0,1.99
-Johnny,James Cook,RB,BUF,draft,30.0,2.06
-Johnny,Amon-Ra St. Brown,WR,DET,keep,25.3,1.77
-Johnny,Keenan Allen,WR,SF,keep,17.3,1.99
-Johnny,Rashee Rice,WR,KC,draft,16.9,1.91
-Johnny,Dalton Kincaid,TE,BUF,draft,14.2,2.06
-Johnny,Cam Little,K,JAX,draft,20.1,2.07
-Johnny,Jaguars,DEF,JAX,keep,15.5,2.07
-Johnny,Chase Brown,RB,CIN,draft,19.3,1.89
-Zach,Josh Allen,QB,BUF,keep,39.3,2.06
-Zach,Jonah Coleman,RB,DEN,draft,23.4,1.88
-Zach,Kyle Monangai,RB,CHI,keep,19.5,2.01
-Zach,Justin Jefferson,WR,MIN,draft,22.2,1.65
-Zach,Luther Burden III,WR,CHI,draft,19.9,2.01
-Zach,Jakobi Meyers,WR,JAX,keep,19.5,2.07
-Zach,Brenton Strange,TE,JAX,draft,13.7,2.07
-Zach,Justin Tucker,K,KC,draft,17.9,1.91
-Zach,49ers,DEF,SF,draft,14.6,1.99
-Zach,Jaxon Smith-Njigba,WR,SEA,keep,18.8,1.2
+Jordan,Caleb Williams,QB,CHI,draft,32.5,2.0
+Jordan,Kenneth Walker III,RB,KC,draft,32.9,1.96
+Jordan,Jahmyr Gibbs,RB,DET,keep,29.5,1.75
+Jordan,Ja'Marr Chase,WR,CIN,keep,27.1,1.89
+Jordan,Rome Odunze,WR,CHI,draft,19.9,2.0
+Jordan,Parker Washington,WR,JAX,keep,18.5,2.09
+Jordan,George Kittle,TE,SF,keep,18.6,1.98
+Jordan,Tyler Bass,K,BUF,draft,20.1,2.07
+Jordan,Bears,DEF,CHI,draft,15.9,2.0
+Jordan,Chuba Hubbard,RB,CAR,keep,23.5,1.46
+Johnny,Brock Purdy,QB,SF,draft,35.1,1.98
+Johnny,Christian McCaffrey,RB,SF,keep,30.7,1.98
+Johnny,Chase Brown,RB,CIN,draft,19.4,1.89
+Johnny,Amon-Ra St. Brown,WR,DET,keep,25.1,1.75
+Johnny,Justin Jefferson,WR,MIN,draft,24.9,1.86
+Johnny,Khalil Shakir,WR,BUF,draft,18.1,2.07
+Johnny,Travis Kelce,TE,KC,draft,15.6,1.96
+Johnny,Will Reichard,K,MIN,keep,17.7,1.86
+Johnny,Jaguars,DEF,JAX,keep,15.8,2.09
+Johnny,Aaron Jones,RB,MIN,keep,18.0,1.86
 Russ,Joe Burrow,QB,CIN,keep,33.1,1.89
-Russ,D'Andre Swift,RB,CHI,keep,25.0,2.01
-Russ,Bhayshul Tuten,RB,JAX,keep,19.1,2.07
-Russ,Mike Evans,WR,SF,keep,21.7,1.99
-Russ,DJ Moore,WR,BUF,draft,19.8,2.06
-Russ,Tee Higgins,WR,CIN,keep,18.7,1.89
-Russ,Travis Kelce,TE,KC,draft,15.3,1.91
-Russ,Tyler Bass,K,BUF,draft,20.4,2.06
-Russ,Bills,DEF,BUF,draft,14.8,2.06
-Russ,Jameson Williams,WR,DET,keep,17.7,1.77
+Russ,D'Andre Swift,RB,CHI,keep,24.9,2.0
+Russ,Jonah Coleman,RB,DEN,draft,23.2,1.86
+Russ,Mike Evans,WR,SF,keep,21.5,1.98
+Russ,Tee Higgins,WR,CIN,keep,20.4,1.89
+Russ,Jameson Williams,WR,DET,keep,17.6,1.75
+Russ,T.J. Hockenson,TE,MIN,draft,14.5,1.86
+Russ,Cam Little,K,JAX,draft,20.2,2.09
+Russ,Bills,DEF,BUF,draft,15.1,2.07
+Russ,Rashee Rice,WR,KC,draft,17.3,1.96
+Zach,Josh Allen,QB,BUF,keep,38.8,2.07
+Zach,James Cook,RB,BUF,draft,28.2,2.07
+Zach,Kyle Monangai,RB,CHI,keep,20.0,2.0
+Zach,DJ Moore,WR,BUF,draft,20.0,2.07
+Zach,Luther Burden III,WR,CHI,draft,19.8,2.0
+Zach,Jakobi Meyers,WR,JAX,keep,19.7,2.09
+Zach,Dalton Kincaid,TE,BUF,draft,14.3,2.07
+Zach,Justin Tucker,K,KC,draft,18.2,1.96
+Zach,49ers,DEF,SF,draft,14.7,1.98
+Zach,Jaxon Smith-Njigba,WR,SEA,keep,17.3,1.1
