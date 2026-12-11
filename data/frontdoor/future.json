@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-11T04:21:52+00:00",
+ "made_at": "2026-12-11T12:47:00+00:00",
  "years": [
   {
    "season": 2027,
@@ -256,6 +256,19 @@
    "pts2027": 67
   },
   {
+   "player": "Sione Vaki",
+   "pos": "RB",
+   "s2026": 1,
+   "slot": "BN",
+   "s2027": 0,
+   "d2027": "",
+   "s2028": 0,
+   "d2028": "",
+   "s2029": 0,
+   "d2029": "",
+   "pts2027": null
+  },
+  {
    "player": "Josh Cameron",
    "pos": "WR",
    "s2026": 1,
@@ -272,7 +285,7 @@
    "player": "Cairo Santos",
    "pos": "K",
    "s2026": 1,
-   "slot": null,
+   "slot": "BN",
    "s2027": 0,
    "d2027": "",
    "s2028": 0,
@@ -308,7 +321,7 @@
    "pts2027": 260
   },
   {
-   "player": "Romeo Doubs",
+   "player": "Treylon Burks",
    "pos": "WR",
    "s2026": 1,
    "slot": null,
@@ -318,20 +331,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 74
-  },
-  {
-   "player": "Brenton Strange",
-   "pos": "TE",
-   "s2026": 1,
-   "slot": "BN",
-   "s2027": 0,
-   "d2027": "",
-   "s2028": 0,
-   "d2028": "",
-   "s2029": 0,
-   "d2029": "",
-   "pts2027": 95
+   "pts2027": null
   }
  ],
  "offseason": {
