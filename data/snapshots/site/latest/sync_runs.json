@@ -1,6 +1,6 @@
 {
  "table": "sync_runs",
- "as_of": "2026-12-11T04:45:52+00:00",
+ "as_of": "2026-12-11T10:13:21+00:00",
  "rows": [
   {
    "id": "01059a20-d492-4791-97ab-7939cddc1c63",
@@ -2521,6 +2521,20 @@
    "flags_created": 0,
    "duration_ms": 19816,
    "created_at": "2026-07-04T07:00:23.870714+00:00"
+  },
+  {
+   "id": "e23eb7a9-3414-4da7-98b2-718d071d5428",
+   "run_at": "2026-12-11T09:15:06.808+00:00",
+   "triggered_by": null,
+   "total_db_players": 4281,
+   "matched": 4281,
+   "updated": 4281,
+   "not_found_count": 0,
+   "new_rookies": 0,
+   "new_free_agents": 0,
+   "flags_created": 0,
+   "duration_ms": 38370,
+   "created_at": "2026-12-11T09:15:42.335233+00:00"
   },
   {
    "id": "e44443e4-dda9-46dc-9686-a9f8d6978eb6",
