@@ -4,7 +4,7 @@ Inputs: projections and simulator as of 2026-12-11; league results through the l
 
 **Jordan: PUSH.** A lineup point is worth $0.83 to you this season, 1.6x what it is worth later. 1st 86%, top 4 100%, title 36%, expected payout $474.
 
-Since 2026-12-11: 1st -1%, title -3%, expected payout -4.
+Since 2026-12-11: 1st +0%, title +0%, expected payout +0.
 
 ## Every team's posture
 
@@ -49,18 +49,18 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Ryan, Qasim, Max, Ben, Mike
 |---|---|---|
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
-| Wan'Dale Robinson | 0 | $-4 |
 | Chris Brazzell II | 0 | $-4 |
 | Ollie Gordon II | 0 | $-4 |
+| Wan'Dale Robinson | 0 | $-4 |
 | Harold Fannin Jr. | 0 | $-2 |
-| Josh Cameron | 1 | $0 |
-| Jordan Love | 0 | $0 |
-| Sione Vaki | 0 | $0 |
 | Buccaneers | 1 | $0 |
-| Deebo Samuel Sr. | 0 | $0 |
 | Treylon Burks | 0 | $0 |
-| 2029 round 3 | 0 | $18 |
+| Deebo Samuel Sr. | 0 | $0 |
+| Sione Vaki | 0 | $0 |
+| Jordan Love | 0 | $0 |
+| Josh Cameron | 1 | $0 |
 | 2029 round 2 | 0 | $18 |
+| 2029 round 3 | 0 | $18 |
 | 2028 round 2 | 0 | $21 |
 | 2028 round 3 | 0 | $21 |
 | 2027 round 3 | 0 | $23 |
@@ -72,4 +72,4 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Ryan, Qasim, Max, Ben, Mike
 | 2028 round 1 | 0 | $65 |
 | 2028 round 1 (Max's) | 0 | $65 |
 
-Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-12-11).
+Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-12-10).
