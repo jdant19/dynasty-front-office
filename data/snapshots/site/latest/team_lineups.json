@@ -1,6 +1,6 @@
 {
  "table": "team_lineups",
- "as_of": "2026-12-10T21:41:49+00:00",
+ "as_of": "2026-12-11T04:45:52+00:00",
  "rows": [
   {
    "id": "0009e24d-af7f-4e3e-b262-abb4c8384ac4",
@@ -186,8 +186,8 @@
    "id": "17a88b1a-fd5b-40b9-b73b-dc11a01f611d",
    "team_id": "team-5",
    "player_id": "sl-7021",
-   "slot": "IR",
-   "slot_index": 1,
+   "slot": "BN",
+   "slot_index": 8,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-09-21T20:41:01.273639+00:00"
   },
@@ -244,15 +244,6 @@
    "slot_index": 1,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-04-20T15:23:32.826724+00:00"
-  },
-  {
-   "id": "1f19ca3b-fc08-47cd-bbbd-e50fc60d6213",
-   "team_id": "team-2",
-   "player_id": "def-PIT",
-   "slot": "BN",
-   "slot_index": 2,
-   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
-   "updated_at": "2026-12-07T22:51:01.897523+00:00"
   },
   {
    "id": "1f8183e7-b021-4a5e-a768-7e084e2f515a",
@@ -528,8 +519,8 @@
    "id": "42759384-ca88-46fc-90c2-09239941e22d",
    "team_id": "team-10",
    "player_id": "sl-12481",
-   "slot": "IR",
-   "slot_index": 1,
+   "slot": "BN",
+   "slot_index": 15,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-10-27T12:01:36.566417+00:00"
   },
@@ -568,6 +559,15 @@
    "slot_index": 2,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-11-27T15:58:55.481498+00:00"
+  },
+  {
+   "id": "46baad29-6329-4d0f-81d2-b8199c0744c3",
+   "team_id": "team-5",
+   "player_id": "def-CLE",
+   "slot": "BN",
+   "slot_index": 10,
+   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
+   "updated_at": "2026-12-10T22:30:41.676983+00:00"
   },
   {
    "id": "48e96fd9-7160-41c3-b8da-7d7b4cc99a27",
@@ -730,6 +730,15 @@
    "slot_index": 7,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-08-23T20:40:43.573819+00:00"
+  },
+  {
+   "id": "5caf9f30-f743-46be-91eb-97c4105e0265",
+   "team_id": "team-4",
+   "player_id": "sl-11729",
+   "slot": "BN",
+   "slot_index": 11,
+   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
+   "updated_at": "2026-12-10T22:30:17.879134+00:00"
   },
   {
    "id": "5cba44a3-d75a-433d-b21f-83806d483f0a",
@@ -1371,6 +1380,15 @@
    "updated_at": "2026-10-20T21:21:42.59978+00:00"
   },
   {
+   "id": "bc503494-c427-47ee-8f80-ceabcf34488c",
+   "team_id": "team-2",
+   "player_id": "def-DET",
+   "slot": "BN",
+   "slot_index": 2,
+   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
+   "updated_at": "2026-12-10T22:30:25.66152+00:00"
+  },
+  {
    "id": "bccf20ba-46e7-43ae-84fd-fd1bfa522f8f",
    "team_id": "team-3",
    "player_id": "sl-5995",
@@ -1515,6 +1533,15 @@
    "updated_at": "2026-04-20T15:20:23.394135+00:00"
   },
   {
+   "id": "cacb72f3-89c8-460e-91ce-caffb1f7e1f7",
+   "team_id": "team-2",
+   "player_id": "sl-9482",
+   "slot": "BN",
+   "slot_index": 10,
+   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
+   "updated_at": "2026-12-10T22:30:25.66152+00:00"
+  },
+  {
    "id": "cb0a3c3d-6309-489d-ba01-10fbd0707434",
    "team_id": "team-7",
    "player_id": "sl-10229",
@@ -1531,24 +1558,6 @@
    "slot_index": 6,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-04-20T22:14:21.896826+00:00"
-  },
-  {
-   "id": "cd53c841-3b9d-41f7-900a-c37ee20244d1",
-   "team_id": "team-4",
-   "player_id": "sl-9480",
-   "slot": "BN",
-   "slot_index": 11,
-   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
-   "updated_at": "2026-10-29T21:30:15.786912+00:00"
-  },
-  {
-   "id": "cec6523e-59fe-4758-8eb8-e1553b58eba7",
-   "team_id": "team-2",
-   "player_id": "sl-3286",
-   "slot": "BN",
-   "slot_index": 10,
-   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
-   "updated_at": "2026-11-10T22:53:38.831478+00:00"
   },
   {
    "id": "d018366f-8bcb-4547-9371-29c9e5379013",
@@ -1729,6 +1738,15 @@
    "slot_index": 5,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-04-20T15:22:47.16181+00:00"
+  },
+  {
+   "id": "e17b0554-7b10-460a-9f44-12be5ba21306",
+   "team_id": "team-4",
+   "player_id": "sl-2020",
+   "slot": "BN",
+   "slot_index": 10,
+   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
+   "updated_at": "2026-12-10T22:26:53.957732+00:00"
   },
   {
    "id": "e4696efe-ce90-4702-a18c-f9e8fee0d83e",

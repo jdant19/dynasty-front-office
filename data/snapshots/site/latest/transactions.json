@@ -1,6 +1,6 @@
 {
  "table": "transactions",
- "as_of": "2026-12-10T21:41:49+00:00",
+ "as_of": "2026-12-11T04:45:52+00:00",
  "rows": [
   {
    "id": "001dc00c-702e-4ece-b524-5dd7acc95662",
@@ -1362,6 +1362,25 @@
    "created_at": "2026-10-16T21:03:01.131373+00:00"
   },
   {
+   "id": "2637c860-399a-4d13-ab94-0b3c58301ced",
+   "occurred_at": "2026-12-10T22:39:59.201331+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-8135",
+   "player_name": "Treylon Burks",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "WR",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-10T22:39:59.201331+00:00"
+  },
+  {
    "id": "264fe6f5-9f43-4876-83bf-f2214bda730f",
    "occurred_at": "2026-10-16T02:12:57.493404+00:00",
    "type": "fa_signing",
@@ -2083,6 +2102,24 @@
    "created_at": "2026-08-07T01:37:04.703473+00:00"
   },
   {
+   "id": "44369c83-42d5-4033-963c-281158eec91e",
+   "occurred_at": "2026-12-10T22:27:25.610496+00:00",
+   "type": "drop",
+   "player_id": "def-PIT",
+   "player_name": "Pittsburgh Steelers D/ST",
+   "from_team_id": "team-2",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "DEF",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-10T22:27:25.610496+00:00"
+  },
+  {
    "id": "44919d19-9ad4-4ced-a0ac-2a58717e5ff4",
    "occurred_at": "2026-11-24T03:20:44.17423+00:00",
    "type": "drop",
@@ -2497,6 +2534,24 @@
    "created_at": "2026-08-16T01:46:48.007094+00:00"
   },
   {
+   "id": "5350ca2f-1f84-4622-af2f-5a45f5d4b3bd",
+   "occurred_at": "2026-12-10T22:27:10.524802+00:00",
+   "type": "drop",
+   "player_id": "sl-3286",
+   "player_name": "Demarcus Robinson",
+   "from_team_id": "team-2",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "WR",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-10T22:27:10.524802+00:00"
+  },
+  {
    "id": "543e1b70-7bcb-420c-8f0d-e94b41aee3db",
    "occurred_at": "2026-10-16T15:48:47.669363+00:00",
    "type": "drop",
@@ -2767,6 +2822,25 @@
    "created_at": "2026-12-09T16:51:16.384153+00:00"
   },
   {
+   "id": "5f20a7d2-0eaf-40d9-8074-d290241e1281",
+   "occurred_at": "2026-12-10T22:27:49.833643+00:00",
+   "type": "fa_signing",
+   "player_id": "def-DET",
+   "player_name": "Detroit Lions D/ST",
+   "from_team_id": null,
+   "to_team_id": "team-2",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "DEF",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-10T22:27:49.833643+00:00"
+  },
+  {
    "id": "5f7a8391-c381-4504-bc76-795686b9b6dd",
    "occurred_at": "2026-09-02T20:33:26.974854+00:00",
    "type": "fa_signing",
@@ -2873,6 +2947,24 @@
    },
    "source_id": null,
    "created_at": "2026-10-16T20:48:03.380753+00:00"
+  },
+  {
+   "id": "6264bd36-6078-452a-898e-89a4dbbce644",
+   "occurred_at": "2026-12-10T22:28:09.155563+00:00",
+   "type": "drop",
+   "player_id": "sl-9480",
+   "player_name": "Brenton Strange",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "TE",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-10T22:28:09.155563+00:00"
   },
   {
    "id": "626d93a9-c1ac-4a43-bfec-ac9263b42a61",
@@ -5325,6 +5417,25 @@
    "created_at": "2026-10-16T20:57:22.207311+00:00"
   },
   {
+   "id": "b5744a66-99bd-4c90-9b1d-f07fda1ee3db",
+   "occurred_at": "2026-12-10T22:27:43.207465+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-9482",
+   "player_name": "Michael Mayer",
+   "from_team_id": null,
+   "to_team_id": "team-2",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "TE",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-10T22:27:43.207465+00:00"
+  },
+  {
    "id": "b691a5aa-3e2f-47ac-832b-9e0fb299a39b",
    "occurred_at": "2026-10-21T20:48:38.711244+00:00",
    "type": "drop",
@@ -5795,6 +5906,24 @@
    "created_at": "2026-11-16T22:59:08.399975+00:00"
   },
   {
+   "id": "c52b7fb0-32d6-408b-a642-2fdf72c5b2cb",
+   "occurred_at": "2026-12-10T22:39:42.855794+00:00",
+   "type": "drop",
+   "player_id": "sl-8121",
+   "player_name": "Romeo Doubs",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "WR",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-10T22:39:42.855794+00:00"
+  },
+  {
    "id": "c56c4096-74aa-4238-9436-d551b4fa590d",
    "occurred_at": "2026-09-02T20:33:58.594508+00:00",
    "type": "fa_signing",
@@ -6012,6 +6141,25 @@
    },
    "source_id": null,
    "created_at": "2026-10-16T02:22:16.25716+00:00"
+  },
+  {
+   "id": "cc782a23-5ead-4081-a26a-ea314592055f",
+   "occurred_at": "2026-12-10T22:28:28.814952+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-11729",
+   "player_name": "Sione Vaki",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "RB",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-10T22:28:28.814952+00:00"
   },
   {
    "id": "cc8ae1e9-afdc-43f6-8c5f-5f0d2c6d2f16",
