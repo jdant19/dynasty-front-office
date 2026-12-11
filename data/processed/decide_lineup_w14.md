@@ -1,6 +1,6 @@
 # Start/sit, Week 14 vs Max
 
-Projections made 2026-12-11T04:20:18+00:00 (stats through 2026-12-11T04:18:52+00:00).
+Projections made 2026-12-11T07:43:38+00:00 (stats through 2026-12-11T04:18:52+00:00).
 Win probability 72%: our median 120.9 (sd 23.3) vs Max 101.8 (sd 21.9).
 
 | Slot | Player | Team | Median | 80% range | Status |
@@ -16,8 +16,6 @@ Win probability 72%: our median 120.9 (sd 23.3) vs Max 101.8 (sd 21.9).
 | K | Cairo Santos | CHI vs MIA | 8.9 | 4-15 |  |
 | DEF | Buccaneers | TB vs BAL | 6.4 | 2-15 |  |
 
-Already played, not in this lineup: Romeo Doubs (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.
-
 Questionable starters:
 - Jahmyr Gibbs: if ruled out, start Harold Fannin Jr.
 
@@ -26,3 +24,5 @@ Close calls (swap the bench player in):
 | Slot | Starter | Bench | Median change | Win prob change |
 |---|---|---|---|---|
 | QB | Patrick Mahomes (19.4) | Jordan Love (18.6) | -0.8 | -0.8% |
+| WR | Xavier Hutchinson (6.3) | Treylon Burks (5.2) | -1.1 | -1.1% |
+| WR | Josh Cameron (6.9) | Treylon Burks (5.2) | -1.7 | -1.7% |
