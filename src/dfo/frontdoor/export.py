@@ -69,7 +69,17 @@ def _lu_row(r) -> dict:
     return dict(slot=slot if isinstance(slot, str) else "BN", player=r.player, pos=r.pos, team=r.team, opp=r.opp, proj=round(float(r.proj), 1),
                 low=round(float(r.low), 1), high=round(float(r.high), 1),
                 inj=(r.injury_status if isinstance(getattr(r, "injury_status", None), str) else ""),
-                played=bool(getattr(r, "locked", False) is True or str(getattr(r, "locked", "")) == "True"))
+                played=bool(getattr(r, "locked", False) is True or str(getattr(r, "locked", "")) == "True"),
+                kickoff=_when(getattr(r, "kickoff", None)),
+                fp=(f"{r.pos}{float(r.fp_rank):.0f}" if pd.notna(getattr(r, "fp_rank", None)) else ""))
+
+
+def _when(ts) -> str:
+    try:
+        from dfo.decide.lineup import when
+        return when(pd.Timestamp(ts)) if ts is not None and pd.notna(ts) else ""
+    except Exception:
+        return ""
 
 
 def _side(text: str) -> list[dict]:
@@ -110,6 +120,13 @@ def _trade_detail(r) -> dict:
                 trades_per_season=float(r.partner_trades_per_season), message=str(r.draft_message))
 
 
+def _safe_deadline(fn, r, wk) -> str:
+    try:
+        return fn({"add": r.add, "drop": r.drop}, wk)
+    except Exception:
+        return ""
+
+
 def decisions() -> list[dict]:
     wk = _week()
     out = []
@@ -121,6 +138,9 @@ def decisions() -> list[dict]:
         wp = re.search(r"Win probability (\d+)%[^\n]*vs (\w+)", text)
         news = re.findall(r"Check the news first: ([^\n]+)", text)
         locks = re.findall(r"^((?:Assumed started|Started, games played|Already played, not in this lineup)[^\n]+)", text, re.M)
+        # the fallback for each Questionable starter (kickoff-aware) and any call against FantasyPros
+        falls = re.findall(r"^- (.+?\): (?:if ruled out|no bench player)[^\n]+)", text, re.M)
+        against = re.findall(r"^- (Starting .+? over .+)$", text, re.M)
         out.append(dict(id=f"lineup-{wk}", kind="Start/sit", deadline="first kickoff of each game window",
                         title=f"Week {wk} lineup" + (f" vs {wp.group(2)}" if wp else ""),
                         recommendation=", ".join(f"{r.slot} {r.player}" for r in start.itertuples()),
@@ -130,7 +150,8 @@ def decisions() -> list[dict]:
                         change="An injury or inactive report, or a rank jump flagged below." + (f" Flagged: {news[0]}" if news else ""),
                         made_at=str(lu.made_at.iloc[0]) if "made_at" in lu else "",
                         headline=(f"Win chance {wp.group(1)}%" if wp else "Lineup set"),
-                        detail=dict(type="lineup", note=" ".join(locks), starters=[_lu_row(r) for r in start.itertuples()],
+                        detail=dict(type="lineup", note=" ".join(locks), fallbacks=falls, against=against,
+                                    starters=[_lu_row(r) for r in start.itertuples()],
                                     bench=[_lu_row(r) for r in lu[lu.slot.isna() | (lu.slot == "BN")].sort_values("proj", ascending=False).head(5).itertuples()]
                                     if "slot" in lu else [])))
     wv = _read(f"decide_waivers_w{wk}.csv")
@@ -142,7 +163,11 @@ def decisions() -> list[dict]:
         room = int(cap_room().set_index("owner").room.get("Jordan"))
     except Exception:
         pass
+    import json as _json
+    bf = PROCESSED / f"decide_bench_w{wk}.json"
+    spots = [x["text"] for x in _json.loads(bf.read_text())["items"]] if bf.exists() else []
     if len(wv):
+        from dfo.decide.waivers import deadline as _deadline
         top = wv[wv.net_payout >= 0.25].head(3)
         bid = "$0 (over the cap)" if room is not None and room <= 0 else "$1 if worth $1+, else $0"
         out.append(dict(id=f"waivers-{wk}", kind="Waivers", deadline=waiver_deadline(),
@@ -154,9 +179,11 @@ def decisions() -> list[dict]:
                                + (" This week's FantasyPros ranks are not out yet: defense and kicker projections are weak without them, so check the betting line and consensus ranks before choosing between close options." if _ranks_missing() else ""),
                         change="A player's role changing, or a better free agent after the weekend.", made_at=str(wv.rosters_as_of.iloc[0]),
                         headline=(f"Add {top.iloc[0].add_player}, drop {top.iloc[0].drop_player}" if len(top) else "No claim worth making"),
-                        detail=dict(type="waivers", bid=bid, rows=[dict(add=r.add_player, add_pos=r.add_pos, drop=r.drop_player, drop_pos=r.drop_pos,
-                                                                          pts=round(float(r.lineup_points), 1), net=round(float(r.net_payout), 2))
-                                                                     for r in wv[wv.net_payout >= 0.25].head(6).itertuples()])))
+                        detail=dict(type="waivers", bid=bid, spots=spots,
+                                    rows=[dict(add=r.add_player, add_pos=r.add_pos, drop=r.drop_player, drop_pos=r.drop_pos,
+                                               pts=round(float(r.lineup_points), 1), net=round(float(r.net_payout), 2),
+                                               before=_safe_deadline(_deadline, r, wk))
+                                          for r in wv[wv.net_payout >= 0.25].head(6).itertuples()])))
     ts = _read("decide_trade_search.csv")
     if len(ts) and wk <= 14:
         good = ts[ts.works_for_both] if "works_for_both" in ts else ts

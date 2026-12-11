@@ -78,6 +78,23 @@ is a replay cached in `data/processed/sim_2026_trend.csv` (one row per finished 
 
 Nothing in the sync proposes, bids or submits anything in the league.
 
+## Game day (added 2026-12-11)
+
+Three scheduled Claude tasks, "Front office game day" (Sat/Sun ~11:06am Central, after inactives for noon
+games; Sat/Sun ~2:01pm, before the late games; Mon/Thu/Sat ~5:51pm, before night games): refresh the league
+site (collect.yml), run `python -m dfo.run gameday` locally (projections with the latest statuses, lineup,
+waivers, roster spots, pack, brief), write the brief and pack to the page, commit. The final summary starts
+"LINEUP CHANGE:" when a starter, a fallback or an Out starter changed, so the push notification says so.
+Why: Jordan's chat sessions clustered around Thursday kickoff and Sunday late morning (2026-12-10 review);
+the page only changed at 6:41am and 3:41pm.
+
+The lineup card shows each starter's kickoff and FantasyPros rank; a Questionable starter's fallback uses only
+players whose games start no earlier than his (inactive news comes 90 minutes before his kickoff), names a
+free agent who plays later when one beats the bench, and projects a handcuff as the lead back when his lead
+sits; a starter ranked 8+ spots below a bench player at his position is flagged with the reason. The waiver
+card shows the kickoff each move must beat, and "Roster spots" (decide/bench.py): IR moves, injured players
+holding active spots, handcuffs.
+
 ## Strategy tab
 
 Open strategy conversations. The page's Claude answers at once with tools over the data pack (every

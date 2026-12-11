@@ -209,7 +209,22 @@ def live(owner: str = "Jordan"):
     wk = pd.read_csv(PROCESSED / "proj_week.csv")
     first = wk.groupby("player_id").proj.first() if int(wk.week.iloc[0]) == week0 else None
     moves, best = plan_moves(owner, ros, rostered, mine, prices, week0, first=first)
-    return dict(week=week0, plan=moves, best=best, made_at=str(ros.made_at.iloc[0]))
+    _, every = evaluate(owner, ros, rostered, mine, prices, week0, first)      # every (add, drop) pair: decide/bench.py
+    return dict(week=week0, plan=moves, best=best, every=every, made_at=str(ros.made_at.iloc[0]))
+
+
+def deadline(x, week: int) -> str:
+    """A move counts this week only if it is made before both players' games start (a player whose game has
+    kicked off is locked): the earlier kickoff, or 'next week' when one of them has already played."""
+    from dfo.decide.lineup import kickoffs, when
+    wk = pd.read_csv(PROCESSED / "proj_week.csv").drop_duplicates("player_id").set_index("player_id").team
+    ko = kickoffs(week)
+    t = [ko.get(wk.get(pid)) for pid in (x["add"], x["drop"])]
+    t = [v for v in t if v is not None and pd.notna(v)]
+    if not t:
+        return ""
+    first = min(t)
+    return "counts from next week" if first <= pd.Timestamp.now(tz="UTC") else when(first)
 
 
 def to_markdown(res: dict, owner: str = "Jordan") -> str:
@@ -230,11 +245,11 @@ def to_markdown(res: dict, owner: str = "Jordan") -> str:
     if not len(p):
         L += ["No add beats your current roster by enough to be worth a move this week."]
     else:
-        L += ["| Add | Drop | Lineup points rest of season | Payout now | Later seasons | Net | Bid |",
-              "|---|---|---|---|---|---|---|"]
+        L += ["| Add | Drop | Lineup points rest of season | Payout now | Later seasons | Net | Bid | Do it before |",
+              "|---|---|---|---|---|---|---|---|"]
         for _, x in p.iterrows():
             L.append(f"| {x.add_player} ({x.add_pos}) | {x.drop_player} ({x.drop_pos}) | {x.lineup_points:+.1f} | "
-                     f"${x.payout_now:+.2f} | ${x.payout_later:+.2f} | ${x.net_payout:+.2f} | ${int(x.bid)} |")
+                     f"${x.payout_now:+.2f} | ${x.payout_later:+.2f} | ${x.net_payout:+.2f} | ${int(x.bid)} | {deadline(x, res['week'])} |")
     L += ["", "Next best free agents (with the drop each would need):", "",
           "| Free agent | Drop | Lineup points | Net |", "|---|---|---|---|"]
     rest = res["best"][~res["best"]["add"].isin(p["add"] if len(p) else [])].head(8)
@@ -376,4 +391,5 @@ if __name__ == "__main__":
         (PROCESSED / f"decide_waivers_w{res['week']}.md").write_text(md)
         rost_as_of = str(pd.read_csv(PROCESSED / "site_rosters.csv").as_of.max())
         res["best"].assign(rosters_as_of=rost_as_of).to_csv(PROCESSED / f"decide_waivers_w{res['week']}.csv", index=False)
+        res["every"].assign(rosters_as_of=rost_as_of).to_csv(PROCESSED / f"decide_waivers_w{res['week']}_all.csv", index=False)
         print(md)

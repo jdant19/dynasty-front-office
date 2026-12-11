@@ -57,20 +57,25 @@ def plan(job: str) -> list[tuple]:
                ("dfo.projections.scorecard",)]    # how last week's projections did (Data tab), 2026-11-25
     if job == "daily":
         # waivers too: after Tuesday's claims, free agents are added any time, so the card must follow the roster
-        steps = refresh + [("dfo.sim.dial",), ("dfo.sim.future",), ("dfo.decide.lineup",), ("dfo.decide.waivers",)]
+        steps = refresh + [("dfo.sim.dial",), ("dfo.sim.future",), ("dfo.decide.lineup",), ("dfo.decide.waivers",), ("dfo.decide.bench",)]
         steps += [("dfo.decide.deadline",)] if _week() in DEADLINE_WEEKS else []
         steps += [("dfo.decide.playoffs",)] if _week() in PLAYOFF_PREP_WEEKS else []
         return steps + [("dfo.frontdoor.views",), ("dfo.frontdoor.pack",), ("dfo.frontdoor.export",)]
     if job == "waivers":
-        return refresh + [("dfo.decide.waivers",), ("dfo.frontdoor.export",)]
+        return refresh + [("dfo.decide.waivers",), ("dfo.decide.bench",), ("dfo.frontdoor.export",)]
     if job == "lineup":
         return refresh + [("dfo.decide.lineup",)]
+    if job == "gameday":
+        # before kickoff windows (after inactives): new statuses, the lineup with its fallbacks, the bench and
+        # free agents who still play, then the page. Odds and trades keep the morning run's (2026-12-11).
+        return refresh + [("dfo.decide.lineup",), ("dfo.decide.waivers",), ("dfo.decide.bench",), ("dfo.frontdoor.pack",),
+                          ("dfo.frontdoor.export",)]
     if job == "trades":
         # weekly: re-fit valuation (prices, parameters) before searching for trades
         return refresh + [("dfo.valuation.build",), ("dfo.sim.dial",), ("dfo.sim.future",), ("dfo.decide.owner_plans",),
                           ("dfo.decide.trade_search", "--top", "6", "--sims", "3000"), ("dfo.frontdoor.views",),
                           ("dfo.frontdoor.pack",), ("dfo.frontdoor.export",)]
-    raise SystemExit(f"unknown job {job!r}: daily, waivers, lineup, trades")
+    raise SystemExit(f"unknown job {job!r}: daily, waivers, lineup, gameday, trades")
 
 
 def main(job: str) -> int:

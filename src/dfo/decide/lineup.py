@@ -133,6 +133,87 @@ def close_calls(lineup: pd.DataFrame, pool: pd.DataFrame, opp_mu, opp_sd) -> pd.
     return pd.DataFrame(rows)
 
 
+def fallback(x: pd.Series, line: pd.DataFrame, pool: pd.DataFrame, opp_mu, opp_sd, fas: pd.DataFrame | None = None) -> dict:
+    """The swap to make if Questionable starter `x` is ruled out. His inactive news comes 90 minutes before
+    his kickoff, so only bench players whose game starts no earlier than his can come in, and starters
+    whose games start earlier are already locked (2026-12-11: the card offered Romeo Doubs, a Thursday
+    player, as the fallback for Gibbs on Sunday)."""
+    k = x.kickoff
+    early = line[(line.kickoff < k) & (line.player_id != x.player_id)].copy() if pd.notna(k) else line.iloc[0:0]
+    later = pool[(pool.player_id != x.player_id) & ~pool.player_id.isin(early.player_id)
+                 & (pool.kickoff.isna() | (pool.kickoff >= k) if pd.notna(k) else True)]
+    news = when(k - INACTIVES) if pd.notna(k) else ""
+    later = _handcuff_bump(x, later)
+    fas = _handcuff_bump(x, fas) if fas is not None else None
+    try:
+        alt = best_lineup(later, opp_mu, opp_sd, locked=early.assign(sd=_sd(early)) if len(early) else None)
+    except (TypeError, KeyError):
+        alt = None
+    if alt is None:
+        return dict(questionable=x.player, start_instead="", news=news, kickoff=when(k),
+                    note=f"no bench player plays after {x.player} ({when(k)}): if he is ruled out the slot is empty")
+    add = alt[~alt.player_id.isin(line.player_id)]
+    moved = ", ".join(f"{r.player} ({r.slot}, {when(r.kickoff)})" for _, r in add.iterrows())
+    note = f"inactives about {news}; make the swap before {when(k)}"
+    # a free agent who plays no earlier than him is a $0 add until his own kickoff; name him when he beats the bench
+    if fas is not None and len(fas):
+        st, flex_ok = slots()
+        ok = flex_ok if x.slot == "FLEX" else [x.slot]
+        f = fas[fas.pos.isin(ok) & (fas.kickoff.isna() | (fas.kickoff >= k) if pd.notna(k) else fas.pos.isin(ok))]
+        best_bench = float(add.proj.max()) if len(add) else 0.0
+        if len(f) and f.proj.max() > best_bench + 0.5:
+            b = f.loc[f.proj.idxmax()]
+            rk = f", FantasyPros {b.pos}{b.fp_rank:.0f}" if pd.notna(b.get("fp_rank")) else ""
+            note += f"; or add free agent {b.player} ({b.proj:.1f}{rk}, {when(b.kickoff)}) as a $0 pickup"
+    return dict(questionable=x.player, start_instead=moved, news=news, kickoff=when(k), note=note)
+
+
+def _handcuff_bump(x: pd.Series, df: pd.DataFrame) -> pd.DataFrame:
+    """If running back `x` sits, his team's next back on the depth chart takes the lead role: project him
+    with the handcuff fit (decide/bench.py: 9.8 a game vs 5.0 usually, 2021-2025)."""
+    if x.pos != "RB" or df is None or not len(df):
+        return df
+    try:
+        from dfo.decide.bench import handcuff_points, rb_chart
+        ch = rb_chart()
+    except Exception:
+        return df
+    team = ch[ch.team == x.team].sort_values("depth")
+    nxt = team[team.player_id != x.player_id].player_id.head(1)
+    if not len(nxt) or nxt.iloc[0] not in set(df.player_id):
+        return df
+    df = df.copy()
+    i = df.index[df.player_id == nxt.iloc[0]]
+    lead = float(x.get("proj_if_plays", x.proj) or x.proj)
+    new = handcuff_points(lead, float(df.loc[i, "proj"].iloc[0]))
+    scale = new / max(float(df.loc[i, "proj"].iloc[0]), 0.5)
+    df.loc[i, ["proj", "low", "high"]] = df.loc[i, ["proj", "low", "high"]].to_numpy() * scale
+    df.loc[i, "proj"] = new
+    return df
+
+
+def rank_check(line: pd.DataFrame, pool: pd.DataFrame, places: float = 8) -> pd.DataFrame:
+    """Where the lineup disagrees with FantasyPros: a bench player ranked `places`+ spots better at the
+    position than a starter he could replace. Shown with both projections and the reason, so a model call
+    against consensus is visible instead of silently trusted (Jordan, 2026-12-11)."""
+    st, flex_ok = slots()
+    rows = []
+    bench = pool[~pool.player_id.isin(line.player_id) & pool.fp_rank.notna()]
+    lk = line["locked"].fillna(False).astype(bool) if "locked" in line else pd.Series(False, index=line.index)
+    for _, s_ in line[~lk & line.fp_rank.notna()].iterrows():
+        for _, b in bench[bench.pos.eq(s_.pos)].iterrows():
+            if b.fp_rank + places <= s_.fp_rank:
+                why = []
+                if b.get("play_prob", 1) < 0.95:
+                    why.append(f"{b.player} {b.play_prob:.0%} to play ({b.injury_status})")
+                if s_.get("play_prob", 1) < 0.95:
+                    why.append(f"{s_.player} {s_.play_prob:.0%} to play")
+                rows.append(dict(slot=s_.slot, starter=s_.player, starter_rank=round(s_.fp_rank), starter_proj=round(s_.proj, 1),
+                                 bench=b.player, bench_rank=round(b.fp_rank), bench_proj=round(b.proj, 1),
+                                 why="; ".join(why) or "projection (usage, matchup) differs from the rank"))
+    return pd.DataFrame(rows)
+
+
 def rank_jumps(week: int, ids, places: float = 20) -> pd.DataFrame:
     """Players whose FantasyPros positional rank rose or fell `places`+ from last week: often injury news
     the rank caught before the projection inputs did (Chase went WR3 -> WR45 in Week 5 and played)."""
@@ -142,6 +223,28 @@ def rank_jumps(week: int, ids, places: float = 20) -> pd.DataFrame:
     b = e[e.week == week - 1].set_index("player_id").ecr
     d = (a - b).dropna()
     return d[d.abs() >= places].rename("rank_change").reset_index()
+
+
+def kickoffs(week: int) -> pd.Series:
+    """Kickoff time (UTC) of each team's game this week, from the NFL schedule (Eastern times)."""
+    from dfo.sources.fetch import nflverse
+    g = pd.read_csv(nflverse("schedules", "games.csv"), low_memory=False)
+    g = g[(g.season == 2026) & (g.week == week) & (g.game_type == "REG")]
+    ko = pd.to_datetime(g.gameday + " " + g.gametime.fillna("13:00")).dt.tz_localize("America/New_York").dt.tz_convert("UTC")
+    out = pd.concat([pd.Series(ko.to_numpy(), index=g.home_team), pd.Series(ko.to_numpy(), index=g.away_team)])
+    out.index = ["LA" if t == "LAR" else t for t in out.index]
+    return out[~out.index.duplicated()]
+
+
+def when(ts) -> str:
+    """Kickoff as Jordan reads it: 'Sun 12:00pm' Central."""
+    if ts is None or pd.isna(ts):
+        return ""
+    t = pd.Timestamp(ts).tz_convert("America/Chicago")
+    return t.strftime("%a ") + t.strftime("%I:%M%p").lstrip("0").lower()
+
+
+INACTIVES = pd.Timedelta(minutes=90)     # NFL inactive lists: 90 minutes before kickoff
 
 
 def kicked_off(week: int, now: dt.datetime | None = None) -> set[str]:
@@ -208,17 +311,19 @@ def recommend(owner: str = "Jordan", proj_path=PROCESSED / "proj_week.csv", lock
     line = best_lineup(pool, o_mu, o_sd, locked=locked if len(locked) else None)
     mu, sd = team_score(line)
     calls = close_calls(line, pool, o_mu, o_sd)
-    q = mine[mine.injury_status.isin(["Questionable"]) & mine.player_id.isin(line.player_id)]
-    backups = []
-    for _, x in q.iterrows():
-        alt = best_lineup(pool[pool.player_id != x.player_id], o_mu, o_sd)
-        add = alt[~alt.player_id.isin(line.player_id)]
-        backups.append(dict(questionable=x.player, start_instead=", ".join(add.player)))
+    ko = kickoffs(week)
+    for d in (line, pool, mine):
+        d["kickoff"] = d.team.map(ko)
+    q = line[line.injury_status.isin(["Questionable"]) & ~line.get("locked", pd.Series(False, index=line.index)).fillna(False).astype(bool)]
+    fas = eligible(p[p.owner.isna() & ~p.team.isin(gone)].copy())
+    fas["kickoff"] = fas.team.map(ko)
+    backups = [fallback(x, line, pool, o_mu, o_sd, fas) for _, x in q.iterrows()]
+    ranks = rank_check(line, pool)
     by_median = best_lineup(pool)
     jumps = rank_jumps(week, mine.player_id)
     return dict(week=week, opponent=opp, lineup=line, mu=mu, sd=sd, opp_mu=o_mu, opp_sd=o_sd,
                 win_prob=win_prob(mu, sd, o_mu, o_sd), opp_lineup=opp_line, close_calls=calls,
-                questionable=pd.DataFrame(backups), kicked_off=sorted(gone),
+                questionable=pd.DataFrame(backups), kicked_off=sorted(gone), rank_check=ranks,
                 thursday=mine[mine.started_already & ~mine.player_id.isin(locked.player_id)][["player", "pos", "team", "proj"]],
                 locked=locked, assumed=assumed and len(locked) > 0,
                 same_as_median=set(by_median.player_id) == set(line.player_id), rank_jumps=jumps,
@@ -230,9 +335,10 @@ def to_markdown(r: dict) -> str:
          f"Projections made {r['made_at']} (stats through {r['stats_as_of']}).",
          f"Win probability {r['win_prob']:.0%}: our median {r['mu']:.1f} (sd {r['sd']:.1f}) vs "
          f"{r['opponent']} {r['opp_mu']:.1f} (sd {r['opp_sd']:.1f}).", ""]
-    L += ["| Slot | Player | Team | Median | 80% range | Status |", "|---|---|---|---|---|---|"]
+    L += ["| Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |", "|---|---|---|---|---|---|---|---|"]
     for _, x in r["lineup"].iterrows():
-        L.append(f"| {x.slot} | {x.player} | {x.team} vs {x.opp} | {x.proj:.1f} | {x.low:.0f}-{x.high:.0f} | "
+        fr = f"{x.pos}{x.fp_rank:.0f}" if pd.notna(x.get("fp_rank")) else "-"
+        L.append(f"| {x.slot} | {x.player} | {x.team} vs {x.opp} | {when(x.get('kickoff'))} | {fr} | {x.proj:.1f} | {x.low:.0f}-{x.high:.0f} | "
                  f"{x.injury_status or ''}{' locked' if x.get('locked') is True else ''} |")
     lk = r.get("locked")
     if lk is not None and len(lk):
@@ -249,8 +355,14 @@ def to_markdown(r: dict) -> str:
                                                        f"{abs(x.rank_change):.0f} places since last week)"
                                                        for _, x in r["rank_jumps"].iterrows())]
     if len(r["questionable"]):
-        L += ["", "Questionable starters:"] + [f"- {x.questionable}: if ruled out, start {x.start_instead}"
-                                              for _, x in r["questionable"].iterrows()]
+        L += ["", "Questionable starters:"] + [
+            (f"- {x.questionable} ({x.kickoff}): if ruled out, start {x.start_instead}; {x.note}." if x.start_instead
+             else f"- {x.questionable} ({x.kickoff}): {x.note}.") for _, x in r["questionable"].iterrows()]
+    rc = r.get("rank_check")
+    if rc is not None and len(rc):
+        L += ["", "Against FantasyPros (a bench player ranked 8+ spots higher):"] + [
+            f"- Starting {x.starter} ({x.slot}, rank {x.starter_rank}, {x.starter_proj}) over {x.bench} (rank {x.bench_rank}, "
+            f"{x.bench_proj}): {x.why}." for _, x in rc.iterrows()]
     c = r["close_calls"]
     if len(c):
         L += ["", "Close calls (swap the bench player in):", "",

@@ -1,0 +1,4 @@
+term,coef,n,fit_on,fit_date
+intercept,2.686,232,"2021-2025 REG, games the lead RB missed",2026-12-11
+lead_ppg,0.164,232,"2021-2025 REG, games the lead RB missed",2026-12-11
+backup_usual,0.935,232,"2021-2025 REG, games the lead RB missed",2026-12-11

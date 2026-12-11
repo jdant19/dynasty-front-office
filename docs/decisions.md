@@ -392,3 +392,19 @@ big room; Gibbs's $138 cannot come from his own $125 guess (salary $8). Findings
 - Not changed, flagged: the RFA phase prices every RFA at the historical ratio independently, which
   puts 2027's RFA spending at about $956 against $447-662 in every year 2020-26. That drains the
   auction's money. It is the largest open uncertainty in the 2027 plan numbers.
+
+## Game-day gaps (2026-12-11 correction)
+Jordan, after we compared his Weeks 12-14 chat with the page: "the model needs to be complex to grab all the
+value possible, but it's still missing things, so the output is obviously not correct, causing me to go back to
+something less complex but without gaps." Gaps found and closed:
+- Timing: no page update after inactives or before Thursday/Monday games. Game-day runs added (frontdoor.md).
+- Fallbacks ignored kickoffs (Doubs, a Thursday player, offered for Gibbs on Sunday). Now only later games,
+  with the inactive time and swap deadline, a later-playing free agent when better, and the handcuff bump.
+- Handcuffs: a lead back's backup scores 9.8 vs 5.0 when the lead sits (fit, 232 games, params_handcuff.csv);
+  the free-agent level the waiver model uses cannot replace that, so it is valued separately (decide/bench.py).
+- Roster spots: IR moves and injured players on the active roster, stated with their value.
+- Consensus check: the card shows FantasyPros ranks and flags any call against them with the reason.
+Not changed, by Jordan's call: no hand-kept do-not-drop list; salary and later-season value already price it.
+Ordinary backups stay valued above the free-agent level: in this league every free agent is a $0 add until his
+kickoff, so a WR50 on the bench adds little over the best one still available (most of the chat's backup
+swaps were rated small edges there too).
