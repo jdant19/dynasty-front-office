@@ -1,7 +1,6 @@
 add,add_player,add_pos,drop,drop_player,drop_pos,lineup_points,payout_now,payout_later,net_payout,rosters_as_of
-DEF-PHI,Eagles,DEF,DEF-TB,Buccaneers,DEF,0.7,0.58,0.0,0.58,2026-12-11T21:42:09+00:00
-DEF-LV,Raiders,DEF,DEF-TB,Buccaneers,DEF,0.5,0.41,0.0,0.41,2026-12-11T21:42:09+00:00
-DEF-CAR,Panthers,DEF,DEF-TB,Buccaneers,DEF,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
+DEF-PHI,Eagles,DEF,DEF-TB,Buccaneers,DEF,0.6,0.5,0.0,0.5,2026-12-11T21:42:09+00:00
+DEF-LV,Raiders,DEF,DEF-TB,Buccaneers,DEF,0.4,0.33,0.0,0.33,2026-12-11T21:42:09+00:00
 00-0039398,Joe Milton III,QB,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
 00-0033119,Jacoby Brissett,QB,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
 00-0026498,Matthew Stafford,QB,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
@@ -37,6 +36,7 @@ DEF-NE,Patriots,DEF,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21
 00-0038562,Jake Moody,K,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
 DEF-PIT,Steelers,DEF,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
 DEF-KC,Chiefs,DEF,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
+DEF-CAR,Panthers,DEF,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
 DEF-GB,Packers,DEF,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
 00-0039373,Audric Estimé,RB,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00
 DEF-NYG,Giants,DEF,00-0035719,Deebo Samuel Sr.,WR,0.0,0.0,0.0,0.0,2026-12-11T21:42:09+00:00

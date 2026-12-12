@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-11T21:49:28+00:00",
+ "made_at": "2026-12-12T00:02:40+00:00",
  "week": 14,
  "decisions": [
   {
@@ -12,11 +12,15 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
    "change": "An injury or inactive report, or a rank jump flagged below.",
-   "made_at": "2026-12-11T21:45:27+00:00",
+   "made_at": "2026-12-12T00:01:17+00:00",
    "headline": "Win chance 63%",
    "detail": {
     "type": "lineup",
     "note": "",
+    "fallbacks": [
+     "Jahmyr Gibbs (Sun 12:00pm): if ruled out, start Sione Vaki (FLEX, Sun 12:00pm); inactives about Sun 10:30am; make the swap before Sun 12:00pm."
+    ],
+    "against": [],
     "starters": [
      {
       "slot": "QB",
@@ -24,11 +28,13 @@
       "pos": "QB",
       "team": "KC",
       "opp": "CIN",
-      "proj": 19.7,
+      "proj": 19.8,
       "low": 9.0,
-      "high": 30.0,
+      "high": 30.2,
       "inj": "",
-      "played": false
+      "played": false,
+      "kickoff": "Sun 12:00pm",
+      "fp": "QB5"
      },
      {
       "slot": "RB",
@@ -40,7 +46,9 @@
       "low": 6.4,
       "high": 28.4,
       "inj": "",
-      "played": false
+      "played": false,
+      "kickoff": "Sun 12:00pm",
+      "fp": "RB2"
      },
      {
       "slot": "RB",
@@ -48,11 +56,13 @@
       "pos": "RB",
       "team": "TB",
       "opp": "BAL",
-      "proj": 14.1,
+      "proj": 14.0,
       "low": 5.5,
       "high": 26.2,
       "inj": "",
-      "played": false
+      "played": false,
+      "kickoff": "Sun 12:00pm",
+      "fp": "RB6"
      },
      {
       "slot": "WR",
@@ -60,11 +70,13 @@
       "pos": "WR",
       "team": "CIN",
       "opp": "KC",
-      "proj": 15.3,
+      "proj": 15.4,
       "low": 4.9,
       "high": 26.3,
       "inj": "",
-      "played": false
+      "played": false,
+      "kickoff": "Sun 12:00pm",
+      "fp": "WR3"
      },
      {
       "slot": "WR",
@@ -72,11 +84,13 @@
       "pos": "WR",
       "team": "HOU",
       "opp": "WAS",
-      "proj": 6.8,
+      "proj": 6.7,
       "low": 0.6,
-      "high": 15.3,
+      "high": 15.2,
       "inj": "",
-      "played": false
+      "played": false,
+      "kickoff": "Sun 12:00pm",
+      "fp": "WR45"
      },
      {
       "slot": "WR",
@@ -84,11 +98,13 @@
       "pos": "WR",
       "team": "JAX",
       "opp": "PIT",
-      "proj": 6.5,
-      "low": 0.3,
-      "high": 14.8,
+      "proj": 6.4,
+      "low": 0.2,
+      "high": 14.7,
       "inj": "",
-      "played": false
+      "played": false,
+      "kickoff": "Mon 7:15pm",
+      "fp": "WR45"
      },
      {
       "slot": "TE",
@@ -100,7 +116,9 @@
       "low": 3.0,
       "high": 20.3,
       "inj": "",
-      "played": false
+      "played": false,
+      "kickoff": "Sun 3:25pm",
+      "fp": "TE2"
      },
      {
       "slot": "FLEX",
@@ -108,11 +126,13 @@
       "pos": "RB",
       "team": "DET",
       "opp": "TEN",
-      "proj": 9.3,
+      "proj": 9.4,
       "low": 0.0,
-      "high": 23.6,
+      "high": 23.7,
       "inj": "Questionable",
-      "played": false
+      "played": false,
+      "kickoff": "Sun 12:00pm",
+      "fp": "RB8"
      },
      {
       "slot": "K",
@@ -120,11 +140,13 @@
       "pos": "K",
       "team": "CHI",
       "opp": "MIA",
-      "proj": 8.9,
+      "proj": 9.0,
       "low": 4.0,
-      "high": 15.4,
+      "high": 15.5,
       "inj": "",
-      "played": false
+      "played": false,
+      "kickoff": "Sun 12:00pm",
+      "fp": "K6"
      },
      {
       "slot": "DEF",
@@ -132,11 +154,13 @@
       "pos": "DEF",
       "team": "TB",
       "opp": "BAL",
-      "proj": 6.4,
+      "proj": 6.5,
       "low": 2.0,
-      "high": 15.4,
+      "high": 15.5,
       "inj": "",
-      "played": false
+      "played": false,
+      "kickoff": "Sun 12:00pm",
+      "fp": "DEF9"
      }
     ],
     "bench": []
@@ -148,7 +172,7 @@
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
    "recommendation": "add Eagles, drop Buccaneers; add Raiders, drop Buccaneers",
-   "value": "+0.7 pts, $0.58; +0.5 pts, $0.41",
+   "value": "+0.6 pts, $0.50; +0.4 pts, $0.33",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
@@ -157,22 +181,28 @@
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
+    "spots": [
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.20).",
+     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 10.8 (vs 5.3 usually; your next-best fill 9.3). Rest of season he adds 1.7 lineup points ($1.43); on your roster."
+    ],
     "rows": [
      {
       "add": "Eagles",
       "add_pos": "DEF",
       "drop": "Buccaneers",
       "drop_pos": "DEF",
-      "pts": 0.7,
-      "net": 0.58
+      "pts": 0.6,
+      "net": 0.5,
+      "before": "Sun 12:00pm"
      },
      {
       "add": "Raiders",
       "add_pos": "DEF",
       "drop": "Buccaneers",
       "drop_pos": "DEF",
-      "pts": 0.5,
-      "net": 0.41
+      "pts": 0.4,
+      "net": 0.33,
+      "before": "Sun 12:00pm"
      }
     ]
    }
@@ -727,7 +757,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-11T21:42:09+00:00",
-   "age_hours": 0.1,
+   "age_hours": 2.3,
    "limit": "24h",
    "stale": false
   },
@@ -741,15 +771,15 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-11T21:44:14+00:00",
-   "age_hours": 0.1,
+   "as_of": "2026-12-11T23:59:55+00:00",
+   "age_hours": 0.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-11)",
-   "age_hours": 21.8,
+   "age_hours": 24.0,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -757,7 +787,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-11T21:47:15+00:00",
-   "age_hours": 0.0,
+   "age_hours": 2.3,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -966,7 +996,7 @@
     "note": "Kenneth Walker III, Puka Nacua, Kyler Murray, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-11T21:45:32+00:00",
+  "made_at": "2026-12-12T00:01:27+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
