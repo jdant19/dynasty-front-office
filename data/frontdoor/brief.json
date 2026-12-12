@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-12T00:02:40+00:00",
+ "made_at": "2026-12-12T04:07:12+00:00",
  "week": 14,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
    "change": "An injury or inactive report, or a rank jump flagged below.",
-   "made_at": "2026-12-12T00:01:17+00:00",
+   "made_at": "2026-12-12T04:06:01+00:00",
    "headline": "Win chance 63%",
    "detail": {
     "type": "lineup",
@@ -28,9 +28,9 @@
       "pos": "QB",
       "team": "KC",
       "opp": "CIN",
-      "proj": 19.8,
+      "proj": 19.7,
       "low": 9.0,
-      "high": 30.2,
+      "high": 30.0,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -56,7 +56,7 @@
       "pos": "RB",
       "team": "TB",
       "opp": "BAL",
-      "proj": 14.0,
+      "proj": 14.1,
       "low": 5.5,
       "high": 26.2,
       "inj": "",
@@ -70,7 +70,7 @@
       "pos": "WR",
       "team": "CIN",
       "opp": "KC",
-      "proj": 15.4,
+      "proj": 15.3,
       "low": 4.9,
       "high": 26.3,
       "inj": "",
@@ -84,9 +84,9 @@
       "pos": "WR",
       "team": "HOU",
       "opp": "WAS",
-      "proj": 6.7,
+      "proj": 6.8,
       "low": 0.6,
-      "high": 15.2,
+      "high": 15.3,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -98,9 +98,9 @@
       "pos": "WR",
       "team": "JAX",
       "opp": "PIT",
-      "proj": 6.4,
-      "low": 0.2,
-      "high": 14.7,
+      "proj": 6.5,
+      "low": 0.3,
+      "high": 14.8,
       "inj": "",
       "played": false,
       "kickoff": "Mon 7:15pm",
@@ -126,9 +126,9 @@
       "pos": "RB",
       "team": "DET",
       "opp": "TEN",
-      "proj": 9.4,
+      "proj": 9.3,
       "low": 0.0,
-      "high": 23.7,
+      "high": 23.6,
       "inj": "Questionable",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -140,9 +140,9 @@
       "pos": "K",
       "team": "CHI",
       "opp": "MIA",
-      "proj": 9.0,
+      "proj": 8.9,
       "low": 4.0,
-      "high": 15.5,
+      "high": 15.4,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -154,9 +154,9 @@
       "pos": "DEF",
       "team": "TB",
       "opp": "BAL",
-      "proj": 6.5,
+      "proj": 6.4,
       "low": 2.0,
-      "high": 15.5,
+      "high": 15.4,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -172,7 +172,7 @@
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
    "recommendation": "add Eagles, drop Buccaneers; add Raiders, drop Buccaneers",
-   "value": "+0.6 pts, $0.50; +0.4 pts, $0.33",
+   "value": "+0.7 pts, $0.58; +0.5 pts, $0.41",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
@@ -182,7 +182,7 @@
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.20).",
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.12).",
      "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 10.8 (vs 5.3 usually; your next-best fill 9.3). Rest of season he adds 1.7 lineup points ($1.43); on your roster."
     ],
     "rows": [
@@ -191,8 +191,8 @@
       "add_pos": "DEF",
       "drop": "Buccaneers",
       "drop_pos": "DEF",
-      "pts": 0.6,
-      "net": 0.5,
+      "pts": 0.7,
+      "net": 0.58,
       "before": "Sun 12:00pm"
      },
      {
@@ -200,8 +200,8 @@
       "add_pos": "DEF",
       "drop": "Buccaneers",
       "drop_pos": "DEF",
-      "pts": 0.4,
-      "net": 0.33,
+      "pts": 0.5,
+      "net": 0.41,
       "before": "Sun 12:00pm"
      }
     ]
@@ -757,7 +757,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-11T21:42:09+00:00",
-   "age_hours": 2.3,
+   "age_hours": 6.4,
    "limit": "24h",
    "stale": false
   },
@@ -771,23 +771,23 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-11T23:59:55+00:00",
-   "age_hours": 0.0,
+   "as_of": "2026-12-11T21:44:14+00:00",
+   "age_hours": 6.4,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-11)",
-   "age_hours": 24.0,
+   "age_hours": 28.1,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-11T21:47:15+00:00",
-   "age_hours": 2.3,
+   "as_of": "2026-12-12T00:02:40+00:00",
+   "age_hours": 4.1,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -996,11 +996,11 @@
     "note": "Kenneth Walker III, Puka Nacua, Kyler Murray, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-12T00:01:27+00:00",
+  "made_at": "2026-12-12T04:06:05+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-11T21:49:24+00:00",
+  "made_at": "2026-12-12T04:07:11+00:00",
   "weeks_left": [
    14,
    15,
@@ -1969,6 +1969,13 @@
      "p_first": 0.863,
      "p_title": 0.357,
      "exp_payout": 474
+    },
+    {
+     "at": "2026-12-12T04:06",
+     "week": 14,
+     "p_first": 0.863,
+     "p_title": 0.357,
+     "exp_payout": 474
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1977,7 +1984,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-11T21:49:25+00:00",
+  "made_at": "2026-12-12T04:07:11+00:00",
   "years": [
    {
     "season": 2027,

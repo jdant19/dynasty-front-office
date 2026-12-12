@@ -1,6 +1,6 @@
 # Trade deadline: Week 14 (1 week until the Week 14 deadline)
 
-Inputs: projections and simulator as of 2026-12-11; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
+Inputs: projections and simulator as of 2026-12-12; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
 
 **Jordan: PUSH.** A lineup point is worth $0.83 to you this season, 1.6x what it is worth later. 1st 86%, top 4 100%, title 36%, expected payout $474.
 
@@ -49,27 +49,27 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Ryan, Qasim, Max, Ben, Mike
 |---|---|---|
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
-| Chris Brazzell II | 0 | $-4 |
-| Ollie Gordon II | 0 | $-4 |
 | Wan'Dale Robinson | 0 | $-4 |
+| Ollie Gordon II | 0 | $-4 |
+| Chris Brazzell II | 0 | $-4 |
 | Harold Fannin Jr. | 0 | $-2 |
+| Sione Vaki | 0 | $0 |
 | Buccaneers | 1 | $0 |
 | Treylon Burks | 0 | $0 |
-| Deebo Samuel Sr. | 0 | $0 |
-| Sione Vaki | 0 | $0 |
-| Jordan Love | 0 | $0 |
 | Josh Cameron | 1 | $0 |
-| 2029 round 2 | 0 | $18 |
+| Jordan Love | 0 | $0 |
+| Deebo Samuel Sr. | 0 | $0 |
 | 2029 round 3 | 0 | $18 |
+| 2029 round 2 | 0 | $18 |
 | 2028 round 2 | 0 | $21 |
 | 2028 round 3 | 0 | $21 |
-| 2027 round 3 | 0 | $23 |
-| 2027 round 2 (Max's) | 0 | $23 |
 | 2027 round 2 | 0 | $23 |
+| 2027 round 2 (Max's) | 0 | $23 |
 | Parker Washington | 0 | $23 |
+| 2027 round 3 | 0 | $23 |
 | Patrick Mahomes | 1 | $31 |
 | 2029 round 1 | 0 | $57 |
 | 2028 round 1 | 0 | $65 |
 | 2028 round 1 (Max's) | 0 | $65 |
 
-Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-12-10).
+Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-12-12).
