@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-12T21:47:41+00:00",
+ "made_at": "2026-12-12T21:49:57+00:00",
  "week": 14,
  "decisions": [
   {
@@ -556,22 +556,22 @@
  "posture": {
   "p_first": 0.86,
   "p_top4": 1.0,
-  "p_title": 0.356,
+  "p_title": 0.355,
   "exp_payout": 473,
   "mean_wins": 14.4,
   "stance": "push",
   "moved": {
    "since": "2026-12-12",
-   "p_first": -0.01,
-   "p_title": -0.009,
-   "payout": -3
+   "p_first": 0.0,
+   "p_title": -0.001,
+   "payout": 0
   },
   "league": [
    {
     "owner": "Jordan",
     "p_first": 0.86,
     "p_top4": 1.0,
-    "p_title": 0.356,
+    "p_title": 0.355,
     "exp_payout": 473,
     "posture": "push"
    },
@@ -580,31 +580,31 @@
     "p_first": 0.136,
     "p_top4": 0.993,
     "p_title": 0.276,
-    "exp_payout": 282,
+    "exp_payout": 283,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "p_first": 0.001,
     "p_top4": 0.854,
-    "p_title": 0.122,
-    "exp_payout": 114,
+    "p_title": 0.12,
+    "exp_payout": 113,
     "posture": "push"
    },
    {
     "owner": "Zach",
     "p_first": 0.001,
     "p_top4": 0.742,
-    "p_title": 0.16,
-    "exp_payout": 89,
+    "p_title": 0.164,
+    "exp_payout": 90,
     "posture": "push"
    },
    {
     "owner": "Matt",
     "p_first": 0.001,
     "p_top4": 0.381,
-    "p_title": 0.083,
-    "exp_payout": 41,
+    "p_title": 0.08,
+    "exp_payout": 40,
     "posture": "push"
    },
    {
@@ -619,7 +619,7 @@
     "owner": "Qasim",
     "p_first": 0.0,
     "p_top4": 0.008,
-    "p_title": 0.001,
+    "p_title": 0.002,
     "exp_payout": 0,
     "posture": "build"
    },
@@ -786,8 +786,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-12T20:06:08+00:00",
-   "age_hours": 1.7,
+   "as_of": "2026-12-12T21:47:41+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1000,7 +1000,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-12T21:47:40+00:00",
+  "made_at": "2026-12-12T21:49:53+00:00",
   "weeks_left": [
    14,
    15,
@@ -1065,7 +1065,7 @@
     "wins": 14.4,
     "p_first": 0.86,
     "p_top4": 1.0,
-    "p_title": 0.356,
+    "p_title": 0.355,
     "exp_payout": 473,
     "posture": "push"
    },
@@ -1079,8 +1079,8 @@
     "wins": 13.1,
     "p_first": 0.136,
     "p_top4": 0.993,
-    "p_title": 0.276,
-    "exp_payout": 282,
+    "p_title": 0.277,
+    "exp_payout": 283,
     "posture": "push"
    },
    {
@@ -1093,8 +1093,8 @@
     "wins": 11.0,
     "p_first": 0.001,
     "p_top4": 0.854,
-    "p_title": 0.122,
-    "exp_payout": 114,
+    "p_title": 0.12,
+    "exp_payout": 113,
     "posture": "push"
    },
    {
@@ -1107,8 +1107,8 @@
     "wins": 10.8,
     "p_first": 0.001,
     "p_top4": 0.742,
-    "p_title": 0.16,
-    "exp_payout": 89,
+    "p_title": 0.165,
+    "exp_payout": 90,
     "posture": "push"
    },
    {
@@ -1121,8 +1121,8 @@
     "wins": 10.4,
     "p_first": 0.001,
     "p_top4": 0.381,
-    "p_title": 0.083,
-    "exp_payout": 41,
+    "p_title": 0.08,
+    "exp_payout": 40,
     "posture": "push"
    },
    {
@@ -1149,7 +1149,7 @@
     "wins": 7.6,
     "p_first": 0.0,
     "p_top4": 0.008,
-    "p_title": 0.001,
+    "p_title": 0.002,
     "exp_payout": 0,
     "posture": "build"
    },
@@ -1280,7 +1280,7 @@
      "week": 13,
      "p_first": 0.86,
      "p_top4": 1.0,
-     "p_title": 0.356
+     "p_title": 0.355
     }
    ],
    "as_run": [
@@ -2011,6 +2011,13 @@
      "p_first": 0.86,
      "p_title": 0.356,
      "exp_payout": 473
+    },
+    {
+     "at": "2026-12-12T21:49",
+     "week": 14,
+     "p_first": 0.86,
+     "p_title": 0.355,
+     "exp_payout": 473
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -2019,7 +2026,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-12T21:47:40+00:00",
+  "made_at": "2026-12-12T21:49:54+00:00",
   "years": [
    {
     "season": 2027,

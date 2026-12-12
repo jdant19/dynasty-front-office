@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-12T21:47:40+00:00",
+ "made_at": "2026-12-12T21:49:53+00:00",
  "weeks_left": [
   14,
   15,
@@ -64,7 +64,7 @@
    "wins": 14.4,
    "p_first": 0.86,
    "p_top4": 1.0,
-   "p_title": 0.356,
+   "p_title": 0.355,
    "exp_payout": 473,
    "posture": "push"
   },
@@ -78,8 +78,8 @@
    "wins": 13.1,
    "p_first": 0.136,
    "p_top4": 0.993,
-   "p_title": 0.276,
-   "exp_payout": 282,
+   "p_title": 0.277,
+   "exp_payout": 283,
    "posture": "push"
   },
   {
@@ -92,8 +92,8 @@
    "wins": 11.0,
    "p_first": 0.001,
    "p_top4": 0.854,
-   "p_title": 0.122,
-   "exp_payout": 114,
+   "p_title": 0.12,
+   "exp_payout": 113,
    "posture": "push"
   },
   {
@@ -106,8 +106,8 @@
    "wins": 10.8,
    "p_first": 0.001,
    "p_top4": 0.742,
-   "p_title": 0.16,
-   "exp_payout": 89,
+   "p_title": 0.165,
+   "exp_payout": 90,
    "posture": "push"
   },
   {
@@ -120,8 +120,8 @@
    "wins": 10.4,
    "p_first": 0.001,
    "p_top4": 0.381,
-   "p_title": 0.083,
-   "exp_payout": 41,
+   "p_title": 0.08,
+   "exp_payout": 40,
    "posture": "push"
   },
   {
@@ -148,7 +148,7 @@
    "wins": 7.6,
    "p_first": 0.0,
    "p_top4": 0.008,
-   "p_title": 0.001,
+   "p_title": 0.002,
    "exp_payout": 0,
    "posture": "build"
   },
@@ -279,7 +279,7 @@
     "week": 13,
     "p_first": 0.86,
     "p_top4": 1.0,
-    "p_title": 0.356
+    "p_title": 0.355
    }
   ],
   "as_run": [
@@ -1009,6 +1009,13 @@
     "week": 14,
     "p_first": 0.86,
     "p_title": 0.356,
+    "exp_payout": 473
+   },
+   {
+    "at": "2026-12-12T21:49",
+    "week": 14,
+    "p_first": 0.86,
+    "p_title": 0.355,
     "exp_payout": 473
    }
   ],

@@ -2,20 +2,20 @@
 
 Inputs: projections and simulator as of 2026-12-12; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
 
-**Jordan: PUSH.** A lineup point is worth $0.84 to you this season, 1.6x what it is worth later. 1st 86%, top 4 100%, title 36%, expected payout $473.
+**Jordan: PUSH.** A lineup point is worth $0.83 to you this season, 1.6x what it is worth later. 1st 86%, top 4 100%, title 36%, expected payout $473.
 
-Since 2026-12-12: 1st -1%, title -1%, expected payout -3.
+Since 2026-12-12: 1st +0%, title -0%, expected payout -0.
 
 ## Every team's posture
 
 | Team | Posture | This season vs later | Wins | 1st | Top 4 | Title | Expected payout |
 |---|---|---|---|---|---|---|---|
-| Jordan | push | 1.58x | 14.4 | 86% | 100% | 36% | $473 |
-| Johnny | push | 2.17x | 13.1 | 14% | 99% | 28% | $282 |
-| Russ | push | 2.05x | 11.0 | 0% | 85% | 12% | $114 |
-| Zach | push | 2.18x | 10.8 | 0% | 74% | 16% | $89 |
-| Matt | push | 1.57x | 10.4 | 0% | 38% | 8% | $41 |
-| Ryan | build | 0.15x | 8.2 | 0% | 2% | 0% | $1 |
+| Jordan | push | 1.56x | 14.4 | 86% | 100% | 36% | $473 |
+| Johnny | push | 2.11x | 13.1 | 14% | 99% | 28% | $283 |
+| Russ | push | 2.07x | 11.0 | 0% | 85% | 12% | $113 |
+| Zach | push | 2.16x | 10.8 | 0% | 74% | 16% | $90 |
+| Matt | push | 1.56x | 10.4 | 0% | 38% | 8% | $40 |
+| Ryan | build | 0.16x | 8.2 | 0% | 2% | 0% | $1 |
 | Qasim | build | 0.04x | 7.6 | 0% | 1% | 0% | $0 |
 | Max | build | 0.01x | 7.3 | 0% | 0% | 0% | $0 |
 | Ben | build | 0.00x | 5.9 | 0% | 0% | 0% | $0 |
@@ -50,15 +50,15 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Ryan, Qasim, Max, Ben, Mike
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
 | Harold Fannin Jr. | 0 | $-6 |
-| Ollie Gordon II | 0 | $-4 |
 | Chris Brazzell II | 0 | $-4 |
+| Ollie Gordon II | 0 | $-4 |
 | Wan'Dale Robinson | 0 | $-4 |
+| Deebo Samuel Sr. | 0 | $0 |
+| Treylon Burks | 0 | $0 |
 | Josh Cameron | 1 | $0 |
 | Sione Vaki | 0 | $0 |
 | Buccaneers | 1 | $0 |
 | Jordan Love | 0 | $0 |
-| Treylon Burks | 0 | $0 |
-| Deebo Samuel Sr. | 0 | $0 |
 | Parker Washington | 0 | $12 |
 | 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |

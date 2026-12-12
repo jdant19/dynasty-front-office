@@ -496,3 +496,150 @@ Changed since last time: your objections hold up in the data and close almost al
 **Not settled:** league prices by rank assume 2027 teams spend like 2021-26; the $1.12 is a single price for stars and mid-tier alike. The Max deal is in its own conversation (WR3).
 
 Source: decide.offseason (re-run 2026-12-12 07:21 UTC with the fix) and sensitivity runs, 6,000 sims; site snapshot 2026-12-11 21:42 UTC; projections 2026-12-12 00:01 UTC; auction sales 2021-26 by preseason rank (ranks_at_auction.csv); data/processed/analyst_plan_sensitivity_20261212.csv; docs/decisions.md, 2026-12-12.",2026-12-12T08:00:00Z,answered
+strat-20261212080000@2026-12-12T15:10:00Z@you,strat-20261212080000,you,"I want to understand more about why the model's auction prices are supposedly off before we make a change. We did a lot of work, so how did it miss so badly? What part of its underlying logic caused the mismatch? And I need a clearer explanation of why the 2028-29 cap space is off.",2026-12-12T15:10:00Z,answered
+strat-20261212080000@2026-12-12T16:00:00Z@analyst,strat-20261212080000,analyst,"**Do:** Nothing yet: decide whether to fix the two errors below. Nothing in the model has changed.
+**By:** No deadline for the plan; the Max deal is due Monday night.
+**Why:** Both errors favor letting Gibbs go. With both fixed, your plan goes from $86 behind the top plan to about $9 behind.
+
+- **Auction prices:** the formula is right, but it's fed the wrong inputs. It was fit on August rankings, but 2027 prices come from year-ahead projections, which are pulled toward average. Since only points above the starter line cost money, that prices too low: 24% low on 2021-26 auctions.
+- **2028-29 room:** a bookkeeping error from Dec 3. Money spent filling weak roster spots leaves the pot, but the players it buys stay for sale. That halves the price per point ($0.56). Counted properly it's $1.17, about what owners have paid.
+- **Why the work missed them:** neither step was ever back-tested.
+- Fix both?
+
+---
+**1. Auction prices: what the logic does**
+Price = $1 + $1.14 x (expected points above the level that sells for $1-2). The $1.14 was fit on 2020-25 auctions using each August's rankings, and it holds up: fed the August rankings, it predicts $5,024 for the 236 players sold in 2021-26, against $4,793 actually paid.
+
+For 2027, the same formula is fed our projections for next season instead. A year out, nobody knows who next August's RB14 will be, so every projection is pulled toward average, and we pull it 11% more because that's what makes them accurate for points. That's right for predicting points but wrong for predicting price. Price ignores points below the line and charges for every point above it. A player who could be RB8 or RB25 next August will cost about the average of those two prices, which is more than the price of his average projection.
+
+| Check | Predicted | Actually paid |
+|---|---|---|
+| Formula fed August rankings (2021-26, 236 buys) | $5,024 | $4,793 |
+| Same formula fed the year-ahead view (prior August's dynasty ranks) | $3,645 | $4,793 |
+
+Today: Hubbard is our RB14 for 2027 at 171.5 points, so $21. A player ranked RB14 in an August ranking is expected to score 184.6, so $47 by the same formula. Olave (WR9): 175 vs 189 points, $34 vs $51. The tops of the positions are close (Bijan, Chase), which is why stars looked right and the mid-tier didn't.
+
+The gap by tier (grouped by August rank) overstates it somewhat, because risers land in the higher tiers. The total (-24%) is the fairer number.
+
+**Why it was missed:** the auction back-test only ever used August inputs. Nothing checked year-ahead projections against the next August's prices. The Dec 3 fix (Jefferson $21 to $36) was a different error: league-money scaling.
+
+**2. 2028-29 cap room: what the logic does**
+For each later season the model doesn't simulate an auction. It does two steps:
+1. Every team's room first lifts its empty or weak starting spots from the $0 leftovers up to the $1-2 level, at $0.23 a point (added Dec 3).
+2. Whatever room is left is pooled across the league. The price per point = pooled money / points above the $1-2 level among all players not under contract that season. Each team's leftover room / that price is added to its strength.
+
+The error is that step 1 spends money buying players, and that money leaves the pot, but those players' points stay in the pool for step 2:
+
+| 2028 | Amount |
+|---|---|
+| League room | $1,555 |
+| Spent in step 1 | $816 |
+| Left for step 2 | $739 |
+| Talent pool (points above the $1-2 level) | 1,327 |
+| Price now ($739 / 1,327) | $0.56 a point |
+| Price with all room counted ($1,555 / 1,327) | $1.17 a point |
+| What owners paid, 2020-25 | $1.05-1.25 a point |
+
+2029 is the same: $0.58 now, $1.39 counted properly. Before Dec 3 the price was $0.94.
+
+What it does to Gibbs: his 2028 tag is $75 for about 80 points above that level. At $0.56 a point, $75 of room buys about 134 points, so keeping him looks like a loss. At the real price $75 buys about 64, so the tag is a good deal. That's the -$7 vs +$22 in the table above.
+
+**Why it was missed:** the later-season back-test starts from each team's actual August roster, so it never tests how cap room turns into points. One known simplification remains: room turns into points with no roster-spot limit.
+
+**What the fixes would be (not made):** (1) price each 2027 player as the average August price over where his rank could land, then back-test that against 2021-26; (2) take the players bought in step 1 out of the step-2 pool (a bookkeeping fix, no new parameter). My earlier sensitivity ($1.12 a point) is close to what fix 2 gives.
+
+Source: data/processed/analyst_auction_year_ahead_backtest_20261212.csv, analyst_2027_rank_vs_august_20261212.csv, val_auction_lambda.csv; future.strengths() on today's data (site snapshot 2026-12-12 12:41 UTC); docs/decisions.md, 2026-12-12.",2026-12-12T16:00:00Z,answered
+strat-20261212080000@2026-12-12T15:32:00Z@you,strat-20261212080000,you,"Yes, let's make those fixes. I don't want to overfit the pricing. We are going to be wrong on some players; I want to be closer on what a player we think is that caliber should cost.",2026-12-12T15:32:00Z,answered
+strat-20261212080000@2026-12-12T16:45:00Z@analyst,strat-20261212080000,analyst,"**Do:** Keep tag Lamb + match Gibbs, and offer Max your 2027 3rd for Olave + Warren.
+**By:** Monday night (Week 14 trade deadline) for Max; no deadline for the plan.
+**Why:** Fixed, the top three plans are within $8 (yours $226, best $234). The Max deal adds about +$39 under your plan (Max +$8), which puts yours ahead at about $265.
+
+Changed since last time: both fixes are in. ""Let both go"" fell from $316 to $229. Gibbs's 2028 tag comes out about break-even, not the +$22 I said.
+
+- Prices now follow caliber: 2021-26 back-test $5,100 vs $4,793 paid (old method $3,645).
+- Correction: the 2028 double count was only half the gap. Prices now never go below $1.05, the lowest any auction here has paid.
+- The deal is also positive under the top plan (+$12), so it no longer hinges on the plan.
+- A model read, not an offer.
+
+---
+**What changed in the model**
+1. Caliber pricing. A player's 2027-29 price is now what an August player at his projected positional rank costs. His own points are still our projection. The same applies to RFA prices. There is no new parameter: it uses the existing link from August rank to expected points.
+   Back-test (236 auction buys, 2021-26, priced from the previous August's rankings): total $5,100 vs $4,793 paid; per-player error $12.50 (old method $11.70), so it's still wrong on individual players, as you expected, but right on price level.
+   Examples (2027): Hubbard $21 to $47, Jefferson $46 to $80, McCaffrey $66 to $94, Josh Allen $28 to $70. Swift ($21), Olave ($34) and Gibbs ($94) are about unchanged.
+2. Later-season price per point. Players at or below the $1-2 level now leave the pool, since the fill step already paid for them. That alone gave $0.85 (2028) and $0.99 (2029), not the $1.17 I quoted, so the price also never goes below $1.05, the lowest any auction here has cleared at (2024). The old floor was an arbitrary $0.50. It binds in every season, so in practice later seasons are priced at $1.05.
+
+**Plans, three years ($)**
+| Plan | Before | Fixed | 2027 | 2028 | 2029 |
+|---|---|---|---|---|---|
+| Tag Lamb, let Gibbs go | $275 | $234 | $119 | $58 | $57 |
+| Let both go | $316 | $229 | $114 | $58 | $57 |
+| Tag Lamb + match Gibbs (yours) | $230 | $226 | $117 | $52 | $57 |
+| Match Gibbs, Lamb to auction | $214 | $201 | $92 | $52 | $57 |
+Gibbs's likely price is $135 (range $115-135). At a $60 Gibbs price, yours is $265.
+
+**Why Gibbs's 2028 tag is about break-even, not +$22:** caliber pricing also raised the cost of filling empty spots to $0.47 a point (from $0.23). Your 2028 roster has only 8 players under contract, so every dollar goes to filling spots. Gibbs at $75 adds about 146 points over a $0 leftover. The same $75 fills two empty spots with replacement-level starters (about $32 each), worth about 158 points. My +$22 came from raising only the price above replacement and not the fill cost.
+
+**Max deal on the fixed models**
+| Plan | 2027 3rd (you / Max) | Dart + a pick (you / Max) |
+|---|---|---|
+| Tag Lamb + match Gibbs | +$39 / +$8 | +$57 / -$12 |
+| Tag Lamb, let Gibbs go | +$12 / +$8 | +$42 / -$12 |
+The model drops Burks and Love (Vaki stays). Max's side still uses our pick values; under P19 he values a 2nd above a 3rd, so offering the 2nd is your sweetener if he hesitates. It costs you about the same in our model.
+
+**Known limits:** QBs now run high (Allen $70; top QBs have sold for about $26 here, back-test QB total $219 vs $153 paid). Incoming NFL rookies aren't in our ranks, so caliber runs a little high. The 2027 auction is short of money after two stars (later players squeeze to about $22), and you buy first at full price, which is conservative for the plans that keep cap room.
+
+Source: decide.offseason re-run 2026-12-12 15:50 UTC on the fixed models; trades.State.evaluate, 6,000 sims; site snapshot 2026-12-12 12:41 UTC; data/processed/analyst_max_deal_by_plan_20261212b.csv, analyst_auction_year_ahead_backtest_20261212.csv; docs/decisions.md, 2026-12-12; commits 01c44ff and 05c6559.",2026-12-12T16:45:00Z,answered
+strat-20261212080000@2026-12-12T19:05:00Z@you,strat-20261212080000,you,"On the QBs, can the model not see that Allen is an extreme outlier and adjust for that? Can we incorporate the rookies somehow?",2026-12-12T19:05:00Z,answered
+strat-20261212080000@2026-12-12T19:50:00Z@analyst,strat-20261212080000,analyst,"**Do:** Keep tag Lamb + match Gibbs, and offer Max Dart + your 2027 2nd for Olave + Warren; fall back to the 3rd alone.
+**By:** Monday night (Week 14 trade deadline) for Max; no deadline for the plan.
+**Why:** Your plan is $5 behind the top plan ($278 vs $283), a tie. The deal adds +$50 under your plan with Dart (Max +$4), or +$30 for the 3rd (Max +$17).
+
+Changed since last time: both fixes are in. Allen is $36 (was $70). The plans tightened to $5 apart, and Dart + 2nd now works for Max (+$4, was -$12).
+
+- QB: the outlier was one season, not Allen. QB1's slot was set by a single season (409.5 points). The top of every curve now averages at least one season's worth of players.
+- Rookies: our ranks now move down by how many newer-class players ranked above them in 2021-26.
+- Back-test 2021-26: $4,862 vs $4,793 paid.
+- A model read, not an offer.
+
+---
+**1. The QB outlier**
+Caliber pricing gives each player what his rank has historically scored. The QB curve's first step rested on a single season: the August QB1 who scored 409.5 points. So whoever we rank QB1 got that season's price. Allen's own projection is 320.
+The fix is general, not a QB or Allen exception: the top of every position's curve now averages at least one player-season per season of data (6). QB1 and QB2 are now 358.5 points; TE1 goes from 217 to 194; RB and WR tops already averaged 4-6 ranks and don't move.
+2027 prices: Allen $70 to $36, Burrow $28 to $36, Mahomes $28 to $34.
+
+**2. Rookies**
+Our year-ahead ranks only include players we project, so each one ranks a bit higher than he will next August, once the new class is ranked too. I counted, for each August 2021-26, how many players from classes we couldn't have projected ranked at or above each spot:
+| Our rank | 2027 (1 class) | 2028 (2 classes) | 2029 (3 classes) |
+|---|---|---|---|
+| RB12 | RB12.4 | RB14.3 | RB18.8 |
+| RB24 | RB25.9 | RB30.3 | RB38 |
+| WR12 | WR12.2 | WR13.6 | WR16.7 |
+| TE12 | TE12.6 | TE14.5 | TE17.4 |
+That lowers 2028-29 prices for mid-tier veterans (e.g. 2029: Hubbard $21 to $15, Warren $15 to $4). Prices only; points are unchanged, and rookies' own points still come through draft picks.
+
+**Back-test (236 buys, 2021-26, previous August's ranks)**
+| Method | Predicted | Paid |
+|---|---|---|
+| Old year-ahead | $3,645 | $4,793 |
+| Caliber | $5,100 | $4,793 |
+| + pooled curve top | $5,066 | $4,793 |
+| + rookie shift | $4,862 | $4,793 |
+By position now: QB $184 vs $153, RB $2,554 vs $2,564, WR $1,884 vs $1,753, TE $240 vs $323. QBs still run about 20% high and TEs 25% low; I've left those alone rather than add position-specific tuning.
+
+**Plans, three years ($)**
+| Plan | 16:45 run | Now | 2027 | 2028 | 2029 |
+|---|---|---|---|---|---|
+| Tag Lamb, let Gibbs go | $234 | $283 | $122 | $79 | $83 |
+| Tag Lamb + match Gibbs (yours) | $226 | $278 | $119 | $77 | $83 |
+| Let both go | $229 | $271 | $110 | $79 | $83 |
+| Match Gibbs, Lamb to auction | $201 | $257 | $97 | $77 | $83 |
+All plans rose about $50 because lower 2028-29 prices make every team's later seasons cheaper to fill (so your odds rise too). If Gibbs goes for $60, yours is $318, the best of the four.
+
+**Max deal**
+| Plan | 2027 3rd (you / Max) | Dart + 2nd (you / Max) |
+|---|---|---|
+| Tag Lamb + match Gibbs | +$30 / +$17 | +$50 / +$4 |
+| Tag Lamb, let Gibbs go | +$13 / +$9 | +$47 / -$11 |
+Under your plan the model drops Jordan Love and Deebo (Vaki stays). Max's side still uses our pick values; by P19 he values the 2nd more than this shows.
+
+Source: decide.offseason re-run 2026-12-12 19:05 UTC; trades.State.evaluate, 6,000 sims; site snapshot 2026-12-12 17:07 UTC; params_newer_players.csv; data/processed/analyst_max_deal_by_plan_20261212c.csv, analyst_auction_year_ahead_backtest_20261212.csv; docs/decisions.md; commit 1a08462.",2026-12-12T19:50:00Z,answered
