@@ -1,13 +1,13 @@
 # 2027 offseason plan scenarios (Jordan)
 
-Built 2026-12-12T06:17:27+00:00. Expected payout in $; 2028-29 from the three-year outlook.
+Built 2026-12-12T07:21:40+00:00. Expected payout in $; 2028-29 from the three-year outlook.
 
 | Scenario | Gibbs price (range) | Room | 2027 lineup | League rank | Payout 2027 (range) | 1st | Top 4 | Payout 2028 | 2029 | Three years |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Let both go | $138 ($116-138) | $97 | 1774 | 1 | $187 ($111-183) | 23% | 62% | $38 | $27 | $252 |
-| Tag Lamb, let Gibbs go | $138 ($116-138) | $77 | 1746 | 1 | $148 ($138-149) | 17% | 52% | $38 | $27 | $213 |
-| Tag Lamb + match Gibbs | $138 ($116-138) | $-60 | 1699 | 4 | $111 ($104-113) | 12% | 43% | $31 | $27 | $169 |
-| Match Gibbs, Lamb to the auction | $138 ($116-138) | $35 | 1685 | 6 | $97 ($60-123) | 9% | 39% | $31 | $27 | $154 |
+| Let both go | $138 ($116-138) | $97 | 1774 | 1 | $191 ($111-186) | 23% | 63% | $69 | $56 | $316 |
+| Tag Lamb, let Gibbs go | $138 ($116-138) | $77 | 1746 | 1 | $150 ($141-152) | 17% | 53% | $69 | $56 | $275 |
+| Tag Lamb + match Gibbs | $138 ($116-138) | $-60 | 1696 | 4 | $112 ($101-112) | 12% | 42% | $62 | $56 | $230 |
+| Match Gibbs, Lamb to the auction | $138 ($116-138) | $35 | 1685 | 6 | $96 ($60-121) | 9% | 39% | $62 | $56 | $214 |
 
 - **Let both go:** buys Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21), Josh Allen ($28) ($95); after the auction adds Shedeur Sanders, Anthony Richardson, Mac Jones, Jameis Winston.
 - **Tag Lamb, let Gibbs go:** buys Josh Downs ($9), Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21) ($76); after the auction adds Shedeur Sanders, Anthony Richardson, Mac Jones, Jameis Winston.

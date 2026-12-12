@@ -427,3 +427,16 @@ plan is wrong the deal is moot. Scored under all four plans with prices rebuilt 
 (`analyst_max_deal_by_plan_20261212.csv`). Answers on a plan-dependent trade must show it under each plan.
 Gap found (not yet fixed): `pick_points` tiers lump overall picks 10-30, so a 10-team 2nd and 3rd score the same,
 while `val_picks_slots` has round 2 at about twice round 3. Parameter fix pending Jordan's go-ahead.
+
+## Gibbs/Lamb plan: Jordan's objections tested (2026-12-12)
+Jordan doubts the auction prices, doubts the no-Gibbs team is better, and values Gibbs's 2028 tag.
+- Bug fixed: `decide.offseason.scenarios()` built the outlook before rewriting `locked_out_levels.csv`, so Jordan's
+  2028-29 used the Dec 3 fill cost ($0.339) while every other team used the new one ($0.231). The 06:17 table
+  understated all plans by ~$60 and disagreed with the grid (252 vs 316). Now rebuilt after the write, with an assert.
+- Tested, not adopted (needs Jordan's go-ahead, parameters): (a) the 2027 pool priced by what each positional
+  rank sold for in 2021-26 (mid-tier runs $4-15 above the model: Watson WR13 $40 vs $25; Hubbard RB14 $34 vs $21);
+  (b) 2028-29 cap room buying points at about the fitted auction price (P11, $1.12/pt) instead of the outlook's
+  clearing price ($0.56-0.58), which credits room with twice the points stars actually cost. With both, the plans
+  are within $11 (tag Lamb/let Gibbs go $299, tag + match $290, match Gibbs/Lamb to auction $288, let both go $273)
+  vs $316/$275/$230/$214 as is. `analyst_plan_sensitivity_20261212.csv`.
+- Max deal under his plan with (b): 2027 R3 you +$28 / Max +$34; Dart + 2027 R2 you +$42 / Max +$15.

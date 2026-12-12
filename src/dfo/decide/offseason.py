@@ -327,6 +327,13 @@ def scenarios(draws: int = 16) -> pd.DataFrame:
     o = Outlook()
     a = Auction(o)
     locked_out_levels(a)
+    # 2026-12-12: rebuild the outlook after the levels are rewritten. Built before, Jordan's 2028-29 used
+    # the old fill cost ($0.339, Dec 3) while every other team (F.strengths) used the new one ($0.231),
+    # which cut all four plans' 2028-29 payouts by ~$60 in the 12-12 06:17 run (252 vs 316 for one plan).
+    o = Outlook()
+    a.o = o
+    assert abs(o.fill_cost - F.fill_cost()) < 1e-9 and o.locked_repl == F.locked_levels(o.repl), \
+        "plan outlook and league strengths must use the same fill cost and leftover levels"
     p = a.p
     gid = p.index[p.player == "Jahmyr Gibbs"][0]
     lid = p.index[p.player == "CeeDee Lamb"][0]
