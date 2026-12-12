@@ -1,0 +1,37 @@
+pos,rank,player,proj27,unshrunk,model_price,aug_pts_at_rank,price_if_aug
+QB,1,Josh Allen,317.9,328.6,28,409.5,70
+QB,3,Caleb Williams,287.2,298.8,8,312.5,28
+QB,6,Trevor Lawrence,270.3,280.4,4,290.2,13
+QB,9,Dak Prescott,259.4,254.2,3,263.3,4
+QB,12,C.J. Stroud,229.3,244.7,1,242.9,3
+QB,14,Bryce Young,224.8,236.1,1,242.9,3
+QB,18,Lamar Jackson,209.1,194.3,1,229.2,1
+QB,24,Malik Willis,179.8,175.7,0,190.3,1
+QB,30,Kyler Murray,149.0,131.7,0,141.9,0
+RB,1,Bijan Robinson,240.8,251.7,105,231.5,94
+RB,3,James Cook,222.8,233.5,94,231.5,94
+RB,6,Christian McCaffrey,208.2,211.0,66,231.5,94
+RB,9,Javonte Williams,201.5,208.7,58,207.9,65
+RB,12,Chase Brown,184.8,190.2,47,207.9,65
+RB,14,Chuba Hubbard,171.5,178.2,21,184.6,47
+RB,18,Jeremiyah Love,162.4,171.7,21,142.7,21
+RB,24,Cam Skattebo,151.7,142.1,21,138.8,18
+RB,30,Josh Jacobs,128.1,120.1,15,125.8,15
+WR,1,Ja'Marr Chase,227.2,234.4,90,218.6,80
+WR,3,CeeDee Lamb,209.9,219.6,72,218.6,80
+WR,6,Drake London,189.9,199.5,52,218.0,80
+WR,9,Chris Olave,175.3,180.5,34,189.1,51
+WR,12,George Pickens,165.2,170.8,26,176.7,34
+WR,14,Christian Watson,165.0,172.8,25,168.3,34
+WR,18,Nico Collins,160.0,168.7,23,168.3,34
+WR,24,Ladd McConkey,148.7,152.2,21,159.7,23
+WR,30,Makai Lemon,140.7,146.7,19,133.7,15
+TE,1,Trey McBride,174.7,183.7,38,217.0,68
+TE,3,Colston Loveland,144.1,151.7,15,146.9,15
+TE,6,George Kittle,128.0,120.9,15,117.6,4
+TE,9,Tyler Warren,118.2,125.5,5,112.5,2
+TE,12,T.J. Hockenson,102.3,95.1,1,112.5,2
+TE,14,Kenyon Sadiq,97.4,102.1,1,107.4,1
+TE,18,Michael Mayer,88.1,96.1,1,89.3,1
+TE,24,AJ Barner,83.2,83.4,0,78.2,0
+TE,30,Oronde Gadsden II,74.4,76.0,0,69.2,0

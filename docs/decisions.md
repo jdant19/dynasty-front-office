@@ -440,3 +440,20 @@ Jordan doubts the auction prices, doubts the no-Gibbs team is better, and values
   are within $11 (tag Lamb/let Gibbs go $299, tag + match $290, match Gibbs/Lamb to auction $288, let both go $273)
   vs $316/$275/$230/$214 as is. `analyst_plan_sensitivity_20261212.csv`.
 - Max deal under his plan with (b): 2027 R3 you +$28 / Max +$34; Dart + 2027 R2 you +$42 / Max +$15.
+
+## Why the 2027 auction prices and the 2028-29 room were off (diagnosis, 2026-12-12; nothing changed yet)
+Jordan asked how the models missed before any change is made.
+- Auction prices. The price formula (lambda $1.14 a point over the $1-2 level, fit 2020-25) is right on August
+  inputs: fed each August's ranks it predicts $5,024 for 236 buys in 2021-26 vs $4,793 paid. 2027 prices feed it
+  year-ahead projections instead, which are flatter (a year out nobody knows who will be RB14, and the +1 shrink
+  of 0.89 pulls further). Price counts only points above the $1-2 line, so pricing the average projection
+  undercounts the average price. Fed the prior August's dynasty ranks, the same formula predicts $3,645 (-24%).
+  Today: RB14 Hubbard projects 171.5 for 2027 ($21); an August RB14 is expected to score 184.6 ($47 by the same
+  formula). Missed because the auction back-test only ever used August inputs; the year-ahead path was untested.
+  `analyst_auction_year_ahead_backtest_20261212.csv`, `analyst_2027_rank_vs_august_20261212.csv`.
+- 2028-29 room. `future.strengths()` prices points as league room / uncontracted talent. Since the Dec 3 fill step,
+  the room spent lifting weak slots ($816 of $1,555 in 2028) leaves the pot but the players it buys stay in the
+  pool (1,327 points), so the price fell to $0.56. With all room in the pot it is $1.17 (2029 $1.39), in line with
+  the $1.05-1.25 owners paid in 2020-25. The Nov 10 clearing price was $0.94. Missed because the future-strength
+  back-test starts from actual August rosters and never tests room -> points. Also known: room becomes points
+  with no roster-slot limit.
