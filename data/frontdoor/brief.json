@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-12T12:47:26+00:00",
+ "made_at": "2026-12-12T12:49:29+00:00",
  "week": 14,
  "decisions": [
   {
@@ -562,8 +562,8 @@
   "stance": "push",
   "moved": {
    "since": "2026-12-12",
-   "p_first": -0.003,
-   "p_title": -0.001,
+   "p_first": 0.0,
+   "p_title": 0.0,
    "payout": 0
   },
   "league": [
@@ -772,7 +772,7 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-12T12:44:28+00:00",
-   "age_hours": 0.0,
+   "age_hours": 0.1,
    "limit": "36h",
    "stale": false
   },
@@ -786,8 +786,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-12T04:07:12+00:00",
-   "age_hours": 8.7,
+   "as_of": "2026-12-12T12:47:27+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1000,7 +1000,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-12T12:47:25+00:00",
+  "made_at": "2026-12-12T12:49:24+00:00",
   "weeks_left": [
    14,
    15,
@@ -1983,6 +1983,13 @@
      "p_first": 0.86,
      "p_title": 0.356,
      "exp_payout": 473
+    },
+    {
+     "at": "2026-12-12T12:49",
+     "week": 14,
+     "p_first": 0.86,
+     "p_title": 0.356,
+     "exp_payout": 473
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1991,7 +1998,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-12T12:47:26+00:00",
+  "made_at": "2026-12-12T12:49:25+00:00",
   "years": [
    {
     "season": 2027,

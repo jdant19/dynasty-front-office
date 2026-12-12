@@ -408,3 +408,91 @@ strat-20261119180000@2026-12-03T04:55:00Z@analyst,strat-20261119180000,analyst,"
 - The others at $135: Jeanty + Olave +$26, Wilson for a 3rd +$14, Odunze +$1, Jeanty -$4, Nabers -$44, Nabers + Concepcion -$53.
 
 **What would change it:** the RFA spending level, Gibbs's actual price, a top-5 projection for Jefferson, and injuries to Lamb or Gibbs. Your plan (tag Lamb, match Gibbs) stands until you decide. The page card now reads ""Tag Lamb, let Gibbs go"", low confidence. These are model reads, not offers.",2026-12-03T04:55:00Z,answered
+strat-20261119180000@2026-12-12T00:45:00Z@analyst,strat-20261119180000,analyst,"**Do:** Offer Max your 2027 3rd for Chris Olave + Jaylen Warren. Open by offering Dart + your 2027 2nd instead.
+**By:** Monday night, the Week 14 trade deadline.
+**Why:** You +$21 net and Max +$27 at the 3rd, so it works for both; your 1st-place odds go 87% to 92%.
+
+Changed since last time: re-scored today on current rosters and projections. Smaller than the Dec 3 run (+$38), same answer.
+
+- The opening (Dart + 2027 2nd) is +$41 for you but -$3 for Max, so expect him to counter to the 3rd.
+- You need two roster spots. The model drops Deebo and Vaki; keep Vaki (Gibbs's handcuff) and drop Burks or Hutchinson instead (my read, not scored).
+- The Gibbs/Lamb offseason plan is a separate decision; this deal won at every Gibbs price on Dec 3.
+- A model read, not an offer.
+
+---
+| Deal | You | Max | You now / later | 1st place | 2027 / 2028 strength |
+|---|---|---|---|---|---|
+| Olave + Warren for 2027 R3 | +$21 | +$27 | +$10 / +$11 | 87% to 92% | +109 / -41 |
+| Olave + Warren for Dart + 2027 R2 | +$41 | -$3 | +$6 / +$35 | 87% to 91% | +109 / -6 |
+
+Source: trades.State.evaluate, 6,000 sims; site snapshot 2026-12-11 21:42 UTC; projections 2026-12-12 00:01 UTC; data/processed/analyst_strat-20261119180000_rerun_20261211.csv. The 2028 cost is Olave's $45 and Warren's $13 salaries; moving Dart saves his $12-15 a year.",2026-12-12T00:45:00Z,answered
+strat-20261119180000@2026-12-12T06:01:00Z@you,strat-20261119180000,you,"Just from reading this I already catch that it makes no sense Max would counter back from a 2nd to a 3rd. That makes the deal worse for him, so why would he do that. And then again, we are missing the point of the deal. The deal isnt about this year. While I am trying not to give up assets that matter in my title chase this year. I want to prepare for the Gibbs-Lamb over the cap plan. But obviously, if that isnt the right plan, we dont need to be talking about this deal. That is where my conversation within the artifact gets all out of touch.",2026-12-12T06:01:00Z,answered
+strat-20261119180000@2026-12-12T06:30:00Z@analyst,strat-20261119180000,analyst,"**Do:** Nothing yet: first decide if you're keeping tag Lamb + match Gibbs. Only then offer Max the 3rd.
+**By:** Monday night, the Week 14 trade deadline.
+**Why:** Under your plan the deal is you +$23, Max +$27; under any other plan it's you -$10 to -$35.
+
+Changed since last time: I scored the deal only under your plan. You were right: it's a bet on the plan.
+
+- Today the model has your plan at $169 over three years and letting both go at $252. The deal closes $23 of that.
+- The plan ranking flips run to run (low confidence), but tag + match hasn't been first since Nov 24.
+- ""Max counters to the 3rd"" was wrong. His objection to Dart + 2nd is Dart's contract, not the pick.
+- What makes you sure of the plan?
+
+---
+**The deal under each 2027 plan** (net $, this season + 2027-29; you / Max)
+| Plan | For a 2027 R3 | For Dart + 2027 R2 |
+|---|---|---|
+| Tag Lamb + match Gibbs (yours) | +$23 / +$27 | +$44 / -$3 |
+| Tag Lamb, let Gibbs go | -$11 / +$31 | +$21 / $0 |
+| Match Gibbs, Lamb to auction | -$35 / +$31 | +$3 / $0 |
+| Let both go | -$10 / +$31 | +$18 / $0 |
+- This season is worth +$12 to you (R3 version) under every plan. The whole difference is later: Olave ($45) and Warren ($13) in 2028 only pay off when you're over the cap and can't buy a WR3 and flex at auction.
+- The Dart versions stay positive for you under every plan because shedding Dart's $12-15 a year helps anywhere, but they're $0 to -$3 for Max, so he has no reason to take Dart without more.
+
+**The plans today** (decide.offseason re-run 2026-12-12 06:17 UTC; Gibbs at the model's likely $138, range $116-138)
+| Plan | 2027 room | 2027 rank | 3 years |
+|---|---|---|---|
+| Let both go | $97 | 1 | $252 |
+| Tag Lamb, let Gibbs go | $77 | 1 | $213 |
+| Tag Lamb + match Gibbs | -$60 | 4 | $169 |
+| Match Gibbs, Lamb to auction | $35 | 6 | $154 |
+- Your plan plus the deal: about $192 (about $213 if Max took Dart). Still behind.
+- If Gibbs goes for $60, the gap narrows (grid method: tag + match $269 vs let both go $316).
+- First place by run: Nov 24 tag + let Gibbs go; Dec 2 match Gibbs + Lamb to auction; Dec 3 tag + let Gibbs go; today let both go. It hinges on auction prices: letting both go buys Hubbard $21, Watson $25, Swift $21 and Josh Allen $28.
+- What would make your plan right: Gibbs and Lamb's value after 2029 (the model looks three years out), or auction stars costing more than it expects. Tell me which you believe.
+
+**2nd vs 3rd:** you're right that a 2nd is worth more. The trade engine values picks in three slot tiers, and picks 10-30 share one value (44 lineup points), so in a 10-team league every 2nd and 3rd scores the same. League history (val_picks_slots) has round-2 slots at about twice round 3 (45 vs 21 lineup points over three years). A parameter fix, not made yet.
+
+Source: trades.State.evaluate, 6,000 sims, prices rebuilt per plan in separate copies (your owner_plans.yaml untouched); site snapshot 2026-12-11 21:42 UTC; projections 2026-12-12 00:01 UTC; data/processed/analyst_max_deal_by_plan_20261212.csv; decide_offseason_2027.md.",2026-12-12T06:30:00Z,answered
+strat-20261212080000@2026-12-12T07:03:00Z@you,strat-20261212080000,you,"Why I want tag Lamb + match Gibbs: mostly I don't believe the auction prices, or that the team I can assemble without him is better. Part is that Gibbs is a huge value in 2028 on the franchise tag. And part is how unsure even the model is on the best 2027 plan. (Moved here from the WR3 conversation; if we match Gibbs and tag Lamb we should re-evaluate all trades, but this comes first.)",2026-12-12T07:03:00Z,answered
+strat-20261212080000@2026-12-12T08:00:00Z@analyst,strat-20261212080000,analyst,"**Do:** Keep tag Lamb + match Gibbs. With your objections built in, it's tied for best.
+**By:** No deadline for the plan (tags are June-July); the Max deal it supports is due Monday night.
+**Why:** Corrected, your plan is $290 over three years vs $299 for the best alternative (a tie), not $230 vs $316.
+
+Changed since last time: your objections hold up in the data and close almost all of the gap.
+
+- Auction: mid-tier players are $4-15 cheaper in the model than those ranks sold for in 2021-26.
+- 2028: the model buys points with cap room at half what they cost at auction. Fixed, Gibbs's tag is worth +$22 to you, not -$7.
+- Without Gibbs, 2027 is still about $31 better.
+- Shall I build both fixes into the model?
+
+---
+**Three-year payout ($, 2027-29)**
+| Plan | Model as is | League auction prices | 2028-29 room at $1.12/pt | Both fixes |
+|---|---|---|---|---|
+| Tag Lamb, let Gibbs go | $275 | $266 | $308 | $299 |
+| Tag Lamb + match Gibbs (yours) | $230 | $228 | $291 | $290 |
+| Match Gibbs, Lamb to auction | $214 | $226 | $276 | $288 |
+| Let both go | $316 | $240 | $350 | $273 |
+
+**1. Auction prices.** I priced the 2027 pool by what each positional rank actually sold for in 2021-26 (median of sales within 3 ranks). Mid-tier: Watson (WR13) $40 vs the model's $25, Hubbard (RB14) $34 vs $21, Swift (RB19) $24 vs $21. Stars are close: Chase $93 vs $90; Josh Allen is cheaper ($20 vs $28). Gibbs's RFA price drops to $120 from $138. ""Let both go"" falls most ($191 to $115 in 2027): it leaned on cheap mid-tier buys plus winning Puka Nacua as an RFA at $76, because Russ is over the cap and can't match.
+
+**2. The team without him.** Your plan's 2027 lineup is 1,696 (WR3 Robinson at 90, Kittle at flex; you're $60 over the cap, so $0 leftovers only). Tag Lamb + let Gibbs go buys Hubbard, Swift, Watson and Downs for $76: 1,746. At league prices it's 1,740 vs your 1,704. So the no-Gibbs team is still better in 2027 (about $31), but it needs four auction wins.
+
+**3. Gibbs's 2028 tag.** The tag is $75 (top-5 RB salary rule) for the projected RB2 (242 points). Top-2 RBs sold for $83-108 at auction since 2021, so the tag is a discount. The outlook instead turns cap room into points at the league clearing price ($0.56 a point), while the model's own auction fit is $1.12 (principle P11). At $1.12, your 2028 is $105 with Gibbs vs $83 without. After a 2028 tag he can't be designated in 2029 (league rule), so there's no later value missing.
+
+**4. The model's own uncertainty.** First place changed in every run (Nov 24, Dec 2, Dec 3, today). Today's 06:17 table also had a bug: your 2028-29 used a stale fill cost, understating every plan by about $60. Fixed and committed; the table now matches the price grid.
+
+**Not settled:** league prices by rank assume 2027 teams spend like 2021-26; the $1.12 is a single price for stars and mid-tier alike. The Max deal is in its own conversation (WR3).
+
+Source: decide.offseason (re-run 2026-12-12 07:21 UTC with the fix) and sensitivity runs, 6,000 sims; site snapshot 2026-12-11 21:42 UTC; projections 2026-12-12 00:01 UTC; auction sales 2021-26 by preseason rank (ranks_at_auction.csv); data/processed/analyst_plan_sensitivity_20261212.csv; docs/decisions.md, 2026-12-12.",2026-12-12T08:00:00Z,answered
