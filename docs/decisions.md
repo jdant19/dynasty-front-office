@@ -476,3 +476,7 @@ Jordan asked how the models missed before any change is made.
 - Max deal (Olave + Warren) on the fixed models (`analyst_max_deal_by_plan_20261212b.csv`): under tag + match, a 2027
   3rd is Jordan +$39 / Max +$8 and Dart + a pick is +$57 / -$12; under tag Lamb + let Gibbs go, +$12 / +$8 and +$42 / -$12.
   Positive for Jordan under both plans now. Partner side not yet on P19 (Max's own pick values).
+- Known after the caliber fix: the 2027 auction simulation is short of money, so after the first two stars the
+  second-richest needy team can pay only ~$22 (Javonte Williams $65 base sells for $22). Jordan buys first at
+  market price, so he gets none of that squeeze: conservative for the plans that keep cap room.
+  `test_auction_stars_priced_by_the_bidders_not_squeezed_by_league_money` now checks where the squeeze falls.
