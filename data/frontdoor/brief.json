@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-12T07:24:22+00:00",
+ "made_at": "2026-12-12T12:47:26+00:00",
  "week": 14,
  "decisions": [
   {
@@ -8,12 +8,12 @@
    "deadline": "first kickoff of each game window",
    "title": "Week 14 lineup vs Max",
    "recommendation": "QB Patrick Mahomes, RB Chuba Hubbard, RB Bucky Irving, WR Ja'Marr Chase, WR Xavier Hutchinson, WR Josh Cameron, TE George Kittle, FLEX Jahmyr Gibbs, K Cairo Santos, DEF Buccaneers",
-   "value": "win probability 63%",
+   "value": "win probability 66%",
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
    "change": "An injury or inactive report, or a rank jump flagged below.",
-   "made_at": "2026-12-12T04:06:01+00:00",
-   "headline": "Win chance 63%",
+   "made_at": "2026-12-12T12:45:30+00:00",
+   "headline": "Win chance 66%",
    "detail": {
     "type": "lineup",
     "note": "",
@@ -28,9 +28,9 @@
       "pos": "QB",
       "team": "KC",
       "opp": "CIN",
-      "proj": 19.7,
+      "proj": 19.8,
       "low": 9.0,
-      "high": 30.0,
+      "high": 30.2,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -126,9 +126,9 @@
       "pos": "RB",
       "team": "DET",
       "opp": "TEN",
-      "proj": 9.3,
+      "proj": 11.7,
       "low": 0.0,
-      "high": 23.6,
+      "high": 24.9,
       "inj": "Questionable",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -172,18 +172,18 @@
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
    "recommendation": "add Eagles, drop Buccaneers; add Raiders, drop Buccaneers",
-   "value": "+0.7 pts, $0.58; +0.5 pts, $0.41",
+   "value": "+0.7 pts, $0.59; +0.5 pts, $0.42",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-11T21:42:09+00:00",
+   "made_at": "2026-12-12T12:41:52+00:00",
    "headline": "Add Eagles, drop Buccaneers",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.12).",
-     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 10.8 (vs 5.3 usually; your next-best fill 9.3). Rest of season he adds 1.7 lineup points ($1.43); on your roster."
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.11).",
+     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 10.8 (vs 5.3 usually; your next-best fill 9.3). Rest of season he adds 1.5 lineup points ($1.23); on your roster."
     ],
     "rows": [
      {
@@ -192,7 +192,7 @@
       "drop": "Buccaneers",
       "drop_pos": "DEF",
       "pts": 0.7,
-      "net": 0.58,
+      "net": 0.59,
       "before": "Sun 12:00pm"
      },
      {
@@ -201,7 +201,7 @@
       "drop": "Buccaneers",
       "drop_pos": "DEF",
       "pts": 0.5,
-      "net": 0.41,
+      "net": 0.42,
       "before": "Sun 12:00pm"
      }
     ]
@@ -554,64 +554,64 @@
   }
  ],
  "posture": {
-  "p_first": 0.863,
+  "p_first": 0.86,
   "p_top4": 1.0,
-  "p_title": 0.357,
-  "exp_payout": 474,
+  "p_title": 0.356,
+  "exp_payout": 473,
   "mean_wins": 14.4,
   "stance": "push",
   "moved": {
-   "since": "2026-12-11",
-   "p_first": 0.0,
-   "p_title": 0.0,
+   "since": "2026-12-12",
+   "p_first": -0.003,
+   "p_title": -0.001,
    "payout": 0
   },
   "league": [
    {
     "owner": "Jordan",
-    "p_first": 0.863,
+    "p_first": 0.86,
     "p_top4": 1.0,
-    "p_title": 0.357,
-    "exp_payout": 474,
+    "p_title": 0.356,
+    "exp_payout": 473,
     "posture": "push"
    },
    {
     "owner": "Johnny",
-    "p_first": 0.134,
+    "p_first": 0.136,
     "p_top4": 0.993,
-    "p_title": 0.271,
-    "exp_payout": 280,
+    "p_title": 0.276,
+    "exp_payout": 282,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "p_first": 0.001,
-    "p_top4": 0.841,
-    "p_title": 0.12,
-    "exp_payout": 112,
+    "p_top4": 0.854,
+    "p_title": 0.122,
+    "exp_payout": 114,
     "posture": "push"
    },
    {
     "owner": "Zach",
-    "p_first": 0.0,
-    "p_top4": 0.739,
-    "p_title": 0.162,
-    "exp_payout": 91,
+    "p_first": 0.001,
+    "p_top4": 0.742,
+    "p_title": 0.16,
+    "exp_payout": 89,
     "posture": "push"
    },
    {
     "owner": "Matt",
-    "p_first": 0.002,
-    "p_top4": 0.395,
-    "p_title": 0.086,
-    "exp_payout": 42,
+    "p_first": 0.001,
+    "p_top4": 0.381,
+    "p_title": 0.083,
+    "exp_payout": 41,
     "posture": "push"
    },
    {
     "owner": "Ryan",
     "p_first": 0.0,
-    "p_top4": 0.024,
-    "p_title": 0.003,
+    "p_top4": 0.022,
+    "p_title": 0.002,
     "exp_payout": 1,
     "posture": "build"
    },
@@ -626,7 +626,7 @@
    {
     "owner": "Max",
     "p_first": 0.0,
-    "p_top4": 0.0,
+    "p_top4": 0.001,
     "p_title": 0.0,
     "exp_payout": 0,
     "posture": "build"
@@ -684,27 +684,19 @@
    "rental": true
   },
   {
+   "player": "DeVonta Smith",
+   "owner": "Ryan",
+   "pos": "WR",
+   "gain": 28.9,
+   "salary": 51,
+   "rental": true
+  },
+  {
    "player": "Chris Olave",
    "owner": "Max",
    "pos": "WR",
    "gain": 21.5,
    "salary": 15,
-   "rental": false
-  },
-  {
-   "player": "DeVonta Smith",
-   "owner": "Ryan",
-   "pos": "WR",
-   "gain": 20.8,
-   "salary": 51,
-   "rental": true
-  },
-  {
-   "player": "Kenneth Walker III",
-   "owner": "Ben",
-   "pos": "RB",
-   "gain": 20.2,
-   "salary": 67,
    "rental": false
   },
   {
@@ -732,11 +724,19 @@
    "rental": true
   },
   {
-   "player": "Garrett Wilson",
+   "player": "Kenneth Walker III",
+   "owner": "Ben",
+   "pos": "RB",
+   "gain": 18.1,
+   "salary": 67,
+   "rental": false
+  },
+  {
+   "player": "Malik Nabers",
    "owner": "Qasim",
    "pos": "WR",
-   "gain": 14.5,
-   "salary": 51,
+   "gain": 15.4,
+   "salary": 7,
    "rental": false
   }
  ],
@@ -756,8 +756,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-12T05:51:32+00:00",
-   "age_hours": 1.5,
+   "as_of": "2026-12-12T12:41:52+00:00",
+   "age_hours": 0.1,
    "limit": "24h",
    "stale": false
   },
@@ -771,15 +771,15 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-11T21:44:14+00:00",
-   "age_hours": 9.7,
+   "as_of": "2026-12-12T12:44:28+00:00",
+   "age_hours": 0.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-11)",
-   "age_hours": 31.4,
+   "age_hours": 36.8,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -787,7 +787,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-12T04:07:12+00:00",
-   "age_hours": 3.3,
+   "age_hours": 8.7,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -996,11 +996,11 @@
     "note": "Kenneth Walker III, Puka Nacua, Kyler Murray, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-12T04:06:05+00:00",
+  "made_at": "2026-12-12T12:45:35+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-12T04:07:11+00:00",
+  "made_at": "2026-12-12T12:47:25+00:00",
   "weeks_left": [
    14,
    15,
@@ -1015,43 +1015,43 @@
   },
   "projected": {
    "wins": 14.4,
-   "p_win_out": 0.682
+   "p_win_out": 0.689
   },
   "path": [
    {
     "week": 14,
     "opp": "Max",
-    "p_win": 0.676,
-    "me": 126.2,
+    "p_win": 0.684,
+    "me": 127.0,
     "them": 111.6
    },
    {
     "week": 15,
     "opp": "Johnny",
-    "p_win": 0.573,
-    "me": 130.4,
+    "p_win": 0.579,
+    "me": 130.3,
     "them": 123.8
    },
    {
     "week": 16,
     "opp": "Matt",
-    "p_win": 0.7,
-    "me": 133.6,
-    "them": 116.6
+    "p_win": 0.703,
+    "me": 134.4,
+    "them": 116.7
    },
    {
     "week": 17,
     "opp": "Zach",
-    "p_win": 0.604,
-    "me": 134.8,
-    "them": 125.0
+    "p_win": 0.612,
+    "me": 134.4,
+    "them": 125.4
    },
    {
     "week": 18,
     "opp": "Mike",
-    "p_win": 0.857,
-    "me": 133.7,
-    "them": 97.5
+    "p_win": 0.865,
+    "me": 134.2,
+    "them": 97.2
    }
   ],
   "standings": [
@@ -1063,10 +1063,10 @@
     "t": 0,
     "pf": 1947.1,
     "wins": 14.4,
-    "p_first": 0.863,
+    "p_first": 0.86,
     "p_top4": 1.0,
-    "p_title": 0.357,
-    "exp_payout": 474,
+    "p_title": 0.356,
+    "exp_payout": 473,
     "posture": "push"
    },
    {
@@ -1077,10 +1077,10 @@
     "t": 0,
     "pf": 1708.8,
     "wins": 13.1,
-    "p_first": 0.134,
+    "p_first": 0.136,
     "p_top4": 0.993,
-    "p_title": 0.271,
-    "exp_payout": 280,
+    "p_title": 0.276,
+    "exp_payout": 282,
     "posture": "push"
    },
    {
@@ -1092,9 +1092,9 @@
     "pf": 1783.2,
     "wins": 11.0,
     "p_first": 0.001,
-    "p_top4": 0.841,
-    "p_title": 0.119,
-    "exp_payout": 112,
+    "p_top4": 0.854,
+    "p_title": 0.122,
+    "exp_payout": 114,
     "posture": "push"
    },
    {
@@ -1105,10 +1105,10 @@
     "t": 0,
     "pf": 1680.3,
     "wins": 10.8,
-    "p_first": 0.0,
-    "p_top4": 0.739,
-    "p_title": 0.162,
-    "exp_payout": 91,
+    "p_first": 0.001,
+    "p_top4": 0.742,
+    "p_title": 0.16,
+    "exp_payout": 89,
     "posture": "push"
    },
    {
@@ -1119,10 +1119,10 @@
     "t": 0,
     "pf": 1476.1,
     "wins": 10.4,
-    "p_first": 0.002,
-    "p_top4": 0.395,
-    "p_title": 0.086,
-    "exp_payout": 42,
+    "p_first": 0.001,
+    "p_top4": 0.381,
+    "p_title": 0.083,
+    "exp_payout": 41,
     "posture": "push"
    },
    {
@@ -1132,10 +1132,10 @@
     "l": 7,
     "t": 0,
     "pf": 1504.8,
-    "wins": 8.1,
+    "wins": 8.2,
     "p_first": 0.0,
-    "p_top4": 0.024,
-    "p_title": 0.003,
+    "p_top4": 0.022,
+    "p_title": 0.002,
     "exp_payout": 1,
     "posture": "build"
    },
@@ -1146,7 +1146,7 @@
     "l": 8,
     "t": 0,
     "pf": 1450.4,
-    "wins": 7.7,
+    "wins": 7.6,
     "p_first": 0.0,
     "p_top4": 0.008,
     "p_title": 0.001,
@@ -1160,9 +1160,9 @@
     "l": 8,
     "t": 0,
     "pf": 1378.0,
-    "wins": 7.4,
+    "wins": 7.3,
     "p_first": 0.0,
-    "p_top4": 0.0,
+    "p_top4": 0.001,
     "p_title": 0.0,
     "exp_payout": 0,
     "posture": "build"
@@ -1278,9 +1278,9 @@
     },
     {
      "week": 13,
-     "p_first": 0.863,
+     "p_first": 0.86,
      "p_top4": 1.0,
-     "p_title": 0.357
+     "p_title": 0.356
     }
    ],
    "as_run": [
@@ -1976,6 +1976,13 @@
      "p_first": 0.863,
      "p_title": 0.357,
      "exp_payout": 474
+    },
+    {
+     "at": "2026-12-12T12:47",
+     "week": 14,
+     "p_first": 0.86,
+     "p_title": 0.356,
+     "exp_payout": 473
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1984,33 +1991,33 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-12T04:07:11+00:00",
+  "made_at": "2026-12-12T12:47:26+00:00",
   "years": [
    {
     "season": 2027,
     "contracted": 11,
     "committed": 314,
     "cap_room": -60,
-    "strength": 1710,
-    "rank": 5,
-    "p_first": 0.118,
-    "p_top4": 0.431,
-    "exp_payout": 113,
+    "strength": 1704,
+    "rank": 4,
+    "p_first": 0.119,
+    "p_top4": 0.423,
+    "exp_payout": 112,
     "note": "over the cap through the last RFA match (allowed); nothing bought at auction, $0 leftovers only",
     "released": "",
-    "source": "auction simulation, 2026-12-03"
+    "source": "auction simulation, 2026-12-12"
    },
    {
     "season": 2028,
     "contracted": 8,
     "committed": 175,
     "cap_room": 115,
-    "strength": 1828,
+    "strength": 1912,
     "rank": 7,
-    "league_median": 1920,
-    "p_first": 0.034,
-    "p_top4": 0.225,
-    "exp_payout": 58,
+    "league_median": 1979,
+    "p_first": 0.056,
+    "p_top4": 0.297,
+    "exp_payout": 62,
     "note": "",
     "released": "",
     "source": "three-year outlook"
@@ -2020,12 +2027,12 @@
     "contracted": 5,
     "committed": 112,
     "cap_room": 175,
-    "strength": 1829,
+    "strength": 1906,
     "rank": 9,
-    "league_median": 1932,
-    "p_first": 0.032,
-    "p_top4": 0.21,
-    "exp_payout": 50,
+    "league_median": 1980,
+    "p_first": 0.047,
+    "p_top4": 0.251,
+    "exp_payout": 56,
     "note": "",
     "released": "",
     "source": "three-year outlook"
@@ -2361,48 +2368,48 @@
    ],
    "scenarios": [
     {
+     "scenario": "Let both go",
+     "payout_2027": 191,
+     "payout_3yr": 316,
+     "room_2027": 97,
+     "gibbs": "$138 ($116-138)",
+     "gibbs_to": "Zach"
+    },
+    {
      "scenario": "Tag Lamb, let Gibbs go",
-     "payout_2027": 144,
-     "payout_3yr": 267,
-     "room_2027": 74,
+     "payout_2027": 150,
+     "payout_3yr": 275,
+     "room_2027": 77,
      "gibbs": "$138 ($116-138)",
      "gibbs_to": "Zach"
     },
     {
      "scenario": "Tag Lamb + match Gibbs",
-     "payout_2027": 113,
-     "payout_3yr": 220,
+     "payout_2027": 112,
+     "payout_3yr": 230,
      "room_2027": -60,
      "gibbs": "$138 ($116-138)",
      "gibbs_to": "Jordan"
     },
     {
-     "scenario": "Let both go",
-     "payout_2027": 84,
-     "payout_3yr": 207,
-     "room_2027": 38,
-     "gibbs": "$138 ($116-138)",
-     "gibbs_to": "Zach"
-    },
-    {
      "scenario": "Match Gibbs, Lamb to the auction",
-     "payout_2027": 84,
-     "payout_3yr": 192,
+     "payout_2027": 96,
+     "payout_3yr": 214,
      "room_2027": 35,
      "gibbs": "$138 ($116-138)",
      "gibbs_to": "Jordan"
     }
    ],
-   "chosen": "Tag Lamb, let Gibbs go",
-   "made_at": "2026-12-03T04:36:32+00:00"
+   "chosen": "Let both go",
+   "made_at": "2026-12-12T07:21:40+00:00"
   },
   "picks": [
    {
     "year": 2027,
     "round": 2,
     "original": "Jordan",
-    "slot": 9.9,
-    "overall": 19.9,
+    "slot": 9.8,
+    "overall": 19.8,
     "tier": "10-30",
     "points": 44
    },
@@ -2419,8 +2426,8 @@
     "year": 2027,
     "round": 3,
     "original": "Jordan",
-    "slot": 9.9,
-    "overall": 29.9,
+    "slot": 9.8,
+    "overall": 29.8,
     "tier": "10-30",
     "points": 44
    },

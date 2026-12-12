@@ -1,31 +1,31 @@
 {
- "made_at": "2026-12-12T04:07:11+00:00",
+ "made_at": "2026-12-12T12:47:26+00:00",
  "years": [
   {
    "season": 2027,
    "contracted": 11,
    "committed": 314,
    "cap_room": -60,
-   "strength": 1710,
-   "rank": 5,
-   "p_first": 0.118,
-   "p_top4": 0.431,
-   "exp_payout": 113,
+   "strength": 1704,
+   "rank": 4,
+   "p_first": 0.119,
+   "p_top4": 0.423,
+   "exp_payout": 112,
    "note": "over the cap through the last RFA match (allowed); nothing bought at auction, $0 leftovers only",
    "released": "",
-   "source": "auction simulation, 2026-12-03"
+   "source": "auction simulation, 2026-12-12"
   },
   {
    "season": 2028,
    "contracted": 8,
    "committed": 175,
    "cap_room": 115,
-   "strength": 1828,
+   "strength": 1912,
    "rank": 7,
-   "league_median": 1920,
-   "p_first": 0.034,
-   "p_top4": 0.225,
-   "exp_payout": 58,
+   "league_median": 1979,
+   "p_first": 0.056,
+   "p_top4": 0.297,
+   "exp_payout": 62,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -35,12 +35,12 @@
    "contracted": 5,
    "committed": 112,
    "cap_room": 175,
-   "strength": 1829,
+   "strength": 1906,
    "rank": 9,
-   "league_median": 1932,
-   "p_first": 0.032,
-   "p_top4": 0.21,
-   "exp_payout": 50,
+   "league_median": 1980,
+   "p_first": 0.047,
+   "p_top4": 0.251,
+   "exp_payout": 56,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -376,48 +376,48 @@
   ],
   "scenarios": [
    {
+    "scenario": "Let both go",
+    "payout_2027": 191,
+    "payout_3yr": 316,
+    "room_2027": 97,
+    "gibbs": "$138 ($116-138)",
+    "gibbs_to": "Zach"
+   },
+   {
     "scenario": "Tag Lamb, let Gibbs go",
-    "payout_2027": 144,
-    "payout_3yr": 267,
-    "room_2027": 74,
+    "payout_2027": 150,
+    "payout_3yr": 275,
+    "room_2027": 77,
     "gibbs": "$138 ($116-138)",
     "gibbs_to": "Zach"
    },
    {
     "scenario": "Tag Lamb + match Gibbs",
-    "payout_2027": 113,
-    "payout_3yr": 220,
+    "payout_2027": 112,
+    "payout_3yr": 230,
     "room_2027": -60,
     "gibbs": "$138 ($116-138)",
     "gibbs_to": "Jordan"
    },
    {
-    "scenario": "Let both go",
-    "payout_2027": 84,
-    "payout_3yr": 207,
-    "room_2027": 38,
-    "gibbs": "$138 ($116-138)",
-    "gibbs_to": "Zach"
-   },
-   {
     "scenario": "Match Gibbs, Lamb to the auction",
-    "payout_2027": 84,
-    "payout_3yr": 192,
+    "payout_2027": 96,
+    "payout_3yr": 214,
     "room_2027": 35,
     "gibbs": "$138 ($116-138)",
     "gibbs_to": "Jordan"
    }
   ],
-  "chosen": "Tag Lamb, let Gibbs go",
-  "made_at": "2026-12-03T04:36:32+00:00"
+  "chosen": "Let both go",
+  "made_at": "2026-12-12T07:21:40+00:00"
  },
  "picks": [
   {
    "year": 2027,
    "round": 2,
    "original": "Jordan",
-   "slot": 9.9,
-   "overall": 19.9,
+   "slot": 9.8,
+   "overall": 19.8,
    "tier": "10-30",
    "points": 44
   },
@@ -434,8 +434,8 @@
    "year": 2027,
    "round": 3,
    "original": "Jordan",
-   "slot": 9.9,
-   "overall": 29.9,
+   "slot": 9.8,
+   "overall": 29.8,
    "tier": "10-30",
    "points": 44
   },
