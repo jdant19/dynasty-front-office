@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-12T04:07:12+00:00",
+ "made_at": "2026-12-12T06:25:10+00:00",
  "week": 14,
  "decisions": [
   {
@@ -541,13 +541,13 @@
    "kind": "Offseason plan",
    "deadline": "2027 designation day",
    "title": "2027 designations",
-   "recommendation": "Tag Lamb, let Gibbs go",
-   "value": "$144 expected 2027 payout, $267 over three years",
+   "recommendation": "Let both go",
+   "value": "$187 expected 2027 payout, $252 over three years",
    "confidence": "low",
    "reason": "Played through RFA bidding and the auction with every owner's likely plan.",
    "change": "Other owners' plans (review them), Gibbs's RFA price, the ESPN ranking order.",
-   "made_at": "2026-12-03T04:36:32+00:00",
-   "headline": "$267 over three years",
+   "made_at": "2026-12-12T06:17:27+00:00",
+   "headline": "$252 over three years",
    "detail": {
     "type": "offseason"
    }
@@ -756,8 +756,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-11T21:42:09+00:00",
-   "age_hours": 6.4,
+   "as_of": "2026-12-12T05:51:32+00:00",
+   "age_hours": 0.6,
    "limit": "24h",
    "stale": false
   },
@@ -772,22 +772,22 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-11T21:44:14+00:00",
-   "age_hours": 6.4,
+   "age_hours": 8.7,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-11)",
-   "age_hours": 28.1,
+   "age_hours": 30.4,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-12T00:02:40+00:00",
-   "age_hours": 4.1,
+   "as_of": "2026-12-12T04:07:12+00:00",
+   "age_hours": 2.3,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
