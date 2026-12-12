@@ -457,3 +457,22 @@ Jordan asked how the models missed before any change is made.
   the $1.05-1.25 owners paid in 2020-25. The Nov 10 clearing price was $0.94. Missed because the future-strength
   back-test starts from actual August rosters and never tests room -> points. Also known: room becomes points
   with no roster-slot limit.
+
+## Fixes made (Jordan 2026-12-12: "closer on what a player we think is that caliber should cost", no overfitting)
+- Future auction prices by caliber (`prices.caliber_points`): a player's 2027-29 price is the formula applied to
+  what an August player at his projected positional rank is expected to score. His own points stay our projection.
+  Same for the market price, the hold cost and RFA prices in the designation planner (`rights.py`). No new parameter.
+  Back-test 2021-26: $5,100 predicted vs $4,793 paid (old year-ahead method $3,645); per-player error 12.5 vs 11.7.
+  Effects: Hubbard $21 -> $47, Jefferson $46 -> $80, Josh Allen $28 -> $70, McCaffrey $66 -> $94; Swift, Olave and
+  Gibbs about unchanged. The isotonic curve has plateaus (WR1-6 all $80). QBs run high (back-test: $219 vs $153 paid).
+- Later-season clearing price (`future.strengths`): players projected at or below replacement leave the pool (the
+  fill step already paid for them; they held 455 of 1,327 points in 2028), and the price never goes below the
+  lowest real auction here ($1.045, 2024). Correction to the diagnosis above: removing the double count alone
+  gives $0.85 (2028) and $0.99 (2029), not $1.17, so the floor binds in every season. Fill cost rose from $0.231
+  to $0.467 a point with caliber prices.
+- Plans re-ranked (15:50 UTC): tag Lamb, let Gibbs go $234; let both go $229; tag + match $226; match Gibbs, Lamb to
+  auction $201 (was $316/$275/$230/$214). The 2028 Gibbs tag is about break-even ($52 vs $58), not the +$22 of the
+  earlier sensitivity: Jordan's 2028 roster has so many open spots that $75 fills two at replacement level.
+- Max deal (Olave + Warren) on the fixed models (`analyst_max_deal_by_plan_20261212b.csv`): under tag + match, a 2027
+  3rd is Jordan +$39 / Max +$8 and Dart + a pick is +$57 / -$12; under tag Lamb + let Gibbs go, +$12 / +$8 and +$42 / -$12.
+  Positive for Jordan under both plans now. Partner side not yet on P19 (Max's own pick values).

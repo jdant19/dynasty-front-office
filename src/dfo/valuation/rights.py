@@ -62,7 +62,7 @@ def _paths(x, y0: int, first_rights: set[str], last_salary: int, rookie: bool, t
         opts.append(("mle", {FUTURE[i0 + j]: ext[j] for j in range(min(3, len(FUTURE) - i0))}))
     if "rfa" in rights:
         price = max(rfa_starting_bid(max(last_salary, 0)),
-                    money(1 + rfa_ppp.get(x.pos, 1.5) * float(x[f"por_{y0}"])))
+                    money(1 + rfa_ppp.get(x.pos, 1.5) * float(x[f"por_price_{y0}"])))   # price from his caliber (prices.caliber_points)
         for length in range(1, 5):
             sched = salary_schedule(price, length)
             sal = {FUTURE[i0 + j]: sched[j] for j in range(min(length, len(FUTURE) - i0))}

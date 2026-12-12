@@ -1,10 +1,10 @@
 pick,fc_value,fc_reference,use_dollars,use_low_90,use_high_90,reference_minus_use,if_a_buyer_paid_fc
-2027 1st (Early),5021,122.7,87.2,68.6,157.0,35.5,close call
-2027 1st (Mid),3306,52.4,36.3,34.5,67.8,16.1,close call
-2027 1st (Late),2599,41.6,30.0,20.3,58.1,11.6,close call
-2027 2nd (Early),2131,33.4,21.3,15.0,38.3,12.1,close call
-2027 2nd (Mid),1806,17.0,17.3,12.7,29.5,-0.3,close call
-2027 2nd (Late),1513,12.3,17.3,11.3,27.7,-5.0,close call
-2027 3rd (Early),1289,7.6,9.0,6.6,18.6,-1.4,close call
-2027 3rd (Mid),1115,7.6,4.8,3.5,12.4,2.8,close call
-2027 3rd (Late),1004,6.3,1.6,0.0,3.7,4.7,sell
+2027 1st (Early),5037,170.7,87.2,68.6,157.0,83.5,sell
+2027 1st (Mid),3316,64.0,36.3,34.5,67.8,27.7,close call
+2027 1st (Late),2571,48.1,30.0,20.3,58.1,18.1,close call
+2027 2nd (Early),2079,32.0,21.3,15.0,38.3,10.7,close call
+2027 2nd (Mid),1736,19.0,17.3,12.7,29.5,1.7,close call
+2027 2nd (Late),1460,19.0,17.3,11.3,27.7,1.7,close call
+2027 3rd (Early),1250,11.7,9.0,6.6,18.6,2.7,close call
+2027 3rd (Mid),1084,9.3,4.8,3.5,12.4,4.5,close call
+2027 3rd (Late),984,7.8,1.6,0.0,3.7,6.2,sell

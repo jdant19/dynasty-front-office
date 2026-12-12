@@ -1,17 +1,17 @@
 made_at,scenario,gibbs_price,gibbs_opening_bid,gibbs_goes_to,room_2027,bought,spent,lineup_2027,rank_2027,payout_2027,p_first_2027,payout_2028,payout_2029,payout_3yr
-2026-12-12T07:22:45+00:00,Tag Lamb + match Gibbs,60,9,Jordan,18,Jalen Coker ($18),18,1745.7,1,151,0.174,62,56,269
-2026-12-12T07:22:45+00:00,Tag Lamb + match Gibbs,85,9,Jordan,-7,,0,1696.3,4,112,0.119,62,56,230
-2026-12-12T07:22:45+00:00,Tag Lamb + match Gibbs,110,9,Jordan,-32,,0,1696.3,4,112,0.119,62,56,230
-2026-12-12T07:22:45+00:00,Tag Lamb + match Gibbs,135,9,Jordan,-57,,0,1696.3,4,112,0.119,62,56,230
-2026-12-12T07:22:45+00:00,"Match Gibbs, Lamb to the auction",60,9,Jordan,113,"Stefon Diggs ($3), Josh Downs ($9), Nico Collins ($23), Chuba Hubbard ($21), Christian Watson ($25), Josh Allen ($28)",109,1800.3,1,209,0.264,62,56,327
-2026-12-12T07:22:45+00:00,"Match Gibbs, Lamb to the auction",85,9,Jordan,88,"Stefon Diggs ($3), Josh Downs ($9), Nico Collins ($23), Chuba Hubbard ($21), Christian Watson ($25)",81,1765.3,1,167,0.198,62,56,285
-2026-12-12T07:22:45+00:00,"Match Gibbs, Lamb to the auction",110,9,Jordan,63,"Stefon Diggs ($3), Chuba Hubbard ($21), Jalen Coker ($18), Christian Watson ($25)",67,1744.3,1,145,0.162,62,56,263
-2026-12-12T07:22:45+00:00,"Match Gibbs, Lamb to the auction",135,9,Jordan,38,"Christian Watson ($25), Josh Downs ($9)",34,1684.6,6,96,0.092,62,56,214
-2026-12-12T07:22:45+00:00,"Tag Lamb, let Gibbs go",60,9,Zach,77,"Josh Downs ($9), Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21)",76,1745.5,1,150,0.172,69,56,275
-2026-12-12T07:22:45+00:00,"Tag Lamb, let Gibbs go",85,9,Zach,77,"Josh Downs ($9), Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21)",76,1745.5,1,150,0.172,69,56,275
-2026-12-12T07:22:45+00:00,"Tag Lamb, let Gibbs go",110,9,Zach,77,"Josh Downs ($9), Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21)",76,1745.5,1,150,0.172,69,56,275
-2026-12-12T07:22:45+00:00,"Tag Lamb, let Gibbs go",135,9,Zach,77,"Josh Downs ($9), Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21)",76,1745.5,1,150,0.172,69,56,275
-2026-12-12T07:22:45+00:00,Let both go,60,9,Zach,97,"Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21), Josh Allen ($28)",95,1773.9,1,191,0.234,69,56,316
-2026-12-12T07:22:45+00:00,Let both go,85,9,Zach,97,"Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21), Josh Allen ($28)",95,1773.9,1,191,0.234,69,56,316
-2026-12-12T07:22:45+00:00,Let both go,110,9,Zach,97,"Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21), Josh Allen ($28)",95,1773.9,1,191,0.234,69,56,316
-2026-12-12T07:22:45+00:00,Let both go,135,9,Zach,97,"Chuba Hubbard ($21), Christian Watson ($25), D'Andre Swift ($21), Josh Allen ($28)",95,1773.9,1,191,0.234,69,56,316
+2026-12-12T15:52:04+00:00,Tag Lamb + match Gibbs,60,9,Jordan,18,Josh Downs ($15),15,1752.5,2,156,0.181,52,57,265
+2026-12-12T15:52:04+00:00,Tag Lamb + match Gibbs,85,9,Jordan,-7,,0,1707.0,3,117,0.118,52,57,226
+2026-12-12T15:52:04+00:00,Tag Lamb + match Gibbs,110,9,Jordan,-32,,0,1707.0,3,117,0.118,52,57,226
+2026-12-12T15:52:04+00:00,Tag Lamb + match Gibbs,135,9,Jordan,-57,,0,1707.0,3,117,0.118,52,57,226
+2026-12-12T15:52:04+00:00,"Match Gibbs, Lamb to the auction",60,9,Jordan,113,"Ja'Marr Chase ($76), Nico Collins ($34)",110,1790.1,1,192,0.236,52,57,301
+2026-12-12T15:52:04+00:00,"Match Gibbs, Lamb to the auction",85,9,Jordan,88,"Jalen Coker ($20), D'Andre Swift ($21), Nico Collins ($34), Isaiah Likely ($15)",90,1752.5,3,156,0.176,52,57,265
+2026-12-12T15:52:04+00:00,"Match Gibbs, Lamb to the auction",110,9,Jordan,63,"Josh Downs ($15), Jalen Coker ($20), D'Andre Swift ($21)",56,1716.4,4,121,0.123,52,57,230
+2026-12-12T15:52:04+00:00,"Match Gibbs, Lamb to the auction",135,9,Jordan,38,"Josh Downs ($15), Jalen Coker ($20)",35,1680.5,5,92,0.083,52,57,201
+2026-12-12T15:52:04+00:00,"Tag Lamb, let Gibbs go",60,9,Mike,77,"D'Andre Swift ($21), Nico Collins ($34), Jalen Coker ($20)",75,1723.0,3,125,0.125,58,57,240
+2026-12-12T15:52:04+00:00,"Tag Lamb, let Gibbs go",85,9,Mike,77,"D'Andre Swift ($21), Nico Collins ($34), Jalen Coker ($20)",75,1723.0,3,126,0.126,58,57,241
+2026-12-12T15:52:04+00:00,"Tag Lamb, let Gibbs go",110,9,Mike,77,"D'Andre Swift ($21), Nico Collins ($34), Jalen Coker ($20)",75,1723.0,3,121,0.116,58,57,236
+2026-12-12T15:52:04+00:00,"Tag Lamb, let Gibbs go",135,9,Mike,74,"D'Andre Swift ($21), Nico Collins ($34), Jalen Coker ($20)",75,1723.0,3,119,0.114,58,57,234
+2026-12-12T15:52:04+00:00,Let both go,60,9,Mike,79,"D'Andre Swift ($21), Nico Collins ($34), Jalen Coker ($20)",75,1707.3,5,116,0.118,58,57,231
+2026-12-12T15:52:04+00:00,Let both go,85,9,Mike,79,"D'Andre Swift ($21), Nico Collins ($34), Jalen Coker ($20)",75,1707.3,4,114,0.113,58,57,229
+2026-12-12T15:52:04+00:00,Let both go,110,9,Mike,79,"D'Andre Swift ($21), Nico Collins ($34), Jalen Coker ($20)",75,1707.3,4,112,0.114,58,57,227
+2026-12-12T15:52:04+00:00,Let both go,135,9,Mike,76,"D'Andre Swift ($21), Nico Collins ($34), Jalen Coker ($20)",75,1707.3,5,114,0.117,58,57,229

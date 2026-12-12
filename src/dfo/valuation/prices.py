@@ -65,6 +65,25 @@ FUTURE = [2027, 2028, 2029]          # horizon: this season and the next three (
 SNAP = ROOT / "data" / "snapshots"
 
 
+def caliber_points(pos: pd.Series, points: pd.Series, ev: ExpectedValue) -> pd.Series:
+    """What an August player of the same caliber is expected to score: rank each player within his
+    position by our projection for that season, then take the points the August ranking at that rank
+    has historically meant (k = 0 relation). Used for PRICES only; a player's own points stay ours.
+
+    Why (Jordan 2026-12-12, "closer on what a player we think is that caliber should cost"): a year out
+    every projection is pulled toward average, and price counts only points above the $1-2 level, so
+    pricing the average projection undercounts the price. Back-test 2021-26 (236 auction buys, priced
+    from the previous August's dynasty rank, season left out): projections $3,645, caliber $5,100,
+    paid $4,793 (analyst_auction_year_ahead_backtest_20261212.csv). Known bias: incoming NFL rookies
+    are not in our ranks, so caliber runs a little high. K/DEF keep their own points (streamed)."""
+    out = points.copy()
+    skill = pos.isin(["QB", "RB", "WR", "TE"]) & points.notna()
+    if skill.any():
+        rank = points[skill].groupby(pos[skill]).rank(ascending=False, method="first")
+        out[skill] = ev.predict(pos[skill], rank, 0).points.to_numpy()
+    return out
+
+
 def trajectory(fut: pd.DataFrame) -> pd.DataFrame:
     """Points for 2028-2029: next season's points per game carried forward by the position's aging
     curve (aging.py), times the expected games the projections give for that season. Next season is
@@ -213,8 +232,10 @@ def build() -> pd.DataFrame:
         m = skill & pts.notna()
         pts[m] = calibrate.shrink(pts[m], base.pos[m], f"+{k}")
         base[f"proj_points_{y}"] = pts
-        base[f"por_{y}"] = ev.por_from_points(base.pos, pts.fillna(0), k)
-        base[f"value_{y}"] = lam * base[f"por_{y}"]
+        base[f"por_{y}"] = ev.por_from_points(base.pos, pts.fillna(0), k)        # his points: talent
+        cal = caliber_points(base.pos, pts, ev)
+        base[f"por_price_{y}"] = ev.por_from_points(base.pos, cal.fillna(0), k).where(pts.notna(), 0.0)
+        base[f"value_{y}"] = lam * base[f"por_price_{y}"]                      # price: his caliber
         base[f"lineup_{y}"] = lv(base.pos, pts.fillna(0))
 
     # ---- contracts
@@ -253,7 +274,7 @@ def build() -> pd.DataFrame:
         rights_val.append(rv)
         keep_years.append(end)
         # cost to hold him through the horizon: his salaries, then the going auction price
-        hold_cost.append(sum(h ** (i + 1) * (sals[i] if i < end else 1 + lam * x[f"por_{FUTURE[i]}"])
+        hold_cost.append(sum(h ** (i + 1) * (sals[i] if i < end else 1 + lam * x[f"por_price_{FUTURE[i]}"])
                              for i in range(len(FUTURE))))
     base["rights_value"] = rights_val
     base["contract_years_left"] = keep_years
@@ -262,7 +283,7 @@ def build() -> pd.DataFrame:
 
     # ---- market
     nxt = FUTURE[0]
-    base["market_auction"] = 1 + lam * base[f"por_{nxt}"]
+    base["market_auction"] = 1 + lam * base[f"por_price_{nxt}"]
     fc = fantasycalc()
     base = base.merge(fc[["player_id", "fc_value"]], on="player_id", how="left")
     free_value = base.value_2026 + sum(h ** k * base[f"value_{y}"] for k, y in enumerate(FUTURE, start=1))

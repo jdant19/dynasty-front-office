@@ -1,22 +1,22 @@
 owner,player,pos,salary_2026,your_lineup_gain,payout_now,rental,later_value_to_him
-Qasim,Justin Jefferson,WR,92,31.5,26,True,0
+Qasim,Justin Jefferson,WR,92,31.5,26,False,0
 Ryan,DeVonta Smith,WR,51,28.9,24,True,0
 Max,Chris Olave,WR,15,21.5,18,False,8
-Ryan,Carnell Tate,WR,5,20.1,17,False,57
+Ryan,Carnell Tate,WR,5,20.1,17,False,69
 Ryan,George Pickens,WR,71,19.6,16,False,-22
 Max,Nico Collins,WR,91,19.3,16,True,0
-Ben,Kenneth Walker III,RB,67,18.1,15,False,8
+Ben,Kenneth Walker III,RB,67,18.1,15,False,-1
 Qasim,Malik Nabers,WR,7,15.4,13,False,37
 Qasim,Garrett Wilson,WR,51,14.5,12,False,-8
-Ryan,Rome Odunze,WR,7,13.9,12,False,39
+Ryan,Rome Odunze,WR,7,13.9,12,False,37
 Mike,DJ Moore,WR,22,12.2,10,False,-23
 Ben,Emeka Egbuka,WR,6,10.7,9,False,26
-Qasim,KC Concepcion,WR,5,8.2,7,False,57
+Qasim,KC Concepcion,WR,5,8.2,7,False,52
 Mike,Khalil Shakir,WR,5,8.0,7,False,-3
 Ryan,Dak Prescott,QB,2,7.8,7,False,-4
 Qasim,DK Metcalf,WR,3,5.8,5,False,-3
-Ryan,Denzel Boston,WR,3,4.5,4,False,53
-Ryan,Jaylen Waddle,WR,29,4.1,3,False,-29
+Ryan,Denzel Boston,WR,3,4.5,4,False,27
+Ryan,Jaylen Waddle,WR,29,4.1,3,False,-32
 Ben,Adonai Mitchell,WR,5,3.4,3,False,-5
 Mike,Spencer Shrader,K,1,2.6,2,True,0
 Max,Ka'imi Fairbairn,K,2,2.5,2,True,0
@@ -24,5 +24,5 @@ Qasim,Tony Pollard,RB,15,2.2,2,True,0
 Max,Tre Tucker,WR,1,1.7,1,True,0
 Max,Ashton Jeanty,RB,6,1.4,1,False,94
 Qasim,Cam Little,K,1,1.2,1,True,0
+Ben,Jonah Coleman,RB,3,1.0,1,False,129
 Qasim,Zach Charbonnet,RB,8,1.0,1,False,0
-Ben,Jonah Coleman,RB,3,1.0,1,False,52

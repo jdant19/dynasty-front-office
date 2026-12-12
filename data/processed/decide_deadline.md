@@ -27,14 +27,13 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Ryan, Qasim, Max, Ben, Mike
 
 | Pos | Player | Team | Your lineup gain, rest of season | Salary | Rental |
 |---|---|---|---|---|---|
-| WR | Justin Jefferson | Qasim | +32 | $92 | yes |
+| WR | Justin Jefferson | Qasim | +32 | $92 |  |
 | RB | Kenneth Walker III | Ben | +18 | $67 |  |
 | QB | Dak Prescott | Ryan | +8 | $2 |  |
 | K | Spencer Shrader | Mike | +3 | $1 | yes |
 
 ## Rentals (contract ends this season and his owner is not expected to designate him)
 
-- Justin Jefferson (WR, Qasim, $92): +32 lineup points, about $26 of payout to you
 - DeVonta Smith (WR, Ryan, $51): +29 lineup points, about $24 of payout to you
 - Nico Collins (WR, Max, $91): +19 lineup points, about $16 of payout to you
 - Spencer Shrader (K, Mike, $1): +3 lineup points, about $2 of payout to you
@@ -49,27 +48,27 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Ryan, Qasim, Max, Ben, Mike
 |---|---|---|
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
+| Harold Fannin Jr. | 0 | $-6 |
+| Chris Brazzell II | 0 | $-4 |
 | Wan'Dale Robinson | 0 | $-4 |
 | Ollie Gordon II | 0 | $-4 |
-| Chris Brazzell II | 0 | $-4 |
-| Harold Fannin Jr. | 0 | $-2 |
 | Jordan Love | 0 | $0 |
 | Treylon Burks | 0 | $0 |
-| Deebo Samuel Sr. | 0 | $0 |
 | Buccaneers | 1 | $0 |
 | Josh Cameron | 1 | $0 |
+| Deebo Samuel Sr. | 0 | $0 |
 | Sione Vaki | 0 | $0 |
-| 2029 round 2 | 0 | $18 |
+| Parker Washington | 0 | $12 |
 | 2029 round 3 | 0 | $18 |
+| 2029 round 2 | 0 | $18 |
 | 2028 round 2 | 0 | $21 |
 | 2028 round 3 | 0 | $21 |
-| 2027 round 3 | 0 | $23 |
 | 2027 round 2 (Max's) | 0 | $23 |
 | 2027 round 2 | 0 | $23 |
-| Parker Washington | 0 | $23 |
+| 2027 round 3 | 0 | $23 |
 | Patrick Mahomes | 2 | $31 |
 | 2029 round 1 | 0 | $57 |
 | 2028 round 1 | 0 | $65 |
 | 2028 round 1 (Max's) | 0 | $65 |
 
-Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-12-10).
+Packages with opening, target and walk-away terms: decide_trade_search.md (last built 2026-12-12).

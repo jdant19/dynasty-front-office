@@ -1,46 +1,46 @@
 {
- "made_at": "2026-12-12T12:49:25+00:00",
+ "made_at": "2026-12-12T15:57:08+00:00",
  "years": [
   {
    "season": 2027,
    "contracted": 11,
-   "committed": 314,
-   "cap_room": -60,
-   "strength": 1704,
-   "rank": 4,
-   "p_first": 0.119,
-   "p_top4": 0.423,
-   "exp_payout": 112,
+   "committed": 313,
+   "cap_room": -57,
+   "strength": 1714,
+   "rank": 3,
+   "p_first": 0.118,
+   "p_top4": 0.448,
+   "exp_payout": 117,
    "note": "over the cap through the last RFA match (allowed); nothing bought at auction, $0 leftovers only",
    "released": "",
    "source": "auction simulation, 2026-12-12"
   },
   {
    "season": 2028,
-   "contracted": 8,
-   "committed": 175,
-   "cap_room": 115,
-   "strength": 1912,
-   "rank": 7,
-   "league_median": 1979,
-   "p_first": 0.056,
-   "p_top4": 0.297,
-   "exp_payout": 62,
+   "contracted": 7,
+   "committed": 136,
+   "cap_room": 153,
+   "strength": 1721,
+   "rank": 8,
+   "league_median": 1802,
+   "p_first": 0.042,
+   "p_top4": 0.248,
+   "exp_payout": 52,
    "note": "",
    "released": "",
    "source": "three-year outlook"
   },
   {
    "season": 2029,
-   "contracted": 5,
-   "committed": 112,
-   "cap_room": 175,
-   "strength": 1906,
-   "rank": 9,
-   "league_median": 1980,
-   "p_first": 0.047,
-   "p_top4": 0.251,
-   "exp_payout": 56,
+   "contracted": 4,
+   "committed": 73,
+   "cap_room": 213,
+   "strength": 1731,
+   "rank": 8,
+   "league_median": 1811,
+   "p_first": 0.046,
+   "p_top4": 0.263,
+   "exp_payout": 57,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -52,26 +52,13 @@
    "pos": "RB",
    "s2026": 8,
    "slot": "RB",
-   "s2027": 99,
+   "s2027": 98,
    "d2027": "rfa",
    "s2028": 75,
    "d2028": "tag",
    "s2029": 0,
    "d2029": "",
    "pts2027": 232
-  },
-  {
-   "player": "Parker Washington",
-   "pos": "WR",
-   "s2026": 26,
-   "slot": "WR",
-   "s2027": 27,
-   "d2027": "",
-   "s2028": 37,
-   "d2028": "rfa",
-   "s2029": 39,
-   "d2029": "planned",
-   "pts2027": 161
   },
   {
    "player": "CeeDee Lamb",
@@ -84,7 +71,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 210
+   "pts2027": 212
   },
   {
    "player": "Jaxson Dart",
@@ -96,6 +83,19 @@
    "s2028": 13,
    "d2028": "",
    "s2029": 15,
+   "d2029": "",
+   "pts2027": 167
+  },
+  {
+   "player": "Parker Washington",
+   "pos": "WR",
+   "s2026": 26,
+   "slot": "WR",
+   "s2027": 27,
+   "d2027": "",
+   "s2028": 0,
+   "d2028": "",
+   "s2029": 0,
    "d2029": "",
    "pts2027": 166
   },
@@ -110,7 +110,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 132
+   "pts2027": 127
   },
   {
    "player": "Zachariah Branch",
@@ -123,7 +123,7 @@
    "d2028": "",
    "s2029": 6,
    "d2029": "",
-   "pts2027": 56
+   "pts2027": 51
   },
   {
    "player": "Chris Brazzell",
@@ -149,7 +149,7 @@
    "d2028": "",
    "s2029": 4,
    "d2029": "",
-   "pts2027": 283
+   "pts2027": 284
   },
   {
    "player": "Wan'Dale Robinson",
@@ -162,20 +162,7 @@
    "d2028": "",
    "s2029": 4,
    "d2029": "",
-   "pts2027": 90
-  },
-  {
-   "player": "George Kittle",
-   "pos": "TE",
-   "s2026": 1,
-   "slot": "BN",
-   "s2027": 2,
-   "d2027": "",
-   "s2028": 6,
-   "d2028": "rfa",
-   "s2029": 0,
-   "d2029": "",
-   "pts2027": 128
+   "pts2027": 94
   },
   {
    "player": "Ollie Gordon",
@@ -188,7 +175,20 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 107
+   "pts2027": 104
+  },
+  {
+   "player": "George Kittle",
+   "pos": "TE",
+   "s2026": 1,
+   "slot": "BN",
+   "s2027": 2,
+   "d2027": "",
+   "s2028": 4,
+   "d2028": "rfa",
+   "s2029": 0,
+   "d2029": "",
+   "pts2027": 130
   },
   {
    "player": "Bucky Irving",
@@ -201,7 +201,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 205
+   "pts2027": 206
   },
   {
    "player": "Ja'Marr Chase",
@@ -214,7 +214,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 227
+   "pts2027": 223
   },
   {
    "player": "Chuba Hubbard",
@@ -227,7 +227,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 172
+   "pts2027": 175
   },
   {
    "player": "Tampa Bay Buccaneers",
@@ -253,7 +253,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 67
+   "pts2027": 64
   },
   {
    "player": "Sione Vaki",
@@ -266,7 +266,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": null
+   "pts2027": 60
   },
   {
    "player": "Josh Cameron",
@@ -279,7 +279,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 77
+   "pts2027": 80
   },
   {
    "player": "Cairo Santos",
@@ -318,7 +318,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 260
+   "pts2027": 259
   },
   {
    "player": "Treylon Burks",
@@ -331,22 +331,22 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": null
+   "pts2027": 55
   }
  ],
  "offseason": {
   "steps": [
    {
     "offseason": 2027,
-    "action": "Match the RFA bid on",
-    "player": "Jahmyr Gibbs",
-    "salary": 99
-   },
-   {
-    "offseason": 2027,
     "action": "Franchise tag",
     "player": "CeeDee Lamb",
     "salary": 96
+   },
+   {
+    "offseason": 2027,
+    "action": "Match the RFA bid on",
+    "player": "Jahmyr Gibbs",
+    "salary": 98
    },
    {
     "offseason": 2027,
@@ -359,13 +359,7 @@
     "offseason": 2028,
     "action": "Match the RFA bid on",
     "player": "George Kittle",
-    "salary": 6
-   },
-   {
-    "offseason": 2028,
-    "action": "Match the RFA bid on",
-    "player": "Parker Washington",
-    "salary": 37
+    "salary": 4
    },
    {
     "offseason": 2028,
@@ -376,40 +370,40 @@
   ],
   "scenarios": [
    {
-    "scenario": "Let both go",
-    "payout_2027": 191,
-    "payout_3yr": 316,
-    "room_2027": 97,
-    "gibbs": "$138 ($116-138)",
-    "gibbs_to": "Zach"
+    "scenario": "Tag Lamb, let Gibbs go",
+    "payout_2027": 119,
+    "payout_3yr": 234,
+    "room_2027": 74,
+    "gibbs": "$135 ($115-135)",
+    "gibbs_to": "Mike"
    },
    {
-    "scenario": "Tag Lamb, let Gibbs go",
-    "payout_2027": 150,
-    "payout_3yr": 275,
-    "room_2027": 77,
-    "gibbs": "$138 ($116-138)",
-    "gibbs_to": "Zach"
+    "scenario": "Let both go",
+    "payout_2027": 114,
+    "payout_3yr": 229,
+    "room_2027": 76,
+    "gibbs": "$135 ($115-135)",
+    "gibbs_to": "Mike"
    },
    {
     "scenario": "Tag Lamb + match Gibbs",
-    "payout_2027": 112,
-    "payout_3yr": 230,
-    "room_2027": -60,
-    "gibbs": "$138 ($116-138)",
+    "payout_2027": 117,
+    "payout_3yr": 226,
+    "room_2027": -57,
+    "gibbs": "$135 ($115-135)",
     "gibbs_to": "Jordan"
    },
    {
     "scenario": "Match Gibbs, Lamb to the auction",
-    "payout_2027": 96,
-    "payout_3yr": 214,
-    "room_2027": 35,
-    "gibbs": "$138 ($116-138)",
+    "payout_2027": 92,
+    "payout_3yr": 201,
+    "room_2027": 38,
+    "gibbs": "$135 ($115-135)",
     "gibbs_to": "Jordan"
    }
   ],
-  "chosen": "Let both go",
-  "made_at": "2026-12-12T07:21:40+00:00"
+  "chosen": "Tag Lamb, let Gibbs go",
+  "made_at": "2026-12-12T15:50:29+00:00"
  },
  "picks": [
   {

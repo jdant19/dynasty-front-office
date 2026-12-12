@@ -270,6 +270,13 @@ def floor_and_fill(g: pd.DataFrame, room: float, repl: dict[str, float], locked:
     return lo + (spend / cost if cost > 0 else gap), room - spend
 
 
+def price_floor() -> float:
+    """Lowest price per point over the market level that any auction here has cleared at
+    (val_auction_lambda.csv, 2020-2025, each season fit without itself)."""
+    lam = pd.read_csv(PROCESSED / "val_auction_lambda.csv")
+    return float(lam.lambda_used.min())
+
+
 def strengths() -> pd.DataFrame:
     shift, lam, _ = market_params()
     ev = ExpectedValue("auction", shift=shift, horizons=(0,))
@@ -304,12 +311,20 @@ def strengths() -> pd.DataFrame:
                              cap_room=round(room), room_after_fill=left, rookie_points=round(rookies, 1),
                              _sd_players=sd_players))
     out = pd.DataFrame(rows)
-    # each auction clears: all teams' room against the talent not under contract that season
+    # each auction clears: all teams' room left after filling weak slots, against the talent above the
+    # replacement level not under contract that season. Players projected at or below replacement are
+    # the ones the fill step already paid for (2026-12-12: they stayed in the pool with their upside, 455
+    # of 1,327 points in 2028, while their money left the pot, halving the price to $0.56). The price never
+    # goes below the lowest any real auction here has paid ($1.05 a point in 2024, 2020-25 range 1.05-1.25;
+    # the old floor was an arbitrary 0.5).
+    floor = price_floor()
     for y in FUTURE:
-        pool = prices[(prices[f"salary_{y}"].fillna(0) == 0) & (prices[f"por_market_{y}"] > 0)][f"por_market_{y}"].sum()
+        free = prices[(prices[f"salary_{y}"].fillna(0) == 0) & (prices[f"por_market_{y}"] > 0)]
+        free = free[free[f"proj_points_{y}"] > free.pos.map(repl).fillna(np.inf)]
+        pool = free[f"por_market_{y}"].sum()
         m = out.season == y
         money = out.loc[m, "room_after_fill"].clip(lower=0).sum()
-        price = max(money / pool, 0.5) if pool > 0 else lam
+        price = max(money / pool, floor) if pool > 0 else lam
         out.loc[m, "price_per_point"] = round(price, 3)
         out.loc[m, "points_bought"] = (out.loc[m, "room_after_fill"].clip(lower=0) / price).round(1)
     out["strength"] = (out.lineup_points + out.points_bought + out.rookie_points).round(1)
