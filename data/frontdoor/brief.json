@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-12T19:34:06+00:00",
+ "made_at": "2026-12-12T20:06:08+00:00",
  "week": 14,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
    "change": "An injury or inactive report, or a rank jump flagged below.",
-   "made_at": "2026-12-12T17:10:59+00:00",
+   "made_at": "2026-12-12T20:05:09+00:00",
    "headline": "Win chance 66%",
    "detail": {
     "type": "lineup",
@@ -172,18 +172,18 @@
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
    "recommendation": "add Eagles, drop Buccaneers; add Raiders, drop Buccaneers",
-   "value": "+0.6 pts, $0.50; +0.4 pts, $0.34",
+   "value": "+0.6 pts, $0.48; +0.4 pts, $0.32",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-12T17:07:04+00:00",
+   "made_at": "2026-12-12T20:01:55+00:00",
    "headline": "Add Eagles, drop Buccaneers",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.20).",
-     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 10.2 (vs 4.7 usually; your next-best fill 9.1). Rest of season he adds 1.1 lineup points ($0.92); on your roster."
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.22).",
+     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 10.2 (vs 4.7 usually; your next-best fill 9.1). Rest of season he adds 1.1 lineup points ($0.88); on your roster."
     ],
     "rows": [
      {
@@ -192,7 +192,7 @@
       "drop": "Buccaneers",
       "drop_pos": "DEF",
       "pts": 0.6,
-      "net": 0.5,
+      "net": 0.48,
       "before": "Sun 12:00pm"
      },
      {
@@ -201,7 +201,7 @@
       "drop": "Buccaneers",
       "drop_pos": "DEF",
       "pts": 0.4,
-      "net": 0.34,
+      "net": 0.32,
       "before": "Sun 12:00pm"
      }
     ]
@@ -756,8 +756,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-12T17:07:04+00:00",
-   "age_hours": 2.5,
+   "as_of": "2026-12-12T20:01:55+00:00",
+   "age_hours": 0.1,
    "limit": "24h",
    "stale": false
   },
@@ -771,15 +771,15 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-12T17:08:35+00:00",
-   "age_hours": 2.4,
+   "as_of": "2026-12-12T20:03:55+00:00",
+   "age_hours": 0.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-12)",
-   "age_hours": 19.6,
+   "age_hours": 20.1,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -787,7 +787,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-12T17:11:55+00:00",
-   "age_hours": 2.4,
+   "age_hours": 2.9,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -996,7 +996,7 @@
     "note": "Kenneth Walker III, Puka Nacua, Kyler Murray, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-12T17:11:05+00:00",
+  "made_at": "2026-12-12T20:05:15+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {

@@ -1,6 +1,6 @@
 # Start/sit, Week 14 vs Max
 
-Projections made 2026-12-12T17:10:59+00:00 (stats through 2026-12-12T17:08:35+00:00).
+Projections made 2026-12-12T20:05:09+00:00 (stats through 2026-12-12T20:03:55+00:00).
 Win probability 66%: our median 118.7 (sd 23.0) vs Max 105.9 (sd 21.5).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
@@ -24,6 +24,6 @@ Close calls (swap the bench player in):
 | Slot | Starter | Bench | Median change | Win prob change |
 |---|---|---|---|---|
 | WR | Josh Cameron (6.0) | Treylon Burks (5.2) | -0.8 | -0.9% |
-| QB | Patrick Mahomes (19.9) | Jordan Love (18.5) | -1.4 | -1.6% |
+| QB | Patrick Mahomes (19.9) | Jordan Love (18.4) | -1.5 | -1.7% |
 | WR | Xavier Hutchinson (6.7) | Treylon Burks (5.2) | -1.5 | -1.7% |
 | TE | George Kittle (11.6) | Harold Fannin Jr. (9.6) | -2.0 | -2.4% |
