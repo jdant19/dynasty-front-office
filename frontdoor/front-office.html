@@ -446,7 +446,7 @@ function detail(d) {
       ${(x.spots || []).length ? `<div class="sub" style="margin-top:8px"><b>Roster spots</b></div><ul class="flags">${x.spots.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}`;
   if (x.type === "lineup") {
     const row = r => `<tr><td>${esc(r.slot)}</td><td>${esc(r.player)}${r.played ? ` <span class="chip">played</span>` : r.inj ? ` <span class="chip bad">${esc(r.inj)}</span>` : ""}</td><td>${esc(r.opp ? "vs " + r.opp : "")}</td><td class="meta">${esc(r.kickoff || "")}</td><td class="n meta">${esc(r.fp || "–")}</td><td class="n">${r.proj}</td><td class="n meta">${r.played ? "final" : `${r.low}–${r.high}`}</td></tr>`;
-    const notes = [...(x.fallbacks || []).map(t => "If " + t), ...(x.against || []).map(t => "Against FantasyPros: " + t)];
+    const notes = [...(x.fallbacks || []), ...(x.against || []).map(t => "Against FantasyPros: " + t)];
     return `${x.note ? `<div class="meta" style="margin-bottom:6px">${esc(x.note)}</div>` : ""}<div class="tw"><table><thead><tr><th>Slot</th><th>Player</th><th>Opp</th><th>Kickoff</th><th class="n">FP rank</th><th class="n">Proj</th><th class="n">80% range</th></tr></thead><tbody>${(x.starters || []).map(row).join("")}</tbody></table></div>
       ${notes.length ? `<ul class="flags" style="margin-top:8px">${notes.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       ${(x.bench || []).length ? `<details><summary>Best on the bench</summary><div class="tw"><table><tbody>${x.bench.map(r => row({ ...r, slot: "BN" })).join("")}</tbody></table></div></details>` : ""}`;
