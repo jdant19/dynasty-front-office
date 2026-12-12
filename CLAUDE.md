@@ -41,6 +41,23 @@ He usually opens a session to discuss or question something he saw on the page. 
    update `brief/today`, and append a short `{role: "sync", text, at}` reply to that decision's thread so the
    page shows the outcome.
 
+## How replies on the page are written (all sessions: analyst, sync, refresh, ad-hoc)
+Jordan decides from these, often on his phone (2026-12-11: a two-week WR3 thread never gave a clear answer).
+1. Open with three lines: **Do:** the action in one line (or "Nothing yet: <what decides it>"). **By:** the
+   deadline or "No deadline". **Why:** one sentence with the deciding number: net expected payout to Jordan in
+   whole dollars (and the partner's for a trade).
+2. "Changed since last time:" in one line when the answer moved, with the reason.
+3. At most 4 short bullets, under 120 words above the line. Tables, method and alternatives go after a line
+   with only `---` (the page folds them under "Details"). Sources and as-of times go there too.
+4. Verdicts are in net dollars only. Points gained are a benefit, never a verdict; unscored ideas are labeled
+   unscored and never ranked as wins.
+5. One decision per thread; a new decision that comes up gets one line and a suggestion to start a new one.
+Appending to a thread: a database update or merge replaces a list field whole, so read the thread and write
+the full `messages` list with the new message added, never the new message alone (2026-12-11: a write of only
+part of the list cut the WR3 conversation; restored from `data/journal/threads.csv`).
+6. On a Strategy thread (`threads/strat-*`), also set `summary: {do, by, why, updated, source, status}` (status
+   open, or closed once Jordan acts or it no longer applies). The page shows it as "Where it stands" and on Today.
+
 ## Ad-hoc questions (anything not on a card)
 Jordan also brings things that are not on the page: an offer he received, a trade he is thinking of, a player
 or owner he has a view on, a rule question, "what if". Use the system's own modules, not a fresh estimate:

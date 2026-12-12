@@ -133,6 +133,10 @@ tr:last-child td { border-bottom: 0 }
 .msg { display: grid; gap: 2px; padding: 7px 9px; border-radius: 6px; background: var(--bg); overflow-wrap: anywhere; white-space: pre-wrap }
 .msg.you { background: var(--chip) } .msg.sync { border-left: 3px solid var(--accent) }
 .msg .who { font-size: 10px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); white-space: normal }
+.msg .md { white-space: normal } .msg .md p { margin: 0 0 6px } .msg .md ul { margin: 0 0 6px 18px; padding: 0 }
+.msg .md table { border-collapse: collapse; font-size: 12px; margin: 4px 0 } .msg .md td, .msg .md th { border-bottom: 1px solid var(--line); padding: 3px 6px; text-align: left }
+.stands { border: 1px solid var(--accent); border-radius: 8px; padding: 10px 12px; display: grid; gap: 4px; font-size: 14px }
+.stands b { color: var(--accent) }
 .empty { color: var(--muted); font-size: 13px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 6px; background: var(--surface) }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important } }
 </style>
@@ -208,6 +212,10 @@ tr:last-child td { border-bottom: 0 }
       <h2>Questions for you</h2>
       <div id="questions" class="empty">Nothing is waiting on you.</div>
     </section>
+    <section id="stratdec-sec" hidden>
+      <h2>From your strategy conversations</h2>
+      <div id="stratdec" class="decs"></div>
+    </section>
     <section id="adhoc-sec" hidden>
       <h2>Discussions</h2>
       <div id="adhoc" class="decs"></div>
@@ -245,6 +253,7 @@ tr:last-child td { border-bottom: 0 }
         <div class="row"><select id="convsel" aria-label="Conversation" style="width:auto;max-width:60vw"></select><button id="newconv">New conversation</button></div>
       </div>
       <div class="card pad" style="display:grid;gap:10px">
+        <div id="sstands"></div>
         <div class="msgs" id="smsgs" style="max-height:60vh"></div>
         <textarea id="sinput" placeholder="Ask anything: who to target, whether to sell, what if I let Gibbs go, how Ben negotiates…" style="min-height:70px"></textarea>
         <div class="row">
@@ -615,7 +624,7 @@ function renderChat(d) {
   const t = threads[d.id] || { messages: [] }, p = pending[d.id];
   const keep = el.querySelector("textarea")?.value || "";
   const who = { you: "You", claude: "Claude", sync: "Sync (full re-check)" };
-  el.innerHTML = `<div class="msgs">${(t.messages || []).map(m => `<div class="msg ${esc(m.role)}"><span class="who">${who[m.role] || esc(m.role)}</span><div>${esc(m.text)}</div></div>`).join("")}
+  el.innerHTML = `<div class="msgs">${(t.messages || []).map(m => `<div class="msg ${esc(m.role)}"><span class="who">${who[m.role] || esc(m.role)}</span>${m.role === "you" ? `<div>${esc(m.text)}</div>` : mdLite(m.text)}</div>`).join("")}
       ${p ? `<div class="msg claude"><span class="who">Claude</span><div>${esc(p.text || "Thinking…")}</div></div>` : ""}</div>
     <textarea placeholder="${sample ? "Ask about this recommendation, or push back on it" : "Write your question; the next sync answers it"}">${esc(keep)}</textarea>
     <div class="row">
@@ -637,7 +646,7 @@ function rules(d) {
 - Use only the data below. Every number you cite says where it came from. If answering needs data that is not here (other players' projections, a re-simulation), say so plainly and suggest "Send to the sync for a full re-check".
 - When Jordan pushes back, re-check the numbers against his point and either hold the position with reasons or concede and say what was wrong. Do not just agree.
 - Values are expected payout in whole dollars: this season from the season simulator (regular season plus the league playoffs, where each playoff team keeps its own players then drafts the rest in seed order); later seasons at $0.53 a lineup point. Kickers and defenses are streamed every week (principle P10).
-- Plain, short answers. Money in whole dollars.
+- Short answers: lead with the answer in one or two sentences and the one number that decides it (net dollars to Jordan), then at most 4 bullets. Longer detail goes after a line with only "---" (folded on the page). Points gained are a benefit, not a verdict; never present them as one. Money in whole dollars.
 
 The recommendation (${d.kind}, due ${d.deadline}, confidence ${d.confidence}):
 ${d.title}
@@ -699,12 +708,21 @@ async function toSync(d) {
     $("#chat-" + safe(d.id) + " .status").textContent = "Sent. The next sync re-checks it and answers here.";
   } catch (e) { st.textContent = "Not sent: " + (e.message || e.code); }
 }
+function renderStratDecisions() {
+  const list = strat().filter(t => t.summary && t.summary.do && t.summary.status !== "closed");
+  $("#stratdec-sec").hidden = !list.length;
+  $("#stratdec").innerHTML = list.map(t => `<article class="dec"><button class="head" data-conv="${esc(t.id)}">
+      <span class="kind">Strategy</span><span class="title">${esc(t.title || "Conversation")}</span>
+      <span class="hl">${esc(t.summary.do)}</span>
+      <span class="sub">${t.summary.by ? `<span>by ${esc(t.summary.by)}</span>` : ""}<span>updated ${esc(when(t.summary.updated))}</span></span></button></article>`).join("");
+  $("#stratdec").querySelectorAll("button[data-conv]").forEach(b => b.addEventListener("click", () => { convId = b.dataset.conv; location.hash = "strategy"; showTab("strategy"); renderConvs(); }));
+}
 function renderAdhoc() {
   const list = Object.values(threads).filter(t => String(t.id).startsWith("adhoc-")).sort((a, b) => String(b.id).localeCompare(String(a.id))).slice(0, 12);
   $("#adhoc-sec").hidden = !list.length;
   const who = { you: "You", claude: "Claude", sync: "Answer" };
   $("#adhoc").innerHTML = list.map(t => `<details class="dec"><summary class="pad" style="color:var(--ink);font-size:14px"><strong>${esc(t.title || t.id)}</strong> <span class="meta num">${esc(String(t.id).slice(6, 14))}</span></summary>
-      <div class="body msgs">${(t.messages || []).map(m => `<div class="msg ${esc(m.role)}"><span class="who">${who[m.role] || esc(m.role)}</span><div>${esc(m.text)}</div></div>`).join("")}</div></details>`).join("");
+      <div class="body msgs">${(t.messages || []).map(m => `<div class="msg ${esc(m.role)}"><span class="who">${who[m.role] || esc(m.role)}</span>${m.role === "you" ? `<div>${esc(m.text)}</div>` : mdLite(m.text)}</div>`).join("")}</div></details>`).join("");
 }
 
 // ---------------------------------------------------------------- send: tap, paste or drop; several at once
@@ -774,6 +792,39 @@ function renderSent(list) {
 // ---------------------------------------------------------------- Strategy: open conversations with memory and a hand-off to Code
 const ANALYST = "trig_011UZ6QdFFvH937GqyCF2uVi";   // the "Front office analyst" scheduled task (Claude Code session)
 const pack = {}; let mcp = null, convId = null, sPending = null, sCtl = null; const localNotes = [];
+// Replies are written in light markdown: render bold, bullets and tables; anything after a line "---"
+// is the detail, shown collapsed (2026-12-11: replies showed as raw text with pipes and asterisks).
+function mdLite(text) {
+  const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+  const block = src => {
+    const out = [], L = String(src || "").split("\n");
+    for (let i = 0; i < L.length; i++) {
+      const l = L[i];
+      if (/^\s*\|/.test(l)) {
+        const rows = []; while (i < L.length && /^\s*\|/.test(L[i])) rows.push(L[i++]); i--;
+        const cells = r => r.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+        const body = rows.filter(r => !/^\s*\|[\s:|-]+\|\s*$/.test(r));
+        out.push(`<div class="tw"><table>${body.map((r, k) => `<tr>${cells(r).map(c => k ? `<td>${inline(c)}</td>` : `<th>${inline(c)}</th>`).join("")}</tr>`).join("")}</table></div>`);
+      } else if (/^\s*[-*] /.test(l)) {
+        const items = []; while (i < L.length && /^\s*[-*] /.test(L[i])) items.push(L[i++].replace(/^\s*[-*] /, "")); i--;
+        out.push(`<ul>${items.map(x => `<li>${inline(x)}</li>`).join("")}</ul>`);
+      } else if (l.trim()) out.push(`<p>${inline(l)}</p>`);
+    }
+    return out.join("");
+  };
+  const [head, ...rest] = String(text || "").split(/\n-{3,}\n/);
+  return `<div class="md">${block(head)}${rest.length ? `<details><summary>Details</summary>${block(rest.join("\n"))}</details>` : ""}</div>`;
+}
+// "Where it stands": the Do / By / Why lines a reply opens with (the answer format), kept on the thread
+function bottomLine(text) {
+  const get = k => (String(text || "").match(new RegExp("\\*{0,2}" + k + ":\\*{0,2}\\s*(.+)", "i")) || [])[1];
+  const d = get("Do"), by = get("By"), why = get("Why");
+  return d ? { do: d.trim(), by: (by || "").trim(), why: (why || "").trim(), updated: new Date().toISOString() } : null;
+}
+function standsBox(t) {
+  const s = t && t.summary; if (!s || !s.do) return "";
+  return `<div class="stands"><div class="meta">Where it stands · ${esc(when(s.updated))}</div><div><b>Do:</b> ${esc(s.do)}</div>${s.by ? `<div><b>By:</b> ${esc(s.by)}</div>` : ""}${s.why ? `<div><b>Why:</b> ${esc(s.why)}</div>` : ""}</div>`;
+}
 const strat = () => Object.values(threads).filter(t => String(t.id).startsWith("strat-")).sort((a, b) => String(b.id).localeCompare(String(a.id)));
 function renderConvs() {
   const list = strat(), sel = $("#convsel");
@@ -786,7 +837,8 @@ function renderConvs() {
 function renderStrat() {
   const t = threads[convId] || { messages: [] }, who = { you: "You", claude: "Claude", analyst: "Models (Code session)", sync: "Sync" };
   const box = $("#smsgs");
-  box.innerHTML = (t.messages || []).map(m => `<div class="msg ${esc(m.role === "analyst" ? "sync" : m.role)}"><span class="who">${who[m.role] || esc(m.role)}</span><div>${esc(m.text)}</div></div>`).join("") +
+  $("#sstands").innerHTML = standsBox(t);
+  box.innerHTML = (t.messages || []).map(m => `<div class="msg ${esc(m.role === "analyst" ? "sync" : m.role)}"><span class="who">${who[m.role] || esc(m.role)}</span>${m.role === "you" ? `<div>${esc(m.text)}</div>` : mdLite(m.text)}</div>`).join("") +
     (sPending ? `<div class="msg claude"><span class="who">Claude</span><div>${esc(sPending.text || "Thinking…")}</div></div>` : "") +
     (t.status === "requested" ? `<div class="meta">Waiting for the models (${t.handoff === "sync" ? "queued " : "Code session started "}${esc(t.requested_at ? new Date(t.requested_at).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "")}${t.handoff === "sync" ? "; the next sync will answer" : ""}).</div>` : "") ||
     `<div class="meta">Start with anything. It remembers your plan and what earlier conversations settled.</div>`;
@@ -853,7 +905,18 @@ How you work:
 - You cannot re-run the models (trade simulations, what-if plans, auction or RFA outcomes, odds). When a question needs that, say so plainly and suggest "Run it in the models" (a Claude Code session that re-runs them and answers here). Give your best read from the data meanwhile, labeled as a read, not a model result.
 - Never submit, bid, propose or send anything in the league. Trade ideas are not offers.
 - Use "remember" only when Jordan asks you to remember something or confirms a conclusion should stand.
-- Be direct and concise. Money in whole dollars.
+- Money in whole dollars.
+
+How every reply is written (Jordan needs to decide quickly; the detail is there if he wants it):
+1. Open with exactly these three lines:
+   **Do:** the action in one line (who, what, for what), or "Nothing yet: <what decides it>".
+   **By:** the deadline (e.g. "Monday night, the Week 14 trade deadline") or "No deadline".
+   **Why:** one sentence with the one number that decides it: net expected payout to Jordan in whole dollars (and the partner's, for a trade).
+2. Then "Changed since last time:" in one line if the answer moved, and why (data, a fixed model, his point).
+3. Then at most 4 short bullets. Under 120 words above the line.
+4. Anything longer (tables, method, alternatives) goes after a line with only "---"; the page folds it under "Details".
+5. One unit for verdicts: net dollars to Jordan. Never present points gained, or anything unscored, as a win or a ranking. If you have no model result, say "unscored" and suggest "Run it in the models" instead of listing options as if they were scored.
+6. One question per conversation. If a different decision comes up (e.g. the offseason plan inside a trade question), name it in one line and suggest a new conversation.
 
 Settled (from the repo, ${m.made_at || "not loaded"}): ${JSON.stringify({ plan: m.plan, notes: [...(m.notes || []), ...localNotes].map(n => n.note), principles: m.principles, outlook: m.outlook })}
 Jordan right now (brief ${b.made_at}, Week ${b.week}): ${JSON.stringify({ posture: b.posture, record: (b.season || {}).record, projected: (b.season || {}).projected })}`;
@@ -881,7 +944,8 @@ async function stratAsk() {
       { cache: false, signal: sCtl.signal, modelTier: "complex", tools: TOOLS,
         onText: ({ text }) => { sPending = { text }; const el = $("#smsgs .msg.claude:last-child div"); if (el) el.textContent = text; } });
     sPending = null;
-    await saveConv({ messages: [...msgs, { role: "claude", text, at: new Date().toISOString() }] });
+    const bl = bottomLine(text);
+    await saveConv({ messages: [...msgs, { role: "claude", text, at: new Date().toISOString() }], ...(bl ? { summary: { ...bl, source: "Claude (quick read)" } } : {}) });
   } catch (e) {
     sPending = null;
     if (e.text) await saveConv({ messages: [...msgs, { role: "claude", text: e.text + " [cut off]", at: new Date().toISOString() }] }).catch(() => {});
@@ -984,7 +1048,7 @@ function renderRequests() {
   db.collection("responses").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v) responses[v.id] = v; }); if (window._brief) renderDecisions(B().decisions || []); }, () => {});
   db.collection("threads").onSnapshot(s => {
     s.docs.forEach(x => { const v = x.data(); if (v && v.id) threads[v.id] = v; });
-    renderAdhoc(); renderConvs();
+    renderAdhoc(); renderConvs(); safely("strategy decisions", renderStratDecisions);
     if (window._brief) renderDecisions(B().decisions || []);
   }, () => {});
   ["players", "teams", "memory", "rules"].forEach(k => db.doc("pack/" + k).onSnapshot(s => { const v = s.data(); if (v && v.json) { try { pack[k] = parseLoose(v.json); renderMemory(); } catch (e) { console.error("pack", k, e); } } }, () => {}));

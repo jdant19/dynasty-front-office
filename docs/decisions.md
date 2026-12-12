@@ -408,3 +408,14 @@ Not changed, by Jordan's call: no hand-kept do-not-drop list; salary and later-s
 Ordinary backups stay valued above the free-agent level: in this league every free agent is a $0 add until his
 kickoff, so a WR50 on the bench adds little over the best one still available (most of the chat's backup
 swaps were rated small edges there too).
+
+## Answers that decide quickly (2026-12-11 correction)
+Jordan: the output is "overly complex... it's taking too long to get clarity on the right decisions" (the WR3
+Strategy thread: 18 messages over two weeks). Found: replies showed as raw markdown (pipes, asterisks); the
+page's quick reads listed 13 deals with a positive "2027 gain" (points, benefit only) that the models then
+scored in net dollars, where only one won, so the conversation read as answers flipping; side decisions (the
+Gibbs/Lamb plan, the auction model) were folded into the same thread; nothing said "do this, by then".
+Changed: every reply opens with Do / By / Why (net dollars to Jordan), then at most 4 bullets, detail folded
+under "---"; verdicts only in net dollars, unscored ideas labeled; one decision per thread (CLAUDE.md, the
+Strategy tab's instructions, the analyst task). Strategy threads keep a summary ("Where it stands") shown at the
+top of the conversation and on Today. The page renders replies (bold, bullets, tables, folded detail).
