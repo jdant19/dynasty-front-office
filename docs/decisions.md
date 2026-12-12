@@ -480,3 +480,19 @@ Jordan asked how the models missed before any change is made.
   second-richest needy team can pay only ~$22 (Javonte Williams $65 base sells for $22). Jordan buys first at
   market price, so he gets none of that squeeze: conservative for the plans that keep cap room.
   `test_auction_stars_priced_by_the_bidders_not_squeezed_by_league_money` now checks where the squeeze falls.
+
+## Two more pricing fixes (Jordan 2026-12-12 13:05: QB outlier, incorporate the rookies)
+- Curve top averaged over seasons (`expected._iso_pooled`): the August rank -> points curve's top step must average
+  at least one player-season per season in the fit. QB1 rested on one season (409.5 points), which priced Josh
+  Allen at $70; QB1-2 now 358.5 and Allen $36. TE1 217 -> 194. RB/WR tops already pooled 4-6 ranks: unchanged.
+  General rule, not a QB or Allen exception.
+- Newer NFL classes (`prices.newer_players`, `august_rank`, params_newer_players.csv): our year-ahead ranks only
+  hold players we project, so each rank is moved down by how many players from classes we can't project yet
+  ranked above it in the Augusts 2021-26 (k = 1, 2, 3 years ahead; class = first season with a rookie rank).
+  2029 example: our RB12 -> August RB18.8. Prices only; points unchanged.
+- Back-test 2021-26 (236 buys, previous August's ranks, season left out of the curve): $4,862 vs $4,793 paid
+  (caliber alone $5,100). By position: QB $184 vs $153, RB $2,554 vs $2,564, WR $1,884 vs $1,753, TE $240 vs $323.
+  The rookie table includes the season being priced (small leak).
+- Plans (19:05 UTC): tag Lamb, let Gibbs go $283; tag + match $278; let both go $271; match Gibbs, Lamb to auction $257.
+- Max deal (`analyst_max_deal_by_plan_20261212c.csv`): under tag + match, 2027 3rd Jordan +$30 / Max +$17,
+  Dart + a pick +$50 / +$4; under tag Lamb + let Gibbs go, +$13 / +$9 and +$47 / -$11.

@@ -65,7 +65,54 @@ FUTURE = [2027, 2028, 2029]          # horizon: this season and the next three (
 SNAP = ROOT / "data" / "snapshots"
 
 
-def caliber_points(pos: pd.Series, points: pd.Series, ev: ExpectedValue) -> pd.Series:
+NEWER_RANKS = (1, 2, 3, 4, 6, 8, 10, 12, 15, 18, 21, 24, 30, 36, 48, 60)
+
+
+def newer_players(write: bool = True) -> pd.DataFrame:
+    """How many players from NFL classes we can't project yet rank at or above each August positional rank.
+    `years_ahead` k = 1 for next August (that year's rookies), 2 (two classes), 3. Means over the Augusts
+    2021-26 where those classes are all identifiable (first season with a rookie ranking = class year).
+    Saved to params_newer_players.csv with the fit date. 2026-12-12 (Jordan: incorporate the rookies)."""
+    r = pd.read_csv(PROCESSED / "ranks_at_auction.csv")
+    first = r[r.rookie_rank.notna()].groupby("player_id").season.min()
+    r = r[r.redraft_rank.notna() & r.pos.isin(["QB", "RB", "WR", "TE"])].copy()
+    r["cls"] = r.player_id.map(first)
+    r["prk"] = r.groupby(["season", "pos"]).redraft_rank.rank(method="first")
+    known = int(first.min()) if len(first) else 9999          # earliest class we can identify
+    rows = []
+    for k in (1, 2, 3):
+        seasons = [s for s in sorted(r.season.unique()) if s - k + 1 >= known]
+        for pos in ["QB", "RB", "WR", "TE"]:
+            for R in NEWER_RANKS:
+                n = [((r.season == s) & (r.pos == pos) & (r.prk <= R) & (r.cls > s - k)).sum() for s in seasons]
+                rows.append(dict(years_ahead=k, pos=pos, rank=R, newer=float(np.mean(n)) if n else 0.0,
+                                 augusts=len(seasons)))
+    out = pd.DataFrame(rows).assign(fit_date=dt.date.today().isoformat())
+    if write:
+        out.to_csv(PROCESSED / "params_newer_players.csv", index=False)
+    return out
+
+
+def august_rank(pos: pd.Series, rank: pd.Series, k: int, newer: pd.DataFrame | None) -> pd.Series:
+    """Our rank among players we project -> expected August rank once newer classes are ranked too:
+    the smallest A with A - newer(<= A) >= our rank (newer interpolated between table ranks)."""
+    if newer is None or not len(newer):
+        return rank
+    out = rank.astype(float).copy()
+    for p in pos.dropna().unique():
+        t = newer[(newer.years_ahead == k) & (newer.pos == p)].sort_values("rank")
+        if t.empty:
+            continue
+        grid = np.arange(1.0, 200.0, 0.1)
+        n = np.interp(grid, t["rank"], t.newer, left=0.0, right=float(t.newer.iloc[-1]) * grid[-1] / t["rank"].iloc[-1])
+        vet = grid - n                                         # our rank that August rank A corresponds to
+        m = (pos == p) & rank.notna()
+        out[m] = [grid[min(int(np.searchsorted(np.maximum.accumulate(vet), v)), len(grid) - 1)] for v in rank[m]]
+    return out
+
+
+def caliber_points(pos: pd.Series, points: pd.Series, ev: ExpectedValue, k: int = 0,
+                   newer: pd.DataFrame | None = None) -> pd.Series:
     """What an August player of the same caliber is expected to score: rank each player within his
     position by our projection for that season, then take the points the August ranking at that rank
     has historically meant (k = 0 relation). Used for PRICES only; a player's own points stay ours.
@@ -75,11 +122,13 @@ def caliber_points(pos: pd.Series, points: pd.Series, ev: ExpectedValue) -> pd.S
     pricing the average projection undercounts the price. Back-test 2021-26 (236 auction buys, priced
     from the previous August's dynasty rank, season left out): projections $3,645, caliber $5,100,
     paid $4,793 (analyst_auction_year_ahead_backtest_20261212.csv). Known bias: incoming NFL rookies
-    are not in our ranks, so caliber runs a little high. K/DEF keep their own points (streamed)."""
+    are not in our projections; `newer` (newer_players()) moves each rank down by how many players from
+    classes we cannot project yet have ranked above it, k years ahead. K/DEF keep their own points (streamed)."""
     out = points.copy()
     skill = pos.isin(["QB", "RB", "WR", "TE"]) & points.notna()
     if skill.any():
         rank = points[skill].groupby(pos[skill]).rank(ascending=False, method="first")
+        rank = august_rank(pos[skill], rank, k, newer)        # rookies we can't project yet rank above some
         out[skill] = ev.predict(pos[skill], rank, 0).points.to_numpy()
     return out
 
@@ -227,13 +276,14 @@ def build() -> pd.DataFrame:
 
     # ---- next three seasons
     f = fut.set_index("player_id")
+    newer = newer_players()
     for k, y in enumerate(FUTURE, start=1):
         pts = base.player_id.map(f[f"points_{y}"]) if f"points_{y}" in f else pd.Series(np.nan, index=base.index)
         m = skill & pts.notna()
         pts[m] = calibrate.shrink(pts[m], base.pos[m], f"+{k}")
         base[f"proj_points_{y}"] = pts
         base[f"por_{y}"] = ev.por_from_points(base.pos, pts.fillna(0), k)        # his points: talent
-        cal = caliber_points(base.pos, pts, ev)
+        cal = caliber_points(base.pos, pts, ev, k, newer)
         base[f"por_price_{y}"] = ev.por_from_points(base.pos, cal.fillna(0), k).where(pts.notna(), 0.0)
         base[f"value_{y}"] = lam * base[f"por_price_{y}"]                      # price: his caliber
         base[f"lineup_{y}"] = lv(base.pos, pts.fillna(0))

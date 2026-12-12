@@ -103,6 +103,16 @@ def _iso(x, y) -> IsotonicRegression:
     return IsotonicRegression(increasing=False, out_of_bounds="clip").fit(x, y)
 
 
+def _iso_pooled(x, y, n: int) -> IsotonicRegression:
+    """Isotonic rank -> points, with the top of the curve averaged over at least `n` player-seasons
+    (n = seasons in the fit, so the top step is never one year's player). 2026-12-12: QB1 rested on a
+    single season (409.5 points), which priced Josh Allen at $70; the top 6 QB seasons average 358.5."""
+    x, y = np.asarray(x, float), np.asarray(y, float).copy()
+    top = np.argsort(x, kind="stable")[: max(1, n)]
+    y[top] = y[top].mean()
+    return _iso(x, y)
+
+
 class ExpectedValue:
     """Per (position, k): rank -> expected points, games, and expected points over replacement."""
 
@@ -119,7 +129,7 @@ class ExpectedValue:
             for pos, g in o.groupby("pos"):
                 if len(g) >= 40:
                     x = np.log(g["rank"])
-                    self.points[(pos, k)] = _iso(x, g.points)
+                    self.points[(pos, k)] = _iso_pooled(x, g.points, g.season.nunique())
                     self.games[(pos, k)] = _iso(x, g.games)
             if not all((p, k) in self.points for p in ["RB", "WR", "TE"]):
                 continue
