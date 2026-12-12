@@ -419,3 +419,11 @@ Changed: every reply opens with Do / By / Why (net dollars to Jordan), then at m
 under "---"; verdicts only in net dollars, unscored ideas labeled; one decision per thread (CLAUDE.md, the
 Strategy tab's instructions, the analyst task). Strategy threads keep a summary ("Where it stands") shown at the
 top of the conversation and on Today. The page renders replies (bold, bullets, tables, folded detail).
+
+## The Max deal is conditional on the Gibbs/Lamb plan (2026-12-12)
+Jordan (12-12): the Olave + Warren deal exists to prepare for the over-cap plan (tag Lamb + match Gibbs); if that
+plan is wrong the deal is moot. Scored under all four plans with prices rebuilt per plan in throwaway copies
+(owner_plans.yaml untouched): pick version +$23 under his plan, -$10 to -$35 under the others
+(`analyst_max_deal_by_plan_20261212.csv`). Answers on a plan-dependent trade must show it under each plan.
+Gap found (not yet fixed): `pick_points` tiers lump overall picks 10-30, so a 10-team 2nd and 3rd score the same,
+while `val_picks_slots` has round 2 at about twice round 3. Parameter fix pending Jordan's go-ahead.
