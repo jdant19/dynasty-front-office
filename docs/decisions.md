@@ -496,3 +496,17 @@ Jordan asked how the models missed before any change is made.
 - Plans (19:05 UTC): tag Lamb, let Gibbs go $283; tag + match $278; let both go $271; match Gibbs, Lamb to auction $257.
 - Max deal (`analyst_max_deal_by_plan_20261212c.csv`): under tag + match, 2027 3rd Jordan +$30 / Max +$17,
   Dart + a pick +$50 / +$4; under tag Lamb + let Gibbs go, +$13 / +$9 and +$47 / -$11.
+
+## Every 2027 designation plan (Jordan 2026-12-12 15:47: "run through every possible tag and RFA")
+New module `decide.designations`: candidates are Jordan's expiring players with tag/RFA rights who project above
+the $0 leftovers (Lamb, Gibbs, Hubbard, Love); 26 legal plans (one tag, two RFAs); 2027 through the offseason
+auction; each matched RFA gets its best 2028-29 follow-on (1 year, 2028 tag, 2- or 3-year deal). A player let go
+enters the auction, where Jordan may buy him back. Bug found while building: the outlook view changed 2027 cap
+for later plans' auctions; `View.restore()` before each auction.
+- Top (23:00 UTC): tag Gibbs ($75), Lamb to auction, buy Chase ($76) or Lamb back: $329 (2027 rank 2). Tag Lamb,
+  Gibbs to auction $290. Jordan's plan (RFA Gibbs $136 + tag Lamb) $281. The 2028-29 payout is the same in every
+  plan: no follow-on beats letting the player go after 2027 (the 2028 Gibbs tag is about break-even).
+- Tag Gibbs's edge rests on being the richest team at the auction ($98; richest other $74 after RFA matches) and
+  buying a top WR at about $76 (caliber $80). 16 draws of the other owners' choices: 2027 payout $124-171 vs his
+  plan $107-124.
+- Max deal under tag Gibbs (`analyst_max_deal_tag_gibbs_20261212.csv`): 3rd -$5 for Jordan; Dart + pick +$13 / Max +$4.
