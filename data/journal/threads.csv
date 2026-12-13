@@ -643,3 +643,9 @@ All plans rose about $50 because lower 2028-29 prices make every team's later se
 Under your plan the model drops Jordan Love and Deebo (Vaki stays). Max's side still uses our pick values; by P19 he values the 2nd more than this shows.
 
 Source: decide.offseason re-run 2026-12-12 19:05 UTC; trades.State.evaluate, 6,000 sims; site snapshot 2026-12-12 17:07 UTC; params_newer_players.csv; data/processed/analyst_max_deal_by_plan_20261212c.csv, analyst_auction_year_ahead_backtest_20261212.csv; docs/decisions.md; commit 1a08462.",2026-12-12T19:50:00Z,answered
+adhoc-20261213-deadline-scan@2026-12-13T05:45:00Z@you,adhoc-20261213-deadline-scan,you,"Close out the Max deal: we pass. The trade deadline is Monday morning. Do a full scan of the league: any deals I should pursue, for the title this year or for the future? (Score them on the room plan; no limits on partners or assets.)",2026-12-13T05:45:00Z,
+adhoc-20261213-deadline-scan@2026-12-13T06:50:00Z@sync,adhoc-20261213-deadline-scan,sync,"**Do:** Offer Qasim Lamb for Jefferson. Offer Ben Dart, Washington, Fannin, Branch, Brazzell and your 2027 3rd for Walker + Egbuka.
+**By:** Monday morning (trade deadline).
+**Why:** Together you +$55 (this season +$27, later +$28) and title 38% -> 45%. Qasim $0, Ben +$12.
+(Full text, with the details table and caveats, is on the page thread adhoc-20261213-deadline-scan; numbers in data/processed/analyst_deadline_scan_20261213.csv.)
+",2026-12-13T06:50:00Z,
