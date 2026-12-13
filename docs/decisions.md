@@ -579,3 +579,21 @@ July values; the auction for every team from August values, money and roster spo
   $365 of room after their designations (x0.75 spent), so the richest team buys stars near the second-richest's
   capacity (let everyone go: Gibbs $42, Chase $59, Taylor $42, Allen $18). That rests on decide.owner_plans (which
   RFAs owners designate and match), the one part with no back-test.
+
+## Jordan's reads and the RB1 price (2026-12-12 23:09)
+- Rules/reads recorded: designations are blind until the deadline (league.yaml `designations_visible: at_deadline`);
+  Russ matches Bijan, Zach matches Smith-Njigba (p_keep 0.95), Matt maybe Cook (0.5), Johnny probably not McCaffrey
+  (0.2) (config/owner_plans.yaml; observations.csv).
+- Bidding fixed: a team stops buying once it has spent ~75% of its room, but the buy that crosses that can use all of
+  its room (a star). Back-test: $954 vs $935 (2025), $757 vs $746 (2026); before, $875/$675.
+- Fixed: Jordan was made the top RFA bidder whenever he had the most room (won McCaffrey for $103 in room-keeping
+  plans). He no longer bids on others' RFAs unless a plan says so.
+- "No RB1 has gone under ~$75": right. Top-6 RBs at auction 2021-26 sold for $68-108 (McCaffrey $108 twice). The
+  simulation still sells Gibbs for $55-59 when he reaches the 2027 auction, because the other nine teams have about
+  $420 of free room after their designations (2026: $953; 2025: $1,196) and the two richest buy Chase/Lamb first.
+  History never had that little money, so it can't confirm or rule it out. Sensitivity `--stars-at-market 60`: any
+  $60+ player costs Jordan his full market price (Gibbs $88).
+- Rankings (three years): as modeled let everyone go $394, tag Gibbs $347, RFA Gibbs (Lamb to auction) $332, Jordan's
+  plan $293 (#8). Stars at market: tag Gibbs $329, let everyone go $327, RFA Gibbs $326, Jordan's plan $293 (#4), tag
+  Hubbard $275 (#10). Cook not matched: let everyone go $431, Jordan's plan $293 (#8). In every branch dropping the
+  Lamb tag beats Jordan's plan by $33-92; keeping Gibbs by tag, by RFA or by re-buying him is a tie at market prices.

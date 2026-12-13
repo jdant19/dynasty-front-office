@@ -6,3 +6,7 @@ date,source,owner,note,evidence,verdict,expires
 2026-11-02,Jordan (owner reads doc),Ryan,Big Cowboys fan and will lean into that.,11.6% of his roster spots are DAL players vs 2.9% for everyone else (n=233),confirmed,2027-11-02
 2026-11-02,Jordan (owner reads doc),Zach,Big Broncos fan and will lean into that.,6.7% of his roster spots are DEN players vs 2.0% for everyone else (n=267),confirmed,2027-11-02
 2026-11-10,Jordan (chat),Zach,Sees himself as still contending; unlikely to sell a starter like Smith-Njigba this season.,"Simulator 2026-11-10: Zach 51% to make the top four, 0.4% to finish 1st",consistent,2027-02-01
+2026-12-12,Jordan (chat),Russ,Will match Bijan Robinson's 2027 RFA.,Applied in config/owner_plans.yaml (p_keep 0.95),kept as Jordan's read,2027-08-31
+2026-12-12,Jordan (chat),Zach,Will match Jaxon Smith-Njigba's 2027 RFA.,Applied in config/owner_plans.yaml (p_keep 0.95),kept as Jordan's read,2027-08-31
+2026-12-12,Jordan (chat),Matt,Maybe matches James Cook's 2027 RFA.,Applied in config/owner_plans.yaml (p_keep 0.5),kept as Jordan's read,2027-08-31
+2026-12-12,Jordan (chat),Johnny,Probably won't match Christian McCaffrey's 2027 RFA.,Applied in config/owner_plans.yaml (p_keep 0.2),kept as Jordan's read,2027-08-31

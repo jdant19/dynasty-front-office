@@ -11,3 +11,13 @@ Jordan:
   Jahmyr Gibbs:
     - {offseason: 2027, type: rfa}
     - {offseason: 2028, type: tag}
+
+# Other owners' 2027 RFAs (Jordan 2026-12-12; decide/owner_plans.py format: action, p_keep, note)
+Russ:
+  Bijan Robinson: {action: RFA, p_keep: 0.95, note: "Jordan 2026-12-12: yes, Russ matches"}
+Zach:
+  Jaxon Smith-Njigba: {action: RFA, p_keep: 0.95, note: "Jordan 2026-12-12: yes, Zach matches"}
+Matt:
+  James Cook: {action: RFA, p_keep: 0.5, note: "Jordan 2026-12-12: maybe"}
+Johnny:
+  Christian McCaffrey: {action: RFA, p_keep: 0.2, note: "Jordan 2026-12-12: probably not"}

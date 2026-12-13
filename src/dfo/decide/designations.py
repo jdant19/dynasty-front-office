@@ -97,7 +97,7 @@ class View:
         o._cache = {}
 
 
-def run(sims: int = 6000, rfa_scale: float = 1.0, suffix: str = "") -> pd.DataFrame:
+def run(sims: int = 6000, rfa_scale: float = 1.0, suffix: str = "", stars_at_market: float = 0.0) -> pd.DataFrame:
     o = Outlook()
     a = Auction(o)
     c = candidates(o)
@@ -110,7 +110,7 @@ def run(sims: int = 6000, rfa_scale: float = 1.0, suffix: str = "") -> pd.DataFr
         keep = {pid: float(tags[Y][c.pos[pid]]) for pid, k in plan.items() if k == "tag"}
         rfa = {pid: True for pid, k in plan.items() if k == "rfa"}
         view.restore()                                              # 2026-12-12: set() left 2027 cap changed
-        r = a.play(keep, rfa, rfa_scale=rfa_scale)
+        r = a.play(keep, rfa, rfa_scale=rfa_scale, stars_at_market=stars_at_market)
         st = base.copy()
         for x in r["teams"].itertuples():
             st.loc[(st.owner == x.owner) & (st.season == Y), "strength"] = x.strength
@@ -173,6 +173,7 @@ def run(sims: int = 6000, rfa_scale: float = 1.0, suffix: str = "") -> pd.DataFr
     df = pd.DataFrame(rows).sort_values("three_years", ascending=False).reset_index(drop=True)
     df.insert(0, "made_at", pd.Timestamp.now(tz="UTC").isoformat(timespec="seconds"))
     df["rfa_scale"] = rfa_scale
+    df["stars_at_market"] = stars_at_market
     df.to_csv(PROCESSED / f"decide_designations_2027{suffix}.csv", index=False)
     if not suffix:
         write_md(df, c, tags, sims)
@@ -202,6 +203,7 @@ if __name__ == "__main__":
     ap.add_argument("--sims", type=int, default=6000)
     ap.add_argument("--rfa-scale", type=float, default=1.0)
     ap.add_argument("--suffix", default="")
+    ap.add_argument("--stars-at-market", type=float, default=0.0)
     a = ap.parse_args()
-    out = run(a.sims, a.rfa_scale, a.suffix)
+    out = run(a.sims, a.rfa_scale, a.suffix, a.stars_at_market)
     print(out.head(12)[["plan", "room_2027", "rank_2027", "payout_2027", "payout_2028", "payout_2029", "three_years"]].to_string())

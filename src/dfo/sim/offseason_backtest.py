@@ -108,7 +108,9 @@ def season(t: int) -> dict:
     pool = ra[~ra.index.isin(kept.player_id)].sort_values("base", ascending=False)
     pool = pool[pool.pos.isin(["QB", "RB", "WR", "TE", "K", "DEF"])].head(sum(max(0, n) for n in need.values()) + 40)
     share = spend_share(write=False)
-    budget = {o: max(0.0, room[o]) * share for o in owners}           # owners hold the rest for FAAB
+    full = {o: max(0.0, room[o]) for o in owners}
+    stop = {o: full[o] * share for o in owners}      # owners stop buying once they've spent ~75% (FAAB reserve);
+    spent = {o: 0.0 for o in owners}                 # the buy that crosses it can use all their room (a star)
 
     def team(ids):
         g = ra.loc[[i for i in ids if i in ra.index], ["pos", "pts", "games"]].rename(columns={"pts": "points"})
@@ -118,15 +120,17 @@ def season(t: int) -> dict:
     price = {}
     for i, x in pool.iterrows():
         left = {o: need[o] - len(bought[o]) for o in owners}
-        cp = sorted([budget[o] - (left[o] - 1) for o in owners if left[o] > 0], reverse=True) + [1.0, 1.0]
+        active = [o for o in owners if left[o] > 0 and spent[o] < stop[o]]
+        cap = {o: full[o] - spent[o] - (left[o] - 1) for o in active}
+        cp = sorted(cap.values(), reverse=True) + [1.0, 1.0]
         p = float(max(1.0, min(x.base, cp[1])))
-        can = [o for o in owners if left[o] > 0 and budget[o] - (left[o] - 1) >= p]
+        can = [o for o in active if cap[o] >= p]
         if not can:
             price[i] = 1.0
             continue
-        w = max(can, key=lambda o: (team(roster[o] + bought[o] + [i]) - team(roster[o] + bought[o]), budget[o]))
+        w = max(can, key=lambda o: (team(roster[o] + bought[o] + [i]) - team(roster[o] + bought[o]), cap[o]))
         bought[w].append(i)
-        budget[w] -= p
+        spent[w] += p
         price[i] = p
     sim_sold = pd.Series({i: price[i] for o in owners for i in bought[o]})
     actual = sold.set_index("player_id").salary
@@ -158,7 +162,8 @@ def season(t: int) -> dict:
 def run() -> pd.DataFrame:
     share = spend_share()
     rows, md = [], ["# Offseason simulation back-test", "",
-                    f"Owners spend {share:.0%} of their room at the auction (2022-26); the simulation uses that.", ""]
+                    f"Owners stop buying once they've spent {share:.0%} of their room (2022-26 average; FAAB reserve); "
+                    "the buy that crosses it can use all their room.", ""]
     for t in SEASONS:
         r = season(t)
         rows.append({k: v for k, v in r.items() if not isinstance(v, (pd.DataFrame, dict, list))})

@@ -74,7 +74,7 @@ class Auction:
 
     def play(self, keep: dict[str, float], jordan_rfa: dict[str, bool] | None = None, star_premium: float = 1.0,
              not_available: tuple[str, ...] = (), rng: np.random.Generator | None = None,
-             rfa_price: dict[str, float] | None = None, rfa_scale: float = 1.0) -> dict:
+             rfa_price: dict[str, float] | None = None, rfa_scale: float = 1.0, stars_at_market: float = 0.0) -> dict:
         """`keep`: Jordan's tagged players -> tag cost. `jordan_rfa`: his RFAs -> match (True) or not.
         Other owners follow decide/owner_plans.py (Jordan's corrections first).
 
@@ -134,7 +134,9 @@ class Auction:
             ratio = next(x for k, x in self.RFA_RATIO if posrank.get(i, 999) <= k) * rfa_scale
             if rng is not None:
                 ratio *= float(np.exp(rng.normal(0, 0.15)))
-            others = [b for b in self.owners if b != o]
+            # Jordan doesn't bid on other owners' RFAs unless a plan says so (2026-12-13: as the richest team he
+            # was made to win McCaffrey for $103 in plans that kept cap room)
+            others = [b for b in self.owners if b != o and b != ME]
             bidder = max(others, key=lambda b: 300 - committed[b])
             top_room = 300 - committed[bidder]
             price = float(max(start[i], min(round(market * ratio), top_room)))
@@ -193,16 +195,20 @@ class Auction:
         # remaining cap; params_auction_spend_share.csv, 2022-26). Back-test 2025-26 (sim/offseason_backtest).
         from dfo.sim.offseason_backtest import spend_share
         share = spend_share(write=False)
-        budget = {o: (max(0.0, room[o]) * (1.0 if o == ME else share)) + max(0, ROSTER - len(roster[o]) - nrk[o])
-                  if room[o] >= 0 else 0.0 for o in self.owners}
+        # 2026-12-13: they stop buying once they've spent that share, but the buy that crosses it can use all
+        # their room (a star): back-test $954 vs $935 (2025), $757 vs $746 (2026).
+        budget = {o: max(0.0, room[o]) + max(0, ROSTER - len(roster[o]) - nrk[o]) if room[o] >= 0 else 0.0
+                  for o in self.owners}
+        stop = {o: (max(0.0, room[o]) * share if o != ME else np.inf) for o in self.owners}
+        spent_o = {o: 0.0 for o in self.owners}
         bought = {o: [] for o in self.owners}
         avail = list(pool.index[: spots + 40])
         price = pool.price.to_dict()
 
         def can_pay(exclude=(ME,)):
             need = {o: ROSTER - len(roster[o]) - nrk[o] - len(bought[o]) for o in self.owners}
-            return sorted([budget[o] - (need[o] - 1) for o in self.owners if o not in exclude and need[o] > 0],
-                          reverse=True) + [1.0, 1.0]
+            return sorted([budget[o] - (need[o] - 1) for o in self.owners
+                           if o not in exclude and need[o] > 0 and spent_o[o] < stop[o]], reverse=True) + [1.0, 1.0]
 
         def richest(exclude=(ME,)):
             return max(can_pay(exclude)[0], 1.0)
@@ -221,20 +227,26 @@ class Auction:
         # What each player clears at with the other teams' money alone. Jordan pays that, not the market
         # price: 2026-12-13 (Jordan: tagging Hubbard "insane") he paid full market price for players the
         # money-short auction leaves for $1, so going over the cap (free $1 adds) beat having room.
-        clear, bud1, bo1 = {}, dict(budget), {o: [] for o in self.owners}
+        clear, bud1, bo1, sp1 = {}, dict(budget), {o: [] for o in self.owners}, {o: 0.0 for o in self.owners}
         for i in avail:
             need = {o: ROSTER - len(roster[o]) - nrk[o] - len(bo1[o]) for o in self.owners}
-            cp = sorted([bud1[o] - (need[o] - 1) for o in self.owners if o != ME and need[o] > 0], reverse=True) + [1.0, 1.0]
+            act = [o for o in self.owners if o != ME and need[o] > 0 and sp1[o] < stop[o]]
+            cp = sorted([bud1[o] - (need[o] - 1) for o in act], reverse=True) + [1.0, 1.0]
             pr = float(max(1.0, min(price[i], cp[1])))
-            can = [o for o in self.owners if o != ME and need[o] > 0 and bud1[o] - (need[o] - 1) >= pr]
+            can = [o for o in act if bud1[o] - (need[o] - 1) >= pr]
             if not can:
                 clear[i] = 1.0                                   # unsold: a $1 add after the auction
                 continue
             w = max(can, key=lambda o: (gain(o, i, bo1[o]), bud1[o]))
             bo1[w].append(i)
             bud1[w] -= pr
+            sp1[w] += pr
             clear[i] = pr
         jprice = {i: float(min(price[i], max(1.0, cap0 + 1), clear.get(i, 1.0))) for i in avail}
+        if stars_at_market:                                     # sensitivity (Jordan 2026-12-12: no RB1 has gone
+            for i in avail:                                     # under ~$68): players worth $X+ cost Jordan market
+                if price[i] >= stars_at_market:
+                    jprice[i] = float(price[i])
 
         # Jordan first: the set that adds most to his lineup within budget (greedy by points per dollar,
         # then by points, keeping the better; then single upgrades)
@@ -279,13 +291,15 @@ class Auction:
             need = {o: ROSTER - len(roster[o]) - nrk[o] - len(bought[o]) for o in self.owners}
             second = can_pay()[1]                                # the second-highest bid sets the price
             price[i] = float(max(1.0, min(price[i], second)))
-            can = [o for o in self.owners if o != ME and need[o] > 0 and budget[o] - (need[o] - 1) >= price[i]]
+            can = [o for o in self.owners if o != ME and need[o] > 0 and spent_o[o] < stop[o]
+                   and budget[o] - (need[o] - 1) >= price[i]]
             if not can:
                 left_over.append(i)
                 continue
             w = max(can, key=lambda o: (gain(o, i), budget[o]))
             bought[w].append(i)
             budget[w] -= price[i]
+            spent_o[w] += price[i]
         left_over += [i for i in pool.index[spots + 40:]]
         # what a locked-out team can still add for $0 (outlook.locked_out_levels): the best leftovers by position
         lo = pd.DataFrame({"pos": p.pos.reindex(left_over).to_numpy(), "pts": pts.reindex(left_over).to_numpy()}).dropna()

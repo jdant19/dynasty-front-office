@@ -1,17 +1,17 @@
 made_at,scenario,gibbs_price,gibbs_opening_bid,gibbs_goes_to,room_2027,bought,spent,lineup_2027,rank_2027,payout_2027,p_first_2027,payout_2028,payout_2029,payout_3yr
-2026-12-13T03:58:43+00:00,Tag Lamb + match Gibbs,60,9,Jordan,21,"Josh Allen ($21), D'Andre Swift ($1), DeVonta Smith ($1), Jalen Coker ($1)",24,2131.6,1,227,0.293,88,71,387
-2026-12-13T03:58:43+00:00,Tag Lamb + match Gibbs,85,9,Jordan,-4,,0,2035.7,3,129,0.136,88,71,289
-2026-12-13T03:58:43+00:00,Tag Lamb + match Gibbs,110,9,Jordan,-29,,0,2035.7,3,129,0.136,88,71,289
-2026-12-13T03:58:43+00:00,Tag Lamb + match Gibbs,135,9,Jordan,-54,,0,2035.7,3,129,0.136,88,71,289
-2026-12-13T03:58:43+00:00,"Match Gibbs, Lamb to the auction",60,9,Jordan,116,"Ja'Marr Chase ($58), DeVonta Smith ($1), D'Andre Swift ($1), Brock Purdy ($1), CeeDee Lamb ($57)",119,2166.9,1,261,0.356,88,71,420
-2026-12-13T03:58:43+00:00,"Match Gibbs, Lamb to the auction",85,9,Jordan,91,"Ja'Marr Chase ($58), DeVonta Smith ($1), D'Andre Swift ($1), Josh Allen ($21), Jalen Coker ($1)",83,2145.9,1,242,0.32,88,71,402
-2026-12-13T03:58:43+00:00,"Match Gibbs, Lamb to the auction",110,9,Jordan,66,"Ja'Marr Chase ($58), D'Andre Swift ($1), DeVonta Smith ($1), Brock Purdy ($1), Jalen Coker ($1)",62,2111.4,1,204,0.254,88,71,363
-2026-12-13T03:58:43+00:00,"Match Gibbs, Lamb to the auction",135,9,Jordan,41,"Javonte Williams ($41), DeVonta Smith ($1), Jalen Coker ($1), D'Andre Swift ($1), Brock Purdy ($1)",45,2071.3,2,169,0.198,88,71,329
-2026-12-13T03:58:43+00:00,"Tag Lamb, let Gibbs go",60,9,Mike,80,"Ja'Marr Chase ($57), Chuba Hubbard ($21), D'Andre Swift ($1), DeVonta Smith ($4), Brock Purdy ($1)",84,2111.9,1,202,0.248,54,71,327
-2026-12-13T03:58:43+00:00,"Tag Lamb, let Gibbs go",85,9,Mike,80,"Ja'Marr Chase ($57), Chuba Hubbard ($21), D'Andre Swift ($1), DeVonta Smith ($1), Brock Purdy ($1)",81,2111.9,1,204,0.253,54,71,329
-2026-12-13T03:58:43+00:00,"Tag Lamb, let Gibbs go",110,9,Mike,80,"Ja'Marr Chase ($57), Javonte Williams ($21), D'Andre Swift ($1), Brock Purdy ($1), Jalen Coker ($1)",81,2122.9,1,216,0.275,54,71,341
-2026-12-13T03:58:43+00:00,"Tag Lamb, let Gibbs go",135,9,Mike,80,"Ja'Marr Chase ($57), Javonte Williams ($21), D'Andre Swift ($1), Nico Collins ($1), Brock Purdy ($1)",81,2139.1,1,232,0.303,54,71,357
-2026-12-13T03:58:43+00:00,Let both go,60,9,Mike,175,"Ja'Marr Chase ($57), Jonathan Taylor ($41), CeeDee Lamb ($55), Javonte Williams ($21), Nico Collins ($1), Brock Purdy ($1)",178,2182.3,1,278,0.387,54,71,403
-2026-12-13T03:58:43+00:00,Let both go,85,9,Mike,175,"Ja'Marr Chase ($57), Jonathan Taylor ($37), CeeDee Lamb ($41), Javonte Williams ($22), Josh Allen ($15), Nico Collins ($1)",175,2216.8,1,319,0.471,54,71,444
-2026-12-13T03:58:43+00:00,Let both go,110,9,Mike,175,"Ja'Marr Chase ($57), Jonathan Taylor ($21), CeeDee Lamb ($41), Javonte Williams ($21), Josh Allen ($1), Nico Collins ($1)",143,2216.8,1,320,0.472,54,71,445
-2026-12-13T03:58:43+00:00,Let both go,135,9,Mike,175,"Ja'Marr Chase ($57), Jonathan Taylor ($21), CeeDee Lamb ($41), Javonte Williams ($21), Josh Allen ($1), Nico Collins ($1)",143,2216.8,1,315,0.459,54,71,440
+2026-12-13T05:34:27+00:00,Tag Lamb + match Gibbs,60,9,Jordan,21,"D'Andre Swift ($1), Jalen Coker ($1), Brock Purdy ($1), A.J. Brown ($1)",4,2081.2,2,175,0.208,85,68,328
+2026-12-13T05:34:27+00:00,Tag Lamb + match Gibbs,85,9,Jordan,-4,,0,2039.8,3,134,0.146,85,68,287
+2026-12-13T05:34:27+00:00,Tag Lamb + match Gibbs,110,9,Jordan,-29,,0,2039.8,3,134,0.146,85,68,287
+2026-12-13T05:34:27+00:00,Tag Lamb + match Gibbs,135,9,Jordan,-54,,0,2039.8,3,134,0.146,85,68,287
+2026-12-13T05:34:27+00:00,"Match Gibbs, Lamb to the auction",60,9,Jordan,116,"Ja'Marr Chase ($76), Javonte Williams ($31), DeVonta Smith ($1), D'Andre Swift ($1), Brock Purdy ($1)",110,2149.5,1,245,0.327,85,68,398
+2026-12-13T05:34:27+00:00,"Match Gibbs, Lamb to the auction",85,9,Jordan,91,"Ja'Marr Chase ($76), D'Andre Swift ($1), DeVonta Smith ($1), Brock Purdy ($1), Jalen Coker ($1)",80,2112.5,1,204,0.254,85,68,357
+2026-12-13T05:34:27+00:00,"Match Gibbs, Lamb to the auction",110,9,Jordan,66,"CeeDee Lamb ($59), D'Andre Swift ($1), DeVonta Smith ($1), Brock Purdy ($1), Jalen Coker ($1)",63,2098.1,1,188,0.228,85,68,341
+2026-12-13T05:34:27+00:00,"Match Gibbs, Lamb to the auction",135,9,Jordan,41,"Javonte Williams ($31), DeVonta Smith ($1), Jalen Coker ($1), D'Andre Swift ($1), Brock Purdy ($1)",35,2075.1,2,174,0.205,85,68,327
+2026-12-13T05:34:27+00:00,"Tag Lamb, let Gibbs go",60,9,Mike,80,"Ja'Marr Chase ($76), D'Andre Swift ($1), Josh Allen ($1), Nico Collins ($1), Travis Etienne ($1)",80,2124.5,1,217,0.274,48,68,333
+2026-12-13T05:34:27+00:00,"Tag Lamb, let Gibbs go",85,9,Mike,80,"Ja'Marr Chase ($76), D'Andre Swift ($1), Josh Allen ($1), Nico Collins ($1), Travis Etienne ($1)",80,2124.5,1,219,0.278,48,68,334
+2026-12-13T05:34:27+00:00,"Tag Lamb, let Gibbs go",110,9,Mike,80,"Ja'Marr Chase ($76), D'Andre Swift ($1), Josh Allen ($1), Nico Collins ($1), Travis Etienne ($1)",80,2124.5,1,220,0.28,48,68,335
+2026-12-13T05:34:27+00:00,"Tag Lamb, let Gibbs go",135,9,Mike,80,"Ja'Marr Chase ($76), Chuba Hubbard ($1), Josh Allen ($1), D'Andre Swift ($1), Nico Collins ($1)",80,2151.3,1,253,0.338,48,68,368
+2026-12-13T05:34:27+00:00,Let both go,60,9,Mike,175,"Ja'Marr Chase ($76), Jonathan Taylor ($61), Chuba Hubbard ($1), Josh Allen ($1), Nico Collins ($1), DeVonta Smith ($1)",141,2151.8,1,246,0.327,48,68,361
+2026-12-13T05:34:27+00:00,Let both go,85,9,Mike,175,"Ja'Marr Chase ($76), Jonathan Taylor ($59), Chuba Hubbard ($30), Nico Collins ($1), DeVonta Smith ($1), Brock Purdy ($1)",168,2117.3,1,212,0.265,48,68,327
+2026-12-13T05:34:27+00:00,Let both go,110,9,Mike,175,"Ja'Marr Chase ($76), Jonathan Taylor ($59), Javonte Williams ($24), Josh Allen ($1), Nico Collins ($1), DeVonta Smith ($1)",162,2175.1,1,273,0.376,48,68,388
+2026-12-13T05:34:27+00:00,Let both go,135,9,Mike,175,"Ja'Marr Chase ($76), Jonathan Taylor ($59), Javonte Williams ($1), Josh Allen ($1), Nico Collins ($1), DeVonta Smith ($1)",139,2175.1,1,272,0.373,48,68,387

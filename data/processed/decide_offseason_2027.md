@@ -1,24 +1,24 @@
 # 2027 offseason plan scenarios (Jordan)
 
-Built 2026-12-13T03:57:42+00:00. Expected payout in $; 2028-29 from the three-year outlook.
+Built 2026-12-13T05:33:14+00:00. Expected payout in $; 2028-29 from the three-year outlook.
 
 | Scenario | Gibbs price (range) | Room | 2027 lineup | League rank | Payout 2027 (range) | 1st | Top 4 | Payout 2028 | 2029 | Three years |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Let both go | $128 ($107-137) | $175 | 2217 | 1 | $317 ($180-291) | 47% | 85% | $54 | $71 | $442 |
-| Tag Lamb, let Gibbs go | $128 ($107-137) | $80 | 2135 | 1 | $230 ($171-255) | 30% | 71% | $54 | $71 | $355 |
-| Match Gibbs, Lamb to the auction | $128 ($107-137) | $48 | 2082 | 2 | $180 ($170-280) | 21% | 61% | $88 | $71 | $339 |
-| Tag Lamb + match Gibbs | $128 ($107-137) | $-47 | 2036 | 3 | $129 ($113-132) | 14% | 48% | $88 | $71 | $289 |
+| Let both go | $128 ($107-137) | $175 | 2175 | 1 | $273 ($274-329) | 38% | 79% | $48 | $68 | $388 |
+| Tag Lamb, let Gibbs go | $128 ($107-137) | $80 | 2151 | 1 | $253 ($216-320) | 34% | 75% | $48 | $68 | $368 |
+| Match Gibbs, Lamb to the auction | $128 ($107-137) | $48 | 2075 | 2 | $174 ($189-276) | 20% | 59% | $85 | $68 | $327 |
+| Tag Lamb + match Gibbs | $128 ($107-137) | $-47 | 2040 | 3 | $134 ($133-159) | 15% | 50% | $85 | $68 | $287 |
 
-- **Let both go:** buys Ja'Marr Chase ($57), Jonathan Taylor ($21), CeeDee Lamb ($41), Javonte Williams ($21), Josh Allen ($1), Nico Collins ($1) ($143); after the auction adds nobody.
-- **Tag Lamb, let Gibbs go:** buys Ja'Marr Chase ($57), Javonte Williams ($21), D'Andre Swift ($1), DeVonta Smith ($1), Brock Purdy ($1) ($81); after the auction adds nobody.
-- **Match Gibbs, Lamb to the auction:** buys Jonathan Taylor ($42), DeVonta Smith ($1), Jalen Coker ($1), D'Andre Swift ($1), Brock Purdy ($1) ($46); after the auction adds nobody.
-- **Tag Lamb + match Gibbs:** buys nothing ($0); after the auction adds Josh Downs, Davante Adams, Tony Pollard, Mike Evans.
+- **Let both go:** buys Ja'Marr Chase ($76), Jonathan Taylor ($59), Javonte Williams ($6), Josh Allen ($1), Nico Collins ($1), DeVonta Smith ($1) ($144); after the auction adds nobody.
+- **Tag Lamb, let Gibbs go:** buys Ja'Marr Chase ($76), Chuba Hubbard ($6), Josh Allen ($1), D'Andre Swift ($1), Nico Collins ($1) ($85); after the auction adds nobody.
+- **Match Gibbs, Lamb to the auction:** buys Javonte Williams ($31), DeVonta Smith ($1), Jalen Coker ($1), D'Andre Swift ($1), Brock Purdy ($1) ($35); after the auction adds nobody.
+- **Tag Lamb + match Gibbs:** buys nothing ($0); after the auction adds Jalen Coker, Josh Downs, Tony Pollard, Davante Adams.
 
 ## Gibbs's RFA price as a range (opening bid $9 from his stored $8 salary)
 
 | scenario                         |   60 |   85 |   110 |   135 |
 |:---------------------------------|-----:|-----:|------:|------:|
-| Let both go                      |  403 |  444 |   445 |   440 |
-| Match Gibbs, Lamb to the auction |  420 |  402 |   363 |   329 |
-| Tag Lamb + match Gibbs           |  387 |  289 |   289 |   289 |
-| Tag Lamb, let Gibbs go           |  327 |  329 |   341 |   357 |
+| Let both go                      |  361 |  327 |   388 |   387 |
+| Match Gibbs, Lamb to the auction |  398 |  357 |   341 |   327 |
+| Tag Lamb + match Gibbs           |  328 |  287 |   287 |   287 |
+| Tag Lamb, let Gibbs go           |  333 |  334 |   335 |   368 |
