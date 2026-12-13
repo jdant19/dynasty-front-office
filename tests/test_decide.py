@@ -337,4 +337,7 @@ def test_room_above_zero_is_not_free_auction_players():
     a_hi = a.play({lid: 96}, {gid: True}, rfa_price={gid: 90})
     lo, hi = (x["teams"].set_index("owner").lineup[ME] for x in (a_lo, a_hi))
     assert a_lo["jordan_room"] >= 0 > a_hi["jordan_room"]
-    assert lo - hi < 60
+    # 2026-12-13: the 2027 auction is short of money and Jordan pays clearing prices, so a little room buys
+    # real players (explicitly, at $1-10). The old cliff was ~150 points credited for nothing bought.
+    assert lo - hi < 120
+    assert lo == hi or a_lo["jordan_bought"]
