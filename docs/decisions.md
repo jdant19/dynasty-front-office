@@ -539,3 +539,5 @@ for later plans' auctions; `View.restore()` before each auction.
 - `decide.two_year`: 2028 is Jordan's explicit roster (contracts, follow-ons, year-2 buys, rookies, then a 2028
   auction where he buys first at market prices, cutting $1-5 bench players to make room) against the other teams'
   outlook. That favors Jordan: he gets first choice of every 2028 free agent at expected price.
+- Max deal on these models, Jordan's plan (`analyst_max_deal_20261213.csv`): 3rd you +$46 / Max -$15; Dart + pick +$51 / -$19.
+  Max's side turned negative: with bench depth counted, Olave and Warren are worth more to his roster.
