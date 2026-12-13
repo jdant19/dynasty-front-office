@@ -4,6 +4,13 @@
  "items": [
   {
    "kind": "dead",
+   "player": "Ollie Gordon",
+   "text": "Ollie Gordon (Out, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.44).",
+   "back": 16,
+   "later": -8.0
+  },
+  {
+   "kind": "dead",
    "player": "Wan'Dale Robinson",
    "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.13).",
    "back": null,
@@ -25,6 +32,6 @@
    "holder": "Jordan"
   }
  ],
- "made_at": "2026-12-13T17:11:15+00:00",
- "rosters_as_of": "2026-12-13T17:06:56+00:00"
+ "made_at": "2026-12-13T17:37:10+00:00",
+ "rosters_as_of": "2026-12-13T17:34:11+00:00"
 }
