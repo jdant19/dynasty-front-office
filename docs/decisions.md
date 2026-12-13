@@ -558,3 +558,24 @@ for later plans' auctions; `View.restore()` before each auction.
   plan $288. With RFA prices x0.7 (RFA spending $762): RFA Gibbs (3 years, $89) $344, let everyone go $335,
   tag Gibbs $322, Jordan's plan $273. `decide_designations_2027_rfa70.csv`.
 - Not to be used for the Gibbs/Lamb decision until the offseason simulation is back-tested on 2025 and 2026.
+
+## Offseason simulation back-test (Jordan 2026-12-12 21:47: "Yes")
+`sim/offseason_backtest.py` replays the 2025 and 2026 offseasons from the league's records with the simulation's
+rules: contracts = what each team kept minus that year's designations; RFA prices by the decide.offseason rule from
+July values; the auction for every team from August values, money and roster spots. Compared with what happened:
+- RFAs: 2025 $700 simulated vs $660 actual (15 RFAs), 2026 $567 vs $604 (17); per-player miss $10-11.
+- Auction, with owners spending all their room: $1,016 vs $935 and $892 vs $746 (too high). Owners hold back about
+  25% for FAAB (its budget is the remaining cap): 2022-26 spent 71-78% of positive room (params_auction_spend_share.csv,
+  pooled 75%). With that: $875 vs $935 and $675 vs $746; player counts 60 vs 59 and 46 vs 45; per-player miss $6/$4;
+  top prices close (St. Brown $96 vs $100, Jefferson $90 vs $92, Cook $86 vs $79). Other teams now spend 75% of room
+  in the 2027 simulation; Jordan's own spending is his choice.
+- So the mechanics hold up. The 2027 auction is short of money because of its inputs, not a broken rule: a loaded RFA
+  class (Bijan, Gibbs, Smith-Njigba, Nacua from the 2023 draft, plus Cook and McCaffrey) at $103-137 each, on top of
+  $1,397 of contracts, dead money, traded cap and rookie salaries. 2025-26 had $1,840-2,050 kept and $950-1,200 of room
+  at the auction; the 2027 simulation has about $365.
+- Not back-tested (no as-of records): which players each owner designates (decide.owner_plans) and year-ahead values.
+- Re-run on the back-tested rules (Dec 13 ~04:30 UTC): let everyone go $433 (rfa x0.7: $409), tag Lamb $382, tag Gibbs
+  $381, RFA Lamb $369, tag Hubbard $346, RFA Gibbs $339, Jordan's plan $288 ($275). The other nine teams hold about
+  $365 of room after their designations (x0.75 spent), so the richest team buys stars near the second-richest's
+  capacity (let everyone go: Gibbs $42, Chase $59, Taylor $42, Allen $18). That rests on decide.owner_plans (which
+  RFAs owners designate and match), the one part with no back-test.

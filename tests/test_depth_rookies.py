@@ -36,3 +36,9 @@ def test_rookies_by_pick():
     r27 = rookie_players("A", 2027, table=t, pk=pk)
     assert list(r27.points) == [185.0]                  # the 2028 pick isn't a player yet
     assert rookie_players("A", 2031, table=t, pk=pk).empty
+
+
+def test_spend_share_is_a_share():
+    from dfo.sim.offseason_backtest import spend_share
+    s = spend_share(write=False)
+    assert 0.5 < s < 1.0

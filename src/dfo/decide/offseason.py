@@ -189,7 +189,12 @@ class Auction:
             for pos, pt, g in rk_of.get(o, []):
                 d.setdefault(pos, []).append((pt, g))
             return d
-        budget = {o: max(0.0, room[o]) + max(0, ROSTER - len(roster[o]) - nrk[o]) if room[o] >= 0 else 0.0 for o in self.owners}
+        # other owners spend ~75% of their room at the auction and hold the rest for FAAB (its budget is the
+        # remaining cap; params_auction_spend_share.csv, 2022-26). Back-test 2025-26 (sim/offseason_backtest).
+        from dfo.sim.offseason_backtest import spend_share
+        share = spend_share(write=False)
+        budget = {o: (max(0.0, room[o]) * (1.0 if o == ME else share)) + max(0, ROSTER - len(roster[o]) - nrk[o])
+                  if room[o] >= 0 else 0.0 for o in self.owners}
         bought = {o: [] for o in self.owners}
         avail = list(pool.index[: spots + 40])
         price = pool.price.to_dict()
