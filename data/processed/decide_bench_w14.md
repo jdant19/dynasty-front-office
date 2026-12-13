@@ -1,6 +1,6 @@
 # Roster spots, Week 14 (Jordan)
 
-Rosters as of 2026-12-13T12:41:59+00:00.
+Rosters as of 2026-12-13T17:06:56+00:00.
 
 - Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.13).
 - Parker Washington (Out, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +23 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-26.63).

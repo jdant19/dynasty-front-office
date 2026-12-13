@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-13T12:48:27+00:00",
+ "made_at": "2026-12-13T17:11:16+00:00",
  "week": 14,
  "decisions": [
   {
@@ -8,12 +8,12 @@
    "deadline": "first kickoff of each game window",
    "title": "Week 14 lineup vs Max",
    "recommendation": "QB Patrick Mahomes, RB Chuba Hubbard, RB Bucky Irving, WR Ja'Marr Chase, WR Xavier Hutchinson, WR Josh Cameron, TE George Kittle, FLEX Jahmyr Gibbs, K Cairo Santos, DEF Buccaneers",
-   "value": "win probability 65%",
+   "value": "win probability 66%",
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
    "change": "An injury or inactive report, or a rank jump flagged below.",
-   "made_at": "2026-12-13T12:44:54+00:00",
-   "headline": "Win chance 65%",
+   "made_at": "2026-12-13T17:10:12+00:00",
+   "headline": "Win chance 66%",
    "detail": {
     "type": "lineup",
     "note": "",
@@ -28,9 +28,9 @@
       "pos": "QB",
       "team": "KC",
       "opp": "CIN",
-      "proj": 19.8,
-      "low": 9.0,
-      "high": 30.2,
+      "proj": 20.0,
+      "low": 9.1,
+      "high": 30.5,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -56,7 +56,7 @@
       "pos": "RB",
       "team": "TB",
       "opp": "BAL",
-      "proj": 14.1,
+      "proj": 14.0,
       "low": 5.5,
       "high": 26.2,
       "inj": "",
@@ -70,7 +70,7 @@
       "pos": "WR",
       "team": "CIN",
       "opp": "KC",
-      "proj": 15.3,
+      "proj": 15.4,
       "low": 4.9,
       "high": 26.3,
       "inj": "",
@@ -84,9 +84,9 @@
       "pos": "WR",
       "team": "HOU",
       "opp": "WAS",
-      "proj": 6.8,
+      "proj": 6.7,
       "low": 0.6,
-      "high": 15.3,
+      "high": 15.2,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -126,9 +126,9 @@
       "pos": "RB",
       "team": "DET",
       "opp": "TEN",
-      "proj": 11.7,
+      "proj": 11.8,
       "low": 0.0,
-      "high": 24.9,
+      "high": 25.1,
       "inj": "Questionable",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -140,9 +140,9 @@
       "pos": "K",
       "team": "CHI",
       "opp": "MIA",
-      "proj": 8.9,
+      "proj": 9.0,
       "low": 4.0,
-      "high": 15.4,
+      "high": 15.5,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -154,9 +154,9 @@
       "pos": "DEF",
       "team": "TB",
       "opp": "BAL",
-      "proj": 6.4,
+      "proj": 6.5,
       "low": 2.0,
-      "high": 15.4,
+      "high": 15.5,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -172,11 +172,11 @@
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
    "recommendation": "add Eagles, drop Buccaneers; add Raiders, drop Buccaneers",
-   "value": "+0.7 pts, $0.57; +0.5 pts, $0.41",
+   "value": "+0.7 pts, $0.57; +0.4 pts, $0.32",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-13T12:41:59+00:00",
+   "made_at": "2026-12-13T17:06:56+00:00",
    "headline": "Add Eagles, drop Buccaneers",
    "detail": {
     "type": "waivers",
@@ -201,8 +201,8 @@
       "add_pos": "DEF",
       "drop": "Buccaneers",
       "drop_pos": "DEF",
-      "pts": 0.5,
-      "net": 0.41,
+      "pts": 0.4,
+      "net": 0.32,
       "before": "Sun 12:00pm"
      }
     ]
@@ -765,7 +765,7 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-13T12:41:59+00:00",
+   "as_of": "2026-12-13T17:06:56+00:00",
    "age_hours": 0.1,
    "limit": "24h",
    "stale": false
@@ -780,15 +780,15 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-13T02:44:07+00:00",
-   "age_hours": 10.1,
+   "as_of": "2026-12-13T17:08:55+00:00",
+   "age_hours": 0.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
-   "as_of": "Week 14 (scraped 2026-12-12)",
-   "age_hours": 36.8,
+   "as_of": "Week 15 (scraped 2026-12-13)",
+   "age_hours": 17.2,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -796,7 +796,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-13T12:46:31+00:00",
-   "age_hours": 0.0,
+   "age_hours": 4.4,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1005,7 +1005,7 @@
     "note": "Kenneth Walker III, Puka Nacua, Kyler Murray, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-13T12:44:59+00:00",
+  "made_at": "2026-12-13T17:10:20+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
