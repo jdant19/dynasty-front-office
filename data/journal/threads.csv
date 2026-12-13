@@ -842,3 +842,14 @@ Your plan stays $293 in every version because you're over the cap and don't buy 
 **Max deal:** it only pays if you're over the cap, and every version ranks the over-cap plan below the room plans. Pass on giving the 3rd. (Dart + a pick was still positive for you everywhere, but Max came out at -$12 to -$19.)
 
 Source: decide.designations, three runs (as simulated; --stars-at-market 60; Cook p_keep 0.45), 2026-12-13 ~05:40 UTC; sim/offseason_backtest.py; auctions.csv (top-6 RB prices 2021-26); config/owner_plans.yaml; docs/decisions.md; commit 6810c3c.",2026-12-13T05:50:00Z,answered
+lineup-14@2026-12-13T20:10:43+00:00@you,lineup-14,you,I started Vaki,2026-12-13T20:10:43+00:00,answered
+lineup-14@2026-12-13T20:10:43+00:00@sync,lineup-14,sync,"**Do:** Nothing. Keep Kittle (TE) and Cameron (WR) in.
+**By:** Sun 3:25pm Central (Kittle's kickoff)
+**Why:** with Vaki in for Gibbs (Out), your win chance is 58% (median 112.1 vs Max 105.8), up from 52% with Gibbs at 0.
+
+Changed since last time: Vaki is now locked at FLEX, replacing the assumed Gibbs.
+- Vaki's projection is 5.1, his usual backup role. With Gibbs out, the bench module puts him at about 10.2, so 58% is probably low. That figure is unscored.
+- The other noon starters are still assumed to be the recommended ones.
+
+---
+Sources: proj_week.csv made 2026-12-13T20:07Z (injuries 20:04Z, league site 20:02Z); decide_lineup_w14 rerun at about 20:20Z. Locked players count at their projection, not their live points: live stats aren't in yet.",2026-12-13T20:10:43+00:00,answered
