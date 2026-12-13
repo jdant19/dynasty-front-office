@@ -74,7 +74,7 @@ class Auction:
 
     def play(self, keep: dict[str, float], jordan_rfa: dict[str, bool] | None = None, star_premium: float = 1.0,
              not_available: tuple[str, ...] = (), rng: np.random.Generator | None = None,
-             rfa_price: dict[str, float] | None = None) -> dict:
+             rfa_price: dict[str, float] | None = None, rfa_scale: float = 1.0) -> dict:
         """`keep`: Jordan's tagged players -> tag cost. `jordan_rfa`: his RFAs -> match (True) or not.
         Other owners follow decide/owner_plans.py (Jordan's corrections first).
 
@@ -131,7 +131,7 @@ class Auction:
                 pk = 0.0                                       # cannot match: he goes to the top bidder
                 self.blocked_matches.append(i)
             market = float(p.auction_cost_2027.get(i, 1) or 1)
-            ratio = next(x for k, x in self.RFA_RATIO if posrank.get(i, 999) <= k)
+            ratio = next(x for k, x in self.RFA_RATIO if posrank.get(i, 999) <= k) * rfa_scale
             if rng is not None:
                 ratio *= float(np.exp(rng.normal(0, 0.15)))
             others = [b for b in self.owners if b != o]
@@ -204,7 +204,6 @@ class Auction:
 
         # Jordan only has to outbid the richest other team for each player
         cap0 = richest()
-        jprice = {i: float(min(price[i], max(1.0, cap0 + 1))) for i in avail}
 
         def gain(o, i, extra=()):
             ids = roster[o] + bought[o] + list(extra)
@@ -213,6 +212,24 @@ class Auction:
             # made a $1 swing in room worth ~150 points)
             r = self.o.locked_repl
             return _lineup(by_pos(ids + [i], o), r) - _lineup(by_pos(ids, o), r)
+
+        # What each player clears at with the other teams' money alone. Jordan pays that, not the market
+        # price: 2026-12-13 (Jordan: tagging Hubbard "insane") he paid full market price for players the
+        # money-short auction leaves for $1, so going over the cap (free $1 adds) beat having room.
+        clear, bud1, bo1 = {}, dict(budget), {o: [] for o in self.owners}
+        for i in avail:
+            need = {o: ROSTER - len(roster[o]) - nrk[o] - len(bo1[o]) for o in self.owners}
+            cp = sorted([bud1[o] - (need[o] - 1) for o in self.owners if o != ME and need[o] > 0], reverse=True) + [1.0, 1.0]
+            pr = float(max(1.0, min(price[i], cp[1])))
+            can = [o for o in self.owners if o != ME and need[o] > 0 and bud1[o] - (need[o] - 1) >= pr]
+            if not can:
+                clear[i] = 1.0                                   # unsold: a $1 add after the auction
+                continue
+            w = max(can, key=lambda o: (gain(o, i, bo1[o]), bud1[o]))
+            bo1[w].append(i)
+            bud1[w] -= pr
+            clear[i] = pr
+        jprice = {i: float(min(price[i], max(1.0, cap0 + 1), clear.get(i, 1.0))) for i in avail}
 
         # Jordan first: the set that adds most to his lineup within budget (greedy by points per dollar,
         # then by points, keeping the better; then single upgrades)

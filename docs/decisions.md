@@ -541,3 +541,20 @@ for later plans' auctions; `View.restore()` before each auction.
   outlook. That favors Jordan: he gets first choice of every 2028 free agent at expected price.
 - Max deal on these models, Jordan's plan (`analyst_max_deal_20261213.csv`): 3rd you +$46 / Max -$15; Dart + pick +$51 / -$19.
   Max's side turned negative: with bench depth counted, Olave and Warren are worth more to his roster.
+
+## Why the plan ranking kept flipping (Jordan 2026-12-12 21:22: Hubbard's tag "insane"; "why so much inconsistency")
+- Fix: in the 2027 auction Jordan paid each player's full market price while the money-short auction sold many
+  of them for $1 to others, so being over the cap (free $1 adds) could beat having room. He now pays what the
+  player clears at with the other teams' money alone (`Auction.play`, pass 1 without him).
+- Root cause of the instability: the simulated 2027 offseason is money-starved. RFA spending $1,082 (14 RFAs; six
+  top-3-at-position stars matched at $103-137, every price capped by Mike's $132-137 of room) vs $447-662 in
+  2020-26; auction spending $299 for 9 players vs $746-935 for 45-62. With so little money at the auction many good
+  players go for $1, and every change to prices or to Jordan's buying rule moves which plans can grab them.
+  The full offseason simulation (designations -> RFA bidding -> auction) has never been back-tested.
+- Hubbard's tag: worse than letting him go whenever cap room matters (-$89 vs let everyone go). It only scores in
+  plans already locked out by RFA matches, where in-season salary costs nothing (tags must fit under the cap first;
+  matches may then exceed it): an effect of the rules as modeled, not his value.
+- After the fix (Dec 13 ~04:40 UTC): let everyone go $381, tag Lamb $372, tag Gibbs $347, RFA Gibbs $324, Jordan's
+  plan $288. With RFA prices x0.7 (RFA spending $762): RFA Gibbs (3 years, $89) $344, let everyone go $335,
+  tag Gibbs $322, Jordan's plan $273. `decide_designations_2027_rfa70.csv`.
+- Not to be used for the Gibbs/Lamb decision until the offseason simulation is back-tested on 2025 and 2026.
