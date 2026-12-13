@@ -622,3 +622,19 @@ July values; the auction for every team from August values, money and roster spo
 - Re-scored (6,000 sims): Jefferson for Lamb +$13 -> +$11 (model's Lamb) / +$7 (Lamb plays Week 15); title
   37% -> 43%, but 1st place 88% -> 86% with a healthy Lamb (the value is the league playoffs, Vikings' games).
   Ben deal +$45 -> +$45 / +$41. Both +$52 / +$47, title about 37% -> 45-46%.
+
+## 2026-12-13: FantasyPros rank timing back-test (projections/ecr_timing.py)
+- Question (Jordan, after Gibbs sat and Vaki moved up): should fresh expert ranks count for more when news breaks
+  late? DynastyProcess commits FantasyPros' weekly ranks about twice a day, so its history has Wednesday, Saturday
+  and Sunday-morning (~4am Central) versions of each week. 30 weeks (2025, 2026 Weeks 1-13), Sunday games, 8,112
+  player-weeks ranked in all three.
+- Fresher is better, mostly where something changed. Rows whose position rank moved 12+ places from Wednesday to
+  Sunday (283): rank-order correlation with points 0.09 (Wed) / 0.24 (Sat) / 0.30 (Sun); FantasyPros projection
+  error 4.92 / 4.22 / 3.92. Other rows: 0.47 / 0.48 / 0.49 and 4.59 / 4.51 / 4.49.
+- Against the model (2025 back-test blend, built on Saturday ranks): in news rows the model under-projects risers
+  by 2.2 points a game, and the least-squares weight on Sunday's FantasyPros projection is 0.77 (moves of 6+, 540
+  rows), 0.96 (8+, 335 rows, 80% range 0.79-1.13), 1.0 (12+). In other rows the model beats FantasyPros (4.13 vs
+  4.48), so its weight there stays. Not applied yet: waiting for Jordan.
+- Limit: the newest version in the history is Sunday ~4am Central, before the 90-minute inactive lists, so the
+  value of a post-inactives version cannot be back-tested from it; a game-day collector would start that history.
+- ecr_history.py refactored (commits(), _raw_version(), _to_players()); ecr_weekly_recent.csv rebuilt identical.
