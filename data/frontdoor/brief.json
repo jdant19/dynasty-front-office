@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-13T17:37:11+00:00",
+ "made_at": "2026-12-13T20:08:49+00:00",
  "week": 14,
  "decisions": [
   {
@@ -8,18 +8,16 @@
    "deadline": "first kickoff of each game window",
    "title": "Week 14 lineup vs Max",
    "recommendation": "QB Patrick Mahomes, RB Chuba Hubbard, RB Bucky Irving, WR Ja'Marr Chase, WR Xavier Hutchinson, WR Josh Cameron, TE George Kittle, FLEX Jahmyr Gibbs, K Cairo Santos, DEF Buccaneers",
-   "value": "win probability 66%",
+   "value": "win probability 52%",
    "confidence": "medium",
-   "reason": "Highest win probability from this week's projections and 80% ranges.",
+   "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
    "change": "An injury or inactive report, or a rank jump flagged below.",
-   "made_at": "2026-12-13T17:36:10+00:00",
-   "headline": "Win chance 66%",
+   "made_at": "2026-12-13T20:07:53+00:00",
+   "headline": "Win chance 52%",
    "detail": {
     "type": "lineup",
-    "note": "",
-    "fallbacks": [
-     "Jahmyr Gibbs (Sun 12:00pm): if ruled out, start Harold Fannin Jr. (FLEX, Sun 12:00pm); inactives about Sun 10:30am; make the swap before Sun 12:00pm."
-    ],
+    "note": "Assumed started (the last recommendation, games already played): Buccaneers 6.5, Cairo Santos 9.0, Patrick Mahomes 20.0, Chuba Hubbard 17.8, Bucky Irving 14.0, Jahmyr Gibbs 0.0, Ja'Marr Chase 15.4, Xavier Hutchinson 6.7. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Sione Vaki (RB), Ollie Gordon II (RB), Harold Fannin Jr. (TE), Treylon Burks (WR), Zachariah Branch (WR), Wan'Dale Robinson (WR), Chris Brazzell II (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
+    "fallbacks": [],
     "against": [],
     "starters": [
      {
@@ -32,7 +30,7 @@
       "low": 9.1,
       "high": 30.5,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "QB4"
      },
@@ -46,7 +44,7 @@
       "low": 6.4,
       "high": 28.4,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "RB2"
      },
@@ -60,7 +58,7 @@
       "low": 5.5,
       "high": 26.2,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "RB6"
      },
@@ -74,7 +72,7 @@
       "low": 4.9,
       "high": 26.3,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "WR3"
      },
@@ -88,7 +86,7 @@
       "low": 0.6,
       "high": 15.2,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "WR45"
      },
@@ -126,11 +124,11 @@
       "pos": "RB",
       "team": "DET",
       "opp": "TEN",
-      "proj": 11.8,
+      "proj": 0.0,
       "low": 0.0,
-      "high": 25.1,
-      "inj": "Questionable",
-      "played": false,
+      "high": 0.0,
+      "inj": "Out",
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "RB7"
      },
@@ -144,7 +142,7 @@
       "low": 4.0,
       "high": 15.5,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "K6"
      },
@@ -158,7 +156,7 @@
       "low": 2.0,
       "high": 15.5,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "DEF9"
      }
@@ -176,7 +174,7 @@
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-13T17:34:11+00:00",
+   "made_at": "2026-12-13T20:02:07+00:00",
    "headline": "Add Eagles, drop Buccaneers",
    "detail": {
     "type": "waivers",
@@ -184,8 +182,9 @@
     "spots": [
      "Ollie Gordon (Out, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.44).",
      "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.13).",
+     "Jahmyr Gibbs (Out, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +13 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-15.98).",
      "Parker Washington (Out, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +23 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-26.63).",
-     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 10.2 (vs 4.7 usually; your next-best fill 9.1). Rest of season he adds 1.1 lineup points ($0.89); on your roster."
+     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 10.2 (vs 4.7 usually; your next-best fill 9.1). Rest of season he adds 3.1 lineup points ($2.48); on your roster."
     ],
     "rows": [
      {
@@ -195,7 +194,7 @@
       "drop_pos": "DEF",
       "pts": 0.7,
       "net": 0.57,
-      "before": "Sun 12:00pm"
+      "before": "counts from next week"
      },
      {
       "add": "Raiders",
@@ -204,7 +203,7 @@
       "drop_pos": "DEF",
       "pts": 0.4,
       "net": 0.32,
-      "before": "Sun 12:00pm"
+      "before": "counts from next week"
      }
     ]
    }
@@ -766,7 +765,7 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-13T17:34:11+00:00",
+   "as_of": "2026-12-13T20:02:07+00:00",
    "age_hours": 0.1,
    "limit": "24h",
    "stale": false
@@ -781,23 +780,23 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-13T17:08:55+00:00",
-   "age_hours": 0.5,
+   "as_of": "2026-12-13T20:03:20+00:00",
+   "age_hours": 0.1,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 15 (scraped 2026-12-13)",
-   "age_hours": 17.6,
+   "age_hours": 20.1,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-13T17:11:16+00:00",
-   "age_hours": 0.4,
+   "as_of": "2026-12-13T17:37:11+00:00",
+   "age_hours": 2.5,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1006,7 +1005,7 @@
     "note": "Kenneth Walker III, Puka Nacua, Kyler Murray, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-13T17:36:20+00:00",
+  "made_at": "2026-12-13T20:07:59+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
