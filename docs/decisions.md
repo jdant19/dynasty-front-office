@@ -510,3 +510,32 @@ for later plans' auctions; `View.restore()` before each auction.
   buying a top WR at about $76 (caliber $80). 16 draws of the other owners' choices: 2027 payout $124-171 vs his
   plan $107-124.
 - Max deal under tag Gibbs (`analyst_max_deal_tag_gibbs_20261212.csv`): 3rd -$5 for Jordan; Dart + pick +$13 / Max +$4.
+
+## Positional prices, bench depth, rookies as players, two-year view (Jordan 2026-12-12 20:23)
+- Prices by position (`auction.fit_market_pos`): a replacement shift AND a price per point for each position,
+  same MAE criterion. All 2020-26: QB $2.90/pt over a +130 shift, RB $1.02 (+25), WR $1.60 (+40), TE $2.50 (+70).
+  Out of sample (each season fit without it): MAE $7.99 vs $8.04 shared; position totals still miss (QB $227 vs
+  $319 paid, TE $353 vs $510, RB $2,834 vs $2,596, WR $1,696 vs $1,585): within each position the misses run both
+  ways (cheap RBs go for ~$2 where the model says ~$6; star RBs ~10% under), so a flat multiplier per position
+  made per-player error worse ($8.37) and was not used.
+- Bench depth (`sim/depth.py`): team season points with byes and injuries. Each week a player is available with
+  probability (projected games / 17) x 16/17; the best available start, empty slots take the waiver/leftover
+  level; exact expectation under independence (no simulation noise). Used everywhere lineups are valued for the
+  future (2027 auction, outlook, later-season strengths). Every roster spot still costs at least $1. Scale:
+  all teams rise ~7% (missed games now get a fill-in instead of 0).
+- Rookies (`valuation/rookies.py`, params_rookie_points.csv): August dynasty rookie rank -> league points in years
+  1-3, isotonic, classes 2021-25; position = most common at that rank (mostly WR: a simplification). A pick
+  becomes a rookie player at overall pick (round-1)x10 + slot (2027: this season's sim; later: 5.5), so rookies
+  count through the lineup and depth instead of a flat points add.
+- `decide.designations` re-run: tag Gibbs (+ RFA Love) $296; RFA Gibbs, 2028 tag, Lamb to auction $286; let everyone
+  go $272; Jordan's plan $256. The auction optimizer is greedy and path-dependent: Love's $4 RFA moved a plan by
+  $33 only through what the greedy fill bought. `decide.two_year` shows the top 5 distinct plans through 2028.
+- Same day, corrections: the regular season is 18 weeks (league.yaml), so availability is games / 18 (bye included)
+  and a healthy starter alone scores exactly his projection. Rookies now take roster spots in the 2027 auction.
+  The per-season price table keeps one pooled price per season (floor $1.05, 2024).
+- Re-run (03:40 UTC Dec 13): Jordan's plan (RFA Gibbs $128, 2028 tag $75; tag Lamb) first at $286; tag Gibbs + RFA
+  Lamb $252; tag Gibbs alone $251; let everyone go $229. The 2028 Gibbs tag is now worth $34 (2028 payout $88 vs $54).
+  Rankings moved a lot through the day (tag Gibbs was $329 and first at 23:00): read the gaps, not the order.
+- `decide.two_year`: 2028 is Jordan's explicit roster (contracts, follow-ons, year-2 buys, rookies, then a 2028
+  auction where he buys first at market prices, cutting $1-5 bench players to make room) against the other teams'
+  outlook. That favors Jordan: he gets first choice of every 2028 free agent at expected price.

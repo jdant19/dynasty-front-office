@@ -41,7 +41,14 @@ PARAMS = PROCESSED / "params_future_sim.csv"
 
 
 def lineup_points(players: pd.DataFrame, repl: dict[str, float]) -> float:
-    """Best lineup's season points; slots without a better player get the replacement level."""
+    """Season points with byes and injuries (sim/depth.py): each week the best available players start,
+    an empty slot takes `repl`; bench depth counts. 2026-12-12 (Jordan): replaced best-starters-only."""
+    from dfo.sim import depth
+    return depth.season_points(depth.from_frame(players), repl)
+
+
+def lineup_points_starters(players: pd.DataFrame, repl: dict[str, float]) -> float:
+    """The old rule: best starters' season points; slots without a better player get the replacement level."""
     total, used = 0.0, set()
     for pos, k in SLOTS.items():
         g = players[players.pos == pos].sort_values("points", ascending=False)
@@ -190,6 +197,10 @@ def contracts() -> pd.DataFrame:
     prices = pd.read_csv(PROCESSED / "prices.csv")
     plan = pd.read_csv(PROCESSED / "designation_plan.csv")
     prices = prices.set_index("player_id")
+    fut = pd.read_csv(PROCESSED / "proj_future.csv").set_index("player_id")
+    for y in FUTURE:                                       # projected games, for byes and injuries (depth)
+        if f"games_{y}" in fut:
+            prices[f"games_{y}"] = fut[f"games_{y}"].reindex(prices.index)
     for r in plan.itertuples():
         for y in FUTURE:
             v = getattr(r, f"salary_{y}")
@@ -289,21 +300,23 @@ def strengths() -> pd.DataFrame:
     by_round = {1: dist[dist.slots.str.startswith("1.")][["points_y1", "points_y2", "points_y3"]].mean(),
                 2: dist[dist.slots.str.startswith("2.")][["points_y1", "points_y2", "points_y3"]].mean(),
                 3: dist[dist.slots == "3rd"][["points_y1", "points_y2", "points_y3"]].mean()}
-    picks = pd.read_csv(PROCESSED / "site_picks.csv")
-    picks = picks[~picks.used]
+    from dfo.valuation import rookies as R
+    rk_table, rk_picks = R.params(), R.picks()
     owners = sorted(prices.owner.dropna().loc[lambda s: s != ""].unique())
     spread = {}
     rows = []
     for k, y in enumerate(FUTURE, start=1):
         for o in owners:
-            g = prices[(prices.owner == o) & (prices[f"salary_{y}"] > 0)][["pos", f"proj_points_{y}"]]
-            g = g.rename(columns={f"proj_points_{y}": "points"}).dropna()
+            g = prices[(prices.owner == o) & (prices[f"salary_{y}"] > 0)][["pos", f"proj_points_{y}", f"games_{y}"]]
+            g = g.rename(columns={f"proj_points_{y}": "points", f"games_{y}": "games"}).dropna(subset=["points"])
             n_players = len(g)
             room = 300 - cap.get(o, {}).get(y, 0.0) - max(0, 18 - n_players)            # $1 fillers
-            base, left = floor_and_fill(g, room, repl, locked, cost)   # over the cap: $0 leftovers only
-            rookies = sum(by_round[int(r.round)].iloc[min(y - r.draft_year, 2)]
-                          for r in picks[(picks.owner == o) & (picks.draft_year <= y)].itertuples()
-                          if int(r.round) in by_round)
+            # rookies from picks are roster players (valuation/rookies.py: rookie rank -> points), so depth counts
+            rk = R.rookie_players(o, y, table=rk_table, pk=rk_picks)
+            g_all = pd.concat([g, rk[["pos", "points", "games"]]]) if len(rk) else g
+            with_rk, left = floor_and_fill(g_all, room, repl, locked, cost)   # over the cap: $0 leftovers only
+            base, _ = floor_and_fill(g, room, repl, locked, cost)
+            rookies = with_rk - base
             # uncertainty: contracted starters' projection spread at this horizon, plus the auction part
             starters = g.sort_values("points", ascending=False).head(9)
             sd_players = np.sqrt(sum((0.12 + 0.05 * k) ** 2 * p ** 2 for p in starters.points))

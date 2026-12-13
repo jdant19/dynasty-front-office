@@ -35,8 +35,12 @@ ME = "Jordan"
 SLOTS = dict(F.SLOTS)
 
 
-def _lineup(pts: dict[str, list[float]], repl: dict[str, float]) -> float:
-    """Fast best-lineup points from points by position (same rule as sim/future.lineup_points)."""
+def _lineup(pts: dict[str, list], repl: dict[str, float]) -> float:
+    """Season points by position, with byes and injuries (sim/depth.py; same rule as future.lineup_points).
+    Entries are (points, games); bare points fall back to the old best-starters rule."""
+    from dfo.sim import depth
+    if any(isinstance(x, tuple) for v in pts.values() for x in v):
+        return depth.season_points(pts, repl)
     total, spare = 0.0, []
     for pos, k in SLOTS.items():
         v = sorted(pts.get(pos, ()), reverse=True)
@@ -153,29 +157,45 @@ class Auction:
                 sal[i] = price
                 owner_of[i] = bidder
                 rfa_winner[i] = bidder
+        # each team's rookies (its 2027 picks) are roster players too (valuation/rookies.py)
+        rk_of = {}
+        for o in self.owners:
+            own_o = [(int(r.draft_year), int(r.round)) for r in self.o.picks[self.o.picks.owner == o].itertuples()]
+            rk_of[o] = [(r.pos, float(r.points), r.games) for r in self.o._rookie_frame(o, own_o, Y).itertuples()]
         roster = {o: [i for i in p.index[(owner_of == o) & (sal > 0)] if pd.notna(pts[i])] for o in self.owners}
-        room = {o: 300 - committed[o] - max(0, ROSTER - len(roster[o])) for o in self.owners}
+        nrk = {o: len(rk_of.get(o, [])) for o in self.owners}                  # rookies take roster spots
+        room = {o: 300 - committed[o] - max(0, ROSTER - len(roster[o]) - nrk[o]) for o in self.owners}
         held = set(itertools.chain.from_iterable(roster.values()))
         pool = p[(~p.index.isin(held)) & pts.notna() & p.pos.isin(list(SLOTS))].copy()
         pool = pool[~pool.index.isin(list(not_available))]       # sensitivity: kept by their teams after all
         pool["base"] = pool.auction_cost_2027.fillna(1).clip(lower=1).astype(float)
         pool.loc[pool.base >= 50, "base"] *= star_premium          # sensitivity: stars go for more
         pool = pool.sort_values(["base", f"proj_points_{Y}"], ascending=False)
-        spots = sum(max(0, ROSTER - len(r)) for r in roster.values())
+        spots = sum(max(0, ROSTER - len(r) - nrk[o]) for o, r in roster.items())
         # Prices are set player by player by the money of the teams that can bid (Jordan 2026-12-03: a star's
         # price is set by the two teams with the most room, not by league money spread over open spots).
         # Each player sells at his market price (prices.csv), at most what the second-richest team that
         # still needs players can pay; money that runs short squeezes the players sold later (cheaper),
         # never the stars first. The old rule scaled every sub-$50 player by league money / market prices.
         pool["price"] = pool.base.round()
-        by_pos = lambda ids: {pos: [float(pts[i]) for i in ids if p.pos[i] == pos] for pos in SLOTS}
-        budget = {o: max(0.0, room[o]) + max(0, ROSTER - len(roster[o])) if room[o] >= 0 else 0.0 for o in self.owners}
+        from dfo.sim.depth import default_games
+        dg = default_games()
+        gms = p[f"games_{Y}"] if f"games_{Y}" in p else pd.Series(np.nan, index=p.index)
+        gm = {i: (float(gms[i]) if pd.notna(gms.get(i)) and gms.get(i) > 0 else dg.get(p.pos[i])) for i in p.index}
+        _by_pos = lambda ids: {pos: [(float(pts[i]), gm[i]) for i in ids if p.pos[i] == pos] for pos in SLOTS}
+
+        def by_pos(ids, o=None):
+            d = _by_pos(ids)
+            for pos, pt, g in rk_of.get(o, []):
+                d.setdefault(pos, []).append((pt, g))
+            return d
+        budget = {o: max(0.0, room[o]) + max(0, ROSTER - len(roster[o]) - nrk[o]) if room[o] >= 0 else 0.0 for o in self.owners}
         bought = {o: [] for o in self.owners}
         avail = list(pool.index[: spots + 40])
         price = pool.price.to_dict()
 
         def can_pay(exclude=(ME,)):
-            need = {o: ROSTER - len(roster[o]) - len(bought[o]) for o in self.owners}
+            need = {o: ROSTER - len(roster[o]) - nrk[o] - len(bought[o]) for o in self.owners}
             return sorted([budget[o] - (need[o] - 1) for o in self.owners if o not in exclude and need[o] > 0],
                           reverse=True) + [1.0, 1.0]
 
@@ -192,13 +212,13 @@ class Auction:
             # the auction (2026-12-03: crediting auction-level players free to any team with $0+ of room
             # made a $1 swing in room worth ~150 points)
             r = self.o.locked_repl
-            return _lineup(by_pos(ids + [i]), r) - _lineup(by_pos(ids), r)
+            return _lineup(by_pos(ids + [i], o), r) - _lineup(by_pos(ids, o), r)
 
         # Jordan first: the set that adds most to his lineup within budget (greedy by points per dollar,
         # then by points, keeping the better; then single upgrades)
         if budget[ME] > 0:
             def fill(rule):
-                got, left, need = [], budget[ME], max(0, ROSTER - len(roster[ME]))
+                got, left, need = [], budget[ME], max(0, ROSTER - len(roster[ME]) - nrk[ME])
                 while need > 0:
                     cands = [(gain(ME, i, got), i) for i in avail if i not in got and jprice[i] <= left - (need - 1)]
                     cands = [(g, i) for g, i in cands if g > 0.5]
@@ -209,13 +229,13 @@ class Auction:
                     left -= jprice[i]
                     need -= 1
                 return got
-            value = lambda got: _lineup(by_pos(roster[ME] + got), self.o.locked_repl)
+            value = lambda got: _lineup(by_pos(roster[ME] + got, ME), self.o.locked_repl)
             best = max((fill("ratio"), fill("points")), key=value)
             improved = True
             while improved:
                 improved = False
                 spent = sum(jprice[i] for i in best)
-                need_after = max(0, ROSTER - len(roster[ME]) - len(best))
+                need_after = max(0, ROSTER - len(roster[ME]) - nrk[ME] - len(best))
                 for out_i in list(best):
                     for in_i in avail:
                         if in_i in best or jprice[in_i] - jprice[out_i] > budget[ME] - spent - need_after:
@@ -234,7 +254,7 @@ class Auction:
         # everyone else, in price order
         left_over = []
         for i in avail:
-            need = {o: ROSTER - len(roster[o]) - len(bought[o]) for o in self.owners}
+            need = {o: ROSTER - len(roster[o]) - nrk[o] - len(bought[o]) for o in self.owners}
             second = can_pay()[1]                                # the second-highest bid sets the price
             price[i] = float(max(1.0, min(price[i], second)))
             can = [o for o in self.owners if o != ME and need[o] > 0 and budget[o] - (need[o] - 1) >= price[i]]
@@ -250,8 +270,8 @@ class Auction:
         leftover_levels = {pos: float(g.pts.nlargest(3).mean()) for pos, g in lo.groupby("pos")}
         # after the auction: $0 leftovers, best first, teams in order of need (locked-out teams included)
         free = {o: [] for o in self.owners}
-        for o in sorted(self.owners, key=lambda o: -(ROSTER - len(roster[o]) - len(bought[o]))):
-            while len(roster[o]) + len(bought[o]) + len(free[o]) < ROSTER and left_over:
+        for o in sorted(self.owners, key=lambda o: -(ROSTER - len(roster[o]) - nrk[o] - len(bought[o]))):
+            while len(roster[o]) + nrk[o] + len(bought[o]) + len(free[o]) < ROSTER and left_over:
                 g = [(gain(o, i, free[o]), float(pts[i]), i) for i in left_over[:60]]
                 _, _, i = max(g)
                 free[o].append(i)
@@ -261,8 +281,9 @@ class Auction:
             ids = roster[o] + bought[o] + free[o]
             own = [(int(r.draft_year), int(r.round)) for r in self.o.picks[self.o.picks.owner == o].itertuples()]
             r = self.o.locked_repl
-            rows.append(dict(owner=o, room=round(room[o]), lineup=round(_lineup(by_pos(ids), r), 1),
-                             rookies=round(self.o._rookies(own, Y), 1)))
+            with_rk = _lineup(by_pos(ids, o), r)
+            vets = _lineup(by_pos(ids), r)
+            rows.append(dict(owner=o, room=round(room[o]), lineup=round(vets, 1), rookies=round(with_rk - vets, 1)))
         t = pd.DataFrame(rows)
         t["strength"] = t.lineup + t.rookies
         nm = lambda ids: ", ".join(f"{self.name[i]} (${int(price.get(i, 0))})" if i in price and i in bought[ME]
@@ -275,6 +296,10 @@ class Auction:
                     richest_other_room=round(max(room[o] for o in self.owners if o != ME)),
                     jordan_bought=nm(bought[ME]), jordan_free=nm(free[ME]),
                     jordan_spent=int(sum(price[i] for i in bought[ME])),
+                    rosters={o: dict(kept=list(roster[o]), bought=list(bought[o]), free=list(free[o])) for o in self.owners},
+                    paid={i: float(price[i]) for o in self.owners for i in bought[o]},
+                    salary_2027={i: float(sal[i]) for o in self.owners for i in roster[o]},
+                    rookies={o: list(rk_of.get(o, [])) for o in self.owners},
                     prices=pool[["player", "pos", f"proj_points_{Y}", "base", "price"]].head(60))
 
 

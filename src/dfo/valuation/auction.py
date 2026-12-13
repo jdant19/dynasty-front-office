@@ -132,6 +132,29 @@ def fit_market(fr: pd.DataFrame, pool: _Pool | None = None) -> tuple[dict[str, f
     return shift, lam, mae
 
 
+def fit_market_pos(fr: pd.DataFrame, pool: _Pool | None = None) -> tuple[dict[str, float], dict[str, float], float]:
+    """Replacement shift AND price per point for each position (Jordan 2026-12-12: positional pricing).
+    Same criterion as fit_market (mean absolute error of the price over $1). Out of sample (each season
+    priced by a fit without it, 2020-25): MAE $7.94 vs $8.04 for one shared price per point."""
+    pool = pool or _Pool()
+    y = fr.salary - 1
+
+    def score(shift):
+        v = _por(fr, shift, pool)
+        lam = {}
+        for p in SKILL:
+            m = fr.pos == p
+            lam[p] = float((v[m] * y[m]).sum() / max(float((v[m] * v[m]).sum()), 1e-9))
+        return float((y - v * fr.pos.map(lam)).abs().mean()), lam
+
+    shift = {p: 0.0 for p in SKILL}
+    for _ in range(3):
+        for p in SKILL:
+            shift[p] = float(min(range(-40, 201, 5), key=lambda d: score({**shift, p: float(d)})[0]))
+    mae, lam = score(shift)
+    return shift, lam, mae
+
+
 def backtest() -> pd.DataFrame:
     buys = auction_buys()
     h = haircut()
@@ -141,33 +164,40 @@ def backtest() -> pd.DataFrame:
     structural = {s: ExpectedValue("auction", exclude_season=s) for s in priced}
     fr = _fit_rows(buys, structural)
     pool = _Pool()
-    shift_all, lam_all, mae_all = fit_market(fr, pool)
+    shift_all, lam_pos_all, mae_all = fit_market_pos(fr, pool)
+    va = _por(fr, shift_all, pool)
+    lam_all = float(((fr.salary - 1) * va).sum() / (va * va).sum())        # pooled, for one-number uses
     v0 = _por(fr, {p: 0.0 for p in SKILL}, pool)
     lam_struct = float(((fr.salary - 1) * v0).sum() / (v0 * v0).sum())     # same prices, structural level
     pd.DataFrame([dict(pos=p, replacement_shift=shift_all[p], structural_replacement=round(
-        ExpectedValue("auction").replacement[0][p], 1)) for p in SKILL]).assign(
+        ExpectedValue("auction").replacement[0][p], 1), price_per_point_pos=round(lam_pos_all[p], 4))
+        for p in SKILL]).assign(
         price_per_point=round(lam_all, 4), price_per_point_structural=round(lam_struct, 4),
         fit_mae=round(mae_all, 2), auctions=f"{min(priced)}-{max(priced)}",
         buys=len(fr), fit_date=dt.date.today().isoformat()).to_csv(MARKET_PARAMS, index=False)
     rows = []
     for s in seasons:
-        shift, lam, _ = fit_market(fr[fr.season != s], pool)
+        shift, lam_pos, _ = fit_market_pos(fr[fr.season != s], pool)
+        tr = fr[fr.season != s]
+        vt = _por(tr, shift, pool)
+        lam = float(((tr.salary - 1) * vt).sum() / (vt * vt).sum())
         ev = ExpectedValue("auction", exclude_season=s, shift=shift)
         x = buys[buys.season == s].copy()
-        x["lambda_used"] = lam
+        x["lambda_used"] = x.pos.map(lam_pos).fillna(lam)
+        x["lambda_pooled"] = lam                       # one price per point for the season (later-season floor)
         pred, real = {}, {}
         for k in HORIZONS:
             if k not in ev.replacement:
                 continue
             p = ev.predict(x.pos, rank_for(x, k), k)
             x[f"exp_por{k}"] = p.por
-            pred[k] = lam * p.por.to_numpy()
+            pred[k] = x.lambda_used.to_numpy() * p.por.to_numpy()
             if s + k <= LAST_COMPLETE:
                 act = st[st.season == s + k].set_index("player_id").points
                 over = x.player_id.map(act).fillna(0) - x.pos.map(ev.replacement[k])
                 # a streamed position held all year is measured against streaming, with no floor
                 x[f"act_por{k}"] = over.where(x.pos.isin(STREAMED), over.clip(lower=0))
-                real[k] = lam * x[f"act_por{k}"].to_numpy()
+                real[k] = x.lambda_used.to_numpy() * x[f"act_por{k}"].to_numpy()
         x["engine0"] = pred[0]
         x["realized0"] = real[0]
         x["length"], x["engine_future"] = contract_value(x.salary, pred, h)
@@ -187,6 +217,16 @@ def market_params() -> tuple[dict[str, float], float, float]:
     p = pd.read_csv(MARKET_PARAMS)
     return (dict(zip(p.pos, p.replacement_shift)), float(p.price_per_point.iloc[0]),
             float(p.price_per_point_structural.iloc[0]))
+
+
+def lambda_by_pos() -> dict[str, float]:
+    """Price per point over the market level for each skill position (last fit); K/DEF use the pooled one."""
+    p = pd.read_csv(MARKET_PARAMS)
+    pooled = float(p.price_per_point.iloc[0])
+    if "price_per_point_pos" not in p:
+        return {}
+    out = dict(zip(p.pos, p.price_per_point_pos))
+    return {k: float(v) for k, v in out.items() if pd.notna(v)} | {"_pooled": pooled}
 
 
 def _boot_ci(v: np.ndarray, n: int = 2000, seed: int = 7) -> tuple[float, float]:
@@ -225,7 +265,8 @@ def summarize(bt: pd.DataFrame) -> dict[str, pd.DataFrame]:
         future_rank_corr=round(float(spearmanr(fut.engine_future, fut.realized_future).statistic), 3),
         future_mean_engine=round(fut.engine_future.mean(), 1), future_mean_realized=round(fut.realized_future.mean(), 1),
         price_per_engine0_dollar=round(coef[0], 2), price_per_future_dollar=round(coef[1], 2))])
-    lam = bt.groupby("season").agg(lambda_used=("lambda_used", "first"), spend=("salary", "sum"),
+    lcol = "lambda_pooled" if "lambda_pooled" in bt else "lambda_used"
+    lam = bt.groupby("season").agg(lambda_used=(lcol, "first"), spend=("salary", "sum"),
                                    buys=("salary", "size")).round(3).reset_index()
     res = {"year0": pd.DataFrame(year0), "position": pd.DataFrame(pos), "future": future, "future_meta": meta,
            "lambda": lam}

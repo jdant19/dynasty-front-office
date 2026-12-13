@@ -11,6 +11,7 @@
 6. current prices                     prices.py      prices.csv
 7. picks                              picks.py       val_picks_*.csv
 8. Our $ for Jordan                   ours.py        ours_jordan.csv
+9. rookie rank -> points             rookies.py     params_rookie_points.csv
 """
 from __future__ import annotations
 
@@ -38,6 +39,8 @@ def main() -> None:
     picks.market_vs_use(slots)
     picks.trade_summary(picks.pick_trades(real))
     ours.build("Jordan")
+    from dfo.valuation import rookies
+    rookies.fit()
     print("valuation rebuilt")
 
 

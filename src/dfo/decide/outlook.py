@@ -100,16 +100,32 @@ class Outlook:
     def _pick_cap(self, rnd: int, draft_year: int, y: int) -> float:
         return (self.rookie_salary.get(int(rnd), 1) + (y - draft_year)) if y >= draft_year else 0.0
 
-    def _rookies(self, picks: list[tuple[int, int]], y: int) -> float:
-        return float(sum(self.by_round[r].iloc[min(y - d, 2)] for d, r in picks if d <= y and r in self.by_round))
+    def _rookie_frame(self, owner: str, picks: list[tuple[int, int]], y: int) -> pd.DataFrame:
+        """The rookies this team's picks become in season y (valuation/rookies.py: rookie rank -> points)."""
+        from dfo.valuation import rookies as R
+        if not hasattr(self, "_rk"):
+            self._rk = (R.params(), R.picks())
+        return R.rookie_players(owner, y, own=picks, table=self._rk[0], pk=self._rk[1])
+
+    def _rookies(self, picks: list[tuple[int, int]], y: int, owner: str | None = None,
+                 g: pd.DataFrame | None = None, floor: dict | None = None) -> float:
+        """Points the rookies add to the lineup (with depth), given the rest of the roster `g`."""
+        rk = self._rookie_frame(owner, picks, y)
+        if rk.empty:
+            return 0.0
+        g = g if g is not None else pd.DataFrame(columns=["pos", "points", "games"])
+        floor = floor or self.locked_repl
+        both = pd.concat([g[["pos", "points"] + (["games"] if "games" in g else [])], rk[["pos", "points", "games"]]])
+        return float(F.lineup_points(both, floor) - F.lineup_points(g, floor))
 
     def season(self, owner: str, y: int, add=(), remove=(), picks_in=(), picks_out=(), cap_out: float = 0.0) -> dict:
         """`add`/`remove`: player ids joining/leaving; picks as (draft_year, round); `cap_out`: cap this
         team sends for season y (negative: receives)."""
         p = self.prices
         g = p[((p.owner == owner) & ~p.player_id.isin(list(remove))) | p.player_id.isin(list(add))]
-        g = g[g[f"salary_{y}"].fillna(0) > 0][["player_id", "pos", f"proj_points_{y}", f"salary_{y}"]]
-        g = g.rename(columns={f"proj_points_{y}": "points", f"salary_{y}": "salary"}).dropna(subset=["points"])
+        gcol = f"games_{y}" if f"games_{y}" in p else None
+        g = g[g[f"salary_{y}"].fillna(0) > 0][["player_id", "pos", f"proj_points_{y}", f"salary_{y}"] + ([gcol] if gcol else [])]
+        g = g.rename(columns={f"proj_points_{y}": "points", f"salary_{y}": "salary", f"games_{y}": "games"}).dropna(subset=["points"])
         g = g.set_index("player_id")
         committed = self.cap0.get(owner, {}).get(y, 0.0) + cap_out
         committed += sum(float(p.loc[p.player_id == a, f"salary_{y}"].fillna(0).sum()) for a in add)
@@ -153,9 +169,13 @@ class Outlook:
             g = g.drop(pid)
             committed -= freed
             room = room_of(g, committed)
-        lineup, left = F.floor_and_fill(g, room, self.repl, self.locked_repl, self.fill_cost)
+        rk = self._rookie_frame(owner, own, y)                 # rookies are roster players (depth counts)
+        g_all = pd.concat([g, rk[["pos", "points", "games"]]]) if len(rk) else g
+        lineup, left = F.floor_and_fill(g_all, room, self.repl, self.locked_repl, self.fill_cost)
+        lineup_vets, _ = F.floor_and_fill(g, room, self.repl, self.locked_repl, self.fill_cost)
         bought = left / price
-        rook = self._rookies(own, y)
+        rook = lineup - lineup_vets                             # what the rookies add (reported)
+        lineup = lineup_vets
         note = ("over the cap through the last RFA match (allowed); nothing bought at auction, $0 leftovers only"
                 if room < 0 else "")
         return dict(season=y, owner=owner, contracted=len(g), committed=round(committed), cap_room=round(room), note=note,

@@ -242,6 +242,9 @@ def build() -> pd.DataFrame:
     from dfo.valuation.lineup_value import load as load_lineup_value
     lv, curve = load_lineup_value()
     shift, lam, lam_struct = market_params()
+    from dfo.valuation.auction import lambda_by_pos
+    lpos = lambda_by_pos()
+    lam_of = lambda pos: pos.map(lpos).fillna(lam) if lpos else lam      # price per point by position
     lam_rfa = rfa_price_per_point()
     h = haircut()
     ev_now = ExpectedValue("auction")                    # structural replacement: this season
@@ -285,7 +288,7 @@ def build() -> pd.DataFrame:
         base[f"por_{y}"] = ev.por_from_points(base.pos, pts.fillna(0), k)        # his points: talent
         cal = caliber_points(base.pos, pts, ev, k, newer)
         base[f"por_price_{y}"] = ev.por_from_points(base.pos, cal.fillna(0), k).where(pts.notna(), 0.0)
-        base[f"value_{y}"] = lam * base[f"por_price_{y}"]                      # price: his caliber
+        base[f"value_{y}"] = lam_of(base.pos) * base[f"por_price_{y}"]        # price: his caliber, his position
         base[f"lineup_{y}"] = lv(base.pos, pts.fillna(0))
 
     # ---- contracts
@@ -324,7 +327,7 @@ def build() -> pd.DataFrame:
         rights_val.append(rv)
         keep_years.append(end)
         # cost to hold him through the horizon: his salaries, then the going auction price
-        hold_cost.append(sum(h ** (i + 1) * (sals[i] if i < end else 1 + lam * x[f"por_price_{FUTURE[i]}"])
+        hold_cost.append(sum(h ** (i + 1) * (sals[i] if i < end else 1 + lpos.get(x.pos, lam) * x[f"por_price_{FUTURE[i]}"])
                              for i in range(len(FUTURE))))
     base["rights_value"] = rights_val
     base["contract_years_left"] = keep_years
@@ -333,7 +336,7 @@ def build() -> pd.DataFrame:
 
     # ---- market
     nxt = FUTURE[0]
-    base["market_auction"] = 1 + lam * base[f"por_price_{nxt}"]
+    base["market_auction"] = 1 + lam_of(base.pos) * base[f"por_price_{nxt}"]
     fc = fantasycalc()
     base = base.merge(fc[["player_id", "fc_value"]], on="player_id", how="left")
     free_value = base.value_2026 + sum(h ** k * base[f"value_{y}"] for k, y in enumerate(FUTURE, start=1))
