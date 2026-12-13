@@ -192,8 +192,15 @@ def future() -> dict:
         y["source"] = "three-year outlook"
     if len(off):
         mine = off[off.scenario.str.lower().str.contains("tag lamb") & off.scenario.str.lower().str.contains("match gibbs")]
-        r0 = mine.iloc[0] if len(mine) else off.iloc[0]
-        for y in years:
+        # only while that is still his plan (2026-12-12: room plan, tag Gibbs; the offseason module has no such
+        # scenario, so the outlook stands rather than another plan's auction result)
+        import yaml
+        from dfo.common import ROOT
+        jplan = (yaml.safe_load((ROOT / "config" / "owner_plans.yaml").read_text()) or {}).get("Jordan") or {}
+        is_old = any(st.get("type") == "tag" for st in jplan.get("CeeDee Lamb") or []) and \
+            any(st.get("type") == "rfa" and st.get("offseason") == 2027 for st in jplan.get("Jahmyr Gibbs") or [])
+        r0 = mine.iloc[0] if len(mine) and is_old else None
+        for y in (years if r0 is not None else []):
             if y["season"] == 2027:
                 y.update(cap_room=int(r0.room_2027), strength=int(round(r0.strength_2027)), rank=int(r0.rank_2027),
                          p_first=round(float(r0.p_first_2027), 3), p_top4=round(float(r0.p_top4_2027), 3),
