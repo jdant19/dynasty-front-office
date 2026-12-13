@@ -1,10 +1,10 @@
-# Trade deadline: Week 14 (1 week until the Week 14 deadline)
+# Trade deadline: Week 14 (deadline this week: Monday morning)
 
 Inputs: projections and simulator as of 2026-12-13; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
 
 **Jordan: PUSH.** A lineup point is worth $0.79 to you this season, 1.5x what it is worth later. 1st 87%, top 4 100%, title 36%, expected payout $475.
 
-Since 2026-12-12: 1st +1%, title +1%, expected payout +2.
+Since 2026-12-13: 1st +0%, title +0%, expected payout +0.
 
 ## Every team's posture
 
@@ -42,7 +42,6 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Ryan, Qasim, Max, Ben, Mike
 - Tre Tucker (WR, Max, $1): +2 lineup points, about $2 of payout to you
 - Jordan Addison (WR, Ryan, $8): +1 lineup points, about $1 of payout to you
 - Cam Little (K, Qasim, $1): +1 lineup points, about $1 of payout to you
-- Zach Charbonnet (RB, Qasim, $8): +1 lineup points, about $1 of payout to you
 
 ## What you can spend (no cost to this season)
 
@@ -52,14 +51,14 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Ryan, Qasim, Max, Ben, Mike
 | Zachariah Branch | 0 | $-7 |
 | Harold Fannin Jr. | 0 | $-6 |
 | Ollie Gordon II | 0 | $-4 |
-| Wan'Dale Robinson | 0 | $-4 |
 | Chris Brazzell II | 0 | $-4 |
+| Wan'Dale Robinson | 0 | $-4 |
+| Treylon Burks | 0 | $0 |
 | Buccaneers | 1 | $0 |
 | Deebo Samuel Sr. | 0 | $0 |
-| Treylon Burks | 0 | $0 |
-| Josh Cameron | 1 | $0 |
 | Sione Vaki | 0 | $0 |
 | Jordan Love | 0 | $0 |
+| Josh Cameron | 1 | $0 |
 | Parker Washington | 1 | $12 |
 | 2029 round 3 | 0 | $18 |
 | 2029 round 2 | 0 | $18 |

@@ -101,8 +101,10 @@ def run() -> str:
     targets, need, spend = market(post)
     me = post.set_index("owner").loc[ME]
     week = int(pd.read_csv(PROCESSED / "proj_week.csv").week.iloc[0])
-    left = max(0, 14 - week + 1)
-    L = [f"# Trade deadline: Week {week} ({left} week{'s' if left != 1 else ''} until the Week 14 deadline)", "",
+    left = max(0, 14 - week)          # weeks after this one; the deadline is Monday morning of Week 14 (league.yaml)
+    when = ("deadline this week: Monday morning" if week == 14 else "the deadline has passed" if week > 14
+            else f"{left} week{'s' if left != 1 else ''} until the Week 14 deadline, Monday morning")
+    L = [f"# Trade deadline: Week {week} ({when})", "",
          f"Inputs: projections and simulator as of {pd.Timestamp.now(tz='UTC').date()}; league results through the last "
          "scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.", "",
          f"**Jordan: {me.posture.upper()}.** A lineup point is worth ${me.per_point_2026:.2f} to you this season, "

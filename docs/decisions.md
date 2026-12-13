@@ -597,3 +597,17 @@ July values; the auction for every team from August values, money and roster spo
   plan $293 (#8). Stars at market: tag Gibbs $329, let everyone go $327, RFA Gibbs $326, Jordan's plan $293 (#4), tag
   Hubbard $275 (#10). Cook not matched: let everyone go $431, Jordan's plan $293 (#8). In every branch dropping the
   Lamb tag beats Jordan's plan by $33-92; keeping Gibbs by tag, by RFA or by re-buying him is a tie at market prices.
+
+## 2026-12-13: Room plan adopted; deadline scan under it
+- Jordan (2026-12-12): pass on the Max deal; score trades against the room plan; no limits on partners or assets.
+  `config/owner_plans.yaml` now pins tag Gibbs 2027 (tag vs RFA undecided, a tie at market prices; the tag is the
+  top plan as simulated and at market prices), Lamb and Hubbard to auction. Prices rebuilt; Jordan's outlook: 2027
+  room $98, 2028 $228, 2029 $213. Strategy note sn-20261124-rfa-over-cap retired (RFA slots open again).
+- Deadline scan (trade_search --top 15 plus targets Jefferson, D. Smith, Collins, Allen, Walker, St. Brown; then
+  the best deals and combinations re-scored at 6,000 sims on the same draws): analyst_deadline_scan_20261213.csv.
+  Best: Jefferson for Lamb (Qasim; you +$13, title 38% -> 42.5%, Qasim $0) and Walker + Egbuka for Dart,
+  Washington, Fannin, Branch, Brazzell and the 2027 3rd (Ben; you +$45, Ben +$12). Together +$55, title 38% -> 45%.
+- Found, not fixed: pick_tiers prices every 2nd- and 3rd-round pick the same (44 points: the tiers are by overall
+  pick and 10+ covers both rounds). History (val_picks_realized) has 3rds at about 25 lineup points vs 40 for 2nds,
+  so 3rds are overpriced (a 2029 3rd: model $18, history about $10) and 2nds slightly underpriced. Waiting for Jordan.
+- Deadline timing: Jordan says the deadline is Monday morning of Week 14; deadline.md said "1 week until". Fixed.

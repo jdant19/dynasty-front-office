@@ -16,7 +16,8 @@ trades in (92% of the 52 trades on record 2014-2024 included a pick; cap moved i
 partners got picks in 76% of his trades). Every set of up to two of his picks is tried, and each
 version is rebuilt through both teams' three-year outlook. Opening: the smallest add that leaves the
 partner ahead by $5. Target: the joint gain split most evenly. Walk-away: the most Jordan can add and
-still come out ahead. No cap is offered: Jordan's 2027 plan is already over the cap.
+still come out ahead. No cap is offered: Jordan is over the 2026 cap, and his 2027 room is scored through
+the outlook (room plan since 2026-12-12) rather than traded.
 Acceptance odds are not modeled yet: no real declines are on record (the site's were tests), so the
 output shows each partner's gain and how often he has traded instead. A draft message comes with each
 deal; nothing is ever sent.

@@ -1,0 +1,15 @@
+deal,partner,you_give,you_get,you_now,you_later,you_total,partner_total,title_before,title_after,first_after,salary_rule,note
+Jefferson for Lamb,Qasim,CeeDee Lamb,Justin Jefferson,13,0,13,0,0.379,0.425,0.874,$92 vs $98 legal,partner gains nothing in the model; a 3rd add is -$18 to you at model pick prices
+Walker + Egbuka,Ben,"Jaxson Dart; Parker Washington; Harold Fannin Jr.; Zachariah Branch; Chris Brazzell II; 2027 round 3","Kenneth Walker III; Emeka Egbuka",17,28,45,12,0.379,0.416,0.897,$62 vs $73 legal,Ben forced drops: Kyle Pitts; Chig Okonkwo; Sam Darnold
+Walker + Egbuka (no pick),Ben,"Jaxson Dart; Parker Washington; Harold Fannin Jr.; Zachariah Branch; Chris Brazzell II","Kenneth Walker III; Emeka Egbuka",17,51,68,-12,0.379,0.416,0.897,$62 vs $73 legal,Ben behind
+Both (Qasim + Ben),Qasim; Ben,,,27,28,55,"Qasim 0; Ben 12",0.379,0.452,,,combined in one simulation
+Egbuka alone,Ben,Jaxson Dart; 2027 round 3,Emeka Egbuka,4,13,17,10,0.379,0.379,0.88,no matching needed,
+Walker alone,Ben,Parker Washington; Harold Fannin Jr.; Zachariah Branch; Chris Brazzell II,Kenneth Walker III,14,13,27,-2,0.379,0.422,0.882,$51 vs $67 legal,
+Odunze,Ryan,Harold Fannin Jr.; 2028 round 3,Rome Odunze,7,6,13,20,0.379,0.392,0.878,Ryan has $17 space,uses Fannin (in the Ben deal); with Jefferson title only 39.4%
+Odunze (search version),Ryan,Harold Fannin Jr.; Jordan Love; 2028 round 3,Rome Odunze,6,6,12,21,0.379,0.395,0.868,,gives up Love (your QB2 at Mahomes's level)
+Burden for Kittle,Matt,George Kittle,Luther Burden III,-6,15,9,9,0.379,0.345,0.87,no matching needed,costs title odds now
+Olave (Max),Max,Jaxson Dart; Jordan Love; Parker Washington; 2029 round 3,Chris Olave,8,0,8,11,0.37,0.38,0.89,,search version
+St. Brown,Johnny,Jaxson Dart; Harold Fannin Jr.; CeeDee Lamb,Amon-Ra St. Brown,,,14,-11,,,,,contender; Johnny loses
+Rashee Rice,Matt,Buccaneers,Rashee Rice,,,15,-2,,,,,Matt loses
+DeVonta Smith,Ryan,Jaxson Dart; Harold Fannin Jr.; Parker Washington,DeVonta Smith,,,4,-15,,,,,Ryan loses
+Josh Allen,Zach,,,,,,,,,,,contender; no version found

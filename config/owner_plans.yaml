@@ -4,13 +4,16 @@
 # rfa salary: if omitted, Gibbs's expected RFA price from decide_offseason_2027.csv; tag salary: the tag cost.
 
 Jordan:
-  # Jordan's plan (stated 2026-11-12, agreed on the front door 2026-11-17): tag Lamb and match Gibbs's
-  # RFA in 2027 (a match may go over the cap), then tag Gibbs in 2028.
-  CeeDee Lamb:
-    - {offseason: 2027, type: tag}
+  # Jordan's plan (2026-12-12, deadline scan): the room plan. Keep Gibbs and send Lamb (and Hubbard) to the
+  # 2027 auction so 2027 cap room is real money. Tag vs RFA for Gibbs is undecided (a tie at market prices,
+  # decide_designations_2027_stars); scored as the tag, the top plan as simulated and at market prices.
+  # Previous plan (2026-11-12 to 2026-12-12): tag Lamb 2027, match Gibbs's RFA 2027, tag Gibbs 2028.
   Jahmyr Gibbs:
-    - {offseason: 2027, type: rfa}
-    - {offseason: 2028, type: tag}
+    - {offseason: 2027, type: tag}
+  CeeDee Lamb:
+    - {offseason: 2027, type: auction}
+  Chuba Hubbard:
+    - {offseason: 2027, type: auction}
 
 # Other owners' 2027 RFAs (Jordan 2026-12-12; decide/owner_plans.py format: action, p_keep, note)
 Russ:

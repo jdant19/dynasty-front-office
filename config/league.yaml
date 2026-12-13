@@ -45,7 +45,7 @@ season:
   regular_season_weeks: [1, 18]
   schedule: double_round_robin           # weeks 10-18 repeat weeks 1-9
   standings_order: [wins, points_for, head_to_head]
-  trade_deadline: end_of_week_14
+  trade_deadline: end_of_week_14          # Jordan 2026-12-12: the deadline falls on Monday morning of Week 14
   roster_lock: end_of_week_18            # rosters and caps lock; offseason starts with these rosters
   offseason_start: monday_after_super_bowl
   tanking_rule: {trigger: starting_bye_or_injured_player_known_in_advance, first: warning, second: forfeit_3rd_round_pick}
