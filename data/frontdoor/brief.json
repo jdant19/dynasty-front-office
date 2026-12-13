@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-13T20:08:49+00:00",
+ "made_at": "2026-12-13T20:10:32+00:00",
  "week": 14,
  "decisions": [
   {
@@ -7,16 +7,16 @@
    "kind": "Start/sit",
    "deadline": "first kickoff of each game window",
    "title": "Week 14 lineup vs Max",
-   "recommendation": "QB Patrick Mahomes, RB Chuba Hubbard, RB Bucky Irving, WR Ja'Marr Chase, WR Xavier Hutchinson, WR Josh Cameron, TE George Kittle, FLEX Jahmyr Gibbs, K Cairo Santos, DEF Buccaneers",
-   "value": "win probability 52%",
+   "recommendation": "QB Patrick Mahomes, RB Chuba Hubbard, RB Bucky Irving, WR Ja'Marr Chase, WR Xavier Hutchinson, WR Josh Cameron, TE George Kittle, FLEX Sione Vaki, K Cairo Santos, DEF Buccaneers",
+   "value": "win probability 58%",
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
    "change": "An injury or inactive report, or a rank jump flagged below.",
    "made_at": "2026-12-13T20:07:53+00:00",
-   "headline": "Win chance 52%",
+   "headline": "Win chance 58%",
    "detail": {
     "type": "lineup",
-    "note": "Assumed started (the last recommendation, games already played): Buccaneers 6.5, Cairo Santos 9.0, Patrick Mahomes 20.0, Chuba Hubbard 17.8, Bucky Irving 14.0, Jahmyr Gibbs 0.0, Ja'Marr Chase 15.4, Xavier Hutchinson 6.7. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Sione Vaki (RB), Ollie Gordon II (RB), Harold Fannin Jr. (TE), Treylon Burks (WR), Zachariah Branch (WR), Wan'Dale Robinson (WR), Chris Brazzell II (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
+    "note": "Assumed started (the last recommendation, games already played): Buccaneers 6.5, Cairo Santos 9.0, Patrick Mahomes 20.0, Chuba Hubbard 17.8, Bucky Irving 14.0, Sione Vaki 5.1, Ja'Marr Chase 15.4, Xavier Hutchinson 6.7. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Ollie Gordon II (RB), Jahmyr Gibbs (RB), Harold Fannin Jr. (TE), Treylon Burks (WR), Zachariah Branch (WR), Wan'Dale Robinson (WR), Chris Brazzell II (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
     "fallbacks": [],
     "against": [],
     "starters": [
@@ -120,17 +120,17 @@
      },
      {
       "slot": "FLEX",
-      "player": "Jahmyr Gibbs",
+      "player": "Sione Vaki",
       "pos": "RB",
       "team": "DET",
       "opp": "TEN",
-      "proj": 0.0,
-      "low": 0.0,
-      "high": 0.0,
-      "inj": "Out",
+      "proj": 5.1,
+      "low": 0.3,
+      "high": 14.4,
+      "inj": "",
       "played": true,
       "kickoff": "Sun 12:00pm",
-      "fp": "RB7"
+      "fp": "RB40"
      },
      {
       "slot": "K",
@@ -788,15 +788,15 @@
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 15 (scraped 2026-12-13)",
-   "age_hours": 20.1,
+   "age_hours": 20.2,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-13T17:37:11+00:00",
-   "age_hours": 2.5,
+   "as_of": "2026-12-13T20:08:49+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
