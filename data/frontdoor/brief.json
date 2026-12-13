@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-13T05:40:13+00:00",
+ "made_at": "2026-12-13T06:06:14+00:00",
  "week": 14,
  "decisions": [
   {
@@ -208,18 +208,121 @@
    }
   },
   {
-   "id": "trade-Ben-kennethwalkeriii",
+   "id": "trade-Qasim-justinjefferson",
    "kind": "Trade idea",
    "deadline": "end of Week 14",
-   "title": "Ben: Kenneth Walker III",
-   "recommendation": "Offer Jaxson Dart; Harold Fannin Jr.; Parker Washington; 2027 round 2 (Jordan); 2028 round 2 (Jordan) for Kenneth Walker III. opening: add 2028 round 3 -> you +51, him +6; target: add 2027 round 2 + 2028 round 2 -> you +27, him +29; walk-away: add 2028 round 1 (Max's) -> you +6, him +50",
-   "value": "you +27 (this season +18, later +9), him +29; your 1st place 88% -> 91%, title 38% -> 44%",
-   "confidence": "low (stale inputs)",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-10 projections (3 days old); re-run before acting.",
+   "title": "Qasim: Justin Jefferson",
+   "recommendation": "Offer CeeDee Lamb for Justin Jefferson. opening: add no pick -> you +13, him +0; target: add no pick -> you +13, him +0; walk-away: add 2029 round 3 (Jordan) -> you -5, him +18",
+   "value": "you +13 (this season +13, later +0), him +0; your 1st place 86% -> 87%, title 38% -> 43%",
+   "confidence": "low",
+   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone.",
    "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
-   "made_at": "2026-12-10T03:48:04+00:00",
-   "stale": true,
-   "headline": "You +$27 \u00b7 title 38%\u219244%",
+   "made_at": "2026-12-13T02:45:18+00:00",
+   "stale": false,
+   "headline": "You +$13 \u00b7 title 38%\u219243%",
+   "detail": {
+    "type": "trade",
+    "partner": "Qasim",
+    "give": [
+     {
+      "kind": "player",
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "salary": 98
+     }
+    ],
+    "get": [
+     {
+      "kind": "player",
+      "name": "Justin Jefferson",
+      "pos": "WR",
+      "salary": 92
+     }
+    ],
+    "you": {
+     "now": 13,
+     "later": 0,
+     "total": 13
+    },
+    "him": {
+     "now": 0,
+     "later": 0,
+     "total": 0
+    },
+    "first": [
+     "86%",
+     "87%"
+    ],
+    "title": [
+     "38%",
+     "43%"
+    ],
+    "years": [
+     {
+      "season": 2027,
+      "room": [
+       98,
+       98
+      ],
+      "strength": 0
+     },
+     {
+      "season": 2028,
+      "room": [
+       228,
+       228
+      ],
+      "strength": 0
+     },
+     {
+      "season": 2029,
+      "room": [
+       213,
+       213
+      ],
+      "strength": 0
+     }
+    ],
+    "picks_given_points": 0,
+    "terms": [
+     {
+      "label": "opening",
+      "extra": "no pick",
+      "you": 13,
+      "him": 0
+     },
+     {
+      "label": "target",
+      "extra": "no pick",
+      "you": 13,
+      "him": 0
+     },
+     {
+      "label": "walk-away",
+      "extra": "2029 round 3 (Jordan)",
+      "you": -5,
+      "him": 18
+     }
+    ],
+    "salary_rule": "$92 vs $98: within 25% of the higher side",
+    "forced_drops": "",
+    "trades_per_season": 0.79,
+    "message": "Qasim, would you swap Justin Jefferson for CeeDee Lamb? Both are expiring with their rights; you'd hold Lamb's for 2027. Open to tweaking it."
+   }
+  },
+  {
+   "id": "trade-Ben-kennethwalkeriiiemek",
+   "kind": "Trade idea",
+   "deadline": "end of Week 14",
+   "title": "Ben: Kenneth Walker III; Emeka Egbuka",
+   "recommendation": "Offer Jaxson Dart; Parker Washington; Harold Fannin Jr.; Zachariah Branch; Chris Brazzell II; 2027 round 3 (Jordan) for Kenneth Walker III; Emeka Egbuka. opening: add no pick -> you +68, him -12; target: add 2027 round 3 (Jordan) -> you +45, him +12; walk-away: add 2027 round 3 (Jordan) -> you +45, him +12",
+   "value": "you +45 (this season +17, later +28), him +12; your 1st place 86% -> 90%, title 38% -> 42%",
+   "confidence": "low",
+   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone.",
+   "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
+   "made_at": "2026-12-13T02:45:18+00:00",
+   "stale": false,
+   "headline": "You +$45 \u00b7 title 38%\u219242%",
    "detail": {
     "type": "trade",
     "partner": "Ben",
@@ -232,23 +335,31 @@
      },
      {
       "kind": "player",
+      "name": "Parker Washington",
+      "pos": "WR",
+      "salary": 26
+     },
+     {
+      "kind": "player",
       "name": "Harold Fannin Jr.",
       "pos": "TE",
       "salary": 21
      },
      {
       "kind": "player",
-      "name": "Parker Washington",
+      "name": "Zachariah Branch",
       "pos": "WR",
-      "salary": 26
+      "salary": 3
+     },
+     {
+      "kind": "player",
+      "name": "Chris Brazzell II",
+      "pos": "WR",
+      "salary": 1
      },
      {
       "kind": "pick",
-      "name": "2027 round 2"
-     },
-     {
-      "kind": "pick",
-      "name": "2028 round 2"
+      "name": "2027 round 3"
      }
     ],
     "get": [
@@ -257,186 +368,83 @@
       "name": "Kenneth Walker III",
       "pos": "RB",
       "salary": 67
+     },
+     {
+      "kind": "player",
+      "name": "Emeka Egbuka",
+      "pos": "WR",
+      "salary": 6
      }
     ],
     "you": {
-     "now": 18,
-     "later": 9,
-     "total": 27
+     "now": 17,
+     "later": 28,
+     "total": 45
     },
     "him": {
      "now": 0,
-     "later": 29,
-     "total": 29
+     "later": 12,
+     "total": 12
     },
     "first": [
-     "88%",
-     "91%"
+     "86%",
+     "90%"
     ],
     "title": [
      "38%",
-     "44%"
+     "42%"
     ],
     "years": [
      {
       "season": 2027,
       "room": [
-       -21,
-       -32
+       98,
+       86
       ],
-      "strength": 14
+      "strength": 58
      },
      {
       "season": 2028,
       "room": [
-       115,
-       163
+       228,
+       240
       ],
-      "strength": 59
+      "strength": 44
      },
      {
       "season": 2029,
       "room": [
-       175,
-       227
+       213,
+       236
       ],
-      "strength": 61
+      "strength": 17
      }
     ],
-    "picks_given_points": -83,
-    "terms": [
-     {
-      "label": "opening",
-      "extra": "2028 round 3",
-      "you": 51,
-      "him": 6
-     },
-     {
-      "label": "target",
-      "extra": "2027 round 2 + 2028 round 2",
-      "you": 27,
-      "him": 29
-     },
-     {
-      "label": "walk-away",
-      "extra": "2028 round 1 (Max's)",
-      "you": 6,
-      "him": 50
-     }
-    ],
-    "salary_rule": "$58 vs $67: within 25% of the higher side",
-    "forced_drops": "Jerry Jeudy, Chig Okonkwo",
-    "trades_per_season": 1.77,
-    "message": "Ben, would you do Kenneth Walker III for Jaxson Dart; Harold Fannin Jr.; Parker Washington and my 2028 round 3? Open to tweaking it."
-   }
-  },
-  {
-   "id": "trade-Russ-jamesonwilliams",
-   "kind": "Trade idea",
-   "deadline": "end of Week 14",
-   "title": "Russ: Jameson Williams",
-   "recommendation": "Offer Ollie Gordon II; Harold Fannin Jr. for Jameson Williams. opening: add no pick -> you +2, him +36; target: add no pick -> you +2, him +36; walk-away: add no pick -> you +2, him +36",
-   "value": "you +2 (this season +7, later -5), him +36; your 1st place 88% -> 89%, title 38% -> 41%",
-   "confidence": "low (stale inputs)",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone. STALE: built from 2026-12-10 projections (3 days old); re-run before acting.",
-   "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
-   "made_at": "2026-12-10T03:48:04+00:00",
-   "stale": true,
-   "headline": "You +$2 \u00b7 title 38%\u219241%",
-   "detail": {
-    "type": "trade",
-    "partner": "Russ",
-    "give": [
-     {
-      "kind": "player",
-      "name": "Ollie Gordon II",
-      "pos": "RB",
-      "salary": 2
-     },
-     {
-      "kind": "player",
-      "name": "Harold Fannin Jr.",
-      "pos": "TE",
-      "salary": 21
-     }
-    ],
-    "get": [
-     {
-      "kind": "player",
-      "name": "Jameson Williams",
-      "pos": "WR",
-      "salary": 27
-     }
-    ],
-    "you": {
-     "now": 7,
-     "later": -5,
-     "total": 2
-    },
-    "him": {
-     "now": 8,
-     "later": 28,
-     "total": 36
-    },
-    "first": [
-     "88%",
-     "89%"
-    ],
-    "title": [
-     "38%",
-     "41%"
-    ],
-    "years": [
-     {
-      "season": 2027,
-      "room": [
-       -21,
-       -25
-      ],
-      "strength": 30
-     },
-     {
-      "season": 2028,
-      "room": [
-       115,
-       87
-      ],
-      "strength": -46
-     },
-     {
-      "season": 2029,
-      "room": [
-       175,
-       175
-      ],
-      "strength": 0
-     }
-    ],
-    "picks_given_points": 0,
+    "picks_given_points": 44,
     "terms": [
      {
       "label": "opening",
       "extra": "no pick",
-      "you": 2,
-      "him": 36
+      "you": 68,
+      "him": -12
      },
      {
       "label": "target",
-      "extra": "no pick",
-      "you": 2,
-      "him": 36
+      "extra": "2027 round 3 (Jordan)",
+      "you": 45,
+      "him": 12
      },
      {
       "label": "walk-away",
-      "extra": "no pick",
-      "you": 2,
-      "him": 36
+      "extra": "2027 round 3 (Jordan)",
+      "you": 45,
+      "him": 12
      }
     ],
-    "salary_rule": "$23 vs $27: within 25% of the higher side",
-    "forced_drops": "Demarcus Robinson",
-    "trades_per_season": 0.31,
-    "message": "Russ, would you do Jameson Williams for Ollie Gordon II; Harold Fannin Jr.? Open to tweaking it."
+    "salary_rule": "$62 vs $73: within 25% of the higher side",
+    "forced_drops": "Sam Darnold, Kyle Pitts, Chig Okonkwo",
+    "trades_per_season": 1.8,
+    "message": "Ben, would you do Kenneth Walker III and Emeka Egbuka for Jaxson Dart, Parker Washington, Harold Fannin Jr., Zachariah Branch, Chris Brazzell II and my 2027 3rd? Dart's a young QB on a cheap deal through 2029. Open to tweaking it."
    }
   },
   {
@@ -561,10 +569,10 @@
   "mean_wins": 14.4,
   "stance": "push",
   "moved": {
-   "since": "2026-12-12",
-   "p_first": 0.007,
-   "p_title": 0.006,
-   "payout": 2
+   "since": "2026-12-13",
+   "p_first": 0.0,
+   "p_title": 0.0,
+   "payout": 0
   },
   "league": [
    {
@@ -659,18 +667,18 @@
   "outlook": [
    {
     "season": 2027,
-    "cap_room": -57,
-    "strength": 1706
+    "cap_room": 98,
+    "strength": 1958
    },
    {
     "season": 2028,
-    "cap_room": 124,
-    "strength": 1963
+    "cap_room": 228,
+    "strength": 1841
    },
    {
     "season": 2029,
-    "cap_room": 179,
-    "strength": 1953
+    "cap_room": 213,
+    "strength": 1884
    }
   ]
  },
@@ -757,7 +765,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-13T03:18:17+00:00",
-   "age_hours": 2.4,
+   "age_hours": 2.8,
    "limit": "24h",
    "stale": false
   },
@@ -772,14 +780,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-13T02:44:07+00:00",
-   "age_hours": 2.9,
+   "age_hours": 3.4,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 14 (scraped 2026-12-12)",
-   "age_hours": 29.7,
+   "age_hours": 30.1,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -787,7 +795,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-13T02:47:24+00:00",
-   "age_hours": 2.9,
+   "age_hours": 3.3,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"

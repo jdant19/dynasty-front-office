@@ -185,6 +185,13 @@ def decisions() -> list[dict]:
                                                before=_safe_deadline(_deadline, r, wk))
                                           for r in wv[wv.net_payout >= 0.25].head(6).itertuples()])))
     ts = _read("decide_trade_search.csv")
+    # An analyst scan (deals and combinations re-scored together) replaces the single-deal search until it
+    # expires, so a sync does not swap Jordan's agreed shortlist for ideas it already ruled out.
+    an = _read("analyst_trade_cards.csv")
+    if len(an) and "expires" in an:
+        an = an[pd.to_datetime(an.expires, utc=True) > pd.Timestamp.now(tz="UTC")]
+        if len(an):
+            ts = an
     if len(ts) and wk <= 14:
         good = ts[ts.works_for_both] if "works_for_both" in ts else ts
         for r in good.head(3).itertuples():
