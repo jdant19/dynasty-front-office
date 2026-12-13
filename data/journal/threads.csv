@@ -651,3 +651,194 @@ adhoc-20261213-deadline-scan@2026-12-13T06:50:00Z@sync,adhoc-20261213-deadline-s
 ",2026-12-13T06:50:00Z,
 adhoc-20261213-deadline-scan@2026-12-13T06:27:00Z@you,adhoc-20261213-deadline-scan,you,"Rerun the 2 recommended deals assuming Week 14 is over. The only game Lamb wouldn't play is Week 14, and Jefferson has already played his game this week.",2026-12-13T06:27:00Z,
 adhoc-20261213-deadline-scan@2026-12-13T07:20:00Z@sync,adhoc-20261213-deadline-scan,sync,"**Do:** Still offer both, Ben's first; Jefferson for Lamb is a thin edge, only straight up. **Why:** Week 14 over, Lamb back Week 15: Ben +$41, Jefferson for Lamb +$7 (1st 88% -> 86%, title 37% -> 43%); both +$47, title 37% -> 46%. (Full text on the page thread; docs/decisions.md 2026-12-13.)",2026-12-13T07:20:00Z,
+strat-20261212231500@2026-12-12T21:47:00Z@you,strat-20261212231500,you,"Are all our models positionally based? There's a scenario we aren't talking about: tagging Gibbs and letting Lamb go. Can we run through every possible tag and RFA, make scenarios and rank the top 5-10? (Continues the Gibbs/Lamb plan conversation.)",2026-12-12T21:47:00Z,answered
+strat-20261212231500@2026-12-12T23:15:00Z@analyst,strat-20261212231500,analyst,"**Do:** Nothing yet: decide whether you trust the model's 2027 auction enough to tag Gibbs and let Lamb go. It ranks first.
+**By:** Monday night if it changes the Max deal; the tag itself is June-July.
+**Why:** Tag Gibbs ($75) and re-buy a top WR scores $329 over three years vs $281 for your plan. Under it, the Max deal for the 3rd is -$5 for you.
+
+Changed since last time: tagging Gibbs costs $75 (the RB tag) instead of the $136 the model expects his RFA match to cost. That's the gap.
+
+- The model lets Lamb go and buys Chase back for $76 (or Lamb if Chase isn't there).
+- That depends on you being the richest team at the auction: $98 vs $74 for the next team.
+- 2028-29 come out the same in every plan, so 2027 decides it.
+- Max deal: positive for you only under your plan; Dart + pick works under all of them.
+
+---
+**Top 10 (26 legal plans; one tag, two RFAs; anyone not designated goes to the auction)**
+| # | Plan | 2027 room | 2027 rank | 2027 | Three years |
+|---|---|---|---|---|---|
+| 1 | Tag Gibbs ($75); Lamb to auction | $98 | 2 | $167 | $329 |
+| 2 | Same + RFA Love ($5) | $94 | 2 | $167 | $329 |
+| 3 | Tag Lamb ($96); Gibbs to auction | $77 | 3 | $128 | $290 |
+| 4 | Same + RFA Love | $73 | 3 | $126 | $288 |
+| 5 | RFA Gibbs ($136) + tag Lamb (yours) | -$58 | 3 | $119 | $281 |
+| 6 | Tag Gibbs + RFA Lamb ($108) | -$9 | 3 | $119 | $281 |
+| 7 | RFA Gibbs + RFA Lamb | -$70 | 3 | $119 | $281 |
+| 8 | Let everyone go | $79 | 5 | $114 | $276 |
+| 9 | Tag Hubbard ($75) | $98 | 3 | $113 | $275 |
+| 10 | RFA Lamb only | $65 | 4 | $104 | $266 |
+2028 ($79) and 2029 ($83) are the same in every plan: for every RFA, a 1-year deal beat the 2028 tag and the 2- and 3-year contracts.
+
+**Plan 1 in detail:** Gibbs on the $75 tag (RB tag = mean of the top 5 RB salaries) instead of a $136 RFA match. Lamb isn't designated, so he goes to the auction. With $98 you buy Ja'Marr Chase ($76; 223 points vs Lamb's 212) and Jalen Coker ($20). Lineup 1,764, 2nd. Gibbs can't be designated in 2028 after a tag, and in this model the 2028 tag wasn't worth it anyway.
+
+**Why it could be wrong:**
+- You're richest at the auction only because the model has the other owners spend on their own RFAs first: Russ matches Bijan at $136, Matt matches Cook at $122, Johnny matches McCaffrey at $110, Zach matches Smith-Njigba at $116. If two of them let a star go instead, someone has $100+ and Chase costs more.
+- Without Chase you'd buy Lamb back at $76: about the same result ($166).
+- Across 16 draws of the other owners' choices, plan 1's 2027 payout is $124-171; yours is $107-124.
+- The auction buys come at the expected price; you still have to win them.
+
+**Max deal under plan 1:** for a 2027 3rd, you -$5 / Max +$17; Dart + a pick, you +$13 / Max +$4. With cap room you can buy a WR3 and flex at auction, so Olave and Warren are worth less to you, which is your original point.
+
+**Are the models positional?** Points are: rank-to-points curves, replacement levels, the $0 leftovers, caliber ranks, the rookie shift, tag costs and lineup slots are all by position. Dollars aren't: one price per point ($1.14 at auction, $1.05 floor later) and one fill cost ($0.40) apply to every position. That's why QBs run about 30% high and TEs 24% low even on August inputs (2021-26: QB $198 predicted vs $153 paid, TE $245 vs $323). A price per point for each position would fix that, at the cost of fitting four numbers on 30-90 sales each.
+
+Source: decide.designations (2026-12-12 22:50 UTC), 6,000 sims; site snapshot 2026-12-12 21:42 UTC; data/processed/decide_designations_2027.csv and .md, analyst_max_deal_tag_gibbs_20261212.csv, analyst_auction_year_ahead_backtest_20261212.csv; docs/decisions.md; commit e0743e1.",2026-12-12T23:15:00Z,answered
+strat-20261212231500@2026-12-13T02:23:00Z@you,strat-20261212231500,you,"Make the pricing model positional. Bench spots: backups should cost at least $1, but depth should have value; simulating the season should show it through bye weeks and injuries. Use dynasty rankings to add clearer rookie values to the future sims (chose: rookie rank -> points). Take the top 5 options and sim them through 2 years: my starting lineup and prices at the start of each year, and where I'd finish.",2026-12-13T02:23:00Z,answered
+strat-20261212231500@2026-12-13T04:10:00Z@analyst,strat-20261212231500,analyst,"**Do:** Keep your plan: match Gibbs as an RFA (one year, then the 2028 tag) and tag Lamb. It's back on top.
+**By:** No deadline for the plan (tags are June-July). The Max deal is Monday night.
+**Why:** Your plan scores $286 over three years vs $252 for the next plan; the 2028 Gibbs tag is now worth +$34.
+
+Changed since last time: tag Gibbs fell from first ($329) to $251. Counting bench depth and rookies' roster spots took away the cheap auction rebuild it relied on.
+
+- Two years: 4th in 2027 (13% to win), 2nd in 2028 (20%).
+- Positional prices helped a little; QB and TE are still underpriced.
+- Max deal on these models: you +$46, Max -$15.
+- The order has moved all day; read the gaps.
+
+---
+**What changed in the models**
+1. Prices by position: each position now has its own price per point and its own replacement level (QB $2.90 a point over a high line, RB $1.02, WR $1.60, TE $2.50). Out of sample it's a little more accurate ($7.99 average miss vs $8.04). Position totals still miss (QBs sold for $319 vs $227 predicted; TEs $510 vs $353), because within a position the misses go both ways: cheap RBs go for about $2 where the model says $6, while star RBs go about 10% under.
+2. Bench depth: the season is 18 weeks, and each week a player is available with probability projected games / 18 (bye included). The best available players start, and an empty slot gets the waiver level. So backups now add points, and every roster spot costs at least $1. Every team's points rise about 7%, because missed games now get a fill-in instead of zero.
+3. Rookies: what the Nth-ranked rookie in August scored in years 1-3 (2021-25 classes). Each pick becomes a roster player at its expected slot: 2027 slots from this season's standings sim, later drafts mid-round. Your 2028 1sts are about the #6 rookie, about 147 points in year 1.
+
+**Every plan, top distinct (three years)**
+| Plan | 2027 rank | 2027 | 2028 | 2029 | Total |
+|---|---|---|---|---|---|
+| RFA Gibbs ($128; 2028 tag $75) + tag Lamb (yours) | 4 | $127 | $88 | $71 | $286 |
+| Tag Hubbard + RFA Gibbs | 4 | $104 | $88 | $71 | $263 |
+| Tag Gibbs ($75) + RFA Lamb ($111) | 4 | $127 | $54 | $71 | $252 |
+| Tag Gibbs, Lamb to auction | 3 | $126 | $54 | $71 | $251 |
+| RFA Gibbs, Lamb to auction | 7 | $82 | $88 | $71 | $241 |
+| Let everyone go | 5 | $104 | $54 | $71 | $229 |
+RFA'ing Lamb ($111) instead of tagging him ($96) gives the same result.
+
+**Your plan, start of 2027** (you're $47 over the cap, so only $1 leftovers): QB Mahomes $2 (284 pts), RB Gibbs $128 (232), RB Irving $4 (206), WR Lamb $96 (212), WR Washington $27 (166), WR Josh Downs $1 add (140), TE Kittle $2 (130), FLEX Fannin $22 (127). Bench: Dart $12, Pollard $1, Gordon $3, two rookies (~102 pts each), Adams $1, Evans $1, Robinson $2, a rookie, Branch $4. Player salaries $306. 4th of 10 by strength, 13% to finish 1st, expected payout $127.
+
+**Start of 2028** ($162 of room): QB Mahomes $3 (251), RB Gibbs $75 tag (239), RB Chase Brown $21 (174), WR Drake London $55 (187), WR Jefferson $32 (178), WR 2028 1st (~147), TE Fannin $2 (132), FLEX Kyren Williams $21 (173). Bench: Jayden Daniels $1, Dart $13, the other 2028 1st, Downs $7, Charbonnet $5, Adams $1 and $1 fillers. Player salaries $240. 2nd of 10, 20% to finish 1st, expected payout $173.
+
+**Read 2028 with care:** you buy first at expected prices from every 2028 free agent, while the other teams are the outlook's averages rather than real rosters. That flatters you; the three-year table ($88 for 2028) is the steadier number.
+
+**Max deal (your plan, new models):** Olave + Warren for your 2027 3rd: you +$46, Max -$15. Dart + a pick: you +$51, Max -$19. With depth counted, Olave and Warren are worth more to Max too. Under P19 he values the 2nd more than our model does, but as modeled you'd need to add to get him to yes.
+
+Source: decide.designations and decide.two_year (2026-12-13 03:40 UTC), decide.offseason; 6,000 sims; site snapshot 2026-12-13 00:04 UTC; data/processed/decide_two_year.md (all five plans' rosters), decide_designations_2027.csv, analyst_max_deal_20261213.csv; docs/decisions.md; commits cb5eef1, f4f79db.",2026-12-13T04:10:00Z,answered
+strat-20261212231500@2026-12-13T03:22:00Z@you,strat-20261212231500,you,"I find it insane that tagging Hubbard makes any sense; that's way above his likely 2027 value. And it's not clear why my plan is #1 now, nor why there's been so much inconsistency all day.",2026-12-13T03:22:00Z,answered
+strat-20261212231500@2026-12-13T05:00:00Z@analyst,strat-20261212231500,analyst,"**Do:** Don't decide the Gibbs/Lamb plan from this model yet. First back-test the offseason simulation on 2025 and 2026.
+**By:** No deadline: tags are June-July.
+**Why:** One fix tonight moved your plan from first ($286) to fifth ($288 vs $381 for letting everyone go). A ranking that moves that much can't decide a $100+ choice.
+
+Changed since last time: I retract ""your plan is #1"". It came from a buying bug, and fixing it flipped the order again.
+
+- Root cause: the simulated 2027 offseason is short of money. RFAs take $1,082 (2020-26: $447-662), leaving $299 for the auction (normally $746-935). Good players fall to $1.
+- Every pricing change moved who could grab those players, so the order flipped.
+- Hubbard: tagging him is now $89 worse than letting him go when cap room matters.
+- If you stay over the cap, the Max deal is +$46 for you, -$15 for Max as modeled.
+
+---
+**1. Hubbard.** You're right that $75 is well above his value; the model now agrees wherever cap room matters (tag Hubbard $292 vs let everyone go $381). Two things made it look good:
+- A bug: you paid full market price for auction players, while the starved auction sold the same players to other teams for $1. So being over the cap and taking $1 leftovers beat having room. Fixed: you now pay what each player would sell for to the other teams.
+- A rule effect that's still there: if RFA matches will put you over the cap anyway, a tag costs nothing extra in-season. Tags must fit under the cap first, and matches may then exceed it. So in an over-cap plan Hubbard is a free 175-point back. That's the rules as modeled, not his value.
+
+**2. Why it kept flipping.** Every run today is in the plan table above and in the decision log. What actually moved:
+| When | Change | Best plan | Your plan |
+|---|---|---|---|
+| Morning | stale fill-cost bug fixed | Let both go $316 | $230 |
+| Afternoon | prices by player caliber; 2028 room price | Tag Lamb, let Gibbs go $234 | $226 |
+| Evening | QB curve top; rookie classes | Tag Lamb, let Gibbs go $283 | $278 |
+| 23:00 | every plan, incl. tag Gibbs | Tag Gibbs $329 | $281 |
+| 03:00 | positional prices, depth, rookies | Tag Gibbs $296 | $256 |
+| 03:40 | 18-week season, rookie roster spots | Your plan $286 | $286 |
+| Now | your auction price fixed | Let everyone go $381 | $288 |
+Every change was a real correction, but each one shifted money in a simulated 2027 auction that's out of balance, and the plans are close enough that the order flips.
+
+**3. What's out of balance.** Fourteen RFAs; six are top-3 at their position (Bijan, Gibbs, Smith-Njigba, Nacua, Cook, McCaffrey). The model has their owners match all of them at $103-137, each capped by Mike's $132-137 of room, since he's the top bidder on every one. That's $1,082 on RFAs vs a $662 record. The auction then gets $299 for 9 players vs $746-935 for 45-62 in 2021-26, and dozens of starters go for $1.
+If RFA prices run 30% lower (RFA spending $762): RFA Gibbs on a 3-year deal ($89) $344, let everyone go $335, tag Gibbs $322, your plan $273. Even then the auction only gets about $400.
+
+**4. What would make this trustworthy:** run the whole offseason simulation (designations, RFA bidding, auction) from the end-2025 rosters and compare it with what actually happened in 2026: who was kept, RFA prices and totals, auction totals and the top prices. Same for 2025. It has never been back-tested. That's the reason for today's swings. Shall I build that next?
+
+**Max deal (Monday):** it pays only if you end up over the cap (your plan): +$46 for you, -$15 for Max as modeled, so expect to add. With cap room it's about break-even or worse for you. Until the offseason model is fixed, your own read on the plan decides this.
+
+Source: decide.designations (2026-12-13 04:40 UTC; also rfa_scale 0.7), decide.offseason, decide.two_year; 6,000 sims; site snapshot 2026-12-13 00:04 UTC; rfa_trace; val_rfa_backtest.csv; auctions.csv; docs/decisions.md; commit bf7248c.",2026-12-13T05:00:00Z,answered
+strat-20261213050000@2026-12-13T03:47:00Z@you,strat-20261213050000,you,"Yes: back-test the whole offseason simulation (designations, RFA bidding, auction) against what actually happened in 2025 and 2026. (From '2027 designations: every tag and RFA plan, ranked'.)",2026-12-13T03:47:00Z,answered
+strat-20261213050000@2026-12-13T05:20:00Z@analyst,strat-20261213050000,analyst,"**Do:** Nothing yet. The plan hinges on one thing: how much money the other nine teams have left after their own RFAs. You'll see that when their designations post in June-July.
+**By:** No deadline. For the Max deal (Monday), pass on the 3rd unless you're sure you're going over the cap.
+**Why:** The rules pass the back-test. With them, keeping cap room wins: letting everyone go scores $433 vs $288 for your plan.
+
+Changed since last time: owners now hold back about 25% of their room for FAAB, as they have since 2022.
+
+- RFA totals came within 6%; auction totals within 6-9%; top prices close.
+- 2027 is short of money because of its inputs: a loaded RFA class, not a broken rule.
+- Not back-testable: which RFAs each owner designates and matches. That's what decides it.
+- Do Russ, Matt, Zach and Johnny match Bijan, Cook, Smith-Njigba and McCaffrey at $100+?
+
+---
+**The back-test.** I replayed 2025 and 2026 from the league's records with the simulation's rules. Contracts = what each team kept, minus that year's tags and RFAs. RFA prices come from July values. The auction prices every team from August values, money and roster spots.
+| | 2025 actual | 2025 sim | 2026 actual | 2026 sim |
+|---|---|---|---|---|
+| RFA total | $660 (15) | $700 | $604 (17) | $567 |
+| Room going into the auction | $1,196 | | $953 | |
+| Auction spending | $935 | $875 | $746 | $675 |
+| Players bought | 59 | 60 | 45 | 46 |
+| Per-player miss | | RFA $11, auction $6 | | RFA $10, auction $4 |
+Top prices 2026: St. Brown $100 actual vs $96 simulated, Jefferson $92 vs $90, Cook $79 vs $86, McCaffrey $68 vs $85, Barkley $71 vs $63.
+One fix came out of it: spending all their room, simulated owners spent 9-20% too much. Owners have spent 71-78% of their room since 2022 (FAAB uses the remaining cap), so other teams now spend 75%. Your own spending stays your choice.
+
+**What this means for 2027.** The rules hold up, so the money shortage comes from the inputs. Contracts, dead money, traded cap and rookie salaries already take $1,397. Then the 2023 class's RFAs (Bijan, Gibbs, Smith-Njigba, Nacua) plus Cook and McCaffrey match at $103-137 each. The other nine teams reach the auction with about $365 of room (2025: $1,196; 2026: $953). So the richest team buys stars at about what the second-richest can pay.
+
+**Plans now (three years):** let everyone go $433; tag Lamb $382; tag Gibbs $381; RFA Lamb $369; tag Hubbard $346 (still $87 worse than not tagging him); RFA Gibbs $339; your plan $288. With 30% cheaper RFAs: let everyone go $409, RFA Gibbs on a 3-year deal ($89) $372, your plan $275.
+**Let everyone go, as simulated:** you'd have $175 of room and buy Gibbs back for $42, Chase $59, Jonathan Taylor $42, Josh Allen $18, Nico Collins and DeVonta Smith for $1. That's 1st in 2027 (45% to win) and 1st in 2028 (38%). Those prices only happen if nobody else has money. They're the clearest sign of how much this rests on the other teams' designations.
+
+**What's still untested:** which players the other owners designate and match (decide.owner_plans). Our records don't keep each team's rights and cap before past offseasons, so I can't replay it. The model assumes each owner designates his two most valuable RFAs and tags a star, and matches 90% at $50+.
+
+**How to decide:** the other owners' tags and RFA designations are made in the same June-July window. If you can see most of them before you commit yours, they tell you how much money will be at the auction. If several stars aren't designated, or owners won't match at $100+, money comes back and your plan looks better. If they all match, keeping room wins big. Do designations post publicly as they're made?
+
+**Max deal:** under the over-cap plan it's +$46 for you and -$15 for Max. Under the room plans that now rank first, it was about -$5 for you. Unless you're committed to going over the cap, pass on giving the 3rd.
+
+Source: sim/offseason_backtest.py (val_offseason_backtest.md/.csv), params_auction_spend_share.csv, decide.designations (2026-12-13 ~04:30 UTC, also RFA prices x0.7), decide.two_year, decide.offseason; 6,000 sims; site snapshot 2026-12-13 00:04 UTC; docs/decisions.md; commits 9767cbc, 1f22fe6.",2026-12-13T05:20:00Z,answered
+strat-20261213050000@2026-12-13T05:09:00Z@you,strat-20261213050000,you,"1) Designations are blind until a deadline, when everyone's are released. 2) Yes on Bijan and JSN, maybe on Cook, probably not on McCaffrey. And there is NO way Gibbs goes for $42 in the live auction, right? I can't think of any RB1 that has ever gone for under $75, let alone $42.",2026-12-13T05:09:00Z,answered
+strat-20261213050000@2026-12-13T05:50:00Z@analyst,strat-20261213050000,analyst,"**Do:** Drop the Lamb tag from your plan. Keep Gibbs (his $75 tag, his RFA, or letting him go and buying him back come out even), and keep cap room.
+**By:** Tags are June-July, decided blind. For the Max deal Monday: pass.
+**Why:** With Gibbs at a normal RB1 price, tag Gibbs $329, let everyone go $327, RFA Gibbs (Lamb to auction) $326. Your plan is $293.
+
+Changed since last time: your reads are in, and two fixes. The simulation now has Gibbs costing $55-59 at auction (before: $42). Your plan is behind in every version, by $36-138.
+
+- Gibbs under $75: you're right that it's never happened (top-6 RBs went for $68-108).
+- It only happens if the other teams really have about $420 free (2026: $953). I tested the opposite: stars at full price.
+- Hubbard's tag is 10th of 26 there, $52 worse than letting him go.
+- The Lamb tag is the costly piece in every version.
+
+---
+**Your reads, recorded:** blind designations (league rules), Russ matches Bijan, Zach matches Smith-Njigba (95%), Matt maybe Cook (50%), Johnny probably not McCaffrey (20%). Saved in owner_plans.yaml and observations.
+
+**Two fixes:**
+- A star can use a team's whole room. Owners stop buying around 75% of their room, but the buy that crosses that line can be a star. Back-test: $954 vs $935 (2025) and $757 vs $746 (2026).
+- You no longer auto-bid on other owners' RFAs. As the richest team you'd been made to win McCaffrey for $103.
+
+**Gibbs's price.** Top-6 RBs at auction since 2021: $68-108 (McCaffrey $108 twice). The simulation still has Gibbs at $55-59, because after their designations the other nine teams hold about $420 of free room. Chase and Lamb sell first and take the two richest teams' money. History never had this little money, so it can't confirm or rule out prices that low. So I ran it both ways: as simulated, and with any $60+ player costing you his full market price (Gibbs $88, Chase $95).
+
+**Three-year payout, three versions**
+| Plan | As simulated | Stars at market | Cook not matched |
+|---|---|---|---|
+| Let everyone go | $394 | $327 | $431 |
+| Tag Gibbs ($75), Lamb to auction | $347 | $329 | $385 |
+| RFA Gibbs ($128, 2028 tag), Lamb to auction | $332 | $326 | $385 |
+| Tag Lamb (Gibbs to auction) | $313 | $282 | $381 |
+| Tag Hubbard | $314 | $275 | $369 |
+| Your plan: RFA Gibbs + tag Lamb | $293 | $293 | $293 |
+Your plan stays $293 in every version because you're over the cap and don't buy anything at auction.
+
+**What holds in every version:** tagging Lamb ($96) on top of keeping Gibbs puts you $47 over the cap. That locks you out of an auction where room is worth more than usual. Dropping the Lamb tag gains $33-92. How you keep Gibbs is a tie at market prices: the $75 tag for 2027 only, the RFA match ($128, then the $75 tag in 2028), or letting him go and buying him back (about $88, but you'd have to win him).
+
+**Because designations are blind:** pick the plan that holds up without knowing what the others do. Tag Gibbs or RFA Gibbs with Lamb to auction is within $3 of the best at market prices, and never worse than $326 in any version.
+
+**Max deal:** it only pays if you're over the cap, and every version ranks the over-cap plan below the room plans. Pass on giving the 3rd. (Dart + a pick was still positive for you everywhere, but Max came out at -$12 to -$19.)
+
+Source: decide.designations, three runs (as simulated; --stars-at-market 60; Cook p_keep 0.45), 2026-12-13 ~05:40 UTC; sim/offseason_backtest.py; auctions.csv (top-6 RB prices 2021-26); config/owner_plans.yaml; docs/decisions.md; commit 6810c3c.",2026-12-13T05:50:00Z,answered

@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-13T12:46:31+00:00",
+ "made_at": "2026-12-13T12:48:27+00:00",
  "week": 14,
  "decisions": [
   {
@@ -571,9 +571,9 @@
   "stance": "push",
   "moved": {
    "since": "2026-12-13",
-   "p_first": -0.013,
-   "p_title": 0.003,
-   "payout": -3
+   "p_first": 0.0,
+   "p_title": -0.001,
+   "payout": 0
   },
   "league": [
    {
@@ -588,8 +588,8 @@
     "owner": "Johnny",
     "p_first": 0.143,
     "p_top4": 0.994,
-    "p_title": 0.272,
-    "exp_payout": 283,
+    "p_title": 0.273,
+    "exp_payout": 284,
     "posture": "push"
    },
    {
@@ -781,7 +781,7 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-13T02:44:07+00:00",
-   "age_hours": 10.0,
+   "age_hours": 10.1,
    "limit": "36h",
    "stale": false
   },
@@ -795,8 +795,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-13T02:47:24+00:00",
-   "age_hours": 10.0,
+   "as_of": "2026-12-13T12:46:31+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1009,7 +1009,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-13T12:46:30+00:00",
+  "made_at": "2026-12-13T12:48:23+00:00",
   "weeks_left": [
    14,
    15,
@@ -1088,8 +1088,8 @@
     "wins": 13.1,
     "p_first": 0.143,
     "p_top4": 0.994,
-    "p_title": 0.272,
-    "exp_payout": 283,
+    "p_title": 0.273,
+    "exp_payout": 284,
     "posture": "push"
    },
    {
@@ -2055,6 +2055,13 @@
      "p_first": 0.854,
      "p_title": 0.363,
      "exp_payout": 472
+    },
+    {
+     "at": "2026-12-13T12:48",
+     "week": 14,
+     "p_first": 0.854,
+     "p_title": 0.363,
+     "exp_payout": 472
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -2063,7 +2070,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-13T12:46:30+00:00",
+  "made_at": "2026-12-13T12:48:24+00:00",
   "years": [
    {
     "season": 2027,
