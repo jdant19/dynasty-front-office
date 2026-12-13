@@ -611,3 +611,14 @@ July values; the auction for every team from August values, money and roster spo
   pick and 10+ covers both rounds). History (val_picks_realized) has 3rds at about 25 lineup points vs 40 for 2nds,
   so 3rds are overpriced (a 2029 3rd: model $18, history about $10) and 2nds slightly underpriced. Waiting for Jordan.
 - Deadline timing: Jordan says the deadline is Monday morning of Week 14; deadline.md said "1 week until". Fixed.
+
+## 2026-12-13: Deadline-week trades scored from the next week
+- Jordan: score the two deadline deals as if Week 14 were over (the deadline is Monday morning; Jefferson has
+  already played, Lamb is on bye). sim/season.py `inputs.moves_from_week`: moved players score for their old
+  teams before that week and for the new ones from it (a played game's points stay with the old team).
+  trades.live() sets it to Week 15 in the deadline week, so the trade search and the page use it too.
+- Observation (Jordan, expires 2026-12-20): Lamb's only missed game is the Week 14 bye. The model had carried a
+  Questionable tag to his next game (Week 15 play 34%). Scored both ways; the page uses Jordan's read.
+- Re-scored (6,000 sims): Jefferson for Lamb +$13 -> +$11 (model's Lamb) / +$7 (Lamb plays Week 15); title
+  37% -> 43%, but 1st place 88% -> 86% with a healthy Lamb (the value is the league playoffs, Vikings' games).
+  Ben deal +$45 -> +$45 / +$41. Both +$52 / +$47, title about 37% -> 45-46%.

@@ -76,7 +76,9 @@ def load_state(today: dt.date | None = None, moves: dict[str, str] | None = None
                inputs: dict | None = None) -> tuple[list[Team], pd.DataFrame, list[int], pd.DataFrame]:
     """`moves`: players to move between teams first (a trade). `inputs`: as of an earlier date, any of
     ros (rest-of-season rates), wk (that week's projections), roster (rosters with pid), through_week
-    (results after it are treated as unplayed)."""
+    (results after it are treated as unplayed), moves_from_week (a trade that takes effect after the current
+    week: the moved players score for their old team this week and for the new team from that week on;
+    Jordan 2026-12-13, scoring a deadline deal as if Week 14 were over)."""
     today = today or dt.datetime.now(dt.timezone.utc).date()
     inputs = inputs or {}
     lg = load_config("league")
@@ -93,7 +95,15 @@ def load_state(today: dt.date | None = None, moves: dict[str, str] | None = None
     cur_week = int(wk.week.iloc[0])
     roster = inputs.get("roster")
     roster = rosters_now() if roster is None else roster
+    delay = int(inputs.get("moves_from_week") or 0)
+    stay = roster[roster.pid.isin(list(moves or {}))].copy() if moves and delay > cur_week else None
     roster = apply_moves(roster, moves, ros.drop_duplicates("player_id").set_index("player_id").pos)
+    roster["_until"] = 0                    # 0: no limit; >0: scores only in weeks before it (old team)
+    roster["_from"] = 0                     # >0: scores only from this week on (new team)
+    if stay is not None:
+        roster.loc[roster.pid.isin(list(moves)), "_from"] = delay
+        stay["_until"], stay["_from"] = delay, 0
+        roster = pd.concat([roster, stay], ignore_index=True)
     for c, v in (("injury_status", ""), ("slot", "BN"), ("nfl_team", None)):
         if c not in roster:
             roster[c] = v
@@ -122,8 +132,11 @@ def load_state(today: dt.date | None = None, moves: dict[str, str] | None = None
             for i, w in enumerate(weeks):
                 if nfl not in plays[w]:
                     continue
+                if (g._until.iloc[j] and w >= g._until.iloc[j]) or (g._from.iloc[j] and w < g._from.iloc[j]):
+                    continue
                 R[i, j] = proj_now.get(p, rate.rate.get(p, 0.0)) if w == cur_week else rate.rate.get(p, 0.0)
-        fixed = np.array([pts.get(p, np.nan) if team_of.get(p) in set(played.team) else np.nan for p in pids])
+        fixed = np.array([pts.get(p, np.nan) if team_of.get(p) in set(played.team) and not g._from.iloc[j] else np.nan
+                          for j, p in enumerate(pids)])
         start = np.array([STATUS_OUT.get(str(s), 0.0) for s in g.injury_status.fillna("")])
         if play_now is not None:
             pn = np.array([play_now.get(p, np.nan) for p in pids], dtype=float)

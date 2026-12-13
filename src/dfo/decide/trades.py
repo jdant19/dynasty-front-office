@@ -259,6 +259,10 @@ def live() -> State:
     st = State(ros, rosters, week0, first, salary=sal, made_at=str(ros.made_at.iloc[0]))
     from dfo.rules.cap import cap_room
     st.cap_room = cap_room().set_index("owner").room.to_dict()
+    if week0 == DEADLINE_WEEK:
+        # Jordan 2026-12-13: a deadline-week deal lands after the week's games (deadline Monday morning), so the
+        # moved players score for their old teams in Week 14 and for the new ones from Week 15 (sim/season.py).
+        st.sim_inputs = {"moves_from_week": week0 + 1}
     return st
 
 
