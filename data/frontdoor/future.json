@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-13T12:48:24+00:00",
+ "made_at": "2026-12-13T21:47:39+00:00",
  "years": [
   {
    "season": 2027,
@@ -9,9 +9,9 @@
    "strength": 1958,
    "rank": 6,
    "league_median": 1967,
-   "p_first": 0.091,
-   "p_top4": 0.391,
-   "exp_payout": 94,
+   "p_first": 0.09,
+   "p_top4": 0.387,
+   "exp_payout": 93,
    "note": "",
    "released": "",
    "source": "three-year outlook"
