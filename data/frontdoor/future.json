@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-13T21:47:39+00:00",
+ "made_at": "2026-12-14T02:29:20+00:00",
  "years": [
   {
    "season": 2027,
@@ -9,9 +9,9 @@
    "strength": 1958,
    "rank": 6,
    "league_median": 1967,
-   "p_first": 0.09,
-   "p_top4": 0.387,
-   "exp_payout": 93,
+   "p_first": 0.091,
+   "p_top4": 0.391,
+   "exp_payout": 94,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -39,7 +39,7 @@
    "strength": 1884,
    "rank": 6,
    "league_median": 1892,
-   "p_first": 0.048,
+   "p_first": 0.049,
    "p_top4": 0.325,
    "exp_payout": 67,
    "note": "",
@@ -399,8 +399,8 @@
    "year": 2027,
    "round": 2,
    "original": "Jordan",
-   "slot": 9.8,
-   "overall": 19.8,
+   "slot": 9.9,
+   "overall": 19.9,
    "tier": "10-30",
    "points": 44
   },
@@ -417,8 +417,8 @@
    "year": 2027,
    "round": 3,
    "original": "Jordan",
-   "slot": 9.8,
-   "overall": 29.8,
+   "slot": 9.9,
+   "overall": 29.9,
    "tier": "10-30",
    "points": 44
   },
