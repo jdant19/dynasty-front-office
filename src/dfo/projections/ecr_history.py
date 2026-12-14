@@ -101,7 +101,8 @@ def build(since: str = "2025-08-01") -> pd.DataFrame:
         # finished weeks: the last version before Sunday (what the back-tests were fit on); the coming week:
         # the newest version, up to Sunday's first kickoff (a Sunday-morning version beats Saturday's,
         # val_ecr_timing.csv, Jordan 2026-12-13)
-        live = sunday >= pd.Timestamp.now().normalize()
+        today = pd.Timestamp.now(tz="America/Chicago").tz_localize(None).normalize()
+        live = wk.last_game >= today          # the week still has games to play (Monday night included)
         cands = commits_[commits_.when < (sunday + pd.Timedelta(hours=11) if live else sunday)]
         if not len(cands) or cands.when.max() < sunday - pd.Timedelta(days=7):
             continue
