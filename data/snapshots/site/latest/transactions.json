@@ -1,6 +1,6 @@
 {
  "table": "transactions",
- "as_of": "2026-12-14T21:42:14+00:00",
+ "as_of": "2026-12-14T23:52:10+00:00",
  "rows": [
   {
    "id": "001dc00c-702e-4ece-b524-5dd7acc95662",
@@ -3022,6 +3022,25 @@
    "created_at": "2026-08-18T04:09:26.333446+00:00"
   },
   {
+   "id": "633831d7-7df2-4b71-ac27-e5ffb8f0a7f5",
+   "occurred_at": "2026-12-14T22:46:58.079333+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-12524",
+   "player_name": "Shedeur Sanders",
+   "from_team_id": null,
+   "to_team_id": "team-9",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "QB",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-14T22:46:58.079333+00:00"
+  },
+  {
    "id": "63f15470-d1ef-4eea-87c3-b79ec1902993",
    "occurred_at": "2026-12-01T16:42:31.30583+00:00",
    "type": "fa_signing",
@@ -5417,6 +5436,25 @@
    "created_at": "2026-10-16T20:57:22.207311+00:00"
   },
   {
+   "id": "b55af96a-c689-412f-bf60-4763798c8f2a",
+   "occurred_at": "2026-12-14T22:47:07.707817+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-7922",
+   "player_name": "Riley Patterson",
+   "from_team_id": null,
+   "to_team_id": "team-9",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "K",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-14T22:47:07.707817+00:00"
+  },
+  {
    "id": "b5744a66-99bd-4c90-9b1d-f07fda1ee3db",
    "occurred_at": "2026-12-10T22:27:43.207465+00:00",
    "type": "fa_signing",
@@ -7009,6 +7047,24 @@
    },
    "source_id": "efea591a-0575-468c-9027-0fa32a0f1603",
    "created_at": "2026-10-26T23:13:54.909555+00:00"
+  },
+  {
+   "id": "ebd6e50c-5bb9-49b9-9d28-9a66b35a2467",
+   "occurred_at": "2026-12-14T22:45:50.255185+00:00",
+   "type": "drop",
+   "player_id": "sl-12530",
+   "player_name": "Travis Hunter",
+   "from_team_id": "team-9",
+   "to_team_id": null,
+   "amount": 15,
+   "details": {
+    "season": 2026,
+    "position": "DB",
+    "cap_exempt": false,
+    "dead_money": 15
+   },
+   "source_id": null,
+   "created_at": "2026-12-14T22:45:50.255185+00:00"
   },
   {
    "id": "ebdab8eb-9143-421d-8064-21e58417803f",
