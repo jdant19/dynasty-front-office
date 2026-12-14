@@ -62,6 +62,32 @@ def _to_players(raw: pd.DataFrame) -> pd.DataFrame:
     return out.rename(columns={"sd": "ecr_sd"})[["season", "week", "player_id", "pos", "ecr", "ecr_sd", "scrape_date", "fp_proj"]]
 
 
+FRESH = PROCESSED.parent / "snapshots" / "rankings" / "fantasypros" / "latest.csv"
+
+
+def _fresh_version(season: int, week: int, after: pd.Timestamp | None) -> pd.DataFrame | None:
+    """FantasyPros' ranks read directly by the collector (collectors/fetch_rankings.py), when they are for this
+    week and newer than the DynastyProcess version chosen (after: Central, naive). None otherwise."""
+    if not FRESH.exists():
+        return None
+    raw = pd.read_csv(FRESH, low_memory=False)
+    if not len(raw) or "week" not in raw:
+        return None
+    wk = pd.to_numeric(raw.week, errors="coerce")
+    yr = pd.to_numeric(raw.get("year"), errors="coerce")
+    raw = raw[(wk == week) & (yr.isna() | (yr == season))].copy()
+    made = pd.to_datetime(raw.scrape_date, utc=True).dt.tz_convert("America/Chicago").dt.tz_localize(None)
+    if len(raw) < 200 or (after is not None and made.max() <= after):
+        return None
+    raw = raw.rename(columns={"fantasypros_id": "id", "player_name": "player"})
+    raw["pos"] = raw.page_pos.replace({"DST": "DEF"})
+    raw = raw[raw.pos.isin(["QB", "RB", "WR", "TE", "K", "DEF"])].copy()
+    raw["season"], raw["week"] = season, week
+    raw["fp_proj"] = pd.to_numeric(raw.get("r2p_pts"), errors="coerce")
+    raw["scrape_date"] = made.dt.date.astype(str)
+    return raw
+
+
 def build(since: str = "2025-08-01") -> pd.DataFrame:
     from dfo.sources.fetch import dynastyprocess
     dynastyprocess()   # clone the mirror if this machine has none (a fresh CI cache), else refresh it
@@ -79,8 +105,12 @@ def build(since: str = "2025-08-01") -> pd.DataFrame:
         cands = commits_[commits_.when < (sunday + pd.Timedelta(hours=11) if live else sunday)]
         if not len(cands) or cands.when.max() < sunday - pd.Timedelta(days=7):
             continue
-        sha = cands.sort_values("when").iloc[-1].sha
-        frames.append(_raw_version(sha, int(wk.season), int(wk.week)))
+        pick = cands.sort_values("when").iloc[-1]
+        fresh = _fresh_version(int(wk.season), int(wk.week), pick.when) if live else None
+        frames.append(fresh if fresh is not None else _raw_version(pick.sha, int(wk.season), int(wk.week)))
+        if fresh is not None:
+            print(f"Week {int(wk.week)}: FantasyPros read directly at {fresh.scrape_date.iloc[0]} "
+                  f"(newer than the mirror's {pick.when:%Y-%m-%d %H:%M} Central)")
     out = _to_players(pd.concat(frames, ignore_index=True))
     out.to_csv(PROCESSED / "ecr_weekly_recent.csv", index=False)
     return out

@@ -34,6 +34,11 @@ jobs:
         run: |
           pip install -q pyyaml openpyxl
           if [ -f data/snapshots/site/latest/players.json ]; then PYTHONPATH=src python -m dfo.ingest.site; fi
+      - name: FantasyPros weekly ranks, read fresh
+        # dispatched runs only (the game-day runs, after inactives, and the syncs): the DynastyProcess copy
+        # stops around 4am Central on Sunday (collectors/fetch_rankings.py, Jordan 2026-12-13)
+        if: github.event_name == 'workflow_dispatch'
+        run: python collectors/fetch_rankings.py
       - name: Market values
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '43 11 * * *'
         run: python collectors/fetch_market.py
