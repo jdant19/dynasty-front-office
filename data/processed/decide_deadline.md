@@ -27,8 +27,8 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Qasim, Ryan, Ben, Max, Mike
 
 | Pos | Player | Team | Your lineup gain, rest of season | Salary | Rental |
 |---|---|---|---|---|---|
-| WR | Justin Jefferson | Qasim | +28 | $92 |  |
 | RB | Kenneth Walker III | Ben | +28 | $67 |  |
+| WR | Justin Jefferson | Qasim | +28 | $92 |  |
 | QB | Dak Prescott | Ryan | +7 | $2 |  |
 | DEF | Seahawks | Max | +7 | $1 | yes |
 | K | Ka'imi Fairbairn | Max | +4 | $2 | yes |
@@ -53,14 +53,14 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Qasim, Ryan, Ben, Max, Mike
 |---|---|---|
 | Jaxson Dart | 0 | $-20 |
 | Zachariah Branch | 0 | $-7 |
-| Ollie Gordon II | 0 | $-4 |
-| Chris Brazzell II | 0 | $-4 |
 | Wan'Dale Robinson | 0 | $-4 |
-| Treylon Burks | 0 | $0 |
-| Sione Vaki | 0 | $0 |
-| Buccaneers | 2 | $0 |
+| Chris Brazzell II | 0 | $-4 |
+| Ollie Gordon II | 0 | $-4 |
 | Josh Cameron | 2 | $0 |
 | Deebo Samuel Sr. | 0 | $0 |
+| Buccaneers | 2 | $0 |
+| Treylon Burks | 0 | $0 |
+| Sione Vaki | 0 | $0 |
 | 2029 round 2 | 0 | $18 |
 | 2029 round 3 | 0 | $18 |
 | 2028 round 2 | 0 | $21 |

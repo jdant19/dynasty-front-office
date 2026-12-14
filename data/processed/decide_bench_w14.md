@@ -1,6 +1,6 @@
 # Roster spots, Week 14 (Jordan)
 
-Rosters as of 2026-12-14T12:42:53+00:00.
+Rosters as of 2026-12-14T21:42:14+00:00.
 
 - Sione Vaki (Out, likely back Week 14) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Eagles (DEF), net $+0.72.
 - Ollie Gordon (Out, likely back Week 14) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.29).
