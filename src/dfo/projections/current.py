@@ -127,6 +127,22 @@ def main() -> None:
     wk = wk.join(p[["proj", "low", "high", "fp_pts"]])
     wk["bye"] = wk.implied.isna()
     wk.loc[wk.bye, ["proj", "low", "high"]] = 0.0
+    # late news: a player risen 8+ places in FantasyPros' position ranks since Wednesday leans on FantasyPros'
+    # latest projection (projections/ecr_news.py; back-test ecr_timing.py, Jordan 2026-12-13)
+    from dfo.projections import ecr_news
+    try:
+        wed = ecr_news.wednesday_ranks(SEASON, week)
+    except Exception as e:      # the mirror's history unavailable: no adjustment, said so
+        print(f"late-news check skipped: {e}")
+        wed = pd.DataFrame(columns=["player_id", "rank_wed"])
+    now_ranks = ecr[ecr.week == week][["player_id", "pos", "ecr"] + (["fp_proj"] if "fp_proj" in ecr else [])]
+    if "fp_proj" not in now_ranks:
+        now_ranks = now_ranks.assign(fp_proj=np.nan)
+    wk = ecr_news.apply(wk, now_ranks, wed)
+    moved = wk[wk.news_weight > 0]
+    if len(moved):
+        print("late news (rank up 8+ since Wednesday):", ", ".join(
+            f"{pid} +{int(r.rank_move)}" for pid, r in moved.set_index("player_id").iterrows()))
     # injury status: chance of playing this week, and of each remaining game (projections/injury.py)
     from dfo.projections import injury
     site = ros_tbl.dropna(subset=["pid"]).drop_duplicates("pid").set_index("pid").injury_status
@@ -147,7 +163,8 @@ def main() -> None:
         fp_pts=wk.fp_pts.round(1), proj=wk.proj.round(1), low=wk.low.round(1), high=wk.high.round(1), bye=wk.bye,
         injury_status=wk.injury_status, play_prob=wk.play_prob, proj_if_plays=wk.proj_if_plays.round(1),
         practice=wk.practice, status_source=wk.status_source, games_missed=wk.games_missed, ir_games=wk.ir_games,
-        qb_role=wk.qb_role, ranks_note=ranks_note, stats_as_of=inputs_as_of,
+        qb_role=wk.qb_role, rank_move=wk.rank_move, news_weight=wk.news_weight,
+        ranks_note=ranks_note, stats_as_of=inputs_as_of,
         status_as_of=status_as_of + "; " + str(qb.chart_as_of.iloc[0] if len(qb) else ""), made_at=stamp))
     out_week.sort_values(["pos", "proj"], ascending=[True, False]).to_csv(PROCESSED / "proj_week.csv", index=False)
     # keep the last projection made before each player's game, for the weekly scorecard

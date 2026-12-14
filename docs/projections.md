@@ -222,3 +222,12 @@ and made-at times); `proj_*_backtest_summary.csv`, `proj_weekly_backtest_by_seas
 `proj_weekly_backtest.csv` (every evaluated player-week). Tests: `tests/test_projections.py` fail if
 the weekly blend stops beating FantasyPros on error, the range drifts off 10% at the top, the
 games model regresses, or a current range collapses to 0.
+
+## Late news in the expert ranks (2026-12-13)
+A player whose FantasyPros position rank has risen 8 or more places since Wednesday's version gets
+0.1 x model + 0.9 x FantasyPros' latest projection for the week (projections/ecr_news.py, parameters in
+params_ecr_news.csv). Evidence: projections/ecr_timing.py (val_ecr_timing.csv): over 2025-2026, risers of 8+
+places scored 1.8 points a game above the model's blend; the fitted weight on FantasyPros' Sunday projection was
+1.06 (80% range 0.84-1.28, 254 player-weeks); 0.9 adopted. Fallers are left to the injury model. proj_week.csv
+shows rank_move and news_weight. The coming week's ranks now use the newest version up to Sunday's first kickoff
+(ecr_history.py); finished weeks keep the last version before Sunday, which the back-tests were fit on.

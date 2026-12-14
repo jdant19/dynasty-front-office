@@ -72,7 +72,11 @@ def build(since: str = "2025-08-01") -> pd.DataFrame:
     frames = []
     for _, wk in cal.iterrows():
         sunday = wk.first_game + pd.Timedelta(days=(6 - wk.first_game.weekday()) % 7)
-        cands = commits_[commits_.when < sunday]
+        # finished weeks: the last version before Sunday (what the back-tests were fit on); the coming week:
+        # the newest version, up to Sunday's first kickoff (a Sunday-morning version beats Saturday's,
+        # val_ecr_timing.csv, Jordan 2026-12-13)
+        live = sunday >= pd.Timestamp.now().normalize()
+        cands = commits_[commits_.when < (sunday + pd.Timedelta(hours=11) if live else sunday)]
         if not len(cands) or cands.when.max() < sunday - pd.Timedelta(days=7):
             continue
         sha = cands.sort_values("when").iloc[-1].sha

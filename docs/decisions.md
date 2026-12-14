@@ -638,3 +638,7 @@ July values; the auction for every team from August values, money and roster spo
 - Limit: the newest version in the history is Sunday ~4am Central, before the 90-minute inactive lists, so the
   value of a post-inactives version cannot be back-tested from it; a game-day collector would start that history.
 - ecr_history.py refactored (commits(), _raw_version(), _to_players()); ecr_weekly_recent.csv rebuilt identical.
+- Applied (Jordan: yes): risers of 8+ places since Wednesday get 0.9 weight on FantasyPros' latest projection
+  (projections/ecr_news.py, params_ecr_news.csv; fallers left to the injury model, too few to fit). The coming
+  week's ranks use the newest version up to Sunday's first kickoff. First run (Week 14 Monday game and pool):
+  27 players moved, e.g. Tee Higgins +33 places (10.7 -> 13.6), Dylan Sampson +14 (11.3 -> 14.7).

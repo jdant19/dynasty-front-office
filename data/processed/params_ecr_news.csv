@@ -1,0 +1,3 @@
+term,value,evidence,fit_on,fit_date
+threshold,8.0,position-rank rise from Wednesday's to the latest FantasyPros version,val_ecr_timing.csv,2026-12-13
+weight,0.9,"fit 1.06 (80% 0.84-1.28), 254 risers 8+ places, 2025-2026; 0.9 chosen (Jordan 2026-12-13)",val_ecr_timing.csv,2026-12-13
