@@ -132,3 +132,18 @@ a session the request is `queued` and the next sync runs it (step 4c).
 All four are append-only. Following (what Jordan actually started, bid and traded against the
 recommendation) is matched from `jordan_lineups_2026.csv`, the site transactions and trades; the
 weekly follow report is the next step.
+
+## PFF ranks (a supplement, 2026-12-13)
+Two scheduled tasks bound to Jordan's computer read PFF's weekly rankings (Half PPR) through his signed-in
+Chrome about 25 minutes before each game-day update: Sat/Sun 10:41am and 1:41pm, Mon/Thu/Sat 5:26pm Central.
+They write the page database document `pff/weekly` ({season, week, scoring, pff_updated, read_at, status,
+source, rows: [{name, pos, team, rank}]}); a failed read updates only status and read_at. The page shows a PFF
+column on the lineup card and PFF's rank beside waiver adds, with when it was read. It is a second opinion
+only: nothing in the engine reads it, and PFF's rows are never saved to this repository (it is public;
+PFF's rankings are subscriber content). The runs need his Mac awake with Chrome and the extension running.
+
+## Fresh FantasyPros ranks on game day (2026-12-13)
+Dispatched collect runs (the game-day runs, just after inactives, and the syncs) also read FantasyPros' weekly
+pages directly (collectors/fetch_rankings.py, data/snapshots/rankings/fantasypros/latest.csv). The
+projections use that read for the coming week when it is newer than the DynastyProcess copy, which stops
+around 4am Central on Sunday.

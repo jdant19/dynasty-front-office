@@ -327,6 +327,24 @@ const usd = x => x == null ? "–" : (x < 0 ? "−$" : "$") + Math.abs(Math.roun
 const sgn = x => x == null ? "–" : (x > 0 ? "+" : x < 0 ? "−" : "±") + "$" + Math.abs(Math.round(x));
 const safe = id => String(id).replace(/[^A-Za-z0-9_-]/g, "_");
 let db = null, assets = null, sample = null, responses = {}, answers = {};
+// PFF's weekly ranks, read through Jordan's own Chrome before each game window (pff/weekly): shown beside
+// FantasyPros as a second opinion only; never in the projections (Jordan 2026-12-13)
+let pff = null;
+const nm = s => String(s || "").toLowerCase().replace(/\b(jr|sr|ii|iii|iv|v)\b\.?/g, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim();
+function pffRank(name, pos) {
+  if (!pff || !Array.isArray(pff.rows)) return "";
+  const p = pos === "DEF" ? "DST" : pos, key = nm(name), last = key.split(" ").pop();
+  const hit = pff.rows.find(r => (r.pos === p || (p === "DST" && r.pos === "DEF")) &&
+    (p === "DST" ? nm(r.name).split(" ").includes(last) || nm(r.team) === key : nm(r.name) === key));
+  return hit ? `${p}${hit.rank}` : "";
+}
+function pffNote(week) {
+  if (!pff) return "PFF: not read yet (read through your Chrome before each game window).";
+  const when = pff.read_at ? new Date(pff.read_at).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) : "";
+  if (pff.status && pff.status !== "ok") return `PFF: last read ${when} failed (${pff.status}).`;
+  if (week && pff.week && +pff.week !== +week) return `PFF: ranks are for Week ${pff.week} (read ${when}), not this week; not shown.`;
+  return `PFF column: PFF's Week ${pff.week} ${pff.scoring || ""} ranks, read ${when} through your Chrome. A second opinion only; the projections don't use it.`;
+}
 const openRows = new Set(), openChats = new Set(), threads = {}, pending = {}, ctls = {};
 const B = () => window._brief || {};
 
@@ -450,13 +468,14 @@ function detail(d) {
   const x = d.detail || {};
   if (x.type === "trade") return tradeDetail(d, x);
   if (x.type === "waivers") return `${(x.rows || []).length ? `<div class="tw"><table><thead><tr><th>Add</th><th>Drop</th><th class="n">Lineup pts</th><th class="n">Worth</th><th>Before</th></tr></thead><tbody>
-      ${(x.rows || []).map((r, i) => `<tr${i === 0 ? ' class="me"' : ""}><td>${esc(r.add)} <span class="meta">${esc(r.add_pos)}</span></td><td>${esc(r.drop)} <span class="meta">${esc(r.drop_pos)}</span></td><td class="n">+${r.pts}</td><td class="n">$${r.net.toFixed(2)}</td><td class="meta">${esc(r.before || "")}</td></tr>`).join("")}
+      ${(x.rows || []).map((r, i) => `<tr${i === 0 ? ' class="me"' : ""}><td>${esc(r.add)} <span class="meta">${esc(r.add_pos)}${pff && (!pff.week || +pff.week === +B().week) && pffRank(r.add, r.add_pos) ? " · PFF " + esc(pffRank(r.add, r.add_pos)) : ""}</span></td><td>${esc(r.drop)} <span class="meta">${esc(r.drop_pos)}</span></td><td class="n">+${r.pts}</td><td class="n">$${r.net.toFixed(2)}</td><td class="meta">${esc(r.before || "")}</td></tr>`).join("")}
       </tbody></table></div><div class="meta">Bid: ${esc(x.bid)}. Kickers and defenses count for this week only (streamed after).</div>` : ""}
       ${(x.spots || []).length ? `<div class="sub" style="margin-top:8px"><b>Roster spots</b></div><ul class="flags">${x.spots.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}`;
   if (x.type === "lineup") {
-    const row = r => `<tr><td>${esc(r.slot)}</td><td>${esc(r.player)}${r.played ? ` <span class="chip">played</span>` : r.inj ? ` <span class="chip bad">${esc(r.inj)}</span>` : ""}</td><td>${esc(r.opp ? "vs " + r.opp : "")}</td><td class="meta">${esc(r.kickoff || "")}</td><td class="n meta">${esc(r.fp || "–")}</td><td class="n">${r.proj}</td><td class="n meta">${r.played ? "final" : `${r.low}–${r.high}`}</td></tr>`;
-    const notes = [...(x.fallbacks || []), ...(x.against || []).map(t => "Against FantasyPros: " + t)];
-    return `${x.note ? `<div class="meta" style="margin-bottom:6px">${esc(x.note)}</div>` : ""}<div class="tw"><table><thead><tr><th>Slot</th><th>Player</th><th>Opp</th><th>Kickoff</th><th class="n">FP rank</th><th class="n">Proj</th><th class="n">80% range</th></tr></thead><tbody>${(x.starters || []).map(row).join("")}</tbody></table></div>
+    const pffOk = !!pff && (!pff.status || pff.status === "ok") && (!pff.week || +pff.week === +B().week);
+    const row = r => `<tr><td>${esc(r.slot)}</td><td>${esc(r.player)}${r.played ? ` <span class="chip">played</span>` : r.inj ? ` <span class="chip bad">${esc(r.inj)}</span>` : ""}</td><td>${esc(r.opp ? "vs " + r.opp : "")}</td><td class="meta">${esc(r.kickoff || "")}</td><td class="n meta">${esc(r.fp || "–")}</td><td class="n meta">${esc(pffOk ? pffRank(r.player, r.pos) || "–" : "–")}</td><td class="n">${r.proj}</td><td class="n meta">${r.played ? "final" : `${r.low}–${r.high}`}</td></tr>`;
+    const notes = [...(x.fallbacks || []), ...(x.against || []).map(t => "Against FantasyPros: " + t), pffNote(B().week)];
+    return `${x.note ? `<div class="meta" style="margin-bottom:6px">${esc(x.note)}</div>` : ""}<div class="tw"><table><thead><tr><th>Slot</th><th>Player</th><th>Opp</th><th>Kickoff</th><th class="n">FP rank</th><th class="n">PFF</th><th class="n">Proj</th><th class="n">80% range</th></tr></thead><tbody>${(x.starters || []).map(row).join("")}</tbody></table></div>
       ${notes.length ? `<ul class="flags" style="margin-top:8px">${notes.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       ${(x.bench || []).length ? `<details><summary>Best on the bench</summary><div class="tw"><table><tbody>${x.bench.map(r => row({ ...r, slot: "BN" })).join("")}</tbody></table></div></details>` : ""}`;
   }
@@ -1057,6 +1076,7 @@ function renderRequests() {
   db.collection("requests").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v && v.id) requests[v.id] = v; }); renderRequests(); }, () => {});
   db.collection("notes").onSnapshot(s => renderSent(s.docs.map(d => d.data()).filter(Boolean)), () => {});
   db.collection("answers").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v) answers[v.id] = v; }); if (window._brief) renderQuestions(B().questions || []); }, () => {});
+  db.doc("pff/weekly").onSnapshot(s => { const v = s.data(); pff = v || null; if (window._brief) safely("decisions", () => renderDecisions(B().decisions || [])); }, () => {});
   db.doc("brief/today").onSnapshot(s => {
     clearTimeout(timer);
     const v = s.data();
