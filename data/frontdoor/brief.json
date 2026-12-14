@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-14T21:47:36+00:00",
+ "made_at": "2026-12-14T21:49:31+00:00",
  "week": 14,
  "decisions": [
   {
@@ -672,22 +672,22 @@
  "posture": {
   "p_first": 0.964,
   "p_top4": 1.0,
-  "p_title": 0.444,
+  "p_title": 0.443,
   "exp_payout": 511,
   "mean_wins": 14.8,
   "stance": "hold",
   "moved": {
    "since": "2026-12-14",
    "p_first": 0.0,
-   "p_title": 0.0,
-   "payout": 0
+   "p_title": -0.001,
+   "payout": -1
   },
   "league": [
    {
     "owner": "Jordan",
     "p_first": 0.964,
     "p_top4": 1.0,
-    "p_title": 0.444,
+    "p_title": 0.443,
     "exp_payout": 511,
     "posture": "hold"
    },
@@ -695,7 +695,7 @@
     "owner": "Johnny",
     "p_first": 0.035,
     "p_top4": 0.983,
-    "p_title": 0.146,
+    "p_title": 0.144,
     "exp_payout": 213,
     "posture": "push"
    },
@@ -703,16 +703,16 @@
     "owner": "Russ",
     "p_first": 0.0,
     "p_top4": 0.859,
-    "p_title": 0.147,
-    "exp_payout": 130,
+    "p_title": 0.142,
+    "exp_payout": 128,
     "posture": "push"
    },
    {
     "owner": "Zach",
     "p_first": 0.0,
     "p_top4": 0.74,
-    "p_title": 0.164,
-    "exp_payout": 102,
+    "p_title": 0.172,
+    "exp_payout": 103,
     "posture": "push"
    },
    {
@@ -792,19 +792,19 @@
  },
  "market": [
   {
-   "player": "Kenneth Walker III",
-   "owner": "Ben",
-   "pos": "RB",
-   "gain": 27.6,
-   "salary": 67,
-   "rental": false
-  },
-  {
    "player": "Justin Jefferson",
    "owner": "Qasim",
    "pos": "WR",
    "gain": 27.6,
    "salary": 92,
+   "rental": false
+  },
+  {
+   "player": "Kenneth Walker III",
+   "owner": "Ben",
+   "pos": "RB",
+   "gain": 27.6,
+   "salary": 67,
    "rental": false
   },
   {
@@ -888,7 +888,7 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-14T12:45:17+00:00",
-   "age_hours": 9.0,
+   "age_hours": 9.1,
    "limit": "36h",
    "stale": false
   },
@@ -902,8 +902,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-14T12:47:46+00:00",
-   "age_hours": 9.0,
+   "as_of": "2026-12-14T21:47:36+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1116,7 +1116,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-14T21:47:35+00:00",
+  "made_at": "2026-12-14T21:49:27+00:00",
   "weeks_left": [
    14,
    15,
@@ -1181,7 +1181,7 @@
     "wins": 14.8,
     "p_first": 0.964,
     "p_top4": 1.0,
-    "p_title": 0.444,
+    "p_title": 0.443,
     "exp_payout": 511,
     "posture": "hold"
    },
@@ -1195,7 +1195,7 @@
     "wins": 12.6,
     "p_first": 0.035,
     "p_top4": 0.983,
-    "p_title": 0.146,
+    "p_title": 0.144,
     "exp_payout": 213,
     "posture": "push"
    },
@@ -1209,8 +1209,8 @@
     "wins": 11.3,
     "p_first": 0.0,
     "p_top4": 0.859,
-    "p_title": 0.147,
-    "exp_payout": 130,
+    "p_title": 0.141,
+    "exp_payout": 128,
     "posture": "push"
    },
    {
@@ -1223,8 +1223,8 @@
     "wins": 11.1,
     "p_first": 0.0,
     "p_top4": 0.74,
-    "p_title": 0.164,
-    "exp_payout": 102,
+    "p_title": 0.172,
+    "exp_payout": 103,
     "posture": "push"
    },
    {
@@ -1396,7 +1396,7 @@
      "week": 13,
      "p_first": 0.964,
      "p_top4": 1.0,
-     "p_title": 0.444
+     "p_title": 0.443
     }
    ],
    "as_run": [
@@ -2204,6 +2204,13 @@
      "p_first": 0.964,
      "p_title": 0.444,
      "exp_payout": 511
+    },
+    {
+     "at": "2026-12-14T21:49",
+     "week": 14,
+     "p_first": 0.964,
+     "p_title": 0.443,
+     "exp_payout": 511
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -2212,7 +2219,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-14T21:47:36+00:00",
+  "made_at": "2026-12-14T21:49:28+00:00",
   "years": [
    {
     "season": 2027,

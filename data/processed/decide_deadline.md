@@ -2,19 +2,19 @@
 
 Inputs: projections and simulator as of 2026-12-14; league results through the last scoreboard Jordan sent. Ideas only; nothing is proposed until Jordan says so.
 
-**Jordan: HOLD.** A lineup point is worth $0.56 to you this season, 1.1x what it is worth later. 1st 96%, top 4 100%, title 44%, expected payout $511.
+**Jordan: HOLD.** A lineup point is worth $0.53 to you this season, 1.0x what it is worth later. 1st 96%, top 4 100%, title 44%, expected payout $511.
 
-Since 2026-12-14: 1st +0%, title +0%, expected payout +0.
+Since 2026-12-14: 1st +0%, title -0%, expected payout -1.
 
 ## Every team's posture
 
 | Team | Posture | This season vs later | Wins | 1st | Top 4 | Title | Expected payout |
 |---|---|---|---|---|---|---|---|
-| Jordan | hold | 1.05x | 14.8 | 96% | 100% | 44% | $511 |
-| Johnny | push | 2.83x | 12.6 | 4% | 98% | 15% | $213 |
-| Russ | push | 1.90x | 11.3 | 0% | 86% | 15% | $130 |
-| Zach | push | 2.17x | 11.1 | 0% | 74% | 16% | $102 |
-| Matt | push | 1.41x | 10.8 | 0% | 41% | 10% | $44 |
+| Jordan | hold | 1.01x | 14.8 | 96% | 100% | 44% | $511 |
+| Johnny | push | 2.84x | 12.6 | 4% | 98% | 14% | $213 |
+| Russ | push | 1.94x | 11.3 | 0% | 86% | 14% | $128 |
+| Zach | push | 2.15x | 11.1 | 0% | 74% | 17% | $103 |
+| Matt | push | 1.40x | 10.8 | 0% | 41% | 10% | $44 |
 | Qasim | build | 0.02x | 8.0 | 0% | 0% | 0% | $0 |
 | Ryan | build | 0.00x | 7.8 | 0% | 0% | 0% | $0 |
 | Ben | build | 0.00x | 5.6 | 0% | 0% | 0% | $0 |
@@ -27,8 +27,8 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Qasim, Ryan, Ben, Max, Mike
 
 | Pos | Player | Team | Your lineup gain, rest of season | Salary | Rental |
 |---|---|---|---|---|---|
-| RB | Kenneth Walker III | Ben | +28 | $67 |  |
 | WR | Justin Jefferson | Qasim | +28 | $92 |  |
+| RB | Kenneth Walker III | Ben | +28 | $67 |  |
 | QB | Dak Prescott | Ryan | +7 | $2 |  |
 | DEF | Seahawks | Max | +7 | $1 | yes |
 | K | Ka'imi Fairbairn | Max | +4 | $2 | yes |
@@ -56,13 +56,13 @@ Competing buyers: Johnny, Russ, Zach, Matt. Sellers: Qasim, Ryan, Ben, Max, Mike
 | Wan'Dale Robinson | 0 | $-4 |
 | Chris Brazzell II | 0 | $-4 |
 | Ollie Gordon II | 0 | $-4 |
-| Josh Cameron | 2 | $0 |
-| Deebo Samuel Sr. | 0 | $0 |
 | Buccaneers | 2 | $0 |
 | Treylon Burks | 0 | $0 |
+| Deebo Samuel Sr. | 0 | $0 |
+| Josh Cameron | 2 | $0 |
 | Sione Vaki | 0 | $0 |
-| 2029 round 2 | 0 | $18 |
 | 2029 round 3 | 0 | $18 |
+| 2029 round 2 | 0 | $18 |
 | 2028 round 2 | 0 | $21 |
 | 2028 round 3 | 0 | $21 |
 | 2027 round 2 (Max's) | 0 | $23 |
