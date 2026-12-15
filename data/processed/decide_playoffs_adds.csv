@@ -1,49 +1,49 @@
 player,pos,nfl,owner,on_playoff_rival,playoff_value,p_nfl_playoffs,exp_games,title_change,payout_change
-Broncos,DEF,DEN,Zach,True,15.3,1.0,1.98,0.046,10.1
-Josh Allen,QB,BUF,Zach,True,40.2,1.0,2.07,0.033,8.4
-Bears,DEF,CHI,Matt,False,15.1,1.0,2.02,0.035,6.6
-Kenneth Walker III,RB,KC,Ben,False,30.7,1.0,1.92,0.032,6.1
-Bengals,DEF,CIN,free agent,False,14.4,0.99,1.98,0.032,6.1
-49ers,DEF,SF,Ben,False,15.4,1.0,1.97,0.032,6.1
-Vikings,DEF,MIN,Johnny,True,14.8,0.98,1.85,0.032,6.1
-Chiefs,DEF,KC,free agent,False,14.4,1.0,1.92,0.032,6.1
-Bills,DEF,BUF,Ryan,False,14.8,1.0,2.07,0.032,6.1
-Jaguars,DEF,JAX,Johnny,True,15.5,1.0,2.08,0.024,5.7
-Joe Burrow,QB,CIN,Russ,True,35.8,0.99,1.98,0.027,4.7
-Cam Little,K,JAX,Qasim,False,20.1,1.0,2.08,0.03,3.9
-Tyler Bass,K,BUF,Matt,False,20.0,1.0,2.07,0.017,3.8
-Amon-Ra St. Brown,WR,DET,Johnny,True,24.6,0.97,1.83,0.04,3.2
-Christian McCaffrey,RB,SF,Johnny,True,31.2,1.0,1.97,0.037,3.0
-Will Reichard,K,MIN,Johnny,True,17.7,0.98,1.85,0.021,2.9
-Travis Kelce,TE,KC,Qasim,False,15.5,1.0,1.92,0.02,2.2
-Eddy Pineiro,K,SF,Zach,True,17.3,1.0,1.97,0.003,1.2
-Caleb Williams,QB,CHI,Qasim,False,33.2,1.0,2.02,-0.0,0.8
-Justin Tucker,K,KC,free agent,False,17.7,1.0,1.92,0.01,0.8
-Jake Bates,K,DET,Russ,True,16.9,0.97,1.83,-0.003,0.7
-Jared Goff,QB,DET,Johnny,True,28.0,0.97,1.83,-0.026,0.5
-Evan McPherson,K,CIN,Ben,False,18.7,0.99,1.98,0.0,0.0
-Bo Nix,QB,DEN,Mike,False,27.4,1.0,1.98,0.0,0.0
+Broncos,DEF,DEN,Zach,True,15.3,1.0,1.98,0.05,10.3
+Josh Allen,QB,BUF,Zach,True,40.2,1.0,2.08,0.041,8.1
+Bengals,DEF,CIN,free agent,False,14.6,0.99,2.0,0.033,6.3
+Kenneth Walker III,RB,KC,Ben,False,30.0,1.0,1.88,0.033,6.3
+Bills,DEF,BUF,Ryan,False,14.8,1.0,2.08,0.033,6.3
+49ers,DEF,SF,Ben,False,15.4,1.0,1.97,0.033,6.3
+Chiefs,DEF,KC,free agent,False,14.1,1.0,1.88,0.033,6.3
+Jaxon Smith-Njigba,WR,SEA,Zach,True,24.7,0.77,1.53,0.045,5.9
+Jaguars,DEF,JAX,Johnny,True,15.5,1.0,2.09,0.021,5.9
+Vikings,DEF,MIN,Johnny,True,14.9,0.98,1.86,0.021,5.7
+Christian McCaffrey,RB,SF,Johnny,True,31.3,1.0,1.97,0.047,5.6
+Bears,DEF,CHI,Matt,False,15.0,1.0,2.04,0.02,5.1
+Joe Burrow,QB,CIN,Russ,True,36.2,0.99,2.0,0.025,3.5
+Cam Little,K,JAX,Qasim,False,20.2,1.0,2.09,0.023,2.3
+Amon-Ra St. Brown,WR,DET,Johnny,True,24.5,0.97,1.83,0.017,1.5
+Tyler Bass,K,BUF,Matt,False,20.0,1.0,2.08,0.005,0.9
+Caleb Williams,QB,CHI,Qasim,False,33.4,1.0,2.04,0.0,0.1
+Evan Engram,TE,DEN,free agent,False,10.0,1.0,1.98,0.0,0.0
+Evan McPherson,K,CIN,Ben,False,18.9,0.99,2.0,0.0,0.0
+Wil Lutz,K,DEN,free agent,False,18.0,1.0,1.98,0.0,0.0
+Justin Tucker,K,KC,free agent,False,17.2,1.0,1.88,0.0,0.0
+Kirk Cousins,QB,MIN,Mike,False,27.3,0.98,1.86,0.0,0.0
+Trevor Lawrence,QB,JAX,Qasim,False,28.9,1.0,2.09,0.0,0.0
+Bo Nix,QB,DEN,Mike,False,27.3,1.0,1.98,0.0,0.0
 Brock Purdy,QB,SF,Matt,False,34.9,1.0,1.97,0.0,0.0
 Sam LaPorta,TE,DET,Max,False,13.6,0.97,1.83,0.0,0.0
-Mike Gesicki,TE,CIN,free agent,False,12.0,0.99,1.98,0.0,0.0
-Brenton Strange,TE,JAX,free agent,False,13.0,1.0,2.08,0.0,0.0
-Colston Loveland,TE,CHI,Ryan,False,11.4,1.0,2.02,0.0,0.0
-Kirk Cousins,QB,MIN,Mike,False,27.3,0.98,1.85,0.0,0.0
-Trevor Lawrence,QB,JAX,Qasim,False,30.2,1.0,2.08,0.0,0.0
-Wil Lutz,K,DEN,free agent,False,18.0,1.0,1.98,0.0,0.0
-Evan Engram,TE,DEN,free agent,False,9.7,1.0,1.98,0.0,0.0
-T.J. Hockenson,TE,MIN,Matt,False,13.8,0.98,1.85,-0.005,-0.4
-Dalton Kincaid,TE,BUF,Qasim,False,14.1,1.0,2.07,-0.007,-0.8
-Jaxon Smith-Njigba,WR,SEA,Zach,True,24.2,0.75,1.5,-0.001,-0.8
-James Cook,RB,BUF,Matt,False,28.3,1.0,2.07,-0.007,-3.0
-Tee Higgins,WR,CIN,Russ,True,22.8,0.99,1.98,-0.002,-4.0
-DJ Moore,WR,BUF,Mike,False,20.2,1.0,2.07,-0.02,-5.2
-Justin Jefferson,WR,MIN,Qasim,False,24.5,0.98,1.85,-0.032,-5.4
-Jonah Coleman,RB,DEN,Ben,False,24.3,1.0,1.98,-0.032,-5.4
-Rome Odunze,WR,CHI,Ryan,False,19.9,1.0,2.02,-0.037,-6.4
-Luther Burden III,WR,CHI,Matt,False,19.8,1.0,2.02,-0.04,-6.7
-Kyle Monangai,RB,CHI,Zach,True,20.1,1.0,2.02,-0.049,-7.1
-Mike Evans,WR,SF,Russ,True,19.8,1.0,1.97,-0.03,-8.5
-Chase Brown,RB,CIN,Max,False,21.5,0.99,1.98,-0.028,-8.6
-D'Andre Swift,RB,CHI,Russ,True,24.5,1.0,2.02,-0.07,-10.4
-Bhayshul Tuten,RB,JAX,Russ,True,24.5,1.0,2.08,-0.057,-11.5
+Dalton Kincaid,TE,BUF,Qasim,False,14.2,1.0,2.08,0.0,0.0
+Mike Gesicki,TE,CIN,free agent,False,12.2,0.99,2.0,0.0,0.0
+Brenton Strange,TE,JAX,free agent,False,13.1,1.0,2.09,0.0,0.0
+Will Reichard,K,MIN,Johnny,True,17.8,0.98,1.86,0.001,-0.2
+Jake Bates,K,DET,Russ,True,16.8,0.97,1.83,0.001,-0.3
+Travis Kelce,TE,KC,Qasim,False,15.2,1.0,1.88,-0.006,-1.0
+Jared Goff,QB,DET,Johnny,True,27.6,0.97,1.83,-0.029,-1.1
+T.J. Hockenson,TE,MIN,Matt,False,13.9,0.98,1.86,-0.011,-1.1
+Colston Loveland,TE,CHI,Ryan,False,14.3,1.0,2.04,-0.01,-1.1
+James Cook,RB,BUF,Matt,False,28.4,1.0,2.08,0.006,-1.6
+Eddy Pineiro,K,SF,Zach,True,17.4,1.0,1.97,-0.018,-2.1
+Tee Higgins,WR,CIN,Russ,True,23.1,0.99,2.0,0.01,-3.2
+Justin Jefferson,WR,MIN,Qasim,False,25.3,0.98,1.86,-0.02,-3.4
+Jonah Coleman,RB,DEN,Ben,False,24.2,1.0,1.98,-0.02,-3.4
+DJ Moore,WR,BUF,Mike,False,20.3,1.0,2.08,-0.006,-3.7
+Kyle Monangai,RB,CHI,Zach,True,20.9,1.0,2.04,-0.032,-4.1
+Rome Odunze,WR,CHI,Ryan,False,20.1,1.0,2.04,-0.026,-4.9
+Luther Burden III,WR,CHI,Matt,False,19.9,1.0,2.04,-0.026,-5.0
+Chase Brown,RB,CIN,Max,False,22.2,0.99,2.0,-0.013,-6.3
+Mike Evans,WR,SF,Russ,True,19.9,1.0,1.97,-0.018,-7.9
+D'Andre Swift,RB,CHI,Russ,True,24.7,1.0,2.04,-0.051,-8.3
+Bhayshul Tuten,RB,JAX,Russ,True,24.1,1.0,2.09,-0.038,-9.3
