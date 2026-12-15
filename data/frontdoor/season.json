@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-15T21:48:08+00:00",
+ "made_at": "2026-12-15T21:51:05+00:00",
  "weeks_left": [
   14,
   15,
@@ -1108,6 +1108,13 @@
     "p_first": 0.932,
     "p_title": 0.427,
     "exp_payout": 497
+   },
+   {
+    "at": "2026-12-15T21:51",
+    "week": 15,
+    "p_first": 0.929,
+    "p_title": 0.426,
+    "exp_payout": 496
    }
   ],
   "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."

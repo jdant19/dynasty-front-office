@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-15T21:48:10+00:00",
+ "made_at": "2026-12-15T21:51:10+00:00",
  "week": 15,
  "decisions": [
   {
@@ -336,9 +336,9 @@
   "stance": "hold",
   "moved": {
    "since": "2026-12-15",
-   "p_first": 0.036,
-   "p_title": -0.023,
-   "payout": 1
+   "p_first": -0.003,
+   "p_title": -0.001,
+   "payout": -1
   },
   "league": [
    {
@@ -453,7 +453,7 @@
    "player": "Justin Jefferson",
    "owner": "Qasim",
    "pos": "WR",
-   "gain": 21.2,
+   "gain": 23.5,
    "salary": 92,
    "rental": false
   },
@@ -461,7 +461,7 @@
    "player": "Kenneth Walker III",
    "owner": "Ben",
    "pos": "RB",
-   "gain": 19.6,
+   "gain": 19.5,
    "salary": 67,
    "rental": false
   },
@@ -469,7 +469,7 @@
    "player": "Chris Olave",
    "owner": "Max",
    "pos": "WR",
-   "gain": 13.7,
+   "gain": 14.4,
    "salary": 15,
    "rental": false
   },
@@ -477,40 +477,40 @@
    "player": "George Pickens",
    "owner": "Ryan",
    "pos": "WR",
-   "gain": 13.4,
+   "gain": 14.4,
    "salary": 71,
+   "rental": false
+  },
+  {
+   "player": "Carnell Tate",
+   "owner": "Ryan",
+   "pos": "WR",
+   "gain": 13.4,
+   "salary": 5,
    "rental": false
   },
   {
    "player": "Nico Collins",
    "owner": "Max",
    "pos": "WR",
-   "gain": 11.7,
+   "gain": 12.4,
    "salary": 91,
    "rental": true
   },
   {
-   "player": "Carnell Tate",
-   "owner": "Ryan",
+   "player": "Malik Nabers",
+   "owner": "Qasim",
    "pos": "WR",
-   "gain": 11.5,
-   "salary": 5,
+   "gain": 12.1,
+   "salary": 7,
    "rental": false
   },
   {
    "player": "DeVonta Smith",
    "owner": "Ryan",
    "pos": "WR",
-   "gain": 9.9,
+   "gain": 10.6,
    "salary": 51,
-   "rental": true
-  },
-  {
-   "player": "Tony Pollard",
-   "owner": "Qasim",
-   "pos": "RB",
-   "gain": 9.4,
-   "salary": 15,
    "rental": true
   }
  ],
@@ -564,15 +564,15 @@
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 15 (scraped 2026-12-15)",
-   "age_hours": 21.8,
+   "age_hours": 21.9,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-15T12:45:48+00:00",
-   "age_hours": 9.0,
+   "as_of": "2026-12-15T21:48:10+00:00",
+   "age_hours": 0.1,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -807,7 +807,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-15T21:48:08+00:00",
+  "made_at": "2026-12-15T21:51:05+00:00",
   "weeks_left": [
    14,
    15,
@@ -1916,6 +1916,13 @@
      "p_first": 0.932,
      "p_title": 0.427,
      "exp_payout": 497
+    },
+    {
+     "at": "2026-12-15T21:51",
+     "week": 15,
+     "p_first": 0.929,
+     "p_title": 0.426,
+     "exp_payout": 496
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1924,7 +1931,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-15T21:48:09+00:00",
+  "made_at": "2026-12-15T21:51:07+00:00",
   "years": [
    {
     "season": 2027,
