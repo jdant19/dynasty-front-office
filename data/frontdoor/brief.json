@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-15T12:45:48+00:00",
+ "made_at": "2026-12-15T12:48:17+00:00",
  "week": 15,
  "decisions": [
   {
@@ -329,30 +329,30 @@
  "posture": {
   "p_first": 0.932,
   "p_top4": 1.0,
-  "p_title": 0.426,
+  "p_title": 0.427,
   "exp_payout": 497,
   "mean_wins": 14.7,
-  "stance": "push",
+  "stance": "hold",
   "moved": {
-   "since": "2026-12-14",
-   "p_first": -0.068,
-   "p_title": 0.007,
-   "payout": -15
+   "since": "2026-12-15",
+   "p_first": 0.036,
+   "p_title": -0.023,
+   "payout": 1
   },
   "league": [
    {
     "owner": "Jordan",
     "p_first": 0.932,
     "p_top4": 1.0,
-    "p_title": 0.426,
+    "p_title": 0.427,
     "exp_payout": 497,
-    "posture": "push"
+    "posture": "hold"
    },
    {
     "owner": "Johnny",
     "p_first": 0.066,
     "p_top4": 0.986,
-    "p_title": 0.165,
+    "p_title": 0.164,
     "exp_payout": 231,
     "posture": "push"
    },
@@ -368,8 +368,8 @@
     "owner": "Zach",
     "p_first": 0.001,
     "p_top4": 0.722,
-    "p_title": 0.157,
-    "exp_payout": 86,
+    "p_title": 0.156,
+    "exp_payout": 85,
     "posture": "push"
    },
    {
@@ -384,7 +384,7 @@
     "owner": "Ryan",
     "p_first": 0.0,
     "p_top4": 0.01,
-    "p_title": 0.001,
+    "p_title": 0.002,
     "exp_payout": 1,
     "posture": "build"
    },
@@ -452,7 +452,7 @@
    "player": "Justin Jefferson",
    "owner": "Qasim",
    "pos": "WR",
-   "gain": 22.5,
+   "gain": 21.2,
    "salary": 92,
    "rental": false
   },
@@ -460,57 +460,57 @@
    "player": "Kenneth Walker III",
    "owner": "Ben",
    "pos": "RB",
-   "gain": 19.9,
+   "gain": 19.6,
    "salary": 67,
-   "rental": false
-  },
-  {
-   "player": "George Pickens",
-   "owner": "Ryan",
-   "pos": "WR",
-   "gain": 16.9,
-   "salary": 71,
-   "rental": false
-  },
-  {
-   "player": "DeVonta Smith",
-   "owner": "Ryan",
-   "pos": "WR",
-   "gain": 15.8,
-   "salary": 51,
-   "rental": true
-  },
-  {
-   "player": "Carnell Tate",
-   "owner": "Ryan",
-   "pos": "WR",
-   "gain": 14.2,
-   "salary": 5,
    "rental": false
   },
   {
    "player": "Chris Olave",
    "owner": "Max",
    "pos": "WR",
-   "gain": 14.1,
+   "gain": 13.7,
    "salary": 15,
+   "rental": false
+  },
+  {
+   "player": "George Pickens",
+   "owner": "Ryan",
+   "pos": "WR",
+   "gain": 13.4,
+   "salary": 71,
    "rental": false
   },
   {
    "player": "Nico Collins",
    "owner": "Max",
    "pos": "WR",
-   "gain": 12.1,
+   "gain": 11.7,
    "salary": 91,
    "rental": true
   },
   {
-   "player": "Malik Nabers",
-   "owner": "Qasim",
+   "player": "Carnell Tate",
+   "owner": "Ryan",
    "pos": "WR",
-   "gain": 9.0,
-   "salary": 7,
+   "gain": 11.5,
+   "salary": 5,
    "rental": false
+  },
+  {
+   "player": "DeVonta Smith",
+   "owner": "Ryan",
+   "pos": "WR",
+   "gain": 9.9,
+   "salary": 51,
+   "rental": true
+  },
+  {
+   "player": "Tony Pollard",
+   "owner": "Qasim",
+   "pos": "RB",
+   "gain": 9.4,
+   "salary": 15,
+   "rental": true
   }
  ],
  "questions": [
@@ -521,6 +521,17 @@
    "question": "Review the model's read of each owner's 2027 designations (decide_owner_plans_2027.md) and correct anything you know better.",
    "why_it_matters": "Who reaches the auction and how much room rivals have decides the best 2027 plan.",
    "deadline": "2027-02-01",
+   "status": "open",
+   "answer": "",
+   "answered_at": ""
+  },
+  {
+   "id": "Q2026-12-15-01",
+   "asked_at": "2026-12-15",
+   "topic": "results",
+   "question": "Send the Week 14 scoreboard and your Week 14 matchup page (screenshots via Notes).",
+   "why_it_matters": "Week 14 is final (Monday 12/14) but the site snapshot has no matchup scores, so results stop at Week 13; final standings, playoff seeding and odds run on simulated Week 14.",
+   "deadline": "2026-12-16",
    "status": "open",
    "answer": "",
    "answered_at": ""
@@ -559,8 +570,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-15T08:32:16+00:00",
-   "age_hours": 4.2,
+   "as_of": "2026-12-15T12:45:48+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -795,7 +806,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-15T12:45:47+00:00",
+  "made_at": "2026-12-15T12:48:11+00:00",
   "weeks_left": [
    14,
    15,
@@ -860,9 +871,9 @@
     "wins": 14.7,
     "p_first": 0.932,
     "p_top4": 1.0,
-    "p_title": 0.426,
+    "p_title": 0.427,
     "exp_payout": 497,
-    "posture": "push"
+    "posture": "hold"
    },
    {
     "owner": "Johnny",
@@ -874,7 +885,7 @@
     "wins": 12.8,
     "p_first": 0.066,
     "p_top4": 0.986,
-    "p_title": 0.165,
+    "p_title": 0.164,
     "exp_payout": 231,
     "posture": "push"
    },
@@ -902,8 +913,8 @@
     "wins": 10.8,
     "p_first": 0.001,
     "p_top4": 0.722,
-    "p_title": 0.157,
-    "exp_payout": 86,
+    "p_title": 0.156,
+    "exp_payout": 85,
     "posture": "push"
    },
    {
@@ -930,7 +941,7 @@
     "wins": 7.8,
     "p_first": 0.0,
     "p_top4": 0.01,
-    "p_title": 0.001,
+    "p_title": 0.002,
     "exp_payout": 1,
     "posture": "build"
    },
@@ -1075,7 +1086,7 @@
      "week": 13,
      "p_first": 0.932,
      "p_top4": 1.0,
-     "p_title": 0.426
+     "p_title": 0.427
     }
    ],
    "as_run": [
@@ -1897,6 +1908,13 @@
      "p_first": 0.896,
      "p_title": 0.45,
      "exp_payout": 496
+    },
+    {
+     "at": "2026-12-15T12:48",
+     "week": 15,
+     "p_first": 0.932,
+     "p_title": 0.427,
+     "exp_payout": 497
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1905,7 +1923,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-15T12:45:47+00:00",
+  "made_at": "2026-12-15T12:48:12+00:00",
   "years": [
    {
     "season": 2027,
