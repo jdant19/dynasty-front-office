@@ -1,149 +1,151 @@
 {
- "made_at": "2026-12-14T23:56:39+00:00",
- "week": 14,
+ "made_at": "2026-12-15T08:32:16+00:00",
+ "week": 15,
  "decisions": [
   {
-   "id": "lineup-14",
+   "id": "lineup-15",
    "kind": "Start/sit",
    "deadline": "first kickoff of each game window",
-   "title": "Week 14 lineup vs Max",
-   "recommendation": "QB Patrick Mahomes, RB Chuba Hubbard, RB Bucky Irving, WR Ja'Marr Chase, WR Xavier Hutchinson, WR Josh Cameron, TE George Kittle, FLEX Sione Vaki, K Cairo Santos, DEF Buccaneers",
-   "value": "win probability 58%",
+   "title": "Week 15 lineup vs Johnny",
+   "recommendation": "QB Jordan Love, RB Chuba Hubbard, RB Bucky Irving, WR Ja'Marr Chase, WR CeeDee Lamb, WR Josh Cameron, TE George Kittle, FLEX Harold Fannin Jr., K Cairo Santos, DEF Buccaneers",
+   "value": "win probability 54%",
    "confidence": "medium",
-   "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
-   "change": "An injury or inactive report, or a rank jump flagged below.",
-   "made_at": "2026-12-13T20:07:53+00:00",
-   "headline": "Win chance 58%",
+   "reason": "Highest win probability from this week's projections and 80% ranges.",
+   "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank rose 37 places since last week), Sione Vaki (FantasyPros rank rose 28 places since last week)",
+   "made_at": "2026-12-15T08:31:27+00:00",
+   "headline": "Win chance 54%",
    "detail": {
     "type": "lineup",
-    "note": "Assumed started (the last recommendation, games already played): Buccaneers 6.5, Cairo Santos 9.0, Patrick Mahomes 20.0, Chuba Hubbard 17.8, Bucky Irving 14.0, Sione Vaki 5.1, Ja'Marr Chase 15.4, Xavier Hutchinson 6.7. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Ollie Gordon II (RB), Jahmyr Gibbs (RB), Harold Fannin Jr. (TE), Treylon Burks (WR), Zachariah Branch (WR), Wan'Dale Robinson (WR), Chris Brazzell II (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
-    "fallbacks": [],
+    "note": "",
+    "fallbacks": [
+     "CeeDee Lamb (Sun 3:25pm): no bench player plays after CeeDee Lamb (Sun 3:25pm): if he is ruled out the slot is empty."
+    ],
     "against": [],
     "starters": [
      {
       "slot": "QB",
-      "player": "Patrick Mahomes",
+      "player": "Jordan Love",
       "pos": "QB",
-      "team": "KC",
-      "opp": "CIN",
-      "proj": 20.0,
-      "low": 9.1,
-      "high": 30.5,
+      "team": "GB",
+      "opp": "MIA",
+      "proj": 19.3,
+      "low": 9.0,
+      "high": 29.3,
       "inj": "",
-      "played": true,
+      "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "QB4"
+      "fp": "QB7"
      },
      {
       "slot": "RB",
       "player": "Chuba Hubbard",
       "pos": "RB",
       "team": "CAR",
-      "opp": "NO",
-      "proj": 17.8,
+      "opp": "CIN",
+      "proj": 17.9,
       "low": 6.4,
       "high": 28.4,
       "inj": "",
-      "played": true,
+      "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "RB2"
+      "fp": "RB1"
      },
      {
       "slot": "RB",
       "player": "Bucky Irving",
       "pos": "RB",
       "team": "TB",
-      "opp": "BAL",
-      "proj": 14.0,
-      "low": 5.5,
-      "high": 26.2,
+      "opp": "NO",
+      "proj": 15.8,
+      "low": 6.3,
+      "high": 28.1,
       "inj": "",
-      "played": true,
+      "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "RB6"
+      "fp": "RB4"
      },
      {
       "slot": "WR",
       "player": "Ja'Marr Chase",
       "pos": "WR",
       "team": "CIN",
-      "opp": "KC",
-      "proj": 15.4,
+      "opp": "CAR",
+      "proj": 15.9,
       "low": 4.9,
       "high": 26.3,
       "inj": "",
-      "played": true,
+      "played": false,
       "kickoff": "Sun 12:00pm",
       "fp": "WR3"
      },
      {
       "slot": "WR",
-      "player": "Xavier Hutchinson",
+      "player": "CeeDee Lamb",
       "pos": "WR",
-      "team": "HOU",
-      "opp": "WAS",
-      "proj": 6.7,
-      "low": 0.6,
-      "high": 15.2,
-      "inj": "",
-      "played": true,
-      "kickoff": "Sun 12:00pm",
-      "fp": "WR45"
+      "team": "DAL",
+      "opp": "LA",
+      "proj": 12.2,
+      "low": 0.0,
+      "high": 25.1,
+      "inj": "Questionable",
+      "played": false,
+      "kickoff": "Sun 3:25pm",
+      "fp": ""
      },
      {
       "slot": "WR",
       "player": "Josh Cameron",
       "pos": "WR",
       "team": "JAX",
-      "opp": "PIT",
-      "proj": 6.0,
-      "low": 0.0,
-      "high": 13.8,
+      "opp": "HOU",
+      "proj": 7.4,
+      "low": 1.0,
+      "high": 16.2,
       "inj": "",
       "played": false,
-      "kickoff": "Mon 7:15pm",
-      "fp": "WR47"
+      "kickoff": "Sun 12:00pm",
+      "fp": "WR38"
      },
      {
       "slot": "TE",
       "player": "George Kittle",
       "pos": "TE",
       "team": "SF",
-      "opp": "LA",
-      "proj": 11.6,
+      "opp": "LAC",
+      "proj": 11.8,
       "low": 3.0,
       "high": 20.3,
       "inj": "",
       "played": false,
-      "kickoff": "Sun 3:25pm",
+      "kickoff": "Thu 7:15pm",
       "fp": "TE2"
      },
      {
       "slot": "FLEX",
-      "player": "Sione Vaki",
-      "pos": "RB",
-      "team": "DET",
-      "opp": "TEN",
-      "proj": 5.1,
-      "low": 0.3,
-      "high": 14.4,
+      "player": "Harold Fannin Jr.",
+      "pos": "TE",
+      "team": "CLE",
+      "opp": "NYG",
+      "proj": 9.0,
+      "low": 2.6,
+      "high": 19.4,
       "inj": "",
-      "played": true,
+      "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "RB40"
+      "fp": "TE6"
      },
      {
       "slot": "K",
       "player": "Cairo Santos",
       "pos": "K",
       "team": "CHI",
-      "opp": "MIA",
-      "proj": 9.0,
+      "opp": "BUF",
+      "proj": 8.8,
       "low": 4.0,
-      "high": 15.5,
+      "high": 15.3,
       "inj": "",
-      "played": true,
-      "kickoff": "Sun 12:00pm",
+      "played": false,
+      "kickoff": "Sat 7:20pm",
       "fp": "K6"
      },
      {
@@ -151,434 +153,59 @@
       "player": "Buccaneers",
       "pos": "DEF",
       "team": "TB",
-      "opp": "BAL",
+      "opp": "NO",
       "proj": 6.5,
       "low": 2.0,
       "high": 15.5,
       "inj": "",
-      "played": true,
+      "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "DEF9"
+      "fp": "DEF11"
      }
     ],
     "bench": []
    }
   },
   {
-   "id": "waivers-14",
+   "id": "waivers-15",
    "kind": "Waivers",
-   "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
+   "deadline": "Tuesday 11:59pm Pacific",
    "title": "Waiver claims",
-   "recommendation": "add Eagles, drop Buccaneers; add Panthers, drop Buccaneers; add Raiders, drop Buccaneers",
-   "value": "+1.3 pts, $0.69; +1.1 pts, $0.59; +1.0 pts, $0.53",
+   "recommendation": "no claim worth making",
+   "value": "",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-14T23:52:10+00:00",
-   "headline": "Add Eagles, drop Buccaneers",
+   "made_at": "2026-12-15T05:02:21+00:00",
+   "headline": "No claim worth making",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Sione Vaki (Out, likely back Week 14) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Eagles (DEF), net $+0.69.",
-     "Ollie Gordon (Out, likely back Week 14) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.32).",
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.00).",
-     "Jahmyr Gibbs (Out, likely back Week 14) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +13 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-17.56).",
-     "Parker Washington (Out, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +23 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-27.89).",
-     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 14.6 (vs 8.4 usually; your next-best fill 11.0). Rest of season he adds 9.8 lineup points ($5.24); on your roster."
+     "Sione Vaki (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $+0.00).",
+     "Ollie Gordon (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-3.01).",
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.70).",
+     "Jahmyr Gibbs (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +13 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-18.50).",
+     "Parker Washington (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +23 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-28.06).",
+     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 14.6 (vs 8.4 usually; your next-best fill 11.0). Rest of season he adds 8.2 lineup points ($6.17); on your roster."
     ],
-    "rows": [
-     {
-      "add": "Eagles",
-      "add_pos": "DEF",
-      "drop": "Buccaneers",
-      "drop_pos": "DEF",
-      "pts": 1.3,
-      "net": 0.69,
-      "before": "counts from next week"
-     },
-     {
-      "add": "Panthers",
-      "add_pos": "DEF",
-      "drop": "Buccaneers",
-      "drop_pos": "DEF",
-      "pts": 1.1,
-      "net": 0.59,
-      "before": "counts from next week"
-     },
-     {
-      "add": "Raiders",
-      "add_pos": "DEF",
-      "drop": "Buccaneers",
-      "drop_pos": "DEF",
-      "pts": 1.0,
-      "net": 0.53,
-      "before": "counts from next week"
-     }
-    ]
+    "rows": []
    }
   },
   {
-   "id": "trade-Ryan-romeodunze",
-   "kind": "Trade idea",
-   "deadline": "end of Week 14",
-   "title": "Ryan: Rome Odunze",
-   "recommendation": "Offer Harold Fannin Jr.; Jordan Love; 2028 round 3 (Jordan) for Rome Odunze. opening: add 2029 round 3 -> you +20, him +18; target: add 2028 round 3 -> you +18, him +20; walk-away: add 2029 round 2 + 2029 round 3 -> you +2, him +36",
-   "value": "you +18 (this season +12, later +6), him +20; your 1st place 85% -> 88%, title 37% -> 40%",
-   "confidence": "low",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone.",
-   "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
-   "made_at": "2026-12-13T02:45:18+00:00",
-   "stale": false,
-   "headline": "You +$18 \u00b7 title 37%\u219240%",
-   "detail": {
-    "type": "trade",
-    "partner": "Ryan",
-    "give": [
-     {
-      "kind": "player",
-      "name": "Harold Fannin Jr.",
-      "pos": "TE",
-      "salary": 21
-     },
-     {
-      "kind": "player",
-      "name": "Jordan Love",
-      "pos": "QB",
-      "salary": 1
-     },
-     {
-      "kind": "pick",
-      "name": "2028 round 3"
-     }
-    ],
-    "get": [
-     {
-      "kind": "player",
-      "name": "Rome Odunze",
-      "pos": "WR",
-      "salary": 7
-     }
-    ],
-    "you": {
-     "now": 12,
-     "later": 6,
-     "total": 18
-    },
-    "him": {
-     "now": 0,
-     "later": 20,
-     "total": 20
-    },
-    "first": [
-     "85%",
-     "88%"
-    ],
-    "title": [
-     "37%",
-     "40%"
-    ],
-    "years": [
-     {
-      "season": 2027,
-      "room": [
-       98,
-       112
-      ],
-      "strength": 42
-     },
-     {
-      "season": 2028,
-      "room": [
-       228,
-       203
-      ],
-      "strength": 16
-     },
-     {
-      "season": 2029,
-      "room": [
-       213,
-       213
-      ],
-      "strength": 0
-     }
-    ],
-    "picks_given_points": -39,
-    "terms": [
-     {
-      "label": "opening",
-      "extra": "2029 round 3",
-      "you": 20,
-      "him": 18
-     },
-     {
-      "label": "target",
-      "extra": "2028 round 3",
-      "you": 18,
-      "him": 20
-     },
-     {
-      "label": "walk-away",
-      "extra": "2029 round 2 + 2029 round 3",
-      "you": 2,
-      "him": 36
-     }
-    ],
-    "salary_rule": "$7 vs $22: outside 25%, but the team taking on salary has $17 of space for the $15 difference",
-    "forced_drops": "",
-    "trades_per_season": 1.27,
-    "message": "Ryan, would you do Rome Odunze for Harold Fannin Jr.; Jordan Love and my 2029 round 3? Open to tweaking it."
-   }
-  },
-  {
-   "id": "trade-Ryan-carnelltate",
-   "kind": "Trade idea",
-   "deadline": "end of Week 14",
-   "title": "Ryan: Carnell Tate",
-   "recommendation": "Offer Harold Fannin Jr.; Jordan Love; 2028 round 2 (Jordan); 2028 round 3 (Jordan) for Carnell Tate. opening: add 2029 round 2 + 2029 round 3 -> you +20, him +11; target: add 2028 round 2 + 2028 round 3 -> you +15, him +16; walk-away: add 2027 round 2 + 2027 round 2 (Max's) -> you +9, him +21",
-   "value": "you +15 (this season +6, later +9), him +16; your 1st place 85% -> 88%, title 37% -> 37%",
-   "confidence": "low",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone.",
-   "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
-   "made_at": "2026-12-13T02:45:18+00:00",
-   "stale": false,
-   "headline": "You +$15 \u00b7 title 37%\u219237%",
-   "detail": {
-    "type": "trade",
-    "partner": "Ryan",
-    "give": [
-     {
-      "kind": "player",
-      "name": "Harold Fannin Jr.",
-      "pos": "TE",
-      "salary": 21
-     },
-     {
-      "kind": "player",
-      "name": "Jordan Love",
-      "pos": "QB",
-      "salary": 1
-     },
-     {
-      "kind": "pick",
-      "name": "2028 round 2"
-     },
-     {
-      "kind": "pick",
-      "name": "2028 round 3"
-     }
-    ],
-    "get": [
-     {
-      "kind": "player",
-      "name": "Carnell Tate",
-      "pos": "WR",
-      "salary": 5
-     }
-    ],
-    "you": {
-     "now": 6,
-     "later": 9,
-     "total": 15
-    },
-    "him": {
-     "now": 0,
-     "later": 16,
-     "total": 16
-    },
-    "first": [
-     "85%",
-     "88%"
-    ],
-    "title": [
-     "37%",
-     "37%"
-    ],
-    "years": [
-     {
-      "season": 2027,
-      "room": [
-       98,
-       114
-      ],
-      "strength": 44
-     },
-     {
-      "season": 2028,
-      "room": [
-       228,
-       222
-      ],
-      "strength": 49
-     },
-     {
-      "season": 2029,
-      "room": [
-       213,
-       206
-      ],
-      "strength": 26
-     }
-    ],
-    "picks_given_points": -77,
-    "terms": [
-     {
-      "label": "opening",
-      "extra": "2029 round 2 + 2029 round 3",
-      "you": 20,
-      "him": 11
-     },
-     {
-      "label": "target",
-      "extra": "2028 round 2 + 2028 round 3",
-      "you": 15,
-      "him": 16
-     },
-     {
-      "label": "walk-away",
-      "extra": "2027 round 2 + 2027 round 2 (Max's)",
-      "you": 9,
-      "him": 21
-     }
-    ],
-    "salary_rule": "$5 vs $22: outside 25%, but the team taking on salary has $17 of space for the $17 difference",
-    "forced_drops": "",
-    "trades_per_season": 1.27,
-    "message": "Ryan, would you do Carnell Tate for Harold Fannin Jr.; Jordan Love and my 2029 round 2 + 2029 round 3? Open to tweaking it."
-   }
-  },
-  {
-   "id": "trade-Ben-emekaegbuka",
-   "kind": "Trade idea",
-   "deadline": "end of Week 14",
-   "title": "Ben: Emeka Egbuka",
-   "recommendation": "Offer Jaxson Dart; 2027 round 3 (Jordan) for Emeka Egbuka. opening: add 2028 round 3 -> you +17, him +7; target: add 2027 round 3 -> you +15, him +10; walk-away: add 2029 round 2 + 2029 round 3 -> you +2, him +22",
-   "value": "you +15 (this season +2, later +13), him +10; your 1st place 85% -> 87%, title 37% -> 36%",
-   "confidence": "low",
-   "reason": "Payout $ (P18). 'This season' adds the regular season and the league playoffs: a gain with 1st-place odds falling comes from the playoffs alone.",
-   "change": "His posture (a seller turning buyer), injuries, or a counter that moves value.",
-   "made_at": "2026-12-13T02:45:18+00:00",
-   "stale": false,
-   "headline": "You +$15 \u00b7 title 37%\u219236%",
-   "detail": {
-    "type": "trade",
-    "partner": "Ben",
-    "give": [
-     {
-      "kind": "player",
-      "name": "Jaxson Dart",
-      "pos": "QB",
-      "salary": 11
-     },
-     {
-      "kind": "pick",
-      "name": "2027 round 3"
-     }
-    ],
-    "get": [
-     {
-      "kind": "player",
-      "name": "Emeka Egbuka",
-      "pos": "WR",
-      "salary": 6
-     }
-    ],
-    "you": {
-     "now": 2,
-     "later": 13,
-     "total": 15
-    },
-    "him": {
-     "now": 0,
-     "later": 10,
-     "total": 10
-    },
-    "first": [
-     "85%",
-     "87%"
-    ],
-    "title": [
-     "37%",
-     "36%"
-    ],
-    "years": [
-     {
-      "season": 2027,
-      "room": [
-       98,
-       103
-      ],
-      "strength": 38
-     },
-     {
-      "season": 2028,
-      "room": [
-       228,
-       233
-      ],
-      "strength": 37
-     },
-     {
-      "season": 2029,
-      "room": [
-       213,
-       227
-      ],
-      "strength": 9
-     }
-    ],
-    "picks_given_points": -44,
-    "terms": [
-     {
-      "label": "opening",
-      "extra": "2028 round 3",
-      "you": 17,
-      "him": 7
-     },
-     {
-      "label": "target",
-      "extra": "2027 round 3",
-      "you": 15,
-      "him": 10
-     },
-     {
-      "label": "walk-away",
-      "extra": "2029 round 2 + 2029 round 3",
-      "you": 2,
-      "him": 22
-     }
-    ],
-    "salary_rule": "no player over the threshold; matching not required",
-    "forced_drops": "",
-    "trades_per_season": 1.77,
-    "message": "Ben, would you do Emeka Egbuka for Jaxson Dart and my 2028 round 3? Open to tweaking it."
-   }
-  },
-  {
-   "id": "playoffs-14",
+   "id": "playoffs-15",
    "kind": "Playoff prep",
    "deadline": "end of Week 18 (trades: Week 14)",
    "title": "Worth adding for the league playoffs",
-   "recommendation": "Justin Jefferson (Qasim); Kenneth Walker III (Ben)",
-   "value": "title +8%, $+11; title +8%, $+11",
+   "recommendation": "Kenneth Walker III (Ben); Justin Jefferson (Qasim)",
+   "value": "title +3%, $+8; title +3%, $+8",
    "confidence": "low",
    "reason": "Keeps are free; owning a player also frees your first draft pick.",
    "change": "NFL playoff odds moving, or the seeds changing.",
-   "headline": "Justin Jefferson: title +8%",
+   "headline": "Kenneth Walker III: title +3%",
    "detail": {
     "type": "playoffs",
     "rows": [
-     {
-      "player": "Broncos",
-      "pos": "DEF",
-      "nfl": "DEN",
-      "owner": "Zach",
-      "rival": true,
-      "games": 2.0,
-      "title": 0.078,
-      "payout": 12
-     },
      {
       "player": "Amon-Ra St. Brown",
       "pos": "WR",
@@ -586,17 +213,7 @@
       "owner": "Johnny",
       "rival": true,
       "games": 1.8,
-      "title": 0.092,
-      "payout": 11
-     },
-     {
-      "player": "Justin Jefferson",
-      "pos": "WR",
-      "nfl": "MIN",
-      "owner": "Qasim",
-      "rival": false,
-      "games": 1.8,
-      "title": 0.085,
+      "title": 0.077,
       "payout": 11
      },
      {
@@ -606,18 +223,18 @@
       "owner": "Ben",
       "rival": false,
       "games": 1.9,
-      "title": 0.085,
-      "payout": 11
+      "title": 0.034,
+      "payout": 8
      },
      {
-      "player": "49ers",
-      "pos": "DEF",
-      "nfl": "SF",
-      "owner": "Ben",
+      "player": "Justin Jefferson",
+      "pos": "WR",
+      "nfl": "MIN",
+      "owner": "Qasim",
       "rival": false,
-      "games": 2.0,
-      "title": 0.085,
-      "payout": 11
+      "games": 1.9,
+      "title": 0.034,
+      "payout": 8
      },
      {
       "player": "Bears",
@@ -626,28 +243,48 @@
       "owner": "Matt",
       "rival": false,
       "games": 2.0,
-      "title": 0.081,
-      "payout": 10
+      "title": 0.034,
+      "payout": 8
      },
      {
-      "player": "Bengals",
-      "pos": "DEF",
-      "nfl": "CIN",
-      "owner": "free agent",
-      "rival": false,
-      "games": 1.9,
-      "title": 0.083,
-      "payout": 10
-     },
-     {
-      "player": "Josh Allen",
-      "pos": "QB",
-      "nfl": "BUF",
+      "player": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "nfl": "SEA",
       "owner": "Zach",
       "rival": true,
-      "games": 2.1,
-      "title": 0.067,
-      "payout": 10
+      "games": 1.5,
+      "title": 0.049,
+      "payout": 7
+     },
+     {
+      "player": "Broncos",
+      "pos": "DEF",
+      "nfl": "DEN",
+      "owner": "Zach",
+      "rival": true,
+      "games": 2.0,
+      "title": 0.042,
+      "payout": 6
+     },
+     {
+      "player": "Tee Higgins",
+      "pos": "WR",
+      "nfl": "CIN",
+      "owner": "Russ",
+      "rival": true,
+      "games": 2.0,
+      "title": 0.048,
+      "payout": 5
+     },
+     {
+      "player": "Vikings",
+      "pos": "DEF",
+      "nfl": "MIN",
+      "owner": "Johnny",
+      "rival": true,
+      "games": 1.9,
+      "title": 0.037,
+      "payout": 5
      }
     ]
    }
@@ -670,72 +307,72 @@
   }
  ],
  "posture": {
-  "p_first": 0.964,
+  "p_first": 0.896,
   "p_top4": 1.0,
-  "p_title": 0.443,
-  "exp_payout": 511,
-  "mean_wins": 14.8,
-  "stance": "hold",
+  "p_title": 0.45,
+  "exp_payout": 496,
+  "mean_wins": 14.6,
+  "stance": "push",
   "moved": {
    "since": "2026-12-14",
-   "p_first": 0.0,
-   "p_title": -0.001,
-   "payout": -1
+   "p_first": -0.068,
+   "p_title": 0.007,
+   "payout": -15
   },
   "league": [
    {
     "owner": "Jordan",
-    "p_first": 0.964,
+    "p_first": 0.896,
     "p_top4": 1.0,
-    "p_title": 0.443,
-    "exp_payout": 511,
-    "posture": "hold"
+    "p_title": 0.45,
+    "exp_payout": 496,
+    "posture": "push"
    },
    {
     "owner": "Johnny",
-    "p_first": 0.035,
-    "p_top4": 0.983,
-    "p_title": 0.144,
-    "exp_payout": 213,
+    "p_first": 0.102,
+    "p_top4": 0.992,
+    "p_title": 0.158,
+    "exp_payout": 250,
     "posture": "push"
    },
    {
     "owner": "Russ",
-    "p_first": 0.0,
-    "p_top4": 0.859,
-    "p_title": 0.142,
-    "exp_payout": 128,
+    "p_first": 0.002,
+    "p_top4": 0.907,
+    "p_title": 0.145,
+    "exp_payout": 137,
     "posture": "push"
    },
    {
     "owner": "Zach",
     "p_first": 0.0,
-    "p_top4": 0.74,
-    "p_title": 0.172,
-    "exp_payout": 103,
+    "p_top4": 0.7,
+    "p_title": 0.166,
+    "exp_payout": 79,
     "posture": "push"
    },
    {
     "owner": "Matt",
     "p_first": 0.0,
-    "p_top4": 0.414,
-    "p_title": 0.099,
-    "exp_payout": 44,
+    "p_top4": 0.377,
+    "p_title": 0.078,
+    "exp_payout": 37,
     "posture": "push"
-   },
-   {
-    "owner": "Qasim",
-    "p_first": 0.0,
-    "p_top4": 0.003,
-    "p_title": 0.0,
-    "exp_payout": 0,
-    "posture": "build"
    },
    {
     "owner": "Ryan",
     "p_first": 0.0,
-    "p_top4": 0.001,
-    "p_title": 0.0,
+    "p_top4": 0.017,
+    "p_title": 0.002,
+    "exp_payout": 1,
+    "posture": "build"
+   },
+   {
+    "owner": "Qasim",
+    "p_first": 0.0,
+    "p_top4": 0.006,
+    "p_title": 0.001,
     "exp_payout": 0,
     "posture": "build"
    },
@@ -795,7 +432,7 @@
    "player": "Justin Jefferson",
    "owner": "Qasim",
    "pos": "WR",
-   "gain": 27.6,
+   "gain": 22.5,
    "salary": 92,
    "rental": false
   },
@@ -803,47 +440,47 @@
    "player": "Kenneth Walker III",
    "owner": "Ben",
    "pos": "RB",
-   "gain": 27.6,
+   "gain": 19.9,
    "salary": 67,
-   "rental": false
-  },
-  {
-   "player": "DeVonta Smith",
-   "owner": "Ryan",
-   "pos": "WR",
-   "gain": 23.4,
-   "salary": 51,
-   "rental": true
-  },
-  {
-   "player": "Chris Olave",
-   "owner": "Max",
-   "pos": "WR",
-   "gain": 19.0,
-   "salary": 15,
    "rental": false
   },
   {
    "player": "George Pickens",
    "owner": "Ryan",
    "pos": "WR",
-   "gain": 16.7,
+   "gain": 16.9,
    "salary": 71,
    "rental": false
+  },
+  {
+   "player": "DeVonta Smith",
+   "owner": "Ryan",
+   "pos": "WR",
+   "gain": 15.8,
+   "salary": 51,
+   "rental": true
   },
   {
    "player": "Carnell Tate",
    "owner": "Ryan",
    "pos": "WR",
-   "gain": 16.3,
+   "gain": 14.2,
    "salary": 5,
+   "rental": false
+  },
+  {
+   "player": "Chris Olave",
+   "owner": "Max",
+   "pos": "WR",
+   "gain": 14.1,
+   "salary": 15,
    "rental": false
   },
   {
    "player": "Nico Collins",
    "owner": "Max",
    "pos": "WR",
-   "gain": 16.1,
+   "gain": 12.1,
    "salary": 91,
    "rental": true
   },
@@ -851,7 +488,7 @@
    "player": "Malik Nabers",
    "owner": "Qasim",
    "pos": "WR",
-   "gain": 12.3,
+   "gain": 9.0,
    "salary": 7,
    "rental": false
   }
@@ -872,8 +509,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-14T23:52:10+00:00",
-   "age_hours": 0.1,
+   "as_of": "2026-12-15T05:02:21+00:00",
+   "age_hours": 3.5,
    "limit": "24h",
    "stale": false
   },
@@ -882,12 +519,12 @@
    "as_of": "through Week 13",
    "age_hours": null,
    "limit": "every finished week scored",
-   "stale": false,
-   "note": "all finished weeks entered"
+   "stale": true,
+   "note": "Week 14 finished but not entered: the odds simulate it as unplayed. Upload the scoreboard and your matchup page."
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-14T23:53:41+00:00",
+   "as_of": "2026-12-15T08:30:43+00:00",
    "age_hours": 0.0,
    "limit": "36h",
    "stale": false
@@ -895,15 +532,15 @@
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 15 (scraped 2026-12-14)",
-   "age_hours": 23.9,
+   "age_hours": 32.5,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-14T21:47:36+00:00",
-   "age_hours": 2.2,
+   "as_of": "2026-12-14T23:56:39+00:00",
+   "age_hours": 8.6,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -1112,11 +749,11 @@
     "note": "Kenneth Walker III, Puka Nacua, Kyler Murray, Jaxson Dart"
    }
   ],
-  "made_at": "2026-12-14T23:55:40+00:00",
+  "made_at": "2026-12-15T08:31:30+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-14T21:49:27+00:00",
+  "made_at": "2026-12-15T08:32:15+00:00",
   "weeks_left": [
    14,
    15,
@@ -1130,44 +767,44 @@
    "t": 0
   },
   "projected": {
-   "wins": 14.9,
-   "p_win_out": 0.776
+   "wins": 14.6,
+   "p_win_out": 0.72
   },
   "path": [
    {
     "week": 14,
     "opp": "Max",
-    "p_win": 0.965,
-    "me": 158.2,
-    "them": 143.9
+    "p_win": 0.58,
+    "me": 126.8,
+    "them": 120.2
    },
    {
     "week": 15,
     "opp": "Johnny",
-    "p_win": 0.586,
-    "me": 132.0,
-    "them": 124.8
+    "p_win": 0.637,
+    "me": 131.6,
+    "them": 120.1
    },
    {
     "week": 16,
     "opp": "Matt",
-    "p_win": 0.768,
-    "me": 140.5,
-    "them": 116.7
+    "p_win": 0.774,
+    "me": 144.6,
+    "them": 119.0
    },
    {
     "week": 17,
     "opp": "Zach",
-    "p_win": 0.659,
-    "me": 142.0,
-    "them": 128.6
+    "p_win": 0.697,
+    "me": 145.5,
+    "them": 128.7
    },
    {
     "week": 18,
     "opp": "Mike",
-    "p_win": 0.901,
-    "me": 142.2,
-    "them": 98.1
+    "p_win": 0.911,
+    "me": 146.1,
+    "them": 99.0
    }
   ],
   "standings": [
@@ -1178,12 +815,12 @@
     "l": 2,
     "t": 0,
     "pf": 1947.1,
-    "wins": 14.8,
-    "p_first": 0.964,
+    "wins": 14.6,
+    "p_first": 0.896,
     "p_top4": 1.0,
-    "p_title": 0.443,
-    "exp_payout": 511,
-    "posture": "hold"
+    "p_title": 0.45,
+    "exp_payout": 496,
+    "posture": "push"
    },
    {
     "owner": "Johnny",
@@ -1192,11 +829,11 @@
     "l": 3,
     "t": 0,
     "pf": 1708.8,
-    "wins": 12.6,
-    "p_first": 0.035,
-    "p_top4": 0.983,
-    "p_title": 0.144,
-    "exp_payout": 213,
+    "wins": 13.1,
+    "p_first": 0.102,
+    "p_top4": 0.992,
+    "p_title": 0.159,
+    "exp_payout": 250,
     "posture": "push"
    },
    {
@@ -1207,10 +844,10 @@
     "t": 0,
     "pf": 1783.2,
     "wins": 11.3,
-    "p_first": 0.0,
-    "p_top4": 0.859,
-    "p_title": 0.141,
-    "exp_payout": 128,
+    "p_first": 0.002,
+    "p_top4": 0.907,
+    "p_title": 0.145,
+    "exp_payout": 137,
     "posture": "push"
    },
    {
@@ -1220,11 +857,11 @@
     "l": 5,
     "t": 0,
     "pf": 1680.3,
-    "wins": 11.1,
+    "wins": 10.6,
     "p_first": 0.0,
-    "p_top4": 0.74,
-    "p_title": 0.172,
-    "exp_payout": 103,
+    "p_top4": 0.7,
+    "p_title": 0.166,
+    "exp_payout": 79,
     "posture": "push"
    },
    {
@@ -1234,11 +871,11 @@
     "l": 5,
     "t": 0,
     "pf": 1476.1,
-    "wins": 10.8,
+    "wins": 10.4,
     "p_first": 0.0,
-    "p_top4": 0.414,
-    "p_title": 0.099,
-    "exp_payout": 44,
+    "p_top4": 0.377,
+    "p_title": 0.078,
+    "exp_payout": 37,
     "posture": "push"
    },
    {
@@ -1248,11 +885,11 @@
     "l": 7,
     "t": 0,
     "pf": 1504.8,
-    "wins": 7.8,
+    "wins": 8.0,
     "p_first": 0.0,
-    "p_top4": 0.001,
-    "p_title": 0.0,
-    "exp_payout": 0,
+    "p_top4": 0.017,
+    "p_title": 0.003,
+    "exp_payout": 1,
     "posture": "build"
    },
    {
@@ -1262,9 +899,9 @@
     "l": 8,
     "t": 0,
     "pf": 1450.4,
-    "wins": 8.0,
+    "wins": 7.7,
     "p_first": 0.0,
-    "p_top4": 0.003,
+    "p_top4": 0.006,
     "p_title": 0.001,
     "exp_payout": 0,
     "posture": "build"
@@ -1276,7 +913,7 @@
     "l": 8,
     "t": 0,
     "pf": 1378.0,
-    "wins": 7.1,
+    "wins": 7.5,
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -1290,7 +927,7 @@
     "l": 9,
     "t": 0,
     "pf": 1336.9,
-    "wins": 5.6,
+    "wins": 5.8,
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -1304,7 +941,7 @@
     "l": 13,
     "t": 0,
     "pf": 1162.9,
-    "wins": 0.8,
+    "wins": 1.1,
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -1394,9 +1031,9 @@
     },
     {
      "week": 13,
-     "p_first": 0.964,
+     "p_first": 0.896,
      "p_top4": 1.0,
-     "p_title": 0.443
+     "p_title": 0.45
     }
    ],
    "as_run": [
@@ -2211,6 +1848,13 @@
      "p_first": 0.964,
      "p_title": 0.443,
      "exp_payout": 511
+    },
+    {
+     "at": "2026-12-15T08:32",
+     "week": 15,
+     "p_first": 0.896,
+     "p_title": 0.45,
+     "exp_payout": 496
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -2219,19 +1863,19 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-14T21:49:28+00:00",
+  "made_at": "2026-12-15T08:32:16+00:00",
   "years": [
    {
     "season": 2027,
     "contracted": 10,
     "committed": 194,
     "cap_room": 98,
-    "strength": 1959,
+    "strength": 1961,
     "rank": 6,
-    "league_median": 1967,
+    "league_median": 1968,
     "p_first": 0.098,
-    "p_top4": 0.405,
-    "exp_payout": 99,
+    "p_top4": 0.408,
+    "exp_payout": 100,
     "note": "",
     "released": "",
     "source": "three-year outlook"
@@ -2241,11 +1885,11 @@
     "contracted": 6,
     "committed": 60,
     "cap_room": 228,
-    "strength": 1830,
+    "strength": 1831,
     "rank": 8,
-    "league_median": 1909,
+    "league_median": 1910,
     "p_first": 0.028,
-    "p_top4": 0.217,
+    "p_top4": 0.218,
     "exp_payout": 41,
     "note": "",
     "released": "",
@@ -2256,9 +1900,9 @@
     "contracted": 4,
     "committed": 73,
     "cap_room": 213,
-    "strength": 1874,
+    "strength": 1876,
     "rank": 7,
-    "league_median": 1889,
+    "league_median": 1890,
     "p_first": 0.045,
     "p_top4": 0.315,
     "exp_payout": 64,
@@ -2545,7 +2189,7 @@
     "player": "Treylon Burks",
     "pos": "WR",
     "s2026": 1,
-    "slot": null,
+    "slot": "BN",
     "s2027": 0,
     "d2027": "",
     "s2028": 0,
@@ -2619,8 +2263,8 @@
     "year": 2027,
     "round": 2,
     "original": "Jordan",
-    "slot": 10.0,
-    "overall": 20.0,
+    "slot": 9.9,
+    "overall": 19.9,
     "tier": "10-30",
     "points": 44
    },
@@ -2628,8 +2272,8 @@
     "year": 2027,
     "round": 2,
     "original": "Max",
-    "slot": 3.3,
-    "overall": 13.3,
+    "slot": 3.5,
+    "overall": 13.5,
     "tier": "10-30",
     "points": 44
    },
@@ -2637,8 +2281,8 @@
     "year": 2027,
     "round": 3,
     "original": "Jordan",
-    "slot": 10.0,
-    "overall": 30.0,
+    "slot": 9.9,
+    "overall": 29.9,
     "tier": "10-30",
     "points": 44
    },

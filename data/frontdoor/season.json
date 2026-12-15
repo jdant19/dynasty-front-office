@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-14T21:49:27+00:00",
+ "made_at": "2026-12-15T08:32:15+00:00",
  "weeks_left": [
   14,
   15,
@@ -13,44 +13,44 @@
   "t": 0
  },
  "projected": {
-  "wins": 14.9,
-  "p_win_out": 0.776
+  "wins": 14.6,
+  "p_win_out": 0.72
  },
  "path": [
   {
    "week": 14,
    "opp": "Max",
-   "p_win": 0.965,
-   "me": 158.2,
-   "them": 143.9
+   "p_win": 0.58,
+   "me": 126.8,
+   "them": 120.2
   },
   {
    "week": 15,
    "opp": "Johnny",
-   "p_win": 0.586,
-   "me": 132.0,
-   "them": 124.8
+   "p_win": 0.637,
+   "me": 131.6,
+   "them": 120.1
   },
   {
    "week": 16,
    "opp": "Matt",
-   "p_win": 0.768,
-   "me": 140.5,
-   "them": 116.7
+   "p_win": 0.774,
+   "me": 144.6,
+   "them": 119.0
   },
   {
    "week": 17,
    "opp": "Zach",
-   "p_win": 0.659,
-   "me": 142.0,
-   "them": 128.6
+   "p_win": 0.697,
+   "me": 145.5,
+   "them": 128.7
   },
   {
    "week": 18,
    "opp": "Mike",
-   "p_win": 0.901,
-   "me": 142.2,
-   "them": 98.1
+   "p_win": 0.911,
+   "me": 146.1,
+   "them": 99.0
   }
  ],
  "standings": [
@@ -61,12 +61,12 @@
    "l": 2,
    "t": 0,
    "pf": 1947.1,
-   "wins": 14.8,
-   "p_first": 0.964,
+   "wins": 14.6,
+   "p_first": 0.896,
    "p_top4": 1.0,
-   "p_title": 0.443,
-   "exp_payout": 511,
-   "posture": "hold"
+   "p_title": 0.45,
+   "exp_payout": 496,
+   "posture": "push"
   },
   {
    "owner": "Johnny",
@@ -75,11 +75,11 @@
    "l": 3,
    "t": 0,
    "pf": 1708.8,
-   "wins": 12.6,
-   "p_first": 0.035,
-   "p_top4": 0.983,
-   "p_title": 0.144,
-   "exp_payout": 213,
+   "wins": 13.1,
+   "p_first": 0.102,
+   "p_top4": 0.992,
+   "p_title": 0.159,
+   "exp_payout": 250,
    "posture": "push"
   },
   {
@@ -90,10 +90,10 @@
    "t": 0,
    "pf": 1783.2,
    "wins": 11.3,
-   "p_first": 0.0,
-   "p_top4": 0.859,
-   "p_title": 0.141,
-   "exp_payout": 128,
+   "p_first": 0.002,
+   "p_top4": 0.907,
+   "p_title": 0.145,
+   "exp_payout": 137,
    "posture": "push"
   },
   {
@@ -103,11 +103,11 @@
    "l": 5,
    "t": 0,
    "pf": 1680.3,
-   "wins": 11.1,
+   "wins": 10.6,
    "p_first": 0.0,
-   "p_top4": 0.74,
-   "p_title": 0.172,
-   "exp_payout": 103,
+   "p_top4": 0.7,
+   "p_title": 0.166,
+   "exp_payout": 79,
    "posture": "push"
   },
   {
@@ -117,11 +117,11 @@
    "l": 5,
    "t": 0,
    "pf": 1476.1,
-   "wins": 10.8,
+   "wins": 10.4,
    "p_first": 0.0,
-   "p_top4": 0.414,
-   "p_title": 0.099,
-   "exp_payout": 44,
+   "p_top4": 0.377,
+   "p_title": 0.078,
+   "exp_payout": 37,
    "posture": "push"
   },
   {
@@ -131,11 +131,11 @@
    "l": 7,
    "t": 0,
    "pf": 1504.8,
-   "wins": 7.8,
+   "wins": 8.0,
    "p_first": 0.0,
-   "p_top4": 0.001,
-   "p_title": 0.0,
-   "exp_payout": 0,
+   "p_top4": 0.017,
+   "p_title": 0.003,
+   "exp_payout": 1,
    "posture": "build"
   },
   {
@@ -145,9 +145,9 @@
    "l": 8,
    "t": 0,
    "pf": 1450.4,
-   "wins": 8.0,
+   "wins": 7.7,
    "p_first": 0.0,
-   "p_top4": 0.003,
+   "p_top4": 0.006,
    "p_title": 0.001,
    "exp_payout": 0,
    "posture": "build"
@@ -159,7 +159,7 @@
    "l": 8,
    "t": 0,
    "pf": 1378.0,
-   "wins": 7.1,
+   "wins": 7.5,
    "p_first": 0.0,
    "p_top4": 0.0,
    "p_title": 0.0,
@@ -173,7 +173,7 @@
    "l": 9,
    "t": 0,
    "pf": 1336.9,
-   "wins": 5.6,
+   "wins": 5.8,
    "p_first": 0.0,
    "p_top4": 0.0,
    "p_title": 0.0,
@@ -187,7 +187,7 @@
    "l": 13,
    "t": 0,
    "pf": 1162.9,
-   "wins": 0.8,
+   "wins": 1.1,
    "p_first": 0.0,
    "p_top4": 0.0,
    "p_title": 0.0,
@@ -277,9 +277,9 @@
    },
    {
     "week": 13,
-    "p_first": 0.964,
+    "p_first": 0.896,
     "p_top4": 1.0,
-    "p_title": 0.443
+    "p_title": 0.45
    }
   ],
   "as_run": [
@@ -1094,6 +1094,13 @@
     "p_first": 0.964,
     "p_title": 0.443,
     "exp_payout": 511
+   },
+   {
+    "at": "2026-12-15T08:32",
+    "week": 15,
+    "p_first": 0.896,
+    "p_title": 0.45,
+    "exp_payout": 496
    }
   ],
   "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."

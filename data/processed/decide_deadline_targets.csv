@@ -1,44 +1,32 @@
 owner,player,pos,salary_2026,your_lineup_gain,payout_now,rental,later_value_to_him
-Qasim,Justin Jefferson,WR,92,27.6,15,False,0
-Ben,Kenneth Walker III,RB,67,27.6,15,False,-1
-Ryan,DeVonta Smith,WR,51,23.4,13,True,0
-Max,Chris Olave,WR,15,19.0,10,False,8
-Ryan,George Pickens,WR,71,16.7,9,False,-22
-Ryan,Carnell Tate,WR,5,16.3,9,False,69
-Max,Nico Collins,WR,91,16.1,9,True,0
-Qasim,Malik Nabers,WR,7,12.3,7,False,37
-Qasim,Garrett Wilson,WR,51,11.1,6,False,-8
-Ryan,Rome Odunze,WR,7,10.7,6,False,39
-Qasim,Tony Pollard,RB,15,10.7,6,True,0
-Mike,DJ Moore,WR,22,9.5,5,False,-23
-Max,Ashton Jeanty,RB,6,9.4,5,False,94
-Ben,Jonah Coleman,RB,3,9.1,5,False,129
-Ryan,Derrick Henry,RB,33,8.5,5,False,-15
-Qasim,Zach Charbonnet,RB,8,8.5,5,False,0
-Ben,Emeka Egbuka,WR,6,7.5,4,False,26
-Ryan,Dak Prescott,QB,2,7.4,4,False,-4
-Max,Seahawks,DEF,1,7.0,4,True,0
-Mike,Khalil Shakir,WR,5,5.3,3,False,-3
-Qasim,KC Concepcion,WR,5,5.2,3,False,52
-Mike,Saquon Barkley,RB,71,4.9,3,False,-39
-Qasim,Josh Jacobs,RB,3,4.8,3,False,16
-Ryan,Omarion Hampton,RB,6,4.8,3,False,106
-Max,Jaylen Warren,RB,11,4.7,3,False,13
-Ben,Breece Hall,RB,65,4.2,2,False,-32
-Max,Chase Brown,RB,4,4.0,2,False,0
-Max,Ka'imi Fairbairn,K,2,3.9,2,True,0
-Ben,49ers,DEF,1,3.8,2,True,0
-Ben,Dylan Sampson,RB,1,3.7,2,True,0
-Qasim,Kyren Williams,RB,45,3.6,2,False,0
-Ryan,Travis Etienne,RB,20,3.6,2,True,3
-Qasim,DK Metcalf,WR,3,3.1,2,False,-3
-Ryan,Jaylen Waddle,WR,29,2.5,1,False,-32
-Max,Sam LaPorta,TE,6,2.2,1,True,6
-Mike,Spencer Shrader,K,1,2.1,1,True,0
-Ben,Konata Mumpfield,WR,1,2.0,1,True,0
-Ryan,Jordan Addison,WR,8,2.0,1,True,0
-Qasim,Travis Kelce,TE,4,1.9,1,True,0
-Max,Tre Tucker,WR,1,1.7,1,True,0
-Qasim,Browns,DEF,1,1.6,1,True,0
-Qasim,Caleb Williams,QB,5,1.4,1,False,44
-Ben,Adonai Mitchell,WR,5,1.1,1,False,-5
+Qasim,Justin Jefferson,WR,92,22.5,17,False,0
+Ben,Kenneth Walker III,RB,67,19.9,15,False,-1
+Ryan,George Pickens,WR,71,16.9,13,False,-22
+Ryan,DeVonta Smith,WR,51,15.8,12,True,0
+Ryan,Carnell Tate,WR,5,14.2,11,False,69
+Max,Chris Olave,WR,15,14.1,11,False,8
+Max,Nico Collins,WR,91,12.1,9,True,0
+Qasim,Malik Nabers,WR,7,9.0,7,False,37
+Qasim,Tony Pollard,RB,15,8.8,7,True,0
+Qasim,Garrett Wilson,WR,51,7.7,6,False,-8
+Ryan,Rome Odunze,WR,7,7.4,6,False,39
+Max,Ashton Jeanty,RB,6,7.1,5,False,94
+Ben,Jonah Coleman,RB,3,6.9,5,False,129
+Qasim,Zach Charbonnet,RB,8,6.9,5,False,0
+Mike,DJ Moore,WR,22,6.7,5,False,-23
+Qasim,Josh Jacobs,RB,3,5.9,4,False,16
+Ryan,Dak Prescott,QB,2,5.6,4,False,-4
+Ryan,Derrick Henry,RB,33,4.7,4,False,-15
+Ben,Emeka Egbuka,WR,6,4.4,3,False,26
+Mike,Khalil Shakir,WR,5,3.8,3,False,-3
+Max,Jaylen Warren,RB,11,3.4,3,False,13
+Qasim,KC Concepcion,WR,5,3.3,2,False,52
+Ryan,Omarion Hampton,RB,6,2.8,2,False,106
+Max,Chase Brown,RB,4,2.6,2,False,0
+Ben,Breece Hall,RB,65,2.4,2,False,-32
+Mike,Saquon Barkley,RB,71,2.4,2,False,-39
+Ben,Dylan Sampson,RB,1,2.3,2,True,0
+Max,Ka'imi Fairbairn,K,2,2.1,2,True,0
+Mike,Spencer Shrader,K,1,1.9,1,True,0
+Qasim,DK Metcalf,WR,3,1.9,1,False,-3
+Ryan,Travis Etienne,RB,20,1.7,1,True,3
