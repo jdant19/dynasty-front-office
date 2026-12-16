@@ -40,6 +40,8 @@ from dfo.sources.fetch import as_of, nflverse
 
 WEEK = PROCESSED / "params_injury_week.csv"
 RETURN = PROCESSED / "params_injury_return.csv"
+PENDING = PROCESSED / "params_injury_pending.csv"
+GAME_STATUS = {"Questionable", "Doubtful", "Out"}
 FIT_SEASONS = range(2021, 2026)
 IR_MIN_GAMES = 4                       # NFL rule since 2022
 NEVER = {"Out", "Doubtful", "IR", "Reserve", "Suspended"}
@@ -204,6 +206,42 @@ def _return_params() -> pd.DataFrame:
     return pd.read_csv(RETURN)
 
 
+def fit_pending() -> pd.DataFrame:
+    """Before a team's first injury report of the week, a player's status on the league site is still last
+    game's. For a player who missed last game while listed Out or Doubtful (not IR), the share who played the
+    next game, by games missed in a row (3 = 3 or more), 2021-2025 (Jordan 2026-12-15: Gibbs and Washington
+    were shown "likely back Week 17" from last week's Out)."""
+    h = history().sort_values(["player_id", "season", "week"])
+    h["prev"] = h.groupby(["player_id", "season"]).status.shift()
+    x = h[h.prev.isin(["Out", "Doubtful"]) & ~h.status.isin(["IR", "Reserve"]) & (h.missed_before >= 1)].copy()
+    x["prior"] = x.missed_before.clip(upper=3)
+    p = x.groupby("prior").played.agg(play="mean", n="size").reset_index()
+    p["play"] = p.play.round(3)
+    p["fit_on"], p["fit_date"] = "2021-2025 team games after an Out/Doubtful miss", pd.Timestamp.now().date().isoformat()
+    p.to_csv(PENDING, index=False)
+    return p
+
+
+@lru_cache(maxsize=1)
+def _pending_params() -> pd.Series:
+    if not PENDING.exists():
+        fit_pending()
+    return pd.read_csv(PENDING).set_index("prior").play
+
+
+def pending_play(missed_before) -> np.ndarray:
+    """Chance of playing this week for a player whose last-game status is all there is yet."""
+    p = _pending_params()
+    k = np.clip(np.asarray(missed_before, dtype=int), 1, int(p.index.max()))
+    return p.reindex(k).to_numpy(float)
+
+
+def reported_teams(season: int, week: int) -> set:
+    """Teams with at least one injury-report row for this week (their first report of the week is out)."""
+    d = pd.read_csv(nflverse("injuries", f"injuries_{season}.csv"), low_memory=False, usecols=["week", "team"])
+    return set(d[d.week == week].team.dropna())
+
+
 def play_prob(status, pos, proj, practice=None) -> np.ndarray:
     """Chance of playing this week."""
     status = pd.Series(status).fillna("").astype(str).to_numpy()
@@ -235,7 +273,7 @@ def _curve(status: str, prior: int, games: int) -> np.ndarray:
 
 
 def profile(status: str, pos: str, games: int, healthy: float, p_now: float, missed_before: int = 0,
-            ir_games: int = 0) -> np.ndarray:
+            ir_games: int = 0, pending: bool = False) -> np.ndarray:
     """Chance of playing in each of the next `games` team games (this week first). Healthy players who
     played last week: the position's availability every game (unchanged from before). Everyone else: the
     fitted share by status and games already missed, with this week's chance from `play_prob` and the IR
@@ -245,6 +283,10 @@ def profile(status: str, pos: str, games: int, healthy: float, p_now: float, mis
     if pos in ("K", "DEF") or (status == "" and missed_before == 0):
         return np.full(games, healthy)
     prior = min(ir_games - 1, 6) if status == "IR" else min(missed_before, 3)
+    if pending:     # last game's Out: this week is the first game after it on the fitted curve
+        a = _curve(status, max(prior, 0), games + 1)[1:]
+        a[0] = p_now
+        return np.clip(a, 0, 1)
     a = _curve(status, max(prior, 0), games)
     if status == "IR":
         a[:max(0, IR_MIN_GAMES + 1 - ir_games)] = 0.0   # placed k games ago: eligible from game 5-k
@@ -290,6 +332,15 @@ def live_status(season: int, week: int, site: pd.Series, played: pd.DataFrame) -
     run = irw.groupby("player_id").reserve.apply(ir_run).reindex(ids).fillna(0).astype(int)
     k = np.where(out.status.eq("IR"), np.maximum(run + (week - res_wk), out.missed_before + 1), 0)
     out["ir_games"] = k.astype(int)
+    # the league site keeps last game's designation until the team's first report of the week: for a team
+    # with no report yet, a game designation is last week's. Missed that game: "pending" (the after-a-miss
+    # rate, then the return curve one game on); played through it: no status.
+    team = played.sort_values(["season", "week"]).groupby("player_id").team.last()
+    reported = reported_teams(season, week)
+    stale = out.status.isin(GAME_STATUS) & out.source.eq("league site") & \
+        ~pd.Series(ids.map(lambda i: team.get(i) in reported), index=ids)
+    out["pending"] = stale & out.missed_before.ge(1)
+    out.loc[stale & out.missed_before.eq(0), ["status", "source"]] = ""
     out["status_as_of"] = stamp
     return out
 
@@ -308,6 +359,9 @@ def apply_week(wk: pd.DataFrame, st: pd.DataFrame) -> pd.DataFrame:
     s = st.reindex(wk.player_id.to_numpy())
     status = s.status.fillna("").to_numpy()
     p = play_prob(status, wk.pos.to_numpy(), wk.proj.to_numpy(), s.practice.fillna("none").to_numpy())
+    pend = s.get("pending", pd.Series(False, index=s.index)).fillna(False).astype(bool).to_numpy()
+    if pend.any():
+        p = np.where(pend & ~np.isin(wk.pos.to_numpy(), ["DEF"]), pending_play(s.missed_before.fillna(1).to_numpy()), p)
     mid, low, high = (wk[c].to_numpy(float) for c in ("proj", "low", "high"))
     miss = 1 - p
     def mix(a):
@@ -323,6 +377,7 @@ def apply_week(wk: pd.DataFrame, st: pd.DataFrame) -> pd.DataFrame:
     wk["practice"] = np.where(status == "Questionable", s.practice.fillna("none").to_numpy(), "")
     wk["games_missed"] = s.missed_before.fillna(0).astype(int).to_numpy()
     wk["ir_games"] = s.ir_games.fillna(0).astype(int).to_numpy()
+    wk["status_pending"] = pend
     return wk
 
 
@@ -343,7 +398,8 @@ def ros_availability(wk: pd.DataFrame, game_weeks: dict, done: set, healthy: pd.
             avail.append(h)
             continue
         d = int(r.team in done)
-        a = profile(st, r.pos, len(gw) + d, h, float(getattr(r, "play_prob", 1.0)), miss, k)[d:]
+        a = profile(st, r.pos, len(gw) + d, h, float(getattr(r, "play_prob", 1.0)), miss, k,
+                    bool(getattr(r, "status_pending", False)))[d:]
         avail.append(float(a.mean()))
         rows += [dict(player_id=r.player_id, week=w, play=round(float(v), 3), injury_status=st) for w, v in zip(gw, a)]
     return pd.Series(avail, index=wk.index), pd.DataFrame(rows, columns=["player_id", "week", "play", "injury_status"])

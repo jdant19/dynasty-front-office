@@ -162,7 +162,7 @@ def main() -> None:
         team=wk.team, opp=wk.opp, owner=wk.player_id.map(owner).fillna(""), fp_rank=wk.ecr.round(1),
         fp_pts=wk.fp_pts.round(1), proj=wk.proj.round(1), low=wk.low.round(1), high=wk.high.round(1), bye=wk.bye,
         injury_status=wk.injury_status, play_prob=wk.play_prob, proj_if_plays=wk.proj_if_plays.round(1),
-        practice=wk.practice, status_source=wk.status_source, games_missed=wk.games_missed, ir_games=wk.ir_games,
+        practice=wk.practice, status_source=wk.status_source, games_missed=wk.games_missed, ir_games=wk.ir_games, status_pending=wk.status_pending,
         qb_role=wk.qb_role, rank_move=wk.rank_move, news_weight=wk.news_weight,
         ranks_note=ranks_note, stats_as_of=inputs_as_of,
         status_as_of=status_as_of + "; " + str(qb.chart_as_of.iloc[0] if len(qb) else ""), made_at=stamp))

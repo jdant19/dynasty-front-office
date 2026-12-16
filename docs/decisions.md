@@ -642,3 +642,17 @@ July values; the auction for every team from August values, money and roster spo
   (projections/ecr_news.py, params_ecr_news.csv; fallers left to the injury model, too few to fit). The coming
   week's ranks use the newest version up to Sunday's first kickoff. First run (Week 14 Monday game and pool):
   27 players moved, e.g. Tee Higgins +33 places (10.7 -> 13.6), Dylan Sampson +14 (11.3 -> 14.7).
+
+## 2026-12-15: Last game's "Out" was read as this week's (Gibbs, Washington "likely back Week 17")
+- Jordan: the return dates for Gibbs and Washington are horribly wrong and based on nothing.
+- Cause: the league site keeps last game's designation until the team's first injury report of the new week
+  (Wednesday). live_status() took that "Out" as Week 15's, so Week 15 was 0% and the return curve started a
+  week late: Gibbs 0 / 41 / 62 / 70% for Weeks 15-18, "likely back Week 17".
+- Fix (injury.py): for a team with no report yet this week, a game designation is last game's. A player who
+  missed that game is "pending": this week's chance is the 2021-2025 share who played the next game after an
+  Out/Doubtful miss (34% after one miss, 39% after two, 34% after three or more; params_injury_pending.csv),
+  then the return curve one game on. One who played through it has no status. Gibbs now 34 / 62 / 70 / 75%,
+  Washington 34 / 57 / 71 / 81%: "likely back Week 16". Wednesday's practice report replaces the base rate.
+- Still a limit: before Wednesday the model knows only how many games he missed, not the injury (a day-to-day
+  low-ankle sprain vs a multi-week shoulder). FantasyPros' rank moves (Washington +40 places) are flagged on
+  the lineup card but do not move the chance of playing.

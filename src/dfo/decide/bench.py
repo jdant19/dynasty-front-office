@@ -142,6 +142,10 @@ def dead_spots(r: pd.DataFrame, wk: pd.DataFrame, ros: pd.DataFrame, prices: pd.
         back = next((wk_ for wk_ in weeks if p.get(wk_, 0) >= 0.5), None)
         lv = float(later.get(x.player_id, 0.0))
         when = f"likely back Week {back}" if back else "not expected back this season"
+        pend = bool(w.status_pending.get(x.player_id, False)) if "status_pending" in w else False
+        if pend:    # the site still shows last game's status (Jordan 2026-12-15)
+            when = (f"last game's status, no report for Week {weeks[0]} yet; {p.get(weeks[0], 0):.0%} to play "
+                    f"Week {weeks[0]} at the usual rate after a missed game, {when}")
         text = (f"{x.player} ({status[_]}, {when}) is taking an active spot because IR is full ({irn}). "
                 f"Later seasons: {'worth keeping' if lv > 0 else 'no surplus value'} (surplus {lv:+.0f} lineup points 2027-29).")
         if waiver_best is not None and len(waiver_best):

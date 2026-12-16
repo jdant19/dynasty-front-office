@@ -68,6 +68,8 @@ def test_live_files_respect_status():
     if "play_prob" not in w:
         pytest.skip("projections not rebuilt since the injury fit")
     out = w[w.injury_status.isin(["Out", "IR", "Doubtful"])]
+    if "status_pending" in w:     # last game's Out before this week's first report: the after-a-miss rate
+        out = out[~w.status_pending.fillna(False).astype(bool)]
     assert (out.proj == 0).all()
     r = pd.read_csv(PROCESSED / "proj_ros.csv").set_index("player_id")
     ir = w[w.injury_status.eq("IR")].player_id
