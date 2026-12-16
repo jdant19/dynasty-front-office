@@ -330,6 +330,7 @@ let db = null, assets = null, sample = null, responses = {}, answers = {};
 // PFF's weekly ranks, read through Jordan's own Chrome before each game window (pff/weekly): shown beside
 // FantasyPros as a second opinion only; never in the projections (Jordan 2026-12-13)
 let pff = null;
+const timedOut = {};
 const nm = s => String(s || "").toLowerCase().replace(/\b(jr|sr|ii|iii|iv|v)\b\.?/g, "").replace(/[^a-z ]/g, "").replace(/\s+/g, " ").trim();
 function pffRank(name, pos) {
   if (!pff || !Array.isArray(pff.rows)) return "";
@@ -698,17 +699,25 @@ async function ask(d) {
   try { await saveThread(d, { messages: msgs }); } catch (e) {}
   pending[d.id] = { text: "" }; renderChat(d);
   ctls[d.id] = new AbortController();
+  // no answer started within 45 seconds (a consent prompt this view can't show, or the service stalled):
+  // stop and say so, instead of "Thinking…" forever (2026-12-15: a waivers question got no answer)
+  let started = false;
+  const watchdog = setTimeout(() => { if (!started) { ctls[d.id].abort(); timedOut[d.id] = true; } }, 45000);
   const turns = msgs.map(m => ({ role: m.role === "you" ? "user" : "assistant", content: (m.role === "sync" ? "[Full re-check from the sync] " : "") + m.text }));
   const input = [{ role: "user", content: rules(d) }, { role: "assistant", content: "Understood. What would you like to know about this recommendation?" }, ...turns];
   try {
     const { text } = await sample(input, { cache: false, signal: ctls[d.id].signal,
-      onText: ({ text }) => { pending[d.id] = { text }; const m = $("#chat-" + safe(d.id) + " .msg.claude:last-child div"); if (m) m.textContent = text; } });
+      onText: ({ text }) => { started = true; pending[d.id] = { text }; const m = $("#chat-" + safe(d.id) + " .msg.claude:last-child div"); if (m) m.textContent = text; } });
+    clearTimeout(watchdog);
     delete pending[d.id];
     await saveThread(d, { messages: [...msgs, { role: "claude", text, at: new Date().toISOString() }] });
   } catch (e) {
+    clearTimeout(watchdog);
     delete pending[d.id];
+    if (timedOut[d.id]) { delete timedOut[d.id]; e = { code: "no_answer" }; }
     if (e.text) await saveThread(d, { messages: [...msgs, { role: "claude", text: e.text + " [cut off]", at: new Date().toISOString() }] }).catch(() => {});
-    const copy = { not_granted: "Asking Claude was not allowed in this view. You can still send it to the sync.", rate_limited: "Too many questions at once; try again in a minute.", cancelled: "Stopped." };
+    const copy = { no_answer: "No answer started within 45 seconds, so I stopped it. Your question is saved above: use \"Send to the sync\" and the next sync answers it with the full data.",
+      not_granted: "Asking Claude was not allowed in this view. You can still send it to the sync.", rate_limited: "Too many questions at once; try again in a minute.", cancelled: "Stopped." };
     renderChat(d); $("#chat-" + safe(d.id) + " .status").textContent = copy[e.code] || ("Could not get an answer (" + (e.code || "error") + "). You can send it to the sync.");
     return;
   }
