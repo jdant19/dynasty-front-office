@@ -656,3 +656,17 @@ July values; the auction for every team from August values, money and roster spo
 - Still a limit: before Wednesday the model knows only how many games he missed, not the injury (a day-to-day
   low-ankle sprain vs a multi-week shoulder). FantasyPros' rank moves (Washington +40 places) are flagged on
   the lineup card but do not move the chance of playing.
+
+## 2026-12-15: FantasyPros rank as a signal of playing (projections/rank_play.py)
+- Jordan: use the rankings to tell whether analysts think a player will play (yes to both uses; PFF stays a
+  page-only supplement). Signal: this week's FantasyPros position rank over his usual one (median of his last
+  four ranks in weeks he played); unranked = 99x.
+- Pending (missed last game Out/Doubtful, no report yet this week), early-week ranks, 2025-2026 (222 rows):
+  fit on 2025, tested on 2026 (102): log loss 0.691 -> 0.614, Brier 0.249 -> 0.210, AUC 0.50 -> 0.74 against
+  the flat after-a-miss rate. Replaces it where a usual rank exists.
+- Questionable (reports out), Saturday ranks, 2021-2025 (999 rows): the injury model's chance plus the rank,
+  fit on 2021-2024, tested on 2025 (165): log loss 0.489 -> 0.474, Brier 0.159 -> 0.152, AUC 0.766 -> 0.786.
+- For pending players, later weeks are now healthy-if-he-plays-now, else the return curve (they had dipped
+  below this week). The lineup treats pending players as startable at their chance (they were excluded as Out).
+- Week 15 now: Gibbs 72% (FantasyPros RB1, usual RB1), Washington 62% (WR17 vs usual WR7-10); Gibbs starts at
+  FLEX (13.2 expected; win chance 67% -> 72%). Coefficients: params_rank_play.csv; check: val_rank_play.md.

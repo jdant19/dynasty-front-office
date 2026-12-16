@@ -151,7 +151,13 @@ def main() -> None:
     from dfo.projections import depth
     qb = depth.live_roles(SEASON, week, status)
     wk = depth.apply_week(wk, qb)
-    wk = injury.apply_week(wk, status)
+    from dfo.projections import rank_play
+    try:
+        ranks = rank_play.live_ratio(SEASON, week, wk.player_id)
+    except Exception as e:     # no ranks: the injury model alone, said so
+        print(f"rank signal skipped: {e}")
+        ranks = None
+    wk = injury.apply_week(wk, status, ranks)
     status_as_of = str(status.status_as_of.iloc[0]) if len(status) else ""
     names = pd.read_csv(PROCESSED / "player_ids.csv", dtype=str).set_index("canonical_id").name
     owner = ros_tbl.dropna(subset=["pid"]).set_index("pid").owner
@@ -162,7 +168,7 @@ def main() -> None:
         team=wk.team, opp=wk.opp, owner=wk.player_id.map(owner).fillna(""), fp_rank=wk.ecr.round(1),
         fp_pts=wk.fp_pts.round(1), proj=wk.proj.round(1), low=wk.low.round(1), high=wk.high.round(1), bye=wk.bye,
         injury_status=wk.injury_status, play_prob=wk.play_prob, proj_if_plays=wk.proj_if_plays.round(1),
-        practice=wk.practice, status_source=wk.status_source, games_missed=wk.games_missed, ir_games=wk.ir_games, status_pending=wk.status_pending,
+        practice=wk.practice, status_source=wk.status_source, games_missed=wk.games_missed, ir_games=wk.ir_games, status_pending=wk.status_pending, rank_signal=wk.rank_signal,
         qb_role=wk.qb_role, rank_move=wk.rank_move, news_weight=wk.news_weight,
         ranks_note=ranks_note, stats_as_of=inputs_as_of,
         status_as_of=status_as_of + "; " + str(qb.chart_as_of.iloc[0] if len(qb) else ""), made_at=stamp))

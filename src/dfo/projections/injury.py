@@ -285,6 +285,8 @@ def profile(status: str, pos: str, games: int, healthy: float, p_now: float, mis
     prior = min(ir_games - 1, 6) if status == "IR" else min(missed_before, 3)
     if pending:     # last game's Out: this week is the first game after it on the fitted curve
         a = _curve(status, max(prior, 0), games + 1)[1:]
+        # later weeks: healthy if he plays this week, else back on the return curve
+        a[1:] = p_now * healthy + (1 - p_now) * a[1:]
         a[0] = p_now
         return np.clip(a, 0, 1)
     a = _curve(status, max(prior, 0), games)
@@ -352,9 +354,11 @@ def _quantile(q, mid, low, high):
     return np.where(z >= 0, mid + z * (high - mid), mid - z * (low - mid))
 
 
-def apply_week(wk: pd.DataFrame, st: pd.DataFrame) -> pd.DataFrame:
+def apply_week(wk: pd.DataFrame, st: pd.DataFrame, ranks: pd.DataFrame | None = None) -> pd.DataFrame:
     """This week's projection = chance of playing x the projection if he plays; the 80% range is that
-    mixture's (a 34% chance of not playing puts the 10th percentile at 0)."""
+    mixture's (a 34% chance of not playing puts the 10th percentile at 0). ranks (rank_play.live_ratio):
+    this week's FantasyPros rank against his usual one, for pending and Questionable players (rank_play.py,
+    Jordan 2026-12-15)."""
     wk = wk.copy()
     s = st.reindex(wk.player_id.to_numpy())
     status = s.status.fillna("").to_numpy()
@@ -362,6 +366,19 @@ def apply_week(wk: pd.DataFrame, st: pd.DataFrame) -> pd.DataFrame:
     pend = s.get("pending", pd.Series(False, index=s.index)).fillna(False).astype(bool).to_numpy()
     if pend.any():
         p = np.where(pend & ~np.isin(wk.pos.to_numpy(), ["DEF"]), pending_play(s.missed_before.fillna(1).to_numpy()), p)
+    rank_used = np.zeros(len(wk), bool)
+    if ranks is not None and len(ranks):
+        from dfo.projections import rank_play
+        r = ranks.drop_duplicates("player_id").set_index("player_id").reindex(wk.player_id.to_numpy())
+        ok = r.usual.notna().to_numpy() & np.isin(wk.pos.to_numpy(), list(rank_play.RELEVANT))
+        q_rows = ok & (status == "Questionable") & ~pend
+        p_rows = ok & pend
+        if p_rows.any():
+            p = np.where(p_rows, rank_play.chance("pending", r.lr, r.unr), p)
+        if q_rows.any():
+            p = np.where(q_rows, rank_play.chance("questionable", r.lr, r.unr, p), p)
+        p = np.where(np.isnan(p), 0.0, p)
+        rank_used = p_rows | q_rows
     mid, low, high = (wk[c].to_numpy(float) for c in ("proj", "low", "high"))
     miss = 1 - p
     def mix(a):
@@ -378,6 +395,7 @@ def apply_week(wk: pd.DataFrame, st: pd.DataFrame) -> pd.DataFrame:
     wk["games_missed"] = s.missed_before.fillna(0).astype(int).to_numpy()
     wk["ir_games"] = s.ir_games.fillna(0).astype(int).to_numpy()
     wk["status_pending"] = pend
+    wk["rank_signal"] = rank_used
     return wk
 
 

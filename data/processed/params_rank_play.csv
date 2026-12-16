@@ -1,0 +1,8 @@
+use,term,coef,n,seasons,fit_date
+pending,const,0.9178,222,2025-2026,2026-12-15
+pending,lr,-0.9785,222,2025-2026,2026-12-15
+pending,unr,0.8031,222,2025-2026,2026-12-15
+questionable,const,0.2768,999,2021-2025,2026-12-15
+questionable,lm,1.0347,999,2021-2025,2026-12-15
+questionable,lr,-0.3203,999,2021-2025,2026-12-15
+questionable,unr,0.7135,999,2021-2025,2026-12-15

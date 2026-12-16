@@ -96,7 +96,9 @@ def win_prob(mu, sd, opp_mu, opp_sd) -> float:
 def eligible(df: pd.DataFrame) -> pd.DataFrame:
     """Startable players, with Questionable ones at their chance of playing."""
     status = df.injury_status.fillna("").astype(str)
-    out = df[~df.bye.astype(bool) & ~status.isin(OUT)].copy()
+    # "pending": last game's Out before this week's first report, priced at his chance of playing (injury.py)
+    pend = df.get("status_pending", pd.Series(False, index=df.index)).fillna(False).astype(bool)
+    out = df[~df.bye.astype(bool) & (~status.isin(OUT) | pend)].copy()
     out[["proj", "low", "high"]] = out[["proj", "low", "high"]].astype(float)
     q = out.injury_status.fillna("").eq("Questionable")
     if "play_prob" in out:          # proj_week already holds chance of playing x projection (projections/injury.py)

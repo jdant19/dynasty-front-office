@@ -67,7 +67,9 @@ def test_rookie_blend_beats_both_inputs():
 def test_current_outputs_are_stamped_and_sane():
     w = _csv("proj_week.csv")
     assert w.stats_as_of.notna().all() and w.made_at.notna().all()
-    assert (w.low <= w.proj).all() and (w.proj <= w.high).all()
+    # under a 10% chance of playing the 90th percentile is 0 while the mean is not (rank_play.py)
+    likely = w.play_prob >= 0.1 if "play_prob" in w else True
+    assert (w.low <= w.proj).all() and (w.proj <= w.high)[likely].all()
     assert (w.loc[w.bye, "proj"] == 0).all()
     # guard against a degenerate range model (all lows at 0 once happened via early stopping)
     if w.fp_rank.notna().any():
