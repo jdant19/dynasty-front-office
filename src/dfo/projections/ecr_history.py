@@ -24,7 +24,11 @@ def _git(*args: str) -> str:
 
 
 def commits(since: str = "2025-08-01") -> pd.DataFrame:
-    """Every committed version of the weekly file: sha and commit time (Central, naive)."""
+    """Every committed version of the weekly file: sha and commit time (Central, naive). The mirror's refresh
+    (sources/fetch.py) keeps one commit, so the history is fetched back first when it is missing (the late-news
+    rule and the timing back-test read it; 2026-12-15 a refresh had cut it to one commit)."""
+    if len(_git("log", "--format=%H", "--", FILE).split()) < 20:
+        subprocess.run(["git", "-C", str(REPO), "fetch", "-q", f"--shallow-since={since}", "origin"], check=False)
     c = [l.split() for l in _git("log", f"--since={since}", "--format=%H %cI", "--", FILE).splitlines()]
     c = pd.DataFrame(c, columns=["sha", "when"])
     c["when"] = pd.to_datetime(c.when, utc=True).dt.tz_convert("America/Chicago").dt.tz_localize(None)
