@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-16T00:28:26+00:00",
+ "made_at": "2026-12-16T03:07:55+00:00",
  "week": 15,
  "decisions": [
   {
@@ -170,7 +170,7 @@
    "deadline": "Tuesday 11:59pm Pacific",
    "title": "Waiver claims",
    "recommendation": "add Jason Sanders, drop Cairo Santos; add Chris Boswell, drop Cairo Santos; add Jason Myers, drop Cairo Santos",
-   "value": "+1.3 pts, $1.46; +0.7 pts, $0.79; +0.4 pts, $0.45",
+   "value": "+0.8 pts, $0.90; +0.4 pts, $0.45; +0.3 pts, $0.34",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
@@ -180,11 +180,11 @@
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Sione Vaki (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Jason Sanders (K), net $+1.46.",
-     "Ollie Gordon (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.55).",
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.24).",
-     "Jahmyr Gibbs (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +13 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-26.85).",
-     "Parker Washington (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +23 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-26.12).",
+     "Sione Vaki (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Jason Sanders (K), net $+0.90.",
+     "Ollie Gordon (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.11).",
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.80).",
+     "Jahmyr Gibbs (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +13 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-27.41).",
+     "Parker Washington (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +23 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-26.68).",
      "Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.1 (vs 4.6 usually; your next-best fill 7.5). Rest of season he adds 0.5 lineup points ($0.61); on Qasim's roster.",
      "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.2 (vs 2.9 usually; your next-best fill 7.5). Rest of season he adds 2.6 lineup points ($2.94); on your roster."
     ],
@@ -194,8 +194,8 @@
       "add_pos": "K",
       "drop": "Cairo Santos",
       "drop_pos": "K",
-      "pts": 1.3,
-      "net": 1.46,
+      "pts": 0.8,
+      "net": 0.9,
       "before": "Sat 7:20pm"
      },
      {
@@ -203,8 +203,8 @@
       "add_pos": "K",
       "drop": "Cairo Santos",
       "drop_pos": "K",
-      "pts": 0.7,
-      "net": 0.79,
+      "pts": 0.4,
+      "net": 0.45,
       "before": "Sat 7:20pm"
      },
      {
@@ -212,18 +212,9 @@
       "add_pos": "K",
       "drop": "Cairo Santos",
       "drop_pos": "K",
-      "pts": 0.4,
-      "net": 0.45,
-      "before": "Sat 4:00pm"
-     },
-     {
-      "add": "Brandon McManus",
-      "add_pos": "K",
-      "drop": "Cairo Santos",
-      "drop_pos": "K",
       "pts": 0.3,
       "net": 0.34,
-      "before": "Sat 7:20pm"
+      "before": "Sat 4:00pm"
      }
     ]
    }
@@ -546,7 +537,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-15T22:51:06+00:00",
-   "age_hours": 1.6,
+   "age_hours": 4.3,
    "limit": "24h",
    "stale": false
   },
@@ -560,15 +551,15 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-16T00:23:01+00:00",
-   "age_hours": 0.1,
+   "as_of": "2026-12-15T21:44:45+00:00",
+   "age_hours": 5.4,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 15 (scraped 2026-12-15)",
-   "age_hours": 24.5,
+   "age_hours": 27.1,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -576,7 +567,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-15T22:56:55+00:00",
-   "age_hours": 1.5,
+   "age_hours": 4.2,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -807,7 +798,7 @@
     "note": "Puka Nacua, Davante Adams, Jayden Reed"
    }
   ],
-  "made_at": "2026-12-15T22:55:06+00:00",
+  "made_at": "2026-12-16T03:07:32+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
