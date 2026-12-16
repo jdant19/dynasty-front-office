@@ -5,35 +5,35 @@
   {
    "kind": "dead",
    "player": "Sione Vaki",
-   "text": "Sione Vaki (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Jason Sanders (K), net $+0.90.",
+   "text": "Sione Vaki (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Jason Sanders (K), net $+0.83.",
    "back": 15,
    "later": 0.0
   },
   {
    "kind": "dead",
    "player": "Ollie Gordon",
-   "text": "Ollie Gordon (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.11).",
+   "text": "Ollie Gordon (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.18).",
    "back": 16,
    "later": -8.0
   },
   {
    "kind": "dead",
    "player": "Wan'Dale Robinson",
-   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.80).",
+   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.87).",
    "back": null,
    "later": -7.5
   },
   {
    "kind": "dead",
    "player": "Jahmyr Gibbs",
-   "text": "Jahmyr Gibbs (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +13 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-27.41).",
+   "text": "Jahmyr Gibbs (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +13 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-25.91).",
    "back": 16,
    "later": 12.9
   },
   {
    "kind": "dead",
    "player": "Parker Washington",
-   "text": "Parker Washington (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +23 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-26.68).",
+   "text": "Parker Washington (Out, last game's status, no report for Week 15 yet; 34% to play Week 15 at the usual rate after a missed game, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +23 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-26.72).",
    "back": 16,
    "later": 22.6
   },
@@ -41,7 +41,7 @@
    "kind": "handcuff",
    "player": "Jonathon Brooks",
    "lead": "Chuba Hubbard",
-   "text": "Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.1 (vs 4.6 usually; your next-best fill 7.5). Rest of season he adds 0.5 lineup points ($0.61); on Qasim's roster.",
+   "text": "Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.1 (vs 4.6 usually; your next-best fill 7.5). Rest of season he adds 0.5 lineup points ($0.57); on Qasim's roster.",
    "gain": 0.5,
    "holder": "Qasim"
   },
@@ -49,11 +49,11 @@
    "kind": "handcuff",
    "player": "Sione Vaki",
    "lead": "Jahmyr Gibbs",
-   "text": "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.2 (vs 2.9 usually; your next-best fill 7.5). Rest of season he adds 2.6 lineup points ($2.94); on your roster.",
+   "text": "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.2 (vs 2.9 usually; your next-best fill 7.5). Rest of season he adds 2.6 lineup points ($2.73); on your roster.",
    "gain": 2.6,
    "holder": "Jordan"
   }
  ],
- "made_at": "2026-12-16T03:07:54+00:00",
- "rosters_as_of": "2026-12-15T22:51:06+00:00"
+ "made_at": "2026-12-16T05:01:43+00:00",
+ "rosters_as_of": "2026-12-16T03:43:10+00:00"
 }
