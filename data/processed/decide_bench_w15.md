@@ -1,11 +1,7 @@
 # Roster spots, Week 15 (Jordan)
 
-Rosters as of 2026-12-16T05:14:05+00:00.
+Rosters as of 2026-12-16T12:41:52+00:00.
 
-- Sione Vaki (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Jason Sanders (K), net $+1.04.
-- Ollie Gordon (Out, last game's status, no report for Week 15 yet; 48% to play Week 15 from his FantasyPros rank against his usual one, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.97).
-- Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.66).
-- Jahmyr Gibbs (Out, last game's status, no report for Week 15 yet; 72% to play Week 15 from his FantasyPros rank against his usual one, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +13 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-40.04).
-- Parker Washington (Out, last game's status, no report for Week 15 yet; 62% to play Week 15 from his FantasyPros rank against his usual one, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +23 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-28.35).
-- Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.1 (vs 4.6 usually; your next-best fill 7.5). Rest of season he adds 0.5 lineup points ($0.57); on Qasim's roster.
-- Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.2 (vs 2.9 usually; your next-best fill 7.5). Rest of season he adds 1.1 lineup points ($1.19); on your roster.
+- Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.90).
+- Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.1 (vs 4.6 usually; your next-best fill 7.5). Rest of season he adds 0.5 lineup points ($0.54); on Qasim's roster.
+- Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 8.8 (vs 2.5 usually; your next-best fill 7.5). Rest of season he adds 0.8 lineup points ($0.79); on your roster.
