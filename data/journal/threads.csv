@@ -853,3 +853,36 @@ Changed since last time: Vaki is now locked at FLEX, replacing the assumed Gibbs
 
 ---
 Sources: proj_week.csv made 2026-12-13T20:07Z (injuries 20:04Z, league site 20:02Z); decide_lineup_w14 rerun at about 20:20Z. Locked players count at their projection, not their live points: live stats aren't in yet.",2026-12-13T20:10:43+00:00,answered
+waivers-15@2026-12-15T23:53:17.218Z@you,waivers-15,you,Why are these so stale. The return dates for Gibbs and Washington are horribly wrong and appear to be based on nothing. The Gibbs and Washington feedback applies to the lineup too.,2026-12-15T23:53:17.218Z,answered
+waivers-15@2026-12-16T00:35:00Z@sync,waivers-15,sync,"**Do:** Keep Gibbs and Washington; the one claim is still Sanders for Santos.
+**By:** Saturday 7:20pm (Santos's kickoff); claims are $0 by priority.
+**Why:** Sanders nets you +$1. Corrected, Gibbs and Washington are each about 34% to play Week 15 and likely back Week 16, not 17.
+
+Changed since last time: ""likely back Week 17"" was a bug, now fixed.
+
+- The league site still shows last game's ""Out"" until Wednesday's injury report. The model read it as Week 15's, so Week 15 was 0% and every later week shifted a week late.
+- Now, before the first report: the 2021-25 share who played the game after missing one (34%), then the usual return curve.
+- That's still generic: it can't tell a day-to-day ankle from a multi-week shoulder. Wednesday's practice report replaces it.
+
+---
+Chance to play, Weeks 15 / 16 / 17 / 18: Gibbs 34% / 62% / 70% / 75% (was 0 / 41 / 62 / 70); Washington 34% / 57% / 71% / 81% (was 0 / 38 / 57 / 71). ""Likely back"" = the first week at 50% or more.
+FantasyPros moved Washington up 40 places since last week, which suggests the experts expect him back sooner. The lineup card flags it, but it doesn't change the chance to play.
+No free agent is worth more than keeping either of them active: the best swap for each spot nets about -$26.
+
+Source: injury.py live_status (site status as of 2026-12-15 22:51 UTC; nflverse injury reports, none yet for Week 15), params_injury_pending.csv (fit 2026-12-15), proj_avail.csv and decide_waivers_w15 / decide_bench_w15 (2026-12-16 00:24 UTC); docs/decisions.md 2026-12-15; commit 655a7d1.",2026-12-16T00:35:00Z,answered
+waivers-15@2026-12-16T06:05:00Z@sync,waivers-15,sync,"**Do:** Keep both; Gibbs now starts at FLEX for Week 15 (Sunday night). The claim is still Sanders for Santos.
+**By:** Saturday 7:20pm for the kicker; the lineup re-checks after Wednesday-Friday's reports and before Sunday night.
+**Why:** Gibbs is now 72% to play Week 15 (was 34%), so starting him lifts your win chance from 67% to 72%.
+
+Changed since last time: the chance to play now reads FantasyPros' rank, as you suggested. That replaces the flat 34%.
+
+- Gibbs: FantasyPros has him RB1 for Week 15, his usual rank, so 72%, then 84-88% Weeks 16-18.
+- Washington: WR17 vs his usual WR7-10, so 62%, then 79-88%.
+- Tested out of sample before turning it on (2026 games): Brier 0.249 -> 0.210. It also now helps for Questionable players once reports are out.
+
+---
+How it works: this week's FantasyPros position rank divided by his usual one (median of his last four ranks in weeks he played), fit on players who missed their last game (222 cases, 2025-26) and on Questionable players at game time (999 cases, 2021-25, on top of status, practice and projection). Unranked players come out unlikely to play (6%).
+Later weeks: healthy if he plays this week, else the usual return curve, so they no longer dip below this week.
+The lineup had been skipping these players as ""Out""; it now starts them at their chance of playing. Gibbs: 13.2 expected (0-27 range) vs Fannin 8.1.
+
+Source: projections/rank_play.py (params_rank_play.csv, val_rank_play.md, fit 2026-12-15), ecr_weekly_recent.csv / FantasyPros read 2026-12-15 22:51 UTC, decide_lineup_w15 / decide_bench_w15 (projections 2026-12-16 05:46 UTC); docs/decisions.md 2026-12-15; commit e340cf8. The page's cards refresh at the 6:41am sync.",2026-12-16T06:05:00Z,answered
