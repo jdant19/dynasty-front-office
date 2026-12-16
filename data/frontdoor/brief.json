@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-16T20:17:11+00:00",
+ "made_at": "2026-12-16T21:28:58+00:00",
  "week": 15,
  "decisions": [
   {
@@ -346,8 +346,8 @@
  "posture": {
   "p_first": 0.822,
   "p_top4": 1.0,
-  "p_title": 0.41,
-  "exp_payout": 473,
+  "p_title": 0.412,
+  "exp_payout": 474,
   "mean_wins": 14.1,
   "stance": "hold",
   "moved": {
@@ -361,39 +361,39 @@
     "owner": "Jordan",
     "p_first": 0.822,
     "p_top4": 1.0,
-    "p_title": 0.41,
-    "exp_payout": 473,
+    "p_title": 0.412,
+    "exp_payout": 474,
     "posture": "hold"
    },
    {
     "owner": "Johnny",
     "p_first": 0.175,
     "p_top4": 1.0,
-    "p_title": 0.192,
-    "exp_payout": 280,
+    "p_title": 0.194,
+    "exp_payout": 281,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "p_first": 0.001,
-    "p_top4": 0.937,
-    "p_title": 0.14,
-    "exp_payout": 125,
+    "p_top4": 0.936,
+    "p_title": 0.143,
+    "exp_payout": 124,
     "posture": "push"
    },
    {
     "owner": "Zach",
     "p_first": 0.002,
     "p_top4": 0.852,
-    "p_title": 0.223,
-    "exp_payout": 107,
+    "p_title": 0.21,
+    "exp_payout": 105,
     "posture": "push"
    },
    {
     "owner": "Matt",
     "p_first": 0.0,
     "p_top4": 0.202,
-    "p_title": 0.034,
+    "p_title": 0.04,
     "exp_payout": 15,
     "posture": "push"
    },
@@ -401,7 +401,15 @@
     "owner": "Qasim",
     "p_first": 0.0,
     "p_top4": 0.007,
-    "p_title": 0.001,
+    "p_title": 0.002,
+    "exp_payout": 0,
+    "posture": "build"
+   },
+   {
+    "owner": "Ryan",
+    "p_first": 0.0,
+    "p_top4": 0.001,
+    "p_title": 0.0,
     "exp_payout": 0,
     "posture": "build"
    },
@@ -425,14 +433,6 @@
     "owner": "Mike",
     "p_first": 0.0,
     "p_top4": 0.0,
-    "p_title": 0.0,
-    "exp_payout": 0,
-    "posture": "build"
-   },
-   {
-    "owner": "Ryan",
-    "p_first": 0.0,
-    "p_top4": 0.001,
     "p_title": 0.0,
     "exp_payout": 0,
     "posture": "build"
@@ -546,8 +546,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-16T15:22:24+00:00",
-   "age_hours": 4.9,
+   "as_of": "2026-12-16T20:25:47+00:00",
+   "age_hours": 1.1,
    "limit": "24h",
    "stale": false
   },
@@ -562,22 +562,22 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-16T12:44:52+00:00",
-   "age_hours": 7.5,
+   "age_hours": 8.7,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 15 (scraped 2026-12-16)",
-   "age_hours": 20.3,
+   "age_hours": 21.5,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-16T12:47:32+00:00",
-   "age_hours": 7.5,
+   "as_of": "2026-12-16T20:17:11+00:00",
+   "age_hours": 1.2,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -808,11 +808,11 @@
     "note": "Puka Nacua, Davante Adams, Jayden Reed"
    }
   ],
-  "made_at": "2026-12-16T20:15:41+00:00",
+  "made_at": "2026-12-16T21:27:16+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-16T20:17:10+00:00",
+  "made_at": "2026-12-16T21:28:57+00:00",
   "weeks_left": [
    15,
    16,
@@ -869,8 +869,8 @@
     "wins": 14.1,
     "p_first": 0.822,
     "p_top4": 1.0,
-    "p_title": 0.41,
-    "exp_payout": 473,
+    "p_title": 0.412,
+    "exp_payout": 474,
     "posture": "hold"
    },
    {
@@ -883,8 +883,8 @@
     "wins": 13.3,
     "p_first": 0.175,
     "p_top4": 1.0,
-    "p_title": 0.192,
-    "exp_payout": 280,
+    "p_title": 0.194,
+    "exp_payout": 281,
     "posture": "push"
    },
    {
@@ -896,9 +896,9 @@
     "pf": 1888.3,
     "wins": 11.3,
     "p_first": 0.001,
-    "p_top4": 0.937,
-    "p_title": 0.14,
-    "exp_payout": 125,
+    "p_top4": 0.936,
+    "p_title": 0.143,
+    "exp_payout": 124,
     "posture": "push"
    },
    {
@@ -911,8 +911,8 @@
     "wins": 11.1,
     "p_first": 0.002,
     "p_top4": 0.852,
-    "p_title": 0.223,
-    "exp_payout": 107,
+    "p_title": 0.209,
+    "exp_payout": 105,
     "posture": "push"
    },
    {
@@ -925,7 +925,7 @@
     "wins": 10.0,
     "p_first": 0.0,
     "p_top4": 0.202,
-    "p_title": 0.034,
+    "p_title": 0.04,
     "exp_payout": 15,
     "posture": "push"
    },
@@ -953,7 +953,7 @@
     "wins": 8.1,
     "p_first": 0.0,
     "p_top4": 0.007,
-    "p_title": 0.001,
+    "p_title": 0.002,
     "exp_payout": 0,
     "posture": "build"
    },
@@ -1090,7 +1090,7 @@
      "week": 14,
      "p_first": 0.822,
      "p_top4": 1.0,
-     "p_title": 0.41
+     "p_title": 0.412
     }
    ],
    "as_run": [
@@ -1934,19 +1934,19 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-16T20:17:11+00:00",
+  "made_at": "2026-12-16T21:28:58+00:00",
   "years": [
    {
     "season": 2027,
     "contracted": 10,
     "committed": 194,
     "cap_room": 98,
-    "strength": 1961,
-    "rank": 6,
-    "league_median": 1968,
-    "p_first": 0.098,
-    "p_top4": 0.407,
-    "exp_payout": 100,
+    "strength": 1962,
+    "rank": 8,
+    "league_median": 1967,
+    "p_first": 0.089,
+    "p_top4": 0.372,
+    "exp_payout": 90,
     "note": "",
     "released": "",
     "source": "three-year outlook"
@@ -1956,12 +1956,12 @@
     "contracted": 6,
     "committed": 60,
     "cap_room": 228,
-    "strength": 1831,
+    "strength": 1844,
     "rank": 8,
-    "league_median": 1910,
-    "p_first": 0.028,
-    "p_top4": 0.218,
-    "exp_payout": 41,
+    "league_median": 1934,
+    "p_first": 0.027,
+    "p_top4": 0.208,
+    "exp_payout": 40,
     "note": "",
     "released": "",
     "source": "three-year outlook"
@@ -1971,12 +1971,12 @@
     "contracted": 4,
     "committed": 73,
     "cap_room": 213,
-    "strength": 1850,
-    "rank": 7,
-    "league_median": 1890,
-    "p_first": 0.036,
-    "p_top4": 0.268,
-    "exp_payout": 52,
+    "strength": 1860,
+    "rank": 8,
+    "league_median": 1893,
+    "p_first": 0.037,
+    "p_top4": 0.286,
+    "exp_payout": 55,
     "note": "",
     "released": "",
     "source": "three-year outlook"
@@ -2033,7 +2033,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 127
+    "pts2027": 138
    },
    {
     "player": "Zachariah Branch",
@@ -2046,7 +2046,7 @@
     "d2028": "",
     "s2029": 6,
     "d2029": "",
-    "pts2027": 51
+    "pts2027": 55
    },
    {
     "player": "Chris Brazzell",
@@ -2072,7 +2072,7 @@
     "d2028": "",
     "s2029": 4,
     "d2029": "",
-    "pts2027": 284
+    "pts2027": 281
    },
    {
     "player": "Wan'Dale Robinson",
@@ -2111,7 +2111,7 @@
     "d2028": "rfa",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 130
+    "pts2027": 129
    },
    {
     "player": "Bucky Irving",
@@ -2124,7 +2124,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 206
+    "pts2027": 200
    },
    {
     "player": "CeeDee Lamb",
@@ -2150,7 +2150,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 223
+    "pts2027": 229
    },
    {
     "player": "Chuba Hubbard",
@@ -2163,7 +2163,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 175
+    "pts2027": 179
    },
    {
     "player": "Tampa Bay Buccaneers",
@@ -2189,7 +2189,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 64
+    "pts2027": 68
    },
    {
     "player": "Sione Vaki",
@@ -2202,7 +2202,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 60
+    "pts2027": 68
    },
    {
     "player": "Josh Cameron",
@@ -2215,7 +2215,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 80
+    "pts2027": 87
    },
    {
     "player": "Cairo Santos",
@@ -2241,7 +2241,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 80
+    "pts2027": 81
    },
    {
     "player": "Jordan Love",
@@ -2254,7 +2254,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 259
+    "pts2027": 252
    },
    {
     "player": "Treylon Burks",
@@ -2267,7 +2267,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 55
+    "pts2027": 59
    }
   ],
   "offseason": {
