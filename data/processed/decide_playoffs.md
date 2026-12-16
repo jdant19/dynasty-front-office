@@ -4,10 +4,10 @@ Likely seeds: 1. Jordan, 2. Johnny, 3. Zach, 4. Russ (simulator's most likely to
 
 | Team | Title | 2nd | Expected playoff payout | Lineup expected points |
 |---|---|---|---|---|
-| Jordan | 40% | 26% | $105 | 249 |
-| Johnny | 18% | 28% | $64 | 224 |
+| Jordan | 38% | 28% | $105 | 250 |
+| Johnny | 18% | 26% | $62 | 223 |
 | Zach | 26% | 21% | $73 | 220 |
-| Russ | 16% | 25% | $58 | 219 |
+| Russ | 17% | 26% | $60 | 220 |
 
 ## Your playoff lineup if the seeds hold
 
@@ -15,7 +15,7 @@ Likely seeds: 1. Jordan, 2. Johnny, 3. Zach, 4. Russ (simulator's most likely to
 |---|---|---|---|---|---|
 | Brock Purdy | QB | SF | draft | 2.0 | 35 |
 | Jahmyr Gibbs | RB | DET | keep | 1.8 | 36 |
-| Kenneth Walker III | RB | KC | draft | 1.9 | 30 |
+| Kenneth Walker III | RB | KC | draft | 1.9 | 31 |
 | Ja'Marr Chase | WR | CIN | keep | 2.0 | 28 |
 | Parker Washington | WR | JAX | keep | 2.1 | 23 |
 | DJ Moore | WR | BUF | draft | 2.1 | 20 |
@@ -32,20 +32,20 @@ Change in your title chance and expected playoff payout if he is on your roster 
 
 | Player | Pos | NFL | Now with | NFL playoff chance | Expected games | Title change | Payout change |
 |---|---|---|---|---|---|---|---|
-| Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.1 | +8.5% | $+18 |
-| Bears | DEF | CHI | Matt | 100% | 2.0 | +9.6% | $+17 |
-| Chiefs | DEF | KC | free agent | 100% | 1.9 | +9.6% | $+17 |
-| Bengals | DEF | CIN | free agent | 99% | 2.0 | +9.6% | $+17 |
-| Bills | DEF | BUF | Ryan | 100% | 2.1 | +9.6% | $+17 |
-| Vikings | DEF | MIN | Johnny (playoff rival) | 98% | 1.9 | +9.5% | $+15 |
-| 49ers | DEF | SF | Ben | 100% | 2.0 | +10.1% | $+15 |
-| Kenneth Walker III | RB | KC | Ben | 100% | 1.9 | +10.1% | $+15 |
-| Jaguars | DEF | JAX | Johnny (playoff rival) | 100% | 2.1 | +9.4% | $+14 |
-| Broncos | DEF | DEN | Zach (playoff rival) | 100% | 2.0 | +6.4% | $+12 |
-| Christian McCaffrey | RB | SF | Johnny (playoff rival) | 100% | 2.0 | +7.4% | $+10 |
-| Joe Burrow | QB | CIN | Russ (playoff rival) | 99% | 2.0 | +4.0% | $+9 |
-| Brock Purdy | QB | SF | Matt | 100% | 2.0 | +4.1% | $+8 |
-| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 97% | 1.8 | +5.3% | $+7 |
-| Justin Jefferson | WR | MIN | Qasim | 98% | 1.9 | +5.8% | $+6 |
+| Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.1 | +9.4% | $+18 |
+| Kenneth Walker III | RB | KC | Ben | 100% | 1.9 | +11.8% | $+17 |
+| Justin Jefferson | WR | MIN | Qasim | 98% | 1.9 | +11.8% | $+17 |
+| 49ers | DEF | SF | Ben | 100% | 2.0 | +11.8% | $+17 |
+| Jaguars | DEF | JAX | Johnny (playoff rival) | 100% | 2.1 | +10.3% | $+16 |
+| Vikings | DEF | MIN | Johnny (playoff rival) | 98% | 1.9 | +10.1% | $+16 |
+| Bills | DEF | BUF | Ryan | 100% | 2.1 | +10.1% | $+15 |
+| Bengals | DEF | CIN | free agent | 99% | 2.0 | +10.1% | $+15 |
+| Chiefs | DEF | KC | free agent | 100% | 1.9 | +10.1% | $+15 |
+| Bears | DEF | CHI | Matt | 100% | 2.0 | +10.1% | $+15 |
+| Jaxon Smith-Njigba | WR | SEA | Zach (playoff rival) | 77% | 1.5 | +8.7% | $+14 |
+| Broncos | DEF | DEN | Zach (playoff rival) | 100% | 2.0 | +6.3% | $+13 |
+| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 97% | 1.8 | +7.4% | $+10 |
+| Tee Higgins | WR | CIN | Russ (playoff rival) | 99% | 2.0 | +8.1% | $+10 |
+| Will Reichard | K | MIN | Johnny (playoff rival) | 98% | 1.9 | +6.6% | $+9 |
 
 Known limits: the seeds are the most likely four in the most likely order; trades and waivers by other teams before Week 18 are not modeled; the league's injury replacement (next player on the depth chart) is not, so injured starters score 0 here.
