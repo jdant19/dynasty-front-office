@@ -1,6 +1,6 @@
 {
  "table": "transactions",
- "as_of": "2026-12-16T23:02:47+00:00",
+ "as_of": "2026-12-17T05:48:17+00:00",
  "rows": [
   {
    "id": "001dc00c-702e-4ece-b524-5dd7acc95662",
@@ -2373,6 +2373,24 @@
    "created_at": "2026-11-18T19:40:04.740168+00:00"
   },
   {
+   "id": "4d09c87d-0904-4784-9c43-9e7f600325fe",
+   "occurred_at": "2026-12-17T04:20:56.603343+00:00",
+   "type": "drop",
+   "player_id": "sl-2020",
+   "player_name": "Cairo Santos",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "K",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-17T04:20:56.603343+00:00"
+  },
+  {
    "id": "4d1afb15-fd73-48f8-9cd3-04babb94e04e",
    "occurred_at": "2026-08-17T13:04:28.707612+00:00",
    "type": "rookie_pick",
@@ -3095,6 +3113,24 @@
    },
    "source_id": null,
    "created_at": "2026-12-01T16:38:25.917358+00:00"
+  },
+  {
+   "id": "6605ee10-3b3d-42f7-9a09-dbbb8c8648d0",
+   "occurred_at": "2026-12-17T04:22:48.52628+00:00",
+   "type": "drop",
+   "player_id": "sl-11539",
+   "player_name": "Jake Bates",
+   "from_team_id": "team-2",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "K",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-17T04:22:48.52628+00:00"
   },
   {
    "id": "66a4d54c-6d25-42ab-a245-20da66c5562e",
@@ -4708,6 +4744,24 @@
    "created_at": "2026-11-11T21:58:32.973668+00:00"
   },
   {
+   "id": "97007bea-4557-401a-aef2-114624cda60f",
+   "occurred_at": "2026-12-17T04:20:49.468903+00:00",
+   "type": "drop",
+   "player_id": "sl-8135",
+   "player_name": "Treylon Burks",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "WR",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-17T04:20:49.468903+00:00"
+  },
+  {
    "id": "97156de4-0bbb-4172-b82e-53dd292a776b",
    "occurred_at": "2026-10-16T20:51:34.781328+00:00",
    "type": "fa_signing",
@@ -6107,6 +6161,25 @@
    "created_at": "2026-10-21T20:49:43.327103+00:00"
   },
   {
+   "id": "ca0fb90f-a64c-48eb-aa55-8835bb78c8c3",
+   "occurred_at": "2026-12-17T04:23:23.107942+00:00",
+   "type": "fa_signing",
+   "player_id": "def-GB",
+   "player_name": "Green Bay Packers D/ST",
+   "from_team_id": null,
+   "to_team_id": "team-2",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "DEF",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-17T04:23:23.107942+00:00"
+  },
+  {
    "id": "ca4af6f4-64f0-4c93-846d-0b2619155963",
    "occurred_at": "2026-11-13T21:39:42.072883+00:00",
    "type": "drop",
@@ -6123,6 +6196,25 @@
    },
    "source_id": null,
    "created_at": "2026-11-13T21:39:42.072883+00:00"
+  },
+  {
+   "id": "cab904c6-4c30-47be-9ec3-7bd14900672a",
+   "occurred_at": "2026-12-17T04:21:51.444057+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-9506",
+   "player_name": "Sean Tucker",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "RB",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-17T04:21:51.444057+00:00"
   },
   {
    "id": "cb49fbce-2074-4aaa-8cee-11eed25c044d",
@@ -6360,6 +6452,25 @@
    },
    "source_id": null,
    "created_at": "2026-12-07T22:47:34.414348+00:00"
+  },
+  {
+   "id": "d4c8def4-7eb9-4c7e-b8c6-2c0bf02559eb",
+   "occurred_at": "2026-12-17T04:23:29.574799+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-13545",
+   "player_name": "Trey Smack",
+   "from_team_id": null,
+   "to_team_id": "team-2",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "K",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-17T04:23:29.574799+00:00"
   },
   {
    "id": "d5a7cee5-ffc5-47a1-9408-f3793a833364",
@@ -7243,6 +7354,25 @@
    "created_at": "2026-10-16T15:48:25.37615+00:00"
   },
   {
+   "id": "efe13086-8744-4696-b0c4-20b60d155387",
+   "occurred_at": "2026-12-17T04:22:09.063066+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-5119",
+   "player_name": "Jason Sanders",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "K",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-17T04:22:09.063066+00:00"
+  },
+  {
    "id": "f03e26bb-65a6-4d43-ad91-eb3fa4bec388",
    "occurred_at": "2026-10-30T16:45:46.817848+00:00",
    "type": "drop",
@@ -7618,6 +7748,24 @@
    "created_at": "2026-10-16T01:53:18.04198+00:00"
   },
   {
+   "id": "f9da7875-3711-4bbc-a752-8ee52932925d",
+   "occurred_at": "2026-12-17T04:20:04.053444+00:00",
+   "type": "drop",
+   "player_id": "sl-4147",
+   "player_name": "Samaje Perine",
+   "from_team_id": "team-5",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "RB",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-17T04:20:04.053444+00:00"
+  },
+  {
    "id": "fa53c07b-8ff3-45a5-80e5-fed5fc4fd65e",
    "occurred_at": "2026-11-01T03:44:45.2636+00:00",
    "type": "fa_signing",
@@ -7691,6 +7839,24 @@
    },
    "source_id": null,
    "created_at": "2026-10-16T01:53:52.078928+00:00"
+  },
+  {
+   "id": "fc81760b-dffb-4537-9845-f691833b1855",
+   "occurred_at": "2026-12-17T04:22:35.787964+00:00",
+   "type": "drop",
+   "player_id": "def-DET",
+   "player_name": "Detroit Lions D/ST",
+   "from_team_id": "team-2",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "DEF",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-17T04:22:35.787964+00:00"
   },
   {
    "id": "fd749ea7-0087-49ce-8f1f-ea6a0237d663",
