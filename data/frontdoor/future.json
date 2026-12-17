@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-16T21:46:16+00:00",
+ "made_at": "2026-12-17T12:47:08+00:00",
  "years": [
   {
    "season": 2027,
@@ -283,7 +283,7 @@
    "pts2027": 87
   },
   {
-   "player": "Cairo Santos",
+   "player": "Jason Sanders",
    "pos": "K",
    "s2026": 1,
    "slot": "BN",
@@ -322,8 +322,8 @@
    "pts2027": 252
   },
   {
-   "player": "Treylon Burks",
-   "pos": "WR",
+   "player": "Sean Tucker",
+   "pos": "RB",
    "s2026": 1,
    "slot": "BN",
    "s2027": 0,
@@ -332,7 +332,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 59
+   "pts2027": null
   }
  ],
  "offseason": {
@@ -408,8 +408,8 @@
    "year": 2027,
    "round": 2,
    "original": "Max",
-   "slot": 3.9,
-   "overall": 13.9,
+   "slot": 4.0,
+   "overall": 14.0,
    "tier": "10-30",
    "points": 44
   },
