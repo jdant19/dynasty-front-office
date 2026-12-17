@@ -382,8 +382,14 @@ def apply_week(wk: pd.DataFrame, st: pd.DataFrame, ranks: pd.DataFrame | None = 
     mid, low, high = (wk[c].to_numpy(float) for c in ("proj", "low", "high"))
     miss = 1 - p
     def mix(a):
-        inside = (a - miss) / np.maximum(p, 1e-9)
-        return np.where(a <= miss, 0.0, _quantile(inside, mid, low, high))
+        # quantile a of: 0 with chance `miss`, else his if-plays range. That range can dip below 0 (a QB's
+        # 10th percentile), so the mixture's CDF is p*F(x) below 0 and miss + p*F(x) from 0 up: the answer
+        # is F's quantile at (a - miss)/p when that is >= 0, F's at a/p when that is < 0, else the 0 atom
+        # (2026-12-17: Lawrence at a 10.8% chance got a 90th percentile of -0.5 under an 89% chance of 0).
+        pp = np.maximum(p, 1e-9)
+        upper = _quantile((a - miss) / pp, mid, low, high)
+        lower = _quantile(np.minimum(a / pp, 1.0), mid, low, high)
+        return np.where((a > miss) & (upper >= 0), upper, np.where((a < pp) & (lower < 0), lower, 0.0))
     wk["proj_if_plays"] = mid
     wk["play_prob"] = np.round(p, 3)
     wk["proj"] = p * mid

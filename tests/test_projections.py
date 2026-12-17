@@ -67,9 +67,12 @@ def test_rookie_blend_beats_both_inputs():
 def test_current_outputs_are_stamped_and_sane():
     w = _csv("proj_week.csv")
     assert w.stats_as_of.notna().all() and w.made_at.notna().all()
-    # under a 10% chance of playing the 90th percentile is 0 while the mean is not (rank_play.py)
-    likely = w.play_prob >= 0.1 if "play_prob" in w else True
-    assert (w.low <= w.proj).all() and (w.proj <= w.high)[likely].all()
+    # the mean can sit above the 90th percentile only when that percentile is the 0 of not playing (a 10% chance
+    # needs a range with no mass at or below 0; Lawrence 2026-12-17 had ~7% there), and no percentile of a player
+    # who may not play goes below that 0 atom (injury.apply_week)
+    doubt = w.play_prob < 1 if "play_prob" in w else pd.Series(False, index=w.index)
+    assert (w.low <= w.proj).all() and ((w.proj <= w.high) | (doubt & (w.high == 0))).all()
+    assert (w.high[doubt] >= 0).all()
     assert (w.loc[w.bye, "proj"] == 0).all()
     # guard against a degenerate range model (all lows at 0 once happened via early stopping)
     if w.fp_rank.notna().any():

@@ -74,3 +74,28 @@ def test_live_files_respect_status():
     r = pd.read_csv(PROCESSED / "proj_ros.csv").set_index("player_id")
     ir = w[w.injury_status.eq("IR")].player_id
     assert (r.loc[r.index.intersection(ir), "availability"] < 0.5).all()
+
+
+def test_mixture_range_respects_the_zero_atom_when_the_range_dips_below_zero():
+    # 2026-12-17: Lawrence, ~11% to play, if-plays range -2..10: the 90th percentile came out -0.5, below the
+    # 89% chance of exactly 0. The mixture's percentiles must never sit below 0 while 0 carries that much mass.
+    from scipy.stats import norm
+    wk = pd.DataFrame(dict(player_id=["a"], pos=["QB"], proj=[3.8], low=[-2.0], high=[10.0], bye=[False]))
+    st = pd.DataFrame(dict(status=["Questionable"], practice=["dnp"], source="league site",
+                           missed_before=0, ir_games=[0]), index=["a"])
+    import numpy as np
+    for p in (0.108, 0.5, 0.95):
+        mid, low, high, miss = 3.8, -2.0, 10.0, 1 - p
+        def cdf(x):   # the mixture's CDF, from the same range model
+            z = norm.ppf(0.9)
+            f = norm.cdf(np.where(x >= mid, (x - mid) / (high - mid), (x - mid) / (mid - low)) * z)
+            return p * f + (miss if x >= 0 else 0.0)
+        orig = injury.play_prob
+        injury.play_prob = lambda *a, **k: np.array([p])
+        try:
+            out = injury.apply_week(wk, st).iloc[0]
+        finally:
+            injury.play_prob = orig
+        for a, x in ((0.1, out.low), (0.9, out.high)):
+            assert cdf(x) >= a - 1e-6 and cdf(x - 1e-6) <= a + 1e-6, (p, a, x)
+        assert out.high >= 0
