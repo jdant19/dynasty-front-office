@@ -1,6 +1,6 @@
 {
  "table": "team_lineups",
- "as_of": "2026-12-17T21:42:24+00:00",
+ "as_of": "2026-12-17T23:52:22+00:00",
  "rows": [
   {
    "id": "0009e24d-af7f-4e3e-b262-abb4c8384ac4",
@@ -141,8 +141,8 @@
    "id": "15106778-53ce-422c-8b6f-baf3e16d2c99",
    "team_id": "team-9",
    "player_id": "sl-13346",
-   "slot": "IR",
-   "slot_index": 1,
+   "slot": "BN",
+   "slot_index": 7,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-08-23T20:41:57.414191+00:00"
   },
@@ -478,6 +478,15 @@
    "slot_index": 4,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-10-22T03:36:08.509212+00:00"
+  },
+  {
+   "id": "3e1ae58e-1664-4d44-bb38-7770ce0ae258",
+   "team_id": "team-2",
+   "player_id": "def-GB",
+   "slot": "BN",
+   "slot_index": 2,
+   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
+   "updated_at": "2026-12-17T23:29:14.953829+00:00"
   },
   {
    "id": "3f6223e5-4463-479f-822a-2a2980efaa10",
@@ -1864,6 +1873,15 @@
    "slot_index": 11,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-08-23T20:41:31.602378+00:00"
+  },
+  {
+   "id": "f7c151bd-ec06-456d-8e10-9b26f15c249c",
+   "team_id": "team-2",
+   "player_id": "sl-13545",
+   "slot": "BN",
+   "slot_index": 6,
+   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
+   "updated_at": "2026-12-17T23:29:14.953829+00:00"
   },
   {
    "id": "f7e75615-c472-41b5-8600-ee55489b610b",
