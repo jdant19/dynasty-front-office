@@ -1,6 +1,6 @@
 # Roster spots, Week 15 (Jordan)
 
-Rosters as of 2026-12-17T12:41:58+00:00.
+Rosters as of 2026-12-17T15:03:25+00:00.
 
 - Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.15).
 - Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.1 (vs 4.6 usually; your next-best fill 6.8). Rest of season he adds 0.7 lineup points ($0.76); on Qasim's roster.
