@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-17T21:48:11+00:00",
+ "made_at": "2026-12-17T23:57:46+00:00",
  "week": 15,
  "decisions": [
   {
@@ -11,8 +11,8 @@
    "value": "win probability 72%",
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
-   "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank rose 61 places since last week), Parker Washington (FantasyPros rank rose 40 places since last week), Sean Tucker (FantasyPros rank rose 37 places since last week), Bucky Irving (FantasyPros rank fell 68 places since last week), Sione Vaki (FantasyPros rank fell 41 places since last week), Ollie Gordon II (FantasyPros rank fell 30 places since last week)",
-   "made_at": "2026-12-17T21:45:32+00:00",
+   "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank rose 61 places since last week), Parker Washington (FantasyPros rank rose 38 places since last week), Sean Tucker (FantasyPros rank rose 39 places since last week), Bucky Irving (FantasyPros rank fell 73 places since last week), Sione Vaki (FantasyPros rank fell 41 places since last week), Ollie Gordon II (FantasyPros rank fell 26 places since last week)",
+   "made_at": "2026-12-17T23:56:25+00:00",
    "headline": "Win chance 72%",
    "detail": {
     "type": "lineup",
@@ -29,7 +29,7 @@
       "pos": "QB",
       "team": "GB",
       "opp": "MIA",
-      "proj": 20.3,
+      "proj": 20.4,
       "low": 9.8,
       "high": 30.7,
       "inj": "",
@@ -43,7 +43,7 @@
       "pos": "RB",
       "team": "CAR",
       "opp": "CIN",
-      "proj": 17.9,
+      "proj": 18.0,
       "low": 6.4,
       "high": 28.4,
       "inj": "",
@@ -71,7 +71,7 @@
       "pos": "WR",
       "team": "CIN",
       "opp": "CAR",
-      "proj": 16.0,
+      "proj": 16.1,
       "low": 4.9,
       "high": 26.3,
       "inj": "",
@@ -85,7 +85,7 @@
       "pos": "WR",
       "team": "DAL",
       "opp": "LA",
-      "proj": 15.1,
+      "proj": 15.3,
       "low": 4.9,
       "high": 26.3,
       "inj": "",
@@ -99,13 +99,13 @@
       "pos": "WR",
       "team": "JAX",
       "opp": "HOU",
-      "proj": 8.7,
+      "proj": 8.4,
       "low": 0.0,
-      "high": 19.4,
+      "high": 19.2,
       "inj": "Questionable",
       "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "WR17"
+      "fp": "WR19"
      },
      {
       "slot": "TE",
@@ -113,9 +113,9 @@
       "pos": "TE",
       "team": "SF",
       "opp": "LAC",
-      "proj": 10.2,
+      "proj": 10.3,
       "low": 3.0,
-      "high": 20.2,
+      "high": 20.3,
       "inj": "",
       "played": false,
       "kickoff": "Thu 7:15pm",
@@ -127,13 +127,13 @@
       "pos": "RB",
       "team": "TB",
       "opp": "NO",
-      "proj": 11.0,
+      "proj": 11.1,
       "low": 1.0,
-      "high": 25.8,
+      "high": 26.3,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "RB24"
+      "fp": "RB22"
      },
      {
       "slot": "K",
@@ -141,9 +141,9 @@
       "pos": "K",
       "team": "NYJ",
       "opp": "ARI",
-      "proj": 8.9,
+      "proj": 9.0,
       "low": 4.0,
-      "high": 15.4,
+      "high": 15.5,
       "inj": "",
       "played": false,
       "kickoff": "Sun 3:05pm",
@@ -156,7 +156,7 @@
       "team": "TB",
       "opp": "NO",
       "proj": 7.5,
-      "low": 2.5,
+      "low": 2.6,
       "high": 16.1,
       "inj": "",
       "played": false,
@@ -173,20 +173,20 @@
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
    "recommendation": "add Chiefs, drop Buccaneers",
-   "value": "+0.5 pts, $0.60",
+   "value": "+0.6 pts, $0.72",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-17T21:42:24+00:00",
+   "made_at": "2026-12-17T23:52:22+00:00",
    "headline": "Add Chiefs, drop Buccaneers",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.10).",
-     "Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.2 (vs 4.7 usually; your next-best fill 6.6). Rest of season he adds 0.8 lineup points ($0.90); on Qasim's roster.",
-     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 8.5 (vs 2.2 usually; your next-best fill 6.6). Rest of season he adds 1.3 lineup points ($1.58); on your roster.",
-     "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 10.3 (vs 6.6 usually; your next-best fill 6.5). Rest of season he adds 5.7 lineup points ($6.91); on your roster."
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.98).",
+     "Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.1 (vs 4.6 usually; your next-best fill 6.7). Rest of season he adds 0.7 lineup points ($0.86); on Qasim's roster.",
+     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 8.5 (vs 2.2 usually; your next-best fill 6.7). Rest of season he adds 1.3 lineup points ($1.51); on your roster.",
+     "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 10.3 (vs 6.6 usually; your next-best fill 6.7). Rest of season he adds 5.4 lineup points ($6.48); on your roster."
     ],
     "rows": [
      {
@@ -194,8 +194,8 @@
       "add_pos": "DEF",
       "drop": "Buccaneers",
       "drop_pos": "DEF",
-      "pts": 0.5,
-      "net": 0.6,
+      "pts": 0.6,
+      "net": 0.72,
       "before": "Sun 12:00pm"
      }
     ]
@@ -518,7 +518,7 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-17T21:42:24+00:00",
+   "as_of": "2026-12-17T23:52:22+00:00",
    "age_hours": 0.1,
    "limit": "24h",
    "stale": false
@@ -533,15 +533,15 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-17T17:11:18+00:00",
-   "age_hours": 4.6,
+   "as_of": "2026-12-17T23:54:29+00:00",
+   "age_hours": 0.1,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 15 (scraped 2026-12-17)",
-   "age_hours": 21.8,
+   "age_hours": 24.0,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -549,7 +549,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-17T21:46:43+00:00",
-   "age_hours": 0.0,
+   "age_hours": 2.2,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -780,7 +780,7 @@
     "note": "Puka Nacua, Davante Adams, Jayden Reed"
    }
   ],
-  "made_at": "2026-12-17T21:45:37+00:00",
+  "made_at": "2026-12-17T23:56:33+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
