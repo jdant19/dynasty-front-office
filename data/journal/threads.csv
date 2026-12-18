@@ -886,3 +886,12 @@ Later weeks: healthy if he plays this week, else the usual return curve, so they
 The lineup had been skipping these players as ""Out""; it now starts them at their chance of playing. Gibbs: 13.2 expected (0-27 range) vs Fannin 8.1.
 
 Source: projections/rank_play.py (params_rank_play.csv, val_rank_play.md, fit 2026-12-15), ecr_weekly_recent.csv / FantasyPros read 2026-12-15 22:51 UTC, decide_lineup_w15 / decide_bench_w15 (projections 2026-12-16 05:46 UTC); docs/decisions.md 2026-12-15; commit e340cf8. The page's cards refresh at the 6:41am sync.",2026-12-16T06:05:00Z,answered
+waivers-15@2026-12-17T23:50:18.295Z@you,waivers-15,you,Is there someone else I should drop for the Chiefs so I can keep the Bucs for their advantageous matchups the next few weeks?,2026-12-17T23:50:18.295Z,answered
+waivers-15@2026-12-17T23:50:30.190Z@claude,waivers-15,claude,"**Probably not. The Chiefs add is worth only $0.60 to you (waiver card, +0.5 pts), and I don't see a drop that costs less than that.**
+
+- **Bucs matchups:** I have no defense matchup or projection data beyond this week's card, so I can't say whether the Bucs' next few weeks beat a streamed defense. P10 treats defenses as weekly streams, so I'd put little value on holding one.
+- **Wan'Dale Robinson:** He is the only roster spot the data flags as dead weight. He's on IR, not expected back, and takes an active spot because IR is full, with -8 lineup points of surplus in 2027-29. But the waiver card says no free agent beats keeping him (best swap nets -$2.10), and his drop's dead-cap hit isn't in my data. You're already $15 over the cap, so check that before cutting anyone.
+- **Everyone else:** Cutting a useful player, such as one of the backups (Sean Tucker adds $6.91, Sione Vaki $1.58), costs far more than $0.60.
+- **Whether you need the Chiefs:** If the Bucs are the better multi-week hold, skipping the claim costs you at most $0.60. It's a small decision either way.
+
+Evaluating a different drop, or the Bucs' schedule, needs data I don't have (their matchups, the cap hit of any cut). Use ""Send to the sync for a full re-check"" if you want it priced.",2026-12-17T23:50:30.190Z,answered
