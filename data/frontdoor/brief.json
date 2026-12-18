@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-18T12:50:44+00:00",
+ "made_at": "2026-12-18T16:44:45+00:00",
  "week": 15,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
    "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank rose 61 places since last week), Parker Washington (FantasyPros rank rose 37 places since last week), Sean Tucker (FantasyPros rank rose 42 places since last week), Bucky Irving (FantasyPros rank fell 80 places since last week), Sione Vaki (FantasyPros rank fell 43 places since last week), Ollie Gordon II (FantasyPros rank fell 22 places since last week)",
-   "made_at": "2026-12-18T12:46:23+00:00",
+   "made_at": "2026-12-18T16:43:11+00:00",
    "headline": "Win chance 77%",
    "detail": {
     "type": "lineup",
@@ -176,7 +176,7 @@
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-18T12:42:03+00:00",
+   "made_at": "2026-12-18T14:59:42+00:00",
    "headline": "Add Emanuel Wilson, drop Xavier Hutchinson",
    "detail": {
     "type": "waivers",
@@ -526,8 +526,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-18T12:42:03+00:00",
-   "age_hours": 0.1,
+   "as_of": "2026-12-18T14:59:42+00:00",
+   "age_hours": 1.8,
    "limit": "24h",
    "stale": false
   },
@@ -542,14 +542,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-18T12:44:56+00:00",
-   "age_hours": 0.1,
+   "age_hours": 4.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 15 (scraped 2026-12-18)",
-   "age_hours": 12.8,
+   "age_hours": 16.7,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -557,7 +557,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-18T12:48:39+00:00",
-   "age_hours": 0.0,
+   "age_hours": 3.9,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -788,11 +788,11 @@
     "note": "Puka Nacua, Davante Adams, Jayden Reed"
    }
   ],
-  "made_at": "2026-12-18T12:46:28+00:00",
+  "made_at": "2026-12-18T16:43:16+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-18T12:48:37+00:00",
+  "made_at": "2026-12-18T16:44:44+00:00",
   "weeks_left": [
    15,
    16,
@@ -1921,7 +1921,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-18T12:48:38+00:00",
+  "made_at": "2026-12-18T16:44:44+00:00",
   "years": [
    {
     "season": 2027,
