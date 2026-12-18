@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-18T21:47:19+00:00",
+ "made_at": "2026-12-18T21:48:55+00:00",
  "week": 15,
  "decisions": [
   {
@@ -322,10 +322,10 @@
   "mean_wins": 14.0,
   "stance": "push",
   "moved": {
-   "since": "2026-12-15",
-   "p_first": -0.151,
-   "p_title": -0.068,
-   "payout": -43
+   "since": "2026-12-17",
+   "p_first": 0.021,
+   "p_title": -0.018,
+   "payout": 3
   },
   "league": [
    {
@@ -437,68 +437,68 @@
  },
  "market": [
   {
-   "player": "Kenneth Walker III",
-   "owner": "Ben",
-   "pos": "RB",
-   "gain": 33.1,
-   "salary": 67,
-   "rental": false
-  },
-  {
    "player": "Justin Jefferson",
    "owner": "Qasim",
    "pos": "WR",
-   "gain": 20.5,
+   "gain": 20.4,
    "salary": 92,
    "rental": false
   },
   {
-   "player": "Jonah Coleman",
+   "player": "Kenneth Walker III",
    "owner": "Ben",
    "pos": "RB",
-   "gain": 16.4,
-   "salary": 3,
+   "gain": 15.2,
+   "salary": 67,
    "rental": false
   },
   {
-   "player": "Zach Charbonnet",
-   "owner": "Qasim",
-   "pos": "RB",
-   "gain": 15.6,
-   "salary": 8,
-   "rental": false
-  },
-  {
-   "player": "Chase Brown",
-   "owner": "Max",
-   "pos": "RB",
-   "gain": 14.5,
-   "salary": 4,
-   "rental": false
-  },
-  {
-   "player": "Ashton Jeanty",
-   "owner": "Max",
-   "pos": "RB",
-   "gain": 14.4,
-   "salary": 6,
-   "rental": false
-  },
-  {
-   "player": "Derrick Henry",
+   "player": "George Pickens",
    "owner": "Ryan",
-   "pos": "RB",
-   "gain": 13.5,
-   "salary": 33,
+   "pos": "WR",
+   "gain": 12.9,
+   "salary": 71,
    "rental": false
   },
   {
    "player": "Chris Olave",
    "owner": "Max",
    "pos": "WR",
-   "gain": 13.0,
+   "gain": 12.9,
    "salary": 15,
    "rental": false
+  },
+  {
+   "player": "Carnell Tate",
+   "owner": "Ryan",
+   "pos": "WR",
+   "gain": 11.6,
+   "salary": 5,
+   "rental": false
+  },
+  {
+   "player": "Nico Collins",
+   "owner": "Max",
+   "pos": "WR",
+   "gain": 10.5,
+   "salary": 91,
+   "rental": true
+  },
+  {
+   "player": "Rome Odunze",
+   "owner": "Ryan",
+   "pos": "WR",
+   "gain": 8.7,
+   "salary": 7,
+   "rental": false
+  },
+  {
+   "player": "DeVonta Smith",
+   "owner": "Ryan",
+   "pos": "WR",
+   "gain": 8.7,
+   "salary": 51,
+   "rental": true
   }
  ],
  "questions": [
@@ -533,7 +533,7 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-18T12:44:56+00:00",
-   "age_hours": 9.0,
+   "age_hours": 9.1,
    "limit": "36h",
    "stale": false
   },
@@ -547,8 +547,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-18T16:44:45+00:00",
-   "age_hours": 5.0,
+   "as_of": "2026-12-18T21:47:19+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -783,7 +783,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-18T21:47:18+00:00",
+  "made_at": "2026-12-18T21:48:51+00:00",
   "weeks_left": [
    15,
    16,
@@ -1904,6 +1904,13 @@
      "p_first": 0.778,
      "p_title": 0.358,
      "exp_payout": 453
+    },
+    {
+     "at": "2026-12-18T21:48",
+     "week": 15,
+     "p_first": 0.799,
+     "p_title": 0.34,
+     "exp_payout": 456
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1912,7 +1919,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-18T21:47:19+00:00",
+  "made_at": "2026-12-18T21:48:52+00:00",
   "years": [
    {
     "season": 2027,
