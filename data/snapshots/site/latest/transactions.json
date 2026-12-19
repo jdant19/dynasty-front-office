@@ -1,6 +1,6 @@
 {
  "table": "transactions",
- "as_of": "2026-12-18T21:42:21+00:00",
+ "as_of": "2026-12-19T05:06:53+00:00",
  "rows": [
   {
    "id": "001dc00c-702e-4ece-b524-5dd7acc95662",
@@ -1769,6 +1769,24 @@
    "created_at": "2026-10-16T20:53:03.679274+00:00"
   },
   {
+   "id": "336d2913-b4b3-47ea-a059-1c06a39da2e0",
+   "occurred_at": "2026-12-18T22:50:59.103097+00:00",
+   "type": "drop",
+   "player_id": "sl-7922",
+   "player_name": "Riley Patterson",
+   "from_team_id": "team-9",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "K",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-18T22:50:59.103097+00:00"
+  },
+  {
    "id": "33a7721d-d7ca-409b-8059-f92f0cb5c4e0",
    "occurred_at": "2026-11-24T03:22:28.893661+00:00",
    "type": "fa_signing",
@@ -2585,6 +2603,25 @@
    },
    "source_id": null,
    "created_at": "2026-10-16T15:48:47.669363+00:00"
+  },
+  {
+   "id": "5462f529-d7ca-4215-aa3b-09f90d352dd2",
+   "occurred_at": "2026-12-18T22:49:47.36256+00:00",
+   "type": "fa_signing",
+   "player_id": "def-NYJ",
+   "player_name": "New York Jets D/ST",
+   "from_team_id": null,
+   "to_team_id": "team-1",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "DEF",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-18T22:49:47.36256+00:00"
   },
   {
    "id": "560a7725-0ca8-471a-8efd-96672a752027",
@@ -4196,6 +4233,25 @@
    "created_at": "2026-08-05T21:33:26.453873+00:00"
   },
   {
+   "id": "87f4d092-2273-4903-a6ab-c937c7d6a613",
+   "occurred_at": "2026-12-18T22:58:17.955663+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-13670",
+   "player_name": "Harrison Wallace",
+   "from_team_id": null,
+   "to_team_id": "team-5",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "WR",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-18T22:58:17.955663+00:00"
+  },
+  {
    "id": "8803ece1-0038-493d-9ff6-ba177fef3cd9",
    "occurred_at": "2026-11-12T00:58:52.456289+00:00",
    "type": "trade",
@@ -4228,6 +4284,24 @@
    },
    "source_id": null,
    "created_at": "2026-10-21T20:50:49.082096+00:00"
+  },
+  {
+   "id": "8a922b06-d660-4479-86be-ead49b617a2d",
+   "occurred_at": "2026-12-18T22:50:12.688369+00:00",
+   "type": "drop",
+   "player_id": "def-JAX",
+   "player_name": "Jacksonville Jaguars D/ST",
+   "from_team_id": "team-1",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "DEF",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-18T22:50:12.688369+00:00"
   },
   {
    "id": "8bfcabcc-ab78-4e6a-a3d1-870c64fc2a30",
@@ -4779,6 +4853,25 @@
    },
    "source_id": null,
    "created_at": "2026-10-16T20:51:34.781328+00:00"
+  },
+  {
+   "id": "97319942-b20f-40ad-bccc-a7d82d07f980",
+   "occurred_at": "2026-12-18T22:50:43.512061+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-9229",
+   "player_name": "Anthony Richardson",
+   "from_team_id": null,
+   "to_team_id": "team-1",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "QB",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-18T22:50:43.512061+00:00"
   },
   {
    "id": "98ee89e1-a84b-4254-b731-1b97f902389e",
@@ -7246,6 +7339,24 @@
    "created_at": "2026-11-08T06:07:53.316812+00:00"
   },
   {
+   "id": "ec5658c7-528e-4820-93e6-e11576015d23",
+   "occurred_at": "2026-12-18T22:48:24.360847+00:00",
+   "type": "drop",
+   "player_id": "sl-13394",
+   "player_name": "Josh Cameron",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "WR",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-18T22:48:24.360847+00:00"
+  },
+  {
    "id": "ec729ed7-2a76-4501-834e-08a855fbb402",
    "occurred_at": "2026-10-16T01:44:44.625277+00:00",
    "type": "fa_signing",
@@ -7857,6 +7968,25 @@
    },
    "source_id": null,
    "created_at": "2026-12-17T04:22:35.787964+00:00"
+  },
+  {
+   "id": "fd00a954-857c-4789-9895-e52b7d29bf76",
+   "occurred_at": "2026-12-18T22:48:49.608171+00:00",
+   "type": "fa_signing",
+   "player_id": "def-KC",
+   "player_name": "Kansas City Chiefs D/ST",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "DEF",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-18T22:48:49.608171+00:00"
   },
   {
    "id": "fd749ea7-0087-49ce-8f1f-ea6a0237d663",
