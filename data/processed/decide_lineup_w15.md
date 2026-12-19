@@ -1,6 +1,6 @@
 # Start/sit, Week 15 vs Johnny
 
-Projections made 2026-12-19T12:45:28+00:00 (stats through 2026-12-19T12:44:47+00:00).
+Projections made 2026-12-19T15:49:55+00:00 (stats through 2026-12-19T12:44:47+00:00).
 Win probability 76%: our median 138.1 (sd 23.0) vs Johnny 116.8 (sd 19.4).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
