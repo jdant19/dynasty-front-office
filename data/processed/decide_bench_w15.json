@@ -5,21 +5,21 @@
   {
    "kind": "dead",
    "player": "Bucky Irving",
-   "text": "Bucky Irving (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-61.64).",
+   "text": "Bucky Irving (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-61.66).",
    "back": 17,
    "later": 107.0
   },
   {
    "kind": "dead",
    "player": "Sione Vaki",
-   "text": "Sione Vaki (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Emanuel Wilson (RB), net $+0.54.",
+   "text": "Sione Vaki (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Emanuel Wilson (RB), net $+0.52.",
    "back": 17,
    "later": 0.0
   },
   {
    "kind": "dead",
    "player": "Wan'Dale Robinson",
-   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.16).",
+   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.18).",
    "back": null,
    "later": -7.5
   },
@@ -48,6 +48,6 @@
    "holder": "Jordan"
   }
  ],
- "made_at": "2026-12-19T21:46:51+00:00",
- "rosters_as_of": "2026-12-19T21:42:10+00:00"
+ "made_at": "2026-12-19T23:55:34+00:00",
+ "rosters_as_of": "2026-12-19T23:51:56+00:00"
 }
