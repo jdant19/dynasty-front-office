@@ -10,7 +10,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      # GitHub's runner image lists a Microsoft package source that started refusing (403, 2026-12-20); an
+      # update error from a source we don't use must not stop the tests
+      - run: (sudo apt-get update -q || true) && sudo apt-get install -y -q poppler-utils
       - run: pip install -r requirements.txt
       - name: Rebuild history tables and fail if they changed unexpectedly
         run: |
