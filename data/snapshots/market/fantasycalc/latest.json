@@ -1,7 +1,7 @@
 {
  "source": "fantasycalc",
  "url": "https://api.fantasycalc.com/values/current?isDynasty=true&numQbs=1&numTeams=10&ppr=0.5",
- "as_of": "2026-12-20T16:20:02+00:00",
+ "as_of": "2026-12-20T17:07:09+00:00",
  "data": [
   {
    "player": {
@@ -418,7 +418,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 6,
+   "maybeTier": 7,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0087,
    "maybeRosterPercent": 0.9994
@@ -460,7 +460,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 6,
+   "maybeTier": 7,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0265,
    "maybeRosterPercent": 0.9973
@@ -502,7 +502,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 7,
+   "maybeTier": 8,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0056,
    "maybeRosterPercent": 0.9992
@@ -544,7 +544,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 7,
+   "maybeTier": 8,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0124,
    "maybeRosterPercent": 0.9991
@@ -586,7 +586,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 7,
+   "maybeTier": 8,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0083,
    "maybeRosterPercent": 0.9982
@@ -628,7 +628,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 8,
+   "maybeTier": 9,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0071,
    "maybeRosterPercent": 0.9986
@@ -670,7 +670,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 8,
+   "maybeTier": 9,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0108,
    "maybeRosterPercent": 0.9964
@@ -712,7 +712,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 9,
+   "maybeTier": 10,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.01,
    "maybeRosterPercent": 0.9988
@@ -754,7 +754,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 9,
+   "maybeTier": 10,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0103,
    "maybeRosterPercent": 1.0
@@ -792,7 +792,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 10,
+   "maybeTier": 11,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -834,7 +834,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 10,
+   "maybeTier": 11,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0174,
    "maybeRosterPercent": 0.9988
@@ -876,7 +876,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 10,
+   "maybeTier": 11,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0083,
    "maybeRosterPercent": 0.999
@@ -918,7 +918,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 11,
+   "maybeTier": 12,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0164,
    "maybeRosterPercent": 0.9993
@@ -960,7 +960,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 11,
+   "maybeTier": 12,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.019,
    "maybeRosterPercent": 0.9972
@@ -1632,7 +1632,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 14,
+   "maybeTier": 15,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0055,
    "maybeRosterPercent": 0.9953
@@ -1674,7 +1674,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 14,
+   "maybeTier": 15,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0112,
    "maybeRosterPercent": 0.9959
@@ -1716,7 +1716,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 14,
+   "maybeTier": 15,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.013,
    "maybeRosterPercent": 0.9989
@@ -1758,7 +1758,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 15,
+   "maybeTier": 16,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0111,
    "maybeRosterPercent": 0.9942
@@ -1800,7 +1800,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 15,
+   "maybeTier": 16,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0119,
    "maybeRosterPercent": 0.9948
@@ -1842,7 +1842,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 15,
+   "maybeTier": 16,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0107,
    "maybeRosterPercent": 0.9949
@@ -1880,7 +1880,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 15,
+   "maybeTier": 16,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -1922,7 +1922,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 15,
+   "maybeTier": 16,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0134,
    "maybeRosterPercent": 0.997
@@ -1964,7 +1964,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 15,
+   "maybeTier": 16,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.015,
    "maybeRosterPercent": 0.9944
@@ -2006,7 +2006,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 15,
+   "maybeTier": 16,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0203,
    "maybeRosterPercent": 0.9905
@@ -2048,7 +2048,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 16,
+   "maybeTier": 17,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0104,
    "maybeRosterPercent": 0.9965
@@ -2090,7 +2090,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 16,
+   "maybeTier": 17,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0098,
    "maybeRosterPercent": 0.9924
@@ -2132,7 +2132,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 16,
+   "maybeTier": 17,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.012,
    "maybeRosterPercent": 0.9971
@@ -2174,7 +2174,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 16,
+   "maybeTier": 17,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0131,
    "maybeRosterPercent": 0.9979
@@ -2216,7 +2216,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 16,
+   "maybeTier": 17,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0178,
    "maybeRosterPercent": 0.9986
@@ -2258,7 +2258,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 16,
+   "maybeTier": 17,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0188,
    "maybeRosterPercent": 0.9864
@@ -2300,7 +2300,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 16,
+   "maybeTier": 17,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0104,
    "maybeRosterPercent": 0.9966
@@ -2342,7 +2342,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0089,
    "maybeRosterPercent": 0.9946
@@ -2384,7 +2384,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0117,
    "maybeRosterPercent": 0.9954
@@ -2422,7 +2422,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -2464,7 +2464,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0057,
    "maybeRosterPercent": 0.994
@@ -2506,7 +2506,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.012,
    "maybeRosterPercent": 0.9982
@@ -2548,7 +2548,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0149,
    "maybeRosterPercent": 0.9955
@@ -2590,7 +2590,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0101,
    "maybeRosterPercent": 0.9966
@@ -2632,7 +2632,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0074,
    "maybeRosterPercent": 0.9889
@@ -2674,7 +2674,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.013,
    "maybeRosterPercent": 0.9917
@@ -2716,7 +2716,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0354,
    "maybeRosterPercent": 0.9989
@@ -2758,7 +2758,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 17,
+   "maybeTier": 18,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0134,
    "maybeRosterPercent": 0.9954
@@ -2800,7 +2800,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0304,
    "maybeRosterPercent": 0.9943
@@ -2842,7 +2842,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0063,
    "maybeRosterPercent": 0.9879
@@ -2884,7 +2884,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.009,
    "maybeRosterPercent": 0.9972
@@ -2926,7 +2926,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0129,
    "maybeRosterPercent": 0.9975
@@ -2964,7 +2964,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -3006,7 +3006,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0138,
    "maybeRosterPercent": 0.9929
@@ -3048,7 +3048,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0156,
    "maybeRosterPercent": 0.9971
@@ -3086,7 +3086,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0115,
    "maybeRosterPercent": 0.9969
@@ -3128,7 +3128,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0379,
    "maybeRosterPercent": 0.9919
@@ -3170,7 +3170,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0078,
    "maybeRosterPercent": 0.9939
@@ -3212,7 +3212,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 18,
+   "maybeTier": 19,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0119,
    "maybeRosterPercent": 0.9971
@@ -3254,7 +3254,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 19,
+   "maybeTier": 20,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0131,
    "maybeRosterPercent": 0.999
@@ -3296,7 +3296,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 19,
+   "maybeTier": 20,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0092,
    "maybeRosterPercent": 0.9918
@@ -3338,7 +3338,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 19,
+   "maybeTier": 20,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0048,
    "maybeRosterPercent": 0.9858
@@ -3376,7 +3376,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 19,
+   "maybeTier": 20,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -3418,7 +3418,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 19,
+   "maybeTier": 20,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0103,
    "maybeRosterPercent": 0.9901
@@ -3460,7 +3460,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 19,
+   "maybeTier": 20,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.009,
    "maybeRosterPercent": 0.993
@@ -3502,7 +3502,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 19,
+   "maybeTier": 20,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0087,
    "maybeRosterPercent": 0.992
@@ -3544,7 +3544,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 19,
+   "maybeTier": 20,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0143,
    "maybeRosterPercent": 0.9913
@@ -3586,7 +3586,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 20,
+   "maybeTier": 21,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0077,
    "maybeRosterPercent": 0.9939
@@ -3628,7 +3628,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 20,
+   "maybeTier": 21,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0128,
    "maybeRosterPercent": 0.9964
@@ -3670,7 +3670,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 20,
+   "maybeTier": 21,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.009,
    "maybeRosterPercent": 0.9364
@@ -3712,7 +3712,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 20,
+   "maybeTier": 21,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.01,
    "maybeRosterPercent": 0.984
@@ -3750,7 +3750,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 20,
+   "maybeTier": 21,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0118,
    "maybeRosterPercent": 0.9861
@@ -3788,7 +3788,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 20,
+   "maybeTier": 21,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -3830,7 +3830,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 20,
+   "maybeTier": 21,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0118,
    "maybeRosterPercent": 0.9841
@@ -3872,7 +3872,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 20,
+   "maybeTier": 21,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.014,
    "maybeRosterPercent": 0.9866
@@ -3914,7 +3914,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 21,
+   "maybeTier": 22,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0121,
    "maybeRosterPercent": 0.98
@@ -3956,7 +3956,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 21,
+   "maybeTier": 22,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.008,
    "maybeRosterPercent": 0.989
@@ -3998,7 +3998,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 21,
+   "maybeTier": 22,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0212,
    "maybeRosterPercent": 0.9938
@@ -4040,7 +4040,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 21,
+   "maybeTier": 22,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0171,
    "maybeRosterPercent": 0.9939
@@ -4082,7 +4082,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 21,
+   "maybeTier": 22,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0175,
    "maybeRosterPercent": 0.9258
@@ -4124,7 +4124,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 21,
+   "maybeTier": 22,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0077,
    "maybeRosterPercent": 0.9682
@@ -4166,7 +4166,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 21,
+   "maybeTier": 22,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0117,
    "maybeRosterPercent": 0.9916
@@ -4208,7 +4208,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 22,
+   "maybeTier": 23,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0104,
    "maybeRosterPercent": 0.978
@@ -4250,7 +4250,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 22,
+   "maybeTier": 23,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0092,
    "maybeRosterPercent": 0.9258
@@ -4292,7 +4292,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 22,
+   "maybeTier": 23,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0081,
    "maybeRosterPercent": 0.9701
@@ -4334,7 +4334,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 22,
+   "maybeTier": 23,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0063,
    "maybeRosterPercent": 0.9871
@@ -4372,7 +4372,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 22,
+   "maybeTier": 23,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -4414,7 +4414,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 22,
+   "maybeTier": 23,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0099,
    "maybeRosterPercent": 0.9788
@@ -4456,7 +4456,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 22,
+   "maybeTier": 23,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0164,
    "maybeRosterPercent": 0.9806
@@ -4498,7 +4498,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 22,
+   "maybeTier": 23,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0212,
    "maybeRosterPercent": 0.9812
@@ -4540,7 +4540,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 22,
+   "maybeTier": 23,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0132,
    "maybeRosterPercent": 0.994
@@ -4582,7 +4582,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 23,
+   "maybeTier": 24,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0162,
    "maybeRosterPercent": 0.98
@@ -4624,7 +4624,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 23,
+   "maybeTier": 24,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0113,
    "maybeRosterPercent": 0.9862
@@ -4662,7 +4662,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 23,
+   "maybeTier": 24,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -4704,7 +4704,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 23,
+   "maybeTier": 24,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0099,
    "maybeRosterPercent": 0.9769
@@ -4746,7 +4746,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 23,
+   "maybeTier": 24,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0098,
    "maybeRosterPercent": 0.9888
@@ -4788,7 +4788,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 23,
+   "maybeTier": 24,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0062,
    "maybeRosterPercent": 0.9777
@@ -4830,7 +4830,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 23,
+   "maybeTier": 24,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0132,
    "maybeRosterPercent": 0.9903
@@ -4952,7 +4952,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 24,
+   "maybeTier": 25,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0099,
    "maybeRosterPercent": 0.9685
@@ -4994,7 +4994,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 24,
+   "maybeTier": 25,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0094,
    "maybeRosterPercent": 0.9923
@@ -5036,7 +5036,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 24,
+   "maybeTier": 25,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0064,
    "maybeRosterPercent": 0.9621
@@ -5074,7 +5074,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 24,
+   "maybeTier": 25,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -5116,7 +5116,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 24,
+   "maybeTier": 25,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0091,
    "maybeRosterPercent": 0.9738
@@ -5448,7 +5448,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 25,
+   "maybeTier": 26,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0101,
    "maybeRosterPercent": 0.9612
@@ -5490,7 +5490,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 25,
+   "maybeTier": 26,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0297,
    "maybeRosterPercent": 0.9919
@@ -5982,7 +5982,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 26,
+   "maybeTier": 27,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0049,
    "maybeRosterPercent": 0.9858
@@ -6024,7 +6024,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 26,
+   "maybeTier": 27,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0074,
    "maybeRosterPercent": 0.9617
@@ -6062,7 +6062,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 26,
+   "maybeTier": 27,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0076,
    "maybeRosterPercent": 0.9721
@@ -6474,7 +6474,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0061,
    "maybeRosterPercent": 0.9398
@@ -6516,7 +6516,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.004,
    "maybeRosterPercent": 0.8929
@@ -6558,7 +6558,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0055,
    "maybeRosterPercent": 0.8725
@@ -6600,7 +6600,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.01,
    "maybeRosterPercent": 0.9369
@@ -6642,7 +6642,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.006,
    "maybeRosterPercent": 0.9316
@@ -6684,7 +6684,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0076,
    "maybeRosterPercent": 0.8549
@@ -6726,7 +6726,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.004,
    "maybeRosterPercent": 0.9231
@@ -6768,7 +6768,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0084,
    "maybeRosterPercent": 0.8491
@@ -6810,7 +6810,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0052,
    "maybeRosterPercent": 0.9149
@@ -6852,7 +6852,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0054,
    "maybeRosterPercent": 0.8712
@@ -6894,7 +6894,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 27,
+   "maybeTier": 28,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0035,
    "maybeRosterPercent": 0.8865
@@ -6978,7 +6978,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0076,
    "maybeRosterPercent": 0.8292
@@ -7020,7 +7020,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0046,
    "maybeRosterPercent": 0.8477
@@ -7062,7 +7062,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0149,
    "maybeRosterPercent": 0.7066
@@ -7104,7 +7104,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0037,
    "maybeRosterPercent": 0.9118
@@ -7146,7 +7146,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.006,
    "maybeRosterPercent": 0.8861
@@ -7188,7 +7188,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0045,
    "maybeRosterPercent": 0.7276
@@ -7230,7 +7230,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0053,
    "maybeRosterPercent": 0.9417
@@ -7272,7 +7272,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0047,
    "maybeRosterPercent": 0.9538
@@ -7314,7 +7314,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0042,
    "maybeRosterPercent": 0.9144
@@ -7352,7 +7352,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0084,
    "maybeRosterPercent": 0.4198
@@ -7394,7 +7394,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0275,
    "maybeRosterPercent": 0.6256
@@ -7436,7 +7436,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0069,
    "maybeRosterPercent": 0.8278
@@ -7478,7 +7478,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0103,
    "maybeRosterPercent": 0.5815
@@ -7520,7 +7520,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0057,
    "maybeRosterPercent": 0.6167
@@ -7558,7 +7558,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -7600,7 +7600,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0061,
    "maybeRosterPercent": 0.898
@@ -7638,7 +7638,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0136,
    "maybeRosterPercent": 0.3119
@@ -7680,7 +7680,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0036,
    "maybeRosterPercent": 0.8421
@@ -7722,7 +7722,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.007,
    "maybeRosterPercent": 0.8477
@@ -7764,7 +7764,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0038,
    "maybeRosterPercent": 0.8714
@@ -7806,7 +7806,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.004,
    "maybeRosterPercent": 0.8416
@@ -7844,7 +7844,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0029,
    "maybeRosterPercent": 0.96
@@ -7886,7 +7886,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0048,
    "maybeRosterPercent": 0.8892
@@ -7924,7 +7924,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 28,
+   "maybeTier": 29,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -7966,7 +7966,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.003,
    "maybeRosterPercent": 0.8189
@@ -8008,7 +8008,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0046,
    "maybeRosterPercent": 0.9394
@@ -8050,7 +8050,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0092,
    "maybeRosterPercent": 0.8072
@@ -8092,7 +8092,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0037,
    "maybeRosterPercent": 0.7227
@@ -8134,7 +8134,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0031,
    "maybeRosterPercent": 0.8309
@@ -8176,7 +8176,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0042,
    "maybeRosterPercent": 0.8843
@@ -8218,7 +8218,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0097,
    "maybeRosterPercent": 0.9281
@@ -8260,7 +8260,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0033,
    "maybeRosterPercent": 0.88
@@ -8302,7 +8302,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.003,
    "maybeRosterPercent": 0.8751
@@ -8344,7 +8344,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0042,
    "maybeRosterPercent": 0.8337
@@ -8382,7 +8382,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -8424,7 +8424,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0026,
    "maybeRosterPercent": 0.8146
@@ -8462,7 +8462,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.004,
    "maybeRosterPercent": 0.6166
@@ -8500,7 +8500,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -8542,7 +8542,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0034,
    "maybeRosterPercent": 0.895
@@ -8584,7 +8584,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 30,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.019,
    "maybeRosterPercent": 0.9408
@@ -8626,7 +8626,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0031,
    "maybeRosterPercent": 0.9027
@@ -8668,7 +8668,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0066,
    "maybeRosterPercent": 0.8052
@@ -8710,7 +8710,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 29,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0047,
    "maybeRosterPercent": 0.8167
@@ -8752,7 +8752,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0041,
    "maybeRosterPercent": 0.7204
@@ -8790,7 +8790,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -8832,7 +8832,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0029,
    "maybeRosterPercent": 0.7525
@@ -8874,7 +8874,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0053,
    "maybeRosterPercent": 0.6129
@@ -8912,7 +8912,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -8954,7 +8954,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0022,
    "maybeRosterPercent": 0.7305
@@ -8992,7 +8992,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0045,
    "maybeRosterPercent": null
@@ -9034,7 +9034,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.002,
    "maybeRosterPercent": 0.93
@@ -9076,7 +9076,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0024,
    "maybeRosterPercent": 0.8464
@@ -9114,7 +9114,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0034,
    "maybeRosterPercent": 0.8242
@@ -9156,7 +9156,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 31,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0027,
    "maybeRosterPercent": 0.675
@@ -9198,7 +9198,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0075,
    "maybeRosterPercent": 0.5662
@@ -9240,7 +9240,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0027,
    "maybeRosterPercent": 0.7187
@@ -9282,7 +9282,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0029,
    "maybeRosterPercent": 0.5895
@@ -9324,7 +9324,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0028,
    "maybeRosterPercent": 0.8292
@@ -9366,7 +9366,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 30,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0025,
    "maybeRosterPercent": 0.7356
@@ -9404,7 +9404,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -9446,7 +9446,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0132,
    "maybeRosterPercent": 0.6508
@@ -9488,7 +9488,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0091,
    "maybeRosterPercent": 0.188
@@ -9526,7 +9526,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -9564,7 +9564,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -9602,7 +9602,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -9644,7 +9644,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0025,
    "maybeRosterPercent": 0.8583
@@ -9686,7 +9686,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.002,
    "maybeRosterPercent": 0.7733
@@ -9724,7 +9724,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": null,
    "maybeRosterPercent": null
@@ -9766,7 +9766,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.004,
    "maybeRosterPercent": 0.6661
@@ -9808,7 +9808,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0031,
    "maybeRosterPercent": 0.6278
@@ -9850,7 +9850,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0024,
    "maybeRosterPercent": 0.8567
@@ -9892,7 +9892,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0025,
    "maybeRosterPercent": 0.7022
@@ -9934,7 +9934,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 32,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0023,
    "maybeRosterPercent": 0.8296
@@ -9976,7 +9976,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0071,
    "maybeRosterPercent": 0.7063
@@ -10018,7 +10018,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0024,
    "maybeRosterPercent": 0.8154
@@ -10060,7 +10060,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0018,
    "maybeRosterPercent": 0.7662
@@ -10102,7 +10102,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0022,
    "maybeRosterPercent": 0.6637
@@ -10144,7 +10144,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 31,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0025,
    "maybeRosterPercent": 0.8092
@@ -10186,7 +10186,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0023,
    "maybeRosterPercent": 0.5329
@@ -10228,7 +10228,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0097,
    "maybeRosterPercent": 0.5366
@@ -10270,7 +10270,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0019,
    "maybeRosterPercent": 0.9246
@@ -10312,7 +10312,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0033,
    "maybeRosterPercent": 0.2625
@@ -10354,7 +10354,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0019,
    "maybeRosterPercent": 0.632
@@ -10392,7 +10392,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0035,
    "maybeRosterPercent": 0.6587
@@ -10434,7 +10434,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 33,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0025,
    "maybeRosterPercent": 0.5357
@@ -10476,7 +10476,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0022,
    "maybeRosterPercent": 0.7214
@@ -10518,7 +10518,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0019,
    "maybeRosterPercent": 0.692
@@ -10560,7 +10560,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0143,
    "maybeRosterPercent": 0.2143
@@ -10598,7 +10598,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0099,
    "maybeRosterPercent": 0.123
@@ -10640,7 +10640,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0019,
    "maybeRosterPercent": 0.7476
@@ -10682,7 +10682,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0017,
    "maybeRosterPercent": 0.8666
@@ -10724,7 +10724,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0016,
    "maybeRosterPercent": 0.7245
@@ -10766,7 +10766,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0018,
    "maybeRosterPercent": 0.4135
@@ -10808,7 +10808,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0032,
    "maybeRosterPercent": 0.5897
@@ -10850,7 +10850,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0025,
    "maybeRosterPercent": 0.5946
@@ -10892,7 +10892,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0012,
    "maybeRosterPercent": 0.8201
@@ -10934,7 +10934,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0091,
    "maybeRosterPercent": 0.2193
@@ -10976,7 +10976,7 @@
    "displayTrend": true,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 32,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0021,
    "maybeRosterPercent": 0.6502
@@ -11014,7 +11014,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0042,
    "maybeRosterPercent": 0.2122
@@ -11056,7 +11056,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0027,
    "maybeRosterPercent": 0.4099
@@ -11098,7 +11098,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 34,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0019,
    "maybeRosterPercent": 0.602
@@ -11136,7 +11136,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0027,
    "maybeRosterPercent": 0.2618
@@ -11178,7 +11178,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.002,
    "maybeRosterPercent": 0.3554
@@ -11220,7 +11220,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0014,
    "maybeRosterPercent": 0.5851
@@ -11262,7 +11262,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0012,
    "maybeRosterPercent": 0.757
@@ -11304,7 +11304,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.001,
    "maybeRosterPercent": 0.6569
@@ -11342,7 +11342,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0014,
    "maybeRosterPercent": 0.6483
@@ -11384,7 +11384,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.001,
    "maybeRosterPercent": 0.8815
@@ -11426,7 +11426,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0011,
    "maybeRosterPercent": 0.874
@@ -11468,7 +11468,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0078,
    "maybeRosterPercent": 0.051
@@ -11510,7 +11510,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 33,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0019,
    "maybeRosterPercent": 0.5462
@@ -11552,7 +11552,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0018,
    "maybeRosterPercent": 0.7278
@@ -11594,7 +11594,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0013,
    "maybeRosterPercent": 0.6232
@@ -11636,7 +11636,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.002,
    "maybeRosterPercent": 0.3343
@@ -11674,7 +11674,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.001,
    "maybeRosterPercent": 0.6989
@@ -11712,7 +11712,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 35,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.001,
    "maybeRosterPercent": 0.7119
@@ -11754,7 +11754,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0007,
    "maybeRosterPercent": 0.85
@@ -11796,7 +11796,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0012,
    "maybeRosterPercent": 0.4356
@@ -11838,7 +11838,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0015,
    "maybeRosterPercent": 0.4776
@@ -11880,7 +11880,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0016,
    "maybeRosterPercent": 0.5171
@@ -11922,7 +11922,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0009,
    "maybeRosterPercent": 0.6731
@@ -11964,7 +11964,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0016,
    "maybeRosterPercent": 0.3708
@@ -12006,7 +12006,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.001,
    "maybeRosterPercent": 0.4883
@@ -12048,7 +12048,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 34,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0007,
    "maybeRosterPercent": 0.7044
@@ -12090,7 +12090,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0013,
    "maybeRosterPercent": 0.4638
@@ -12132,7 +12132,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0009,
    "maybeRosterPercent": 0.5818
@@ -12174,7 +12174,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0052,
    "maybeRosterPercent": 0.1186
@@ -12216,7 +12216,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0014,
    "maybeRosterPercent": 0.2322
@@ -12258,7 +12258,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0012,
    "maybeRosterPercent": 0.2546
@@ -12300,7 +12300,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 36,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0008,
    "maybeRosterPercent": 0.5525
@@ -12342,7 +12342,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0009,
    "maybeRosterPercent": 0.5119
@@ -12384,7 +12384,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.001,
    "maybeRosterPercent": 0.3565
@@ -12426,7 +12426,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0012,
    "maybeRosterPercent": 0.3503
@@ -12468,7 +12468,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0007,
    "maybeRosterPercent": 0.4219
@@ -12506,7 +12506,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0013,
    "maybeRosterPercent": 0.3563
@@ -12548,7 +12548,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0007,
    "maybeRosterPercent": 0.6779
@@ -12590,7 +12590,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0012,
    "maybeRosterPercent": 0.4232
@@ -12632,7 +12632,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.001,
    "maybeRosterPercent": 0.4896
@@ -12674,7 +12674,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0008,
    "maybeRosterPercent": 0.747
@@ -12716,7 +12716,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 35,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0008,
    "maybeRosterPercent": 0.3645
@@ -12758,7 +12758,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 36,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0011,
    "maybeRosterPercent": 0.2241
@@ -12800,7 +12800,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 36,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.7088
@@ -12838,7 +12838,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 36,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.4537
@@ -12876,7 +12876,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 36,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0012,
    "maybeRosterPercent": 0.2482
@@ -12918,7 +12918,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 36,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.001,
    "maybeRosterPercent": 0.2504
@@ -12960,7 +12960,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 36,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0007,
    "maybeRosterPercent": 0.4046
@@ -12998,7 +12998,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 36,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.4802
@@ -13040,7 +13040,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 36,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0004,
    "maybeRosterPercent": 0.648
@@ -13078,7 +13078,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 36,
+   "maybeTier": 37,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.2094
@@ -13116,7 +13116,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0005,
    "maybeRosterPercent": 0.4091
@@ -13154,7 +13154,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.4808
@@ -13196,7 +13196,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0009,
    "maybeRosterPercent": 0.3214
@@ -13238,7 +13238,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.458
@@ -13280,7 +13280,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0005,
    "maybeRosterPercent": 0.4057
@@ -13322,7 +13322,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0014,
    "maybeRosterPercent": 0.1463
@@ -13360,7 +13360,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0003,
    "maybeRosterPercent": 0.5153
@@ -13402,7 +13402,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0002,
    "maybeRosterPercent": 0.6452
@@ -13444,7 +13444,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.1197
@@ -13486,7 +13486,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.3713
@@ -13528,7 +13528,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.23
@@ -13570,7 +13570,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0005,
    "maybeRosterPercent": 0.3322
@@ -13612,7 +13612,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0002,
    "maybeRosterPercent": 0.1731
@@ -13654,7 +13654,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0004,
    "maybeRosterPercent": 0.3645
@@ -13696,7 +13696,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0006,
    "maybeRosterPercent": 0.4457
@@ -13738,7 +13738,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0007,
    "maybeRosterPercent": 0.3157
@@ -13780,7 +13780,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0004,
    "maybeRosterPercent": 0.3817
@@ -13822,7 +13822,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0007,
    "maybeRosterPercent": 0.1612
@@ -13860,7 +13860,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 37,
+   "maybeTier": 38,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0004,
    "maybeRosterPercent": 0.3761
@@ -14772,7 +14772,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 38,
+   "maybeTier": 39,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0002,
    "maybeRosterPercent": 0.1381
@@ -14814,7 +14814,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 38,
+   "maybeTier": 39,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0003,
    "maybeRosterPercent": 0.1772
@@ -14852,7 +14852,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 38,
+   "maybeTier": 39,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0002,
    "maybeRosterPercent": 0.1701
@@ -14894,7 +14894,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 38,
+   "maybeTier": 39,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0005,
    "maybeRosterPercent": 0.1678
@@ -14936,7 +14936,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 38,
+   "maybeTier": 39,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0003,
    "maybeRosterPercent": 0.1774
@@ -16812,7 +16812,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 39,
+   "maybeTier": 40,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0001,
    "maybeRosterPercent": 0.0409
@@ -16854,7 +16854,7 @@
    "displayTrend": false,
    "maybeOwner": null,
    "starter": false,
-   "maybeTier": 39,
+   "maybeTier": 40,
    "maybeAdp": null,
    "maybeTradeFrequency": 0.0002,
    "maybeRosterPercent": 0.0301
