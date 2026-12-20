@@ -79,6 +79,12 @@ def apply(wk: pd.DataFrame, now: pd.DataFrame, wed: pd.DataFrame, p: dict | None
         for c in ("low", "high"):
             if c in wk:
                 wk.loc[hit, c] = wk.loc[hit, c] * scale
+        # a near-zero projection has a near-zero range, which scaling can't widen (Brandon Allen, 0 -> 0.2,
+        # range 0-0, 2026-12-20): keep the new projection inside its range
+        if "low" in wk:
+            wk.loc[hit, "low"] = np.minimum(wk.loc[hit, "low"], new)
+        if "high" in wk:
+            wk.loc[hit, "high"] = np.maximum(wk.loc[hit, "high"], new)
         wk.loc[hit, "proj"] = new
         wk.loc[hit, "news_weight"] = w
     return wk

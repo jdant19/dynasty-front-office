@@ -30,3 +30,12 @@ def test_no_wednesday_version_means_no_change():
     now = pd.DataFrame(dict(player_id=["a"], pos="RB", ecr=[3.0], fp_proj=[15.0]))
     out = ecr_news.apply(wk, now, pd.DataFrame(columns=["player_id", "rank_wed"]))
     assert out.proj.iloc[0] == 5.0
+
+
+def test_a_near_zero_projection_stays_inside_its_range():
+    wk = pd.DataFrame(dict(player_id=["z"], pos="QB", proj=[0.0], low=[0.0], high=[0.0], bye=[False]))
+    now = pd.DataFrame(dict(player_id=["z"] + [f"x{i}" for i in range(30)], pos="QB",
+                            ecr=[5.0] + list(np.arange(30) + 0.5), fp_proj=[0.2] + [1.0] * 30))
+    r = now.assign(r=now.ecr.rank()).set_index("player_id").r["z"]
+    out = ecr_news.apply(wk, now, pd.DataFrame(dict(player_id=["z"], rank_wed=[r + 10])), dict(threshold=8, weight=0.9))
+    assert out.low.iloc[0] <= out.proj.iloc[0] <= out.high.iloc[0] and out.proj.iloc[0] > 0
