@@ -1,31 +1,29 @@
 owner,player,pos,salary_2026,your_lineup_gain,payout_now,rental,later_value_to_him
-Ben,Kenneth Walker III,RB,67,25.5,28,False,8
-Qasim,Justin Jefferson,WR,92,20.8,23,False,0
-Qasim,Tony Pollard,RB,15,14.1,15,True,0
-Max,Chris Olave,WR,15,13.4,15,False,18
+Ben,Kenneth Walker III,RB,67,25.0,27,False,8
+Qasim,Justin Jefferson,WR,92,22.5,24,False,0
+Qasim,Tony Pollard,RB,15,13.5,14,True,0
+Max,Chris Olave,WR,15,13.4,14,False,18
 Ryan,George Pickens,WR,71,13.3,14,False,-22
 Ryan,Carnell Tate,WR,5,12.0,13,False,57
-Qasim,Josh Jacobs,RB,3,11.8,13,False,16
+Qasim,Josh Jacobs,RB,3,11.2,12,False,16
 Max,Nico Collins,WR,91,10.9,12,True,0
-Ben,Jonah Coleman,RB,3,10.9,12,False,112
-Max,Ashton Jeanty,RB,6,9.5,10,False,94
+Ben,Jonah Coleman,RB,3,10.3,11,False,112
+Max,Ashton Jeanty,RB,6,9.4,10,False,94
 Ryan,Rome Odunze,WR,7,9.2,10,False,29
-Max,Chase Brown,RB,4,9.2,10,False,0
-Ryan,DeVonta Smith,WR,51,9.1,10,True,0
+Max,Chase Brown,RB,4,8.6,9,False,0
 Qasim,Malik Nabers,WR,7,8.3,9,False,37
-Ryan,Derrick Henry,RB,33,8.3,9,False,-15
-Qasim,Garrett Wilson,WR,51,7.0,8,False,-8
-Max,Jaylen Warren,RB,11,6.4,7,False,13
-Qasim,Kyren Williams,RB,45,6.0,6,True,0
-Mike,DJ Moore,WR,22,5.9,6,False,-23
-Ben,Breece Hall,RB,65,4.8,5,False,-9
-Qasim,Zach Charbonnet,RB,8,4.7,5,False,3
-Ben,Cam Skattebo,RB,4,4.0,4,False,37
-Max,Seahawks,DEF,1,3.7,4,True,0
-Ryan,Omarion Hampton,RB,6,3.4,4,False,79
-Ryan,Travis Etienne,RB,20,3.1,3,True,5
-Mike,Khalil Shakir,WR,5,3.0,3,False,-3
-Qasim,KC Concepcion,WR,5,2.7,3,False,57
-Max,Ka'imi Fairbairn,K,2,2.5,3,True,0
-Ben,Emeka Egbuka,WR,6,2.5,3,False,30
-Qasim,DK Metcalf,WR,3,1.6,2,False,-3
+Ryan,Derrick Henry,RB,33,8.2,9,False,-15
+Qasim,Garrett Wilson,WR,51,7.0,7,False,-8
+Mike,DJ Moore,WR,22,6.7,7,False,-23
+Max,Jaylen Warren,RB,11,6.3,7,False,13
+Qasim,Kyren Williams,RB,45,5.8,6,True,0
+Ryan,DeVonta Smith,WR,51,4.9,5,True,0
+Ben,Breece Hall,RB,65,4.7,5,False,-9
+Ben,Cam Skattebo,RB,4,3.9,4,False,37
+Qasim,KC Concepcion,WR,5,3.7,4,False,57
+Mike,Khalil Shakir,WR,5,3.4,4,False,-3
+Max,Seahawks,DEF,1,3.3,4,True,0
+Ryan,Omarion Hampton,RB,6,3.3,4,False,79
+Ryan,Travis Etienne,RB,20,3.0,3,True,5
+Ben,Emeka Egbuka,WR,6,2.4,3,False,30
+Qasim,DK Metcalf,WR,3,1.5,2,False,-3
