@@ -1,8 +1,8 @@
 # Waivers, Week 15 (Jordan)
 
-Rest-of-season projections made 2026-12-20T20:13:34+00:00. A lineup point is worth $1.06 of expected payout to you this season (your finish odds from today's standings) and $0.53 in later seasons (league average: 0.011 places a point x $47.50 a place).
+Rest-of-season projections made 2026-12-20T21:52:53+00:00. A lineup point is worth $1.15 of expected payout to you this season (your finish odds from today's standings) and $0.53 in later seasons (league average: 0.011 places a point x $47.50 a place).
 
-Cap room: $-15 (salary $306, dead money $9, traded cap $0; site as of 2026-12-20T20:02:43+00:00). At or over the cap, only $0 adds are allowed, so every claim below is $0 and goes by waiver priority.
+Cap room: $-15 (salary $306, dead money $9, traded cap $0; site as of 2026-12-20T20:31:48+00:00). At or over the cap, only $0 adds are allowed, so every claim below is $0 and goes by waiver priority.
 
 No add beats your current roster by enough to be worth a move this week.
 
@@ -14,7 +14,7 @@ Next best free agents (with the drop each would need):
 | Steelers (DEF) | Buccaneers | +0.0 | $+0.00 |
 | Jaguars (DEF) | Buccaneers | +0.0 | $+0.00 |
 | Commanders (DEF) | Buccaneers | +0.0 | $+0.00 |
-| Bengals (DEF) | Buccaneers | +0.0 | $+0.00 |
 | Lions (DEF) | Buccaneers | +0.0 | $+0.00 |
+| Bengals (DEF) | Buccaneers | +0.0 | $+0.00 |
 | Giants (DEF) | Buccaneers | +0.0 | $+0.00 |
 | Patriots (DEF) | Buccaneers | +0.0 | $+0.00 |
