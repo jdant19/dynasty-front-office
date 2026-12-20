@@ -5,21 +5,21 @@
   {
    "kind": "dead",
    "player": "Bucky Irving",
-   "text": "Bucky Irving (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-61.66).",
+   "text": "Bucky Irving (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-61.50).",
    "back": 17,
    "later": 107.0
   },
   {
    "kind": "dead",
    "player": "Sione Vaki",
-   "text": "Sione Vaki (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Emanuel Wilson (RB), net $+0.52.",
+   "text": "Sione Vaki (Out, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Emanuel Wilson (RB), net $+0.49.",
    "back": 17,
    "later": 0.0
   },
   {
    "kind": "dead",
    "player": "Wan'Dale Robinson",
-   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.18).",
+   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.21).",
    "back": null,
    "later": -7.5
   },
@@ -27,7 +27,7 @@
    "kind": "handcuff",
    "player": "Jonathon Brooks",
    "lead": "Chuba Hubbard",
-   "text": "Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.2 (vs 4.7 usually; your next-best fill 7.5). Rest of season he adds 0.6 lineup points ($0.65); on Qasim's roster.",
+   "text": "Jonathon Brooks backs up Chuba Hubbard (CAR): if Chuba Hubbard misses a game, Jonathon Brooks projects about 10.2 (vs 4.7 usually; your next-best fill 7.5). Rest of season he adds 0.6 lineup points ($0.61); on Qasim's roster.",
    "gain": 0.6,
    "holder": "Qasim"
   },
@@ -35,7 +35,7 @@
    "kind": "handcuff",
    "player": "Sione Vaki",
    "lead": "Jahmyr Gibbs",
-   "text": "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.8 (vs 3.5 usually; your next-best fill 7.5). Rest of season he adds 2.2 lineup points ($2.49); on your roster.",
+   "text": "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.8 (vs 3.5 usually; your next-best fill 7.5). Rest of season he adds 2.2 lineup points ($2.34); on your roster.",
    "gain": 2.2,
    "holder": "Jordan"
   },
@@ -43,11 +43,11 @@
    "kind": "handcuff",
    "player": "Sean Tucker",
    "lead": "Bucky Irving",
-   "text": "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 12.3 (vs 7.5 usually; your next-best fill 7.4). Rest of season he adds 11.7 lineup points ($13.26); on your roster.",
+   "text": "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 12.3 (vs 7.5 usually; your next-best fill 7.4). Rest of season he adds 11.7 lineup points ($12.46); on your roster.",
    "gain": 11.7,
    "holder": "Jordan"
   }
  ],
- "made_at": "2026-12-19T23:55:34+00:00",
- "rosters_as_of": "2026-12-19T23:51:56+00:00"
+ "made_at": "2026-12-20T12:46:28+00:00",
+ "rosters_as_of": "2026-12-20T12:42:06+00:00"
 }
