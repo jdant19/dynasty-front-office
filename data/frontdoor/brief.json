@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-20T17:10:59+00:00",
+ "made_at": "2026-12-20T20:14:09+00:00",
  "week": 15,
  "decisions": [
   {
@@ -7,16 +7,16 @@
    "kind": "Start/sit",
    "deadline": "first kickoff of each game window",
    "title": "Week 15 lineup vs Johnny",
-   "recommendation": "QB Jordan Love, RB Jahmyr Gibbs, RB Chuba Hubbard, WR Ja'Marr Chase, WR Parker Washington, WR CeeDee Lamb, TE George Kittle, FLEX Sean Tucker, K Jason Sanders, DEF Chiefs",
+   "recommendation": "QB Jordan Love, RB Chuba Hubbard, RB Jahmyr Gibbs, WR Ja'Marr Chase, WR Parker Washington, WR CeeDee Lamb, TE George Kittle, FLEX Sean Tucker, K Jason Sanders, DEF Chiefs",
    "value": "win probability 77%",
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
    "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank rose 60 places since last week), Parker Washington (FantasyPros rank rose 32 places since last week), Sean Tucker (FantasyPros rank rose 46 places since last week)",
-   "made_at": "2026-12-20T17:10:15+00:00",
+   "made_at": "2026-12-20T20:13:34+00:00",
    "headline": "Win chance 77%",
    "detail": {
     "type": "lineup",
-    "note": "Assumed started (the last recommendation, games already played): George Kittle 11.8. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Deebo Samuel Sr. (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
+    "note": "Assumed started (the last recommendation, games already played): Jordan Love 20.5, Chuba Hubbard 18.1, Sean Tucker 12.7, George Kittle 11.8, Ja'Marr Chase 16.1, Parker Washington 9.4. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Buccaneers (DEF), Jaxson Dart (QB), Ollie Gordon II (RB), Bucky Irving (RB), Harold Fannin Jr. (TE), Deebo Samuel Sr. (WR), Xavier Hutchinson (WR), Zachariah Branch (WR), Chris Brazzell II (WR), Wan'Dale Robinson (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
     "fallbacks": [],
     "against": [],
     "starters": [
@@ -30,9 +30,23 @@
       "low": 10.2,
       "high": 30.8,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "QB4"
+     },
+     {
+      "slot": "RB",
+      "player": "Chuba Hubbard",
+      "pos": "RB",
+      "team": "CAR",
+      "opp": "CIN",
+      "proj": 18.1,
+      "low": 6.4,
+      "high": 28.4,
+      "inj": "",
+      "played": true,
+      "kickoff": "Sun 12:00pm",
+      "fp": "RB2"
      },
      {
       "slot": "RB",
@@ -49,20 +63,6 @@
       "fp": "RB1"
      },
      {
-      "slot": "RB",
-      "player": "Chuba Hubbard",
-      "pos": "RB",
-      "team": "CAR",
-      "opp": "CIN",
-      "proj": 18.1,
-      "low": 6.4,
-      "high": 28.4,
-      "inj": "",
-      "played": false,
-      "kickoff": "Sun 12:00pm",
-      "fp": "RB2"
-     },
-     {
       "slot": "WR",
       "player": "Ja'Marr Chase",
       "pos": "WR",
@@ -72,7 +72,7 @@
       "low": 4.9,
       "high": 26.3,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "WR2"
      },
@@ -86,7 +86,7 @@
       "low": 1.9,
       "high": 19.5,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "WR25"
      },
@@ -128,7 +128,7 @@
       "low": 3.8,
       "high": 26.5,
       "inj": "",
-      "played": false,
+      "played": true,
       "kickoff": "Sun 12:00pm",
       "fp": "RB15"
      },
@@ -140,7 +140,7 @@
       "opp": "ARI",
       "proj": 8.9,
       "low": 4.0,
-      "high": 15.5,
+      "high": 15.4,
       "inj": "",
       "played": false,
       "kickoff": "Sun 3:05pm",
@@ -174,7 +174,7 @@
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-20T17:07:05+00:00",
+   "made_at": "2026-12-20T20:02:43+00:00",
    "headline": "No claim worth making",
    "detail": {
     "type": "waivers",
@@ -506,8 +506,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-20T17:07:05+00:00",
-   "age_hours": 0.1,
+   "as_of": "2026-12-20T20:02:43+00:00",
+   "age_hours": 0.2,
    "limit": "24h",
    "stale": false
   },
@@ -521,7 +521,7 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-20T17:08:27+00:00",
+   "as_of": "2026-12-20T20:11:55+00:00",
    "age_hours": 0.0,
    "limit": "36h",
    "stale": false
@@ -529,15 +529,15 @@
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 16 (scraped 2026-12-20)",
-   "age_hours": 17.2,
+   "age_hours": 20.2,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-20T16:07:02+00:00",
-   "age_hours": 1.1,
+   "as_of": "2026-12-20T19:26:49+00:00",
+   "age_hours": 0.8,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -768,7 +768,7 @@
     "note": "Puka Nacua, Davante Adams, Jayden Reed"
    }
   ],
-  "made_at": "2026-12-20T17:10:23+00:00",
+  "made_at": "2026-12-20T20:13:40+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
