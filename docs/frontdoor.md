@@ -162,8 +162,11 @@ finishes, and to compare owners on results ("who's the best owner we've had and 
 - Best owner: a sortable table with an era filter (all, 2013-2019, 2020 on, last 5). Default sort is net
   profit in the dollars actually paid: entry fee and prizes were 25% of today's in 2013-2018 and 50% in
   2019-2023 (Jordan 2026-12-21; `config/league.yaml` payouts.history), so a season's net is that share of
-  today's net. This matches the league sheet's profit for all 13 owners (tested). Also titles, average
-  finish, playoff trips, lineup rank and graded trades that paid off.
+  today's net. This matches the league sheet's profit for all 13 owners (tested). Then regular-season
+  titles (1st after the regular season, the league's biggest goal: Jordan 2026-12-21) before playoff titles,
+  average finish, playoff trips, lineup rank and graded trades that paid off.
+- Trade payouts stay at today's prize table for every season, so trades from different eras compare on one
+  scale (Jordan 2026-12-21: keep it); only owners' net profit uses the dollars actually paid.
 - How it has changed: running net profit by owner (Jordan and one chosen owner highlighted) and a finish
   grid, owners by seasons, with champions and runners-up marked.
 - Record: an owner's seasons (2026 in progress from results_2026.csv) and his trades with each side's
