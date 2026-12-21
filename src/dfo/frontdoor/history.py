@@ -5,8 +5,9 @@ own record and others', and compare owners on results, over time).
 
 Sources (each named on the page):
   season_results.csv / owner_finishes.csv   finishes 2013-2025 (the league's Historic League Rankings sheet);
-                                            prizes at today's prize table (config/league.yaml payouts) less
-                                            the $100 entry, so every season counts the same
+                                            net profit in dollars actually paid: today's prize table less
+                                            the entry, scaled for earlier seasons (league.yaml payouts.history:
+                                            25% 2013-2018, 50% 2019-2023); matches the sheet's profit
   historic_league_info.xlsx                 the league's own career sheet: wins, losses, points, profit,
                                             league ranking (through 2025, as kept by the commissioner)
   owner_season_lineups.csv                  each season's lineup strength rank (points, 2014-2025)
@@ -39,6 +40,14 @@ def _aliases() -> dict:
     return out
 
 
+def payout_scale(season: int, pay: dict) -> float:
+    """That season's entry fee and prizes as a share of today's (league.yaml payouts.history)."""
+    for h in pay.get("history", []):
+        if season >= h["from"] and (h["to"] is None or season <= h["to"]):
+            return float(h["scale"])
+    return 1.0
+
+
 def seasons() -> pd.DataFrame:
     s = pd.read_csv(PROCESSED / "season_results.csv")
     pay = load_config("league")["payouts"]
@@ -46,6 +55,11 @@ def seasons() -> pd.DataFrame:
     s["prize"] = s.regular_season_finish.map(lambda f: reg.get(int(f), 0)) + \
         s.playoff_result.map({"champion": po.get(1, 0), "runner_up": po.get(2, 0)}).fillna(0)
     s["net"] = s.prize - fee
+    # actual dollars: earlier seasons paid today's structure at a fraction (league.yaml payouts.history)
+    scale = s.season.map(lambda y: payout_scale(int(y), pay))
+    s["prize"] = (s.prize * scale).round().astype(int)
+    s["net"] = (s.net * scale).round().astype(int)
+    s["entry_fee"] = (fee * scale).round().astype(int)
     lu = pd.read_csv(PROCESSED / "owner_season_lineups.csv")[["season", "owner", "lineup_rank", "lineup_ppg"]]
     s = s.merge(lu, on=["season", "owner"], how="left")
     return s.sort_values(["season", "regular_season_finish"])
@@ -114,9 +128,10 @@ def build() -> dict:
         made_at=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         owners=[dict(owner=k, first=(v or {}).get("active", [None])[0], last=(v or {}).get("active", [None, None])[1],
                      team=(v or {}).get("current_team", ""), me=bool((v or {}).get("me"))) for k, v in o.items()],
-        prizes=dict(regular_season=pay["regular_season"], playoffs=pay["playoffs"], entry_fee=pay["entry_fee"]),
+        prizes=dict(regular_season=pay["regular_season"], playoffs=pay["playoffs"], entry_fee=pay["entry_fee"],
+                    history=pay.get("history", [])),
         seasons=[dict(season=int(r.season), owner=r.owner, finish=int(r.regular_season_finish),
-                      playoff=PLAYOFF.get(r.playoff_result, r.playoff_result), prize=int(r.prize), net=int(r.net),
+                      playoff=PLAYOFF.get(r.playoff_result, r.playoff_result), prize=int(r.prize), net=int(r.net), fee=int(r.entry_fee),
                       lineup_rank=None if pd.isna(r.lineup_rank) else int(r.lineup_rank),
                       lineup_ppg=None if pd.isna(r.lineup_ppg) else round(float(r.lineup_ppg), 1))
                  for r in s.itertuples()],
@@ -124,8 +139,9 @@ def build() -> dict:
         trades=trades(),
         current=dict(season=2026, standings=season_2026()),
         sources=dict(
-            seasons="Historic League Rankings sheet (historic_league_info.xlsx), 2013-2025; prizes at today's "
-                    "prize table less the $100 entry, the same rule every season",
+            seasons="Historic League Rankings sheet (historic_league_info.xlsx), 2013-2025; net profit in the "
+                    "dollars actually paid: today's prize table less the entry, at 25% of today's for 2013-2018 and "
+                    "50% for 2019-2023 (league.yaml payouts.history)",
             career_sheet="the league's own career table (Historic Stats, Historic League Rankings), through 2025",
             lineup="lineup strength rank by season, 2014-2025 (owner_season_lineups.csv)",
             trades="hist_trade_assets.csv (old system archive and the league site); the 2017 season's trades are "
