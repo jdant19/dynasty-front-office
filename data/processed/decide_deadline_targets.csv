@@ -1,29 +1,35 @@
 owner,player,pos,salary_2026,your_lineup_gain,payout_now,rental,later_value_to_him
-Ben,Kenneth Walker III,RB,67,25.0,27,False,8
-Qasim,Justin Jefferson,WR,92,22.5,24,False,0
-Qasim,Tony Pollard,RB,15,13.5,14,True,0
-Max,Chris Olave,WR,15,13.4,14,False,18
-Ryan,George Pickens,WR,71,13.3,14,False,-22
-Ryan,Carnell Tate,WR,5,12.0,13,False,57
-Qasim,Josh Jacobs,RB,3,11.2,12,False,16
-Max,Nico Collins,WR,91,10.9,12,True,0
-Ben,Jonah Coleman,RB,3,10.3,11,False,112
-Max,Ashton Jeanty,RB,6,9.4,10,False,94
-Ryan,Rome Odunze,WR,7,9.2,10,False,29
-Max,Chase Brown,RB,4,8.6,9,False,0
-Qasim,Malik Nabers,WR,7,8.3,9,False,37
-Ryan,Derrick Henry,RB,33,8.2,9,False,-15
-Qasim,Garrett Wilson,WR,51,7.0,7,False,-8
-Mike,DJ Moore,WR,22,6.7,7,False,-23
-Max,Jaylen Warren,RB,11,6.3,7,False,13
-Qasim,Kyren Williams,RB,45,5.8,6,True,0
-Ryan,DeVonta Smith,WR,51,4.9,5,True,0
-Ben,Breece Hall,RB,65,4.7,5,False,-9
-Ben,Cam Skattebo,RB,4,3.9,4,False,37
-Qasim,KC Concepcion,WR,5,3.7,4,False,57
-Mike,Khalil Shakir,WR,5,3.4,4,False,-3
-Max,Seahawks,DEF,1,3.3,4,True,0
-Ryan,Omarion Hampton,RB,6,3.3,4,False,79
-Ryan,Travis Etienne,RB,20,3.0,3,True,5
-Ben,Emeka Egbuka,WR,6,2.4,3,False,30
-Qasim,DK Metcalf,WR,3,1.5,2,False,-3
+Ben,Kenneth Walker III,RB,67,24.6,18,False,8
+Qasim,Justin Jefferson,WR,92,22.4,17,False,0
+Matt,James Cook,RB,79,16.0,12,False,7
+Matt,Jonathan Taylor,RB,90,15.1,11,True,0
+Qasim,Tony Pollard,RB,15,13.4,10,True,0
+Max,Chris Olave,WR,15,13.3,10,False,18
+Ryan,George Pickens,WR,71,12.9,10,False,-22
+Max,Nico Collins,WR,91,10.3,8,True,0
+Ben,Jonah Coleman,RB,3,10.0,7,False,112
+Max,Ashton Jeanty,RB,6,9.1,7,False,94
+Ryan,Rome Odunze,WR,7,9.0,7,False,29
+Qasim,Malik Nabers,WR,7,8.4,6,False,37
+Ryan,Derrick Henry,RB,33,7.7,6,False,-15
+Qasim,Garrett Wilson,WR,51,7.2,5,False,-8
+Matt,Luther Burden III,WR,4,6.7,5,False,54
+Mike,DJ Moore,WR,22,6.5,5,False,-23
+Max,Jaylen Warren,RB,11,5.5,4,False,13
+Qasim,Kyren Williams,RB,45,5.4,4,True,0
+Qasim,Josh Jacobs,RB,3,5.4,4,False,16
+Matt,Jalen Coker,WR,2,4.9,4,True,0
+Matt,Brock Purdy,QB,1,4.8,4,False,0
+Ryan,DeVonta Smith,WR,51,4.7,3,True,0
+Ben,Breece Hall,RB,65,4.0,3,False,-9
+Max,Chase Brown,RB,4,3.5,3,False,0
+Max,Seahawks,DEF,1,3.3,2,True,0
+Mike,Khalil Shakir,WR,5,3.2,2,False,-3
+Qasim,KC Concepcion,WR,5,3.2,2,False,57
+Ben,Cam Skattebo,RB,4,3.2,2,False,37
+Ryan,Omarion Hampton,RB,6,2.9,2,False,79
+Matt,Braelon Allen,RB,3,2.8,2,False,21
+Ryan,Travis Etienne,RB,20,2.7,2,True,5
+Ben,Emeka Egbuka,WR,6,1.9,1,False,30
+Qasim,DK Metcalf,WR,3,1.3,1,False,-3
+Max,Ka'imi Fairbairn,K,2,1.1,1,True,0

@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-21T21:46:34+00:00",
+ "made_at": "2026-12-21T21:48:12+00:00",
  "weeks_left": [
   15,
   16,
@@ -114,7 +114,7 @@
    "p_top4": 0.081,
    "p_title": 0.011,
    "exp_payout": 5,
-   "posture": "hold"
+   "posture": "build"
   },
   {
    "owner": "Ryan",
@@ -1141,6 +1141,13 @@
     "p_first": 0.765,
     "p_title": 0.425,
     "exp_payout": 461
+   },
+   {
+    "at": "2026-12-21T21:48",
+    "week": 15,
+    "p_first": 0.954,
+    "p_title": 0.388,
+    "exp_payout": 501
    }
   ],
   "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
