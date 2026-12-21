@@ -1,6 +1,6 @@
 # Start/sit, Week 15 vs Johnny
 
-Projections made 2026-12-21T21:45:50+00:00 (stats through 2026-12-21T12:44:30+00:00).
+Projections made 2026-12-21T23:56:40+00:00 (stats through 2026-12-21T23:54:26+00:00).
 Win probability 100%: our median 162.1 (sd 5.5) vs Johnny 124.1 (sd 0.0).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
@@ -18,6 +18,6 @@ Win probability 100%: our median 162.1 (sd 5.5) vs Johnny 124.1 (sd 0.0).
 
 Assumed started (the last recommendation, games already played): Jason Sanders 9.0, Jordan Love 27.3, Jahmyr Gibbs 28.7, Chuba Hubbard 24.5, Sean Tucker 21.3, George Kittle 11.8, Ja'Marr Chase 22.6, CeeDee Lamb 3.1, Parker Washington 5.8. If you started someone else, tell me and the rest re-optimizes around them.
 
-Already played, not in this lineup: Buccaneers (DEF), Jaxson Dart (QB), Ollie Gordon II (RB), Sione Vaki (RB), Bucky Irving (RB), Harold Fannin Jr. (TE), Deebo Samuel Sr. (WR), Xavier Hutchinson (WR), Zachariah Branch (WR), Chris Brazzell II (WR), Wan'Dale Robinson (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.
+Already played, not in this lineup: Buccaneers (DEF), Jaxson Dart (QB), Sione Vaki (RB), Ollie Gordon II (RB), Bucky Irving (RB), Harold Fannin Jr. (TE), Deebo Samuel Sr. (WR), Xavier Hutchinson (WR), Zachariah Branch (WR), Chris Brazzell II (WR), Wan'Dale Robinson (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.
 
 Check the news first: Deebo Samuel Sr. (FantasyPros rank rose 60 places since last week), Parker Washington (FantasyPros rank rose 32 places since last week), Sean Tucker (FantasyPros rank rose 46 places since last week)
