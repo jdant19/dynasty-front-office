@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-21T20:13:52+00:00",
+ "made_at": "2026-12-21T21:46:35+00:00",
  "week": 15,
  "decisions": [
   {
@@ -12,11 +12,11 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
    "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank rose 60 places since last week), Parker Washington (FantasyPros rank rose 32 places since last week), Sean Tucker (FantasyPros rank rose 46 places since last week)",
-   "made_at": "2026-12-21T20:12:19+00:00",
+   "made_at": "2026-12-21T21:45:50+00:00",
    "headline": "Win chance 100%",
    "detail": {
     "type": "lineup",
-    "note": "Assumed started (the last recommendation, games already played): Jason Sanders 9.0, Jordan Love 27.3, Jahmyr Gibbs 28.7, Chuba Hubbard 24.5, Sean Tucker 21.3, George Kittle 11.8, Ja'Marr Chase 22.6, CeeDee Lamb 3.1, Parker Washington 5.8. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Buccaneers (DEF), Jaxson Dart (QB), Sione Vaki (RB), Bucky Irving (RB), Ollie Gordon II (RB), Harold Fannin Jr. (TE), Deebo Samuel Sr. (WR), Xavier Hutchinson (WR), Zachariah Branch (WR), Wan'Dale Robinson (WR), Chris Brazzell II (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
+    "note": "Assumed started (the last recommendation, games already played): Jason Sanders 9.0, Jordan Love 27.3, Jahmyr Gibbs 28.7, Chuba Hubbard 24.5, Sean Tucker 21.3, George Kittle 11.8, Ja'Marr Chase 22.6, CeeDee Lamb 3.1, Parker Washington 5.8. If you started someone else, tell me and the rest re-optimizes around them. Already played, not in this lineup: Buccaneers (DEF), Jaxson Dart (QB), Ollie Gordon II (RB), Sione Vaki (RB), Bucky Irving (RB), Harold Fannin Jr. (TE), Deebo Samuel Sr. (WR), Xavier Hutchinson (WR), Zachariah Branch (WR), Chris Brazzell II (WR), Wan'Dale Robinson (WR). Their points count only if you started them; tell me who you started and the rest re-optimizes around them.",
     "fallbacks": [],
     "against": [],
     "starters": [
@@ -174,18 +174,18 @@
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-21T17:53:34+00:00",
+   "made_at": "2026-12-21T21:42:19+00:00",
    "headline": "No claim worth making",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Bucky Irving (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-61.11).",
-     "Sione Vaki (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $+0.16).",
-     "Ollie Gordon (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.85).",
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.54).",
+     "Bucky Irving (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-61.01).",
+     "Sione Vaki (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $+0.15).",
+     "Ollie Gordon (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.86).",
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.55).",
      "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.8 (vs 3.5 usually; your next-best fill 11.0). Rest of season he adds 0.0 lineup points ($0.00); on your roster.",
-     "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 12.8 (vs 8.0 usually; your next-best fill 11.0). Rest of season he adds 4.5 lineup points ($3.51); on your roster."
+     "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 12.8 (vs 8.0 usually; your next-best fill 11.0). Rest of season he adds 4.5 lineup points ($3.34); on your roster."
     ],
     "rows": []
    }
@@ -305,10 +305,10 @@
   }
  ],
  "posture": {
-  "p_first": 0.952,
+  "p_first": 0.954,
   "p_top4": 1.0,
-  "p_title": 0.379,
-  "exp_payout": 499,
+  "p_title": 0.388,
+  "exp_payout": 501,
   "mean_wins": 14.3,
   "stance": "push",
   "moved": {
@@ -320,62 +320,62 @@
   "league": [
    {
     "owner": "Jordan",
-    "p_first": 0.952,
+    "p_first": 0.954,
     "p_top4": 1.0,
-    "p_title": 0.379,
-    "exp_payout": 499,
+    "p_title": 0.388,
+    "exp_payout": 501,
     "posture": "push"
    },
    {
     "owner": "Johnny",
-    "p_first": 0.046,
+    "p_first": 0.043,
     "p_top4": 1.0,
-    "p_title": 0.204,
-    "exp_payout": 253,
+    "p_title": 0.2,
+    "exp_payout": 250,
     "posture": "push"
    },
    {
     "owner": "Zach",
     "p_first": 0.002,
-    "p_top4": 0.984,
-    "p_title": 0.246,
+    "p_top4": 0.985,
+    "p_title": 0.252,
     "exp_payout": 149,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "p_first": 0.0,
-    "p_top4": 0.925,
-    "p_title": 0.157,
+    "p_top4": 0.918,
+    "p_title": 0.147,
     "exp_payout": 94,
     "posture": "push"
    },
    {
     "owner": "Matt",
     "p_first": 0.0,
-    "p_top4": 0.077,
-    "p_title": 0.013,
+    "p_top4": 0.081,
+    "p_title": 0.011,
     "exp_payout": 5,
     "posture": "hold"
    },
    {
     "owner": "Qasim",
     "p_first": 0.0,
-    "p_top4": 0.014,
+    "p_top4": 0.016,
     "p_title": 0.002,
     "exp_payout": 1,
     "posture": "build"
    },
    {
-    "owner": "Ben",
+    "owner": "Ryan",
     "p_first": 0.0,
-    "p_top4": 0.0,
+    "p_top4": 0.001,
     "p_title": 0.0,
     "exp_payout": 0,
     "posture": "build"
    },
    {
-    "owner": "Mike",
+    "owner": "Ben",
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -391,7 +391,7 @@
     "posture": "build"
    },
    {
-    "owner": "Ryan",
+    "owner": "Mike",
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -507,8 +507,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-21T17:53:34+00:00",
-   "age_hours": 2.3,
+   "as_of": "2026-12-21T21:42:19+00:00",
+   "age_hours": 0.1,
    "limit": "24h",
    "stale": false
   },
@@ -523,22 +523,22 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-21T12:44:30+00:00",
-   "age_hours": 7.5,
+   "age_hours": 9.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 16 (scraped 2026-12-21)",
-   "age_hours": 20.2,
+   "age_hours": 21.8,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-21T12:47:00+00:00",
-   "age_hours": 7.4,
+   "as_of": "2026-12-21T20:13:52+00:00",
+   "age_hours": 1.5,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -769,11 +769,11 @@
     "note": "Puka Nacua, Davante Adams, Jayden Reed"
    }
   ],
-  "made_at": "2026-12-21T20:12:25+00:00",
+  "made_at": "2026-12-21T21:45:53+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-21T20:13:50+00:00",
+  "made_at": "2026-12-21T21:46:34+00:00",
   "weeks_left": [
    15,
    16,
@@ -786,8 +786,8 @@
    "t": 0
   },
   "projected": {
-   "wins": 14.3,
-   "p_win_out": 0.813
+   "wins": 14.2,
+   "p_win_out": 0.81
   },
   "path": [
    {
@@ -807,15 +807,15 @@
    {
     "week": 17,
     "opp": "Zach",
-    "p_win": 0.626,
+    "p_win": 0.625,
     "me": 137.3,
-    "them": 126.6
+    "them": 126.5
    },
    {
     "week": 18,
     "opp": "Mike",
-    "p_win": 0.909,
-    "me": 137.2,
+    "p_win": 0.898,
+    "me": 137.1,
     "them": 93.1
    }
   ],
@@ -828,10 +828,10 @@
     "t": 0,
     "pf": 2082.8,
     "wins": 14.3,
-    "p_first": 0.952,
+    "p_first": 0.954,
     "p_top4": 1.0,
-    "p_title": 0.379,
-    "exp_payout": 499,
+    "p_title": 0.388,
+    "exp_payout": 501,
     "posture": "push"
    },
    {
@@ -842,10 +842,10 @@
     "t": 0,
     "pf": 1844.4,
     "wins": 13.0,
-    "p_first": 0.046,
+    "p_first": 0.043,
     "p_top4": 1.0,
-    "p_title": 0.204,
-    "exp_payout": 253,
+    "p_title": 0.201,
+    "exp_payout": 250,
     "posture": "push"
    },
    {
@@ -857,8 +857,8 @@
     "pf": 1888.3,
     "wins": 10.8,
     "p_first": 0.0,
-    "p_top4": 0.925,
-    "p_title": 0.157,
+    "p_top4": 0.918,
+    "p_title": 0.147,
     "exp_payout": 94,
     "posture": "push"
    },
@@ -871,8 +871,8 @@
     "pf": 1844.3,
     "wins": 11.5,
     "p_first": 0.002,
-    "p_top4": 0.984,
-    "p_title": 0.246,
+    "p_top4": 0.985,
+    "p_title": 0.252,
     "exp_payout": 149,
     "posture": "push"
    },
@@ -885,8 +885,8 @@
     "pf": 1599.6,
     "wins": 9.6,
     "p_first": 0.0,
-    "p_top4": 0.077,
-    "p_title": 0.013,
+    "p_top4": 0.081,
+    "p_title": 0.011,
     "exp_payout": 5,
     "posture": "hold"
    },
@@ -899,7 +899,7 @@
     "pf": 1592.6,
     "wins": 7.3,
     "p_first": 0.0,
-    "p_top4": 0.0,
+    "p_top4": 0.001,
     "p_title": 0.0,
     "exp_payout": 0,
     "posture": "build"
@@ -913,7 +913,7 @@
     "pf": 1587.6,
     "wins": 8.4,
     "p_first": 0.0,
-    "p_top4": 0.014,
+    "p_top4": 0.016,
     "p_title": 0.002,
     "exp_payout": 1,
     "posture": "build"
@@ -1049,9 +1049,9 @@
     },
     {
      "week": 14,
-     "p_first": 0.952,
+     "p_first": 0.954,
      "p_top4": 1.0,
-     "p_title": 0.379
+     "p_title": 0.388
     }
    ],
    "as_run": [
@@ -1923,7 +1923,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-21T20:13:51+00:00",
+  "made_at": "2026-12-21T21:46:35+00:00",
   "years": [
    {
     "season": 2027,
@@ -2323,8 +2323,8 @@
     "year": 2027,
     "round": 2,
     "original": "Jordan",
-    "slot": 9.9,
-    "overall": 19.9,
+    "slot": 10.0,
+    "overall": 20.0,
     "tier": "10-30",
     "points": 44
    },
@@ -2332,7 +2332,7 @@
     "year": 2027,
     "round": 2,
     "original": "Max",
-    "slot": 3.5,
+    "slot": 3.4,
     "overall": 13.4,
     "tier": "10-30",
     "points": 44
@@ -2341,8 +2341,8 @@
     "year": 2027,
     "round": 3,
     "original": "Jordan",
-    "slot": 9.9,
-    "overall": 29.9,
+    "slot": 10.0,
+    "overall": 30.0,
     "tier": "10-30",
     "points": 44
    },
