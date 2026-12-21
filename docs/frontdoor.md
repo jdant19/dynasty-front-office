@@ -31,6 +31,7 @@ is a replay cached in `data/processed/sim_2026_trend.csv` (one row per finished 
 | `strategy_notes/{id}` | the Strategy tab | something Jordan asked to remember or a conclusion he confirmed: `{id, at, source, topic, note, status}`; journaled to `data/journal/strategy_notes.csv` |
 | `pack/players`, `pack/teams`, `pack/memory`, `pack/rules` | the sync, the analyst | the league data pack and the strategy memory (`dfo.frontdoor.pack`), each `{json: <file as a string>}` |
 | `requests/R<YYYYMMDDhhmmss>` | the page, then the refresh session | an on-demand re-run: `{id, job: everything / lineup / waivers / trades, card, card_title, note, status: starting / started / queued / running / done / failed, at, started_at, finished_at, summary, why}` |
+| `history/all` | the sync | `{json, made_at}`; `json` is `data/frontdoor/history.json` (`dfo.frontdoor.history`) as a string: the History tab |
 | `notes/{auto id}` | the page, then the sync | `{id, kind, text, asset_id, asset_ids, filename, at, status}`; the page writes `status: waiting`; the sync sets `status` (saved, entered, question) and a one-line `result`, which the page shows under "Recently sent" |
 
 ## The sync (what the scheduled task does)
@@ -73,6 +74,8 @@ is a replay cached in `data/processed/sim_2026_trend.csv` (one row per finished 
    `dfo.frontdoor.export`; write the four `pack/*` documents (one ArtifactData batch, each pinned to the
    version read); then write `brief/today` with the new brief.json (pin `if_version` to the version
    just read).
+5b. If results, trades or grades changed, run `PYTHONPATH=src python -m dfo.frontdoor.history` and write
+   `history/all` as `{json: <history.json as a string>, made_at}` (pinned to the version read).
 6. Commit `data/journal`, `data/frontdoor`, `data/raw` and any processed tables with a message saying
    what came in; push.
 
@@ -147,3 +150,22 @@ Dispatched collect runs (the game-day runs, just after inactives, and the syncs)
 pages directly (collectors/fetch_rankings.py, data/snapshots/rankings/fantasypros/latest.csv). The
 projections use that read for the coming week when it is newer than the DynastyProcess copy, which stops
 around 4am Central on Sunday.
+
+## History tab (2026-12-21)
+
+Jordan asked to see his record and other owners' through the league's life, to search trades and season
+finishes, and to compare owners on results ("who's the best owner we've had and how has it changed").
+`dfo.frontdoor.history` builds `data/frontdoor/history.json`; the page reads it from `history/all`.
+
+- Search: one box over trades (player, pick or cap text, owner, season, trade id), seasons ("2019" shows
+  that season's final standings) and owners (an owner's name opens his record below).
+- Best owner: a sortable table with an era filter (all, 2013-2019, 2020 on, last 5). Default sort is net
+  prizes at today's prize table less the entry, applied the same way every season so seasons compare (the
+  league sheet's own "profit" uses what was actually paid each year and is shown beside it, all seasons
+  only). Also titles, average finish, playoff trips, lineup rank and graded trades that paid off.
+- How it has changed: running net prizes by owner (Jordan and one chosen owner highlighted) and a finish
+  grid, owners by seasons, with champions and runners-up marked.
+- Record: an owner's seasons (2026 in progress from results_2026.csv) and his trades with each side's
+  payout $. Each trade is graded alone (seasons re-run without that one trade), so trades that helped the
+  same title each get the credit; the page says they don't add to a total and never sums them.
+- Gaps shown on the page: no 2017 trades in the records; trades from the last two seasons are not graded yet.

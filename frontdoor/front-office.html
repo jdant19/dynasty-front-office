@@ -1,5 +1,5 @@
 <title>Pachulia Front Office</title>
-<meta name="claude:search" content="A private fantasy football front office for one team in a salary-cap dynasty league: this week's lineup and waiver decisions with kickoff times and rankings, the season outlook, future cap plans, strategy conversations and data health. Tabs for Today, Strategy, Season, Future and Data.">
+<meta name="claude:search" content="A private fantasy football front office for one team in a salary-cap dynasty league: this week's lineup and waiver decisions with kickoff times and rankings, the season outlook, future cap plans, strategy conversations and data health. Tabs for Today, Strategy, Season, Future, History and Data.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -137,6 +137,19 @@ tr:last-child td { border-bottom: 0 }
 .msg .md table { border-collapse: collapse; font-size: 12px; margin: 4px 0 } .msg .md td, .msg .md th { border-bottom: 1px solid var(--line); padding: 3px 6px; text-align: left }
 .stands { border: 1px solid var(--accent); border-radius: 8px; padding: 10px 12px; display: grid; gap: 4px; font-size: 14px }
 .stands b { color: var(--accent) }
+/* history */
+.h-era { display: flex; flex-wrap: wrap; gap: 6px }
+.h-pick { display: flex; align-items: center; gap: 8px } .h-pick select { width: auto; min-width: 140px }
+th.sort { cursor: pointer }
+.hsticky th:first-child, .hsticky td:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1 }
+.hscroll { overflow-x: auto } .hscroll svg { min-width: 560px } th.sort[aria-sort] { color: var(--ink) }
+.hgrid td { text-align: center; padding: 4px 6px; font-family: var(--mono); font-size: 12px }
+.hgrid td.o { text-align: left; font-family: var(--body) }
+.trades { display: grid; gap: 8px }
+.trade { display: grid; gap: 6px }
+.trade .tsides { display: grid; grid-template-columns: 1fr 1fr; gap: 10px }
+@media (max-width: 560px) { .trade .tsides { grid-template-columns: 1fr } }
+.trade .side { font-size: 13px; overflow-wrap: anywhere }
 .empty { color: var(--muted); font-size: 13px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 6px; background: var(--surface) }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important } }
 </style>
@@ -181,6 +194,7 @@ tr:last-child td { border-bottom: 0 }
     <button role="tab" data-tab="strategy" aria-selected="false">Strategy</button>
     <button role="tab" data-tab="season" aria-selected="false">Season</button>
     <button role="tab" data-tab="future" aria-selected="false">Future</button>
+    <button role="tab" data-tab="history" aria-selected="false">History</button>
     <button role="tab" data-tab="data" aria-selected="false">Data</button>
   </nav>
 
@@ -306,6 +320,29 @@ tr:last-child td { border-bottom: 0 }
     </section>
   </div>
 
+  <div class="tab" id="tab-history" role="tabpanel" hidden>
+    <section>
+      <h2>Search the league's history</h2>
+      <input type="text" id="h-q" placeholder="A player, owner, season or trade: Mahomes · Russ 2021 · 2019 · Rodgers" autocomplete="off" aria-label="Search trades, seasons and owners">
+      <div id="h-results" class="meta">Loads with the history data.</div>
+    </section>
+    <section>
+      <h2>Who's been the best owner</h2>
+      <div class="h-era" id="h-era" role="group" aria-label="Seasons to count"></div>
+      <div id="h-board" class="empty">Loads with the history data.</div>
+    </section>
+    <section>
+      <h2>How it has changed</h2>
+      <div class="h-pick"><label class="meta" for="h-owner-sel">Compare with</label> <select id="h-owner-sel"></select></div>
+      <div id="h-trend" class="empty">Loads with the history data.</div>
+      <div id="h-grid"></div>
+    </section>
+    <section>
+      <h2 id="h-owner-title">Your record</h2>
+      <div id="h-owner" class="empty">Loads with the history data.</div>
+    </section>
+  </div>
+
   <div class="tab" id="tab-data" role="tabpanel" hidden>
     <section>
       <h2>Data health</h2>
@@ -350,7 +387,7 @@ const openRows = new Set(), openChats = new Set(), threads = {}, pending = {}, c
 const B = () => window._brief || {};
 
 // ---------------------------------------------------------------- tabs (#today, #season, #future, #data)
-const TABS = ["today", "strategy", "season", "future", "data"];
+const TABS = ["today", "strategy", "season", "future", "history", "data"];
 function showTab(name) {
   if (!TABS.includes(name)) name = "today";
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === name));
@@ -606,6 +643,161 @@ function renderTrend(t) {
   box.querySelector(".hit").addEventListener("pointermove", move);
   box.querySelector(".hit").addEventListener("pointerleave", () => { tip.hidden = true; xh.setAttribute("visibility", "hidden"); });
 }
+
+// ---------------------------------------------------------------- history (Jordan 2026-12-21)
+// The league's record from history/all (dfo.frontdoor.history): finishes 2013-2025, the commissioner's career
+// sheet, every recorded trade with the payout $ each side won or lost, and 2026 so far.
+let H = null, hEra = "all", hSort = { k: "net", dir: -1 }, hOwner = "Jordan";
+const ERAS = { all: [2013, 2099, "All seasons"], early: [2013, 2019, "2013–2019"], recent: [2020, 2099, "2020 on"], last5: [2021, 2099, "Last 5"] };
+const ME = () => ((H && H.owners) || []).find(o => o.me)?.owner || "Jordan";
+const ordinal = n => n + (["th", "st", "nd", "rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
+function hBoard() {
+  const [a, b] = ERAS[hEra], rows = {};
+  H.seasons.filter(r => r.season >= a && r.season <= b).forEach(r => {
+    const o = rows[r.owner] ||= { owner: r.owner, seasons: 0, titles: 0, runner: 0, reg1: 0, trips: 0, fin: 0, net: 0, lr: [], last: 0 };
+    o.seasons++; o.fin += r.finish; o.net += r.net; o.last = Math.max(o.last, r.season);
+    if (r.playoff === "Champion") o.titles++; if (r.playoff === "Runner-up") o.runner++;
+    if (r.finish === 1) o.reg1++; if (r.playoff !== "Missed") o.trips++;
+    if (r.lineup_rank != null) o.lr.push(r.lineup_rank);
+  });
+  const sheet = Object.fromEntries((H.career_sheet || []).map(c => [c.owner, c]));
+  const list = Object.values(rows).map(o => ({ ...o, avg: o.fin / o.seasons, per: o.net / o.seasons, trip_rate: o.trips / o.seasons,
+    lineup: o.lr.length ? o.lr.reduce((x, y) => x + y, 0) / o.lr.length : null, sheet: sheet[o.owner] }));
+  const cols = [["owner", "Owner", 1], ["net", "Net prizes", -1], ["titles", "Titles", -1], ["avg", "Avg finish", 1], ["trips", "Playoffs", -1],
+    ["per", "Per season", -1], ["seasons", "Seasons", -1], ["runner", "Runner-up", -1], ["reg1", "Reg. 1st", -1], ["lineup", "Avg lineup rank", 1], ["tw", "Trades paid off", -1]];
+  if (hEra === "all") cols.push(["winpct", "Win %", -1], ["ppg", "Pts/game", -1], ["profit", "Sheet profit", -1], ["lrank", "Sheet rank", 1]);
+  const tg = {}; (H.trades || []).filter(t => t.season >= a && t.season <= b).forEach(t => (t.sides || []).forEach(sd => { if (sd.payout == null) return;
+    const x = tg[sd.owner] ||= { won: 0, n: 0 }; x.n++; if (sd.payout > 0) x.won++; }));
+  list.forEach(o => { const t = tg[o.owner]; o.tw = t && t.n ? t.won / t.n : null; o.tn = t ? t : null; });
+  list.forEach(o => { const c = o.sheet; o.winpct = c ? c.wins / c.games : null; o.ppg = c ? c.pf / c.games : null; o.profit = c ? c.profit : null; o.lrank = c ? c.league_rank : null; });
+  const k = hSort.k, d = hSort.dir;
+  list.sort((x, y) => (x[k] == null) - (y[k] == null) || (k === "owner" ? d * x.owner.localeCompare(y.owner) : d * ((x[k] ?? 0) - (y[k] ?? 0))) || y.net - x.net);
+  const fmt = (k, o) => ({ owner: () => esc(o.owner) + (o.last < 2025 ? ' <span class="meta">(former)</span>' : ""), avg: () => o.avg.toFixed(1),
+    lineup: () => o.lineup == null ? "–" : o.lineup.toFixed(1), net: () => sgn(o.net), per: () => sgn(o.per), trips: () => `${o.trips} <span class="meta">${pct(o.trip_rate)}</span>`,
+    winpct: () => o.winpct == null ? "–" : (o.winpct * 100).toFixed(1) + "%", ppg: () => o.ppg == null ? "–" : o.ppg.toFixed(1),
+    profit: () => o.profit == null ? "–" : sgn(o.profit), lrank: () => o.lrank ?? "–",
+    tw: () => o.tn ? `${o.tn.won} of ${o.tn.n} <span class="meta">${pct(o.tw)}</span>` : "–" }[k] || (() => o[k]))();
+  $("#h-board").className = "card";
+  $("#h-board").innerHTML = `<div class="tw"><table class="hsticky"><thead><tr>${cols.map(([c, n, def]) => `<th class="sort ${c === "owner" ? "" : "n"}" data-k="${c}" data-def="${def}" ${c === k ? `aria-sort="${d > 0 ? "ascending" : "descending"}"` : ""} tabindex="0">${n}${c === k ? (d > 0 ? " ▲" : " ▼") : ""}</th>`).join("")}</tr></thead><tbody>
+    ${list.map(o => `<tr class="${o.owner === ME() ? "me" : ""}">${cols.map(([c]) => `<td class="${c === "owner" ? "" : "n"}">${fmt(c, o)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+    <div class="pad meta">Click a column to sort. Seasons ${a === 2013 ? "2013" : a}–${Math.min(b, 2025)}; 2026 is in progress and not counted. Net prizes: today's prize table (1st $400, 2nd $200, 3rd $100 in the regular season; playoff champion $200, runner-up $100) less the $100 entry, applied the same way every season so seasons compare. Avg lineup rank: where the owner's starting lineup ranked in points that season (1 = best; 2014 on). Trades paid off: graded trades where the owner's payout was higher than in the same seasons re-run without the trade (sorted by share). ${hEra === "all" ? "Win %, points per game, sheet profit and sheet rank are the league's own career table (Historic Stats and Historic League Rankings, through 2025); its profit uses the prizes actually paid each year, so it differs from net prizes." : "Win % and the league sheet's columns cover whole careers, so they show only under All seasons."}</div>`;
+  $("#h-board").querySelectorAll("th.sort").forEach(th => {
+    const go = () => { const kk = th.dataset.k; hSort = kk === hSort.k ? { k: kk, dir: -hSort.dir } : { k: kk, dir: +th.dataset.def }; hBoard(); };
+    th.addEventListener("click", go); th.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+  });
+}
+function hEras() {
+  $("#h-era").innerHTML = Object.entries(ERAS).map(([k, v]) => `<button class="${k === hEra ? "on" : ""}" data-era="${k}" aria-pressed="${k === hEra}">${v[2]}</button>`).join("");
+  $("#h-era").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { hEra = b.dataset.era; hEras(); hBoard(); }));
+}
+function hTrend() {
+  const seasons = [...new Set(H.seasons.map(r => r.season))].sort((a, b) => a - b);
+  const owners = [...new Set(H.seasons.map(r => r.owner))];
+  const cum = {}; owners.forEach(o => { let t = 0; cum[o] = seasons.map(y => { const r = H.seasons.find(x => x.owner === o && x.season === y); if (!r) return null; t += r.net; return t; }); });
+  const all = Object.values(cum).flat().filter(v => v != null), lo = Math.min(0, ...all), hi = Math.max(...all);
+  const W = 680, Ht = 260, L = 48, R = 92, T = 10, Bm = 26;
+  const X = i => L + i / (seasons.length - 1) * (W - L - R), Y = v => T + (hi - v) / (hi - lo || 1) * (Ht - T - Bm);
+  const step = (hi - lo) > 1500 ? 500 : 250, ticks = []; for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) ticks.push(v);
+  const grid = ticks.map(v => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="${v === 0 ? 1.5 : 1}"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="var(--muted)" font-family="var(--mono)">${sgn(v)}</text>`).join("");
+  const xl = seasons.map((y, i) => (i % 2 === 0 || i === seasons.length - 1) ? `<text x="${X(i)}" y="${Ht - 8}" text-anchor="middle" font-size="11" fill="var(--muted)" font-family="var(--mono)">${y}</text>` : "").join("");
+  const path = o => { let d = "", pen = false; cum[o].forEach((v, i) => { if (v == null) { pen = false; return; } d += `${pen ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`; pen = true; }); return d; };
+  const hi2 = [ME(), hOwner].filter((o, i, a) => a.indexOf(o) === i);
+  const color = o => o === ME() ? "var(--s1)" : "var(--s2)";
+  const lastIdx = o => cum[o].map((v, i) => v == null ? -1 : i).filter(i => i >= 0).pop();
+  const back = owners.filter(o => !hi2.includes(o)).map(o => `<path d="${path(o)}" fill="none" stroke="var(--muted)" stroke-opacity=".35" stroke-width="1.25"/>`).join("");
+  let fronts = "", ly = [];
+  hi2.forEach(o => { const i = lastIdx(o); if (i == null) return; let y = Y(cum[o][i]); ly.forEach(p => { if (Math.abs(p - y) < 14) y = p + (y >= p ? 14 : -14); }); ly.push(y);
+    fronts += `<path d="${path(o)}" fill="none" stroke="${color(o)}" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="${X(i)}" cy="${Y(cum[o][i])}" r="4" fill="${color(o)}" stroke="var(--surface)" stroke-width="2"/>
+      <text x="${X(i) + 8}" y="${y + 4}" font-size="12" fill="var(--ink)">${esc(o)} ${sgn(cum[o][i])}</text>`; });
+  $("#h-trend").className = "card pad";
+  $("#h-trend").innerHTML = `<div class="legend"><span><i style="background:var(--s1)"></i>${esc(ME())}</span>${hOwner !== ME() ? `<span><i style="background:var(--s2)"></i>${esc(hOwner)}</span>` : ""}<span><i style="background:var(--muted);opacity:.4"></i>everyone else</span></div>
+    <div class="hscroll"><div class="chart"><svg viewBox="0 0 ${W} ${Ht}" role="img" aria-label="Cumulative net prizes by owner, ${seasons[0]} to ${seasons[seasons.length - 1]}">${grid}${xl}${back}${fronts}
+      <line class="xh" y1="${T}" y2="${Ht - Bm}" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 3" visibility="hidden"/>
+      <rect class="hit" x="${L}" y="${T}" width="${W - L - R}" height="${Ht - T - Bm}" fill="transparent"/></svg><div class="tip" hidden></div></div></div>
+    <div class="meta">Running total of net prizes (today's prize table less the entry) after each season. Hover a season for everyone's standing then.</div>`;
+  const box = $("#h-trend"), svg = box.querySelector("svg"), tip = box.querySelector(".tip"), xh = box.querySelector(".xh");
+  const move = e => { const r = svg.getBoundingClientRect(), sx = (e.clientX - r.left) / r.width * W;
+    const i = Math.max(0, Math.min(seasons.length - 1, Math.round((sx - L) / (W - L - R) * (seasons.length - 1))));
+    xh.setAttribute("x1", X(i)); xh.setAttribute("x2", X(i)); xh.setAttribute("visibility", "visible");
+    const at = owners.filter(o => cum[o][i] != null).sort((a, b) => cum[b][i] - cum[a][i]);
+    tip.hidden = false; tip.innerHTML = `<b>Through ${seasons[i]}</b><br>${at.map((o, n) => `${n + 1}. ${hi2.includes(o) ? "<b>" + esc(o) + "</b>" : esc(o)} ${sgn(cum[o][i])}`).join("<br>")}`;
+    const left = X(i) / W * r.width; tip.style.left = Math.min(Math.max(0, left + 12), r.width - 170) + "px"; tip.style.top = "0px"; };
+  box.querySelector(".hit").addEventListener("pointermove", move);
+  box.querySelector(".hit").addEventListener("pointerleave", () => { tip.hidden = true; xh.setAttribute("visibility", "hidden"); });
+  // finishes grid: darker = better finish; ★ champion, ◇ runner-up
+  const shade = f => `color-mix(in srgb, var(--s1) ${Math.round((11 - f) / 10 * 70)}%, transparent)`;
+  const order = owners.slice().sort((a, b) => { const s = o => H.seasons.filter(r => r.owner === o); return s(a)[0].season - s(b)[0].season || a.localeCompare(b); });
+  $("#h-grid").className = "card";
+  $("#h-grid").innerHTML = `<div class="tw"><table class="hgrid hsticky"><thead><tr><th>Owner</th>${seasons.map(y => `<th class="n">${String(y).slice(2)}</th>`).join("")}</tr></thead><tbody>
+    ${order.map(o => `<tr class="${o === ME() ? "me" : ""}"><td class="o">${esc(o)}</td>${seasons.map(y => { const r = H.seasons.find(x => x.owner === o && x.season === y);
+      return r ? `<td style="background:${shade(r.finish)};color:${r.finish <= 3 ? "var(--surface)" : "var(--ink)"}" title="${y}: ${ordinal(r.finish)} in the regular season, ${r.playoff.toLowerCase()}">${r.finish}${r.playoff === "Champion" ? "★" : r.playoff === "Runner-up" ? "◇" : ""}</td>` : `<td class="meta"></td>`; }).join("")}</tr>`).join("")}
+    </tbody></table></div><div class="pad meta">Regular-season finish each season (1 = first; darker = better). ★ won the playoffs, ◇ runner-up. Source: the league's Historic League Rankings sheet.</div>`;
+}
+function tradeCard(t, focus) {
+  const sides = t.sides || [];
+  return `<div class="card pad trade"><div class="meta">${t.season}${t.date ? " · " + esc(t.date) : ""} · ${esc(t.id)}</div>
+    ${sides.length ? `<div class="tsides">${sides.map(s => `<div class="side"><b class="${s.owner === focus ? "" : ""}">${esc(s.owner)}</b> got: ${esc(s.got.join("; "))}
+      <div class="meta">${s.payout == null ? "Not graded yet (needs two played seasons)" : `Payout from the trade: <b class="${s.payout > 0 ? "pos-up" : s.payout < 0 ? "pos-down" : ""}">${sgn(s.payout)}</b>`}</div></div>`).join("")}</div>` : `<div class="meta">${esc(t.note || "Terms not in the records")}</div>`}</div>`;
+}
+function hOwnerRecord() {
+  const o = hOwner, rows = H.seasons.filter(r => r.owner === o).sort((a, b) => a.season - b.season);
+  $("#h-owner-title").textContent = o === ME() ? "Your record" : `${o}'s record`;
+  const cur = ((H.current || {}).standings || []).find(r => r.owner === o);
+  const tr = (H.trades || []).filter(t => (t.sides || []).some(s => s.owner === o)).sort((a, b) => b.season - a.season || String(b.date).localeCompare(String(a.date)));
+  const graded = tr.map(t => t.sides.find(s => s.owner === o)).filter(s => s && s.payout != null);
+  const best = graded.slice().sort((x, y) => y.payout - x.payout)[0];
+  const net = rows.reduce((a, r) => a + r.net, 0);
+  $("#h-owner").className = "card";
+  $("#h-owner").innerHTML = `<div class="pad"><b>${rows.length} seasons</b> · ${rows.filter(r => r.playoff === "Champion").length} titles · ${rows.filter(r => r.finish === 1).length}× 1st in the regular season · playoffs ${rows.filter(r => r.playoff !== "Missed").length} times · avg finish ${(rows.reduce((a, r) => a + r.finish, 0) / Math.max(1, rows.length)).toFixed(1)} · net prizes ${sgn(net)}${graded.length ? ` · ${graded.filter(s => s.payout > 0).length} of ${graded.length} graded trades paid off` : ""}${cur ? ` · 2026 so far: ${ordinal(cur.place)}, ${cur.wins}-${cur.losses}` : ""}</div>
+    <div class="tw"><table><thead><tr><th>Season</th><th class="n">Finish</th><th>Playoffs</th><th class="n">Net prize</th><th class="n">Lineup rank</th><th class="n">Lineup pts/wk</th><th class="n">Trades</th></tr></thead><tbody>
+    ${cur ? `<tr><td class="num">2026</td><td class="n">${ordinal(cur.place)} <span class="meta">so far</span></td><td class="meta">in progress, ${cur.wins}-${cur.losses} through Week ${cur.weeks}</td><td class="n meta">–</td><td class="n meta">–</td><td class="n">${(cur.pf / Math.max(1, cur.wins + cur.losses)).toFixed(1)}</td><td class="n">${tr.filter(t => t.season === 2026).length}</td></tr>` : ""}
+    ${rows.slice().reverse().map(r => `<tr><td class="num">${r.season}</td><td class="n">${ordinal(r.finish)}</td><td>${esc(r.playoff)}</td><td class="n ${r.net > 0 ? "pos-up" : ""}">${sgn(r.net)}</td><td class="n">${r.lineup_rank ?? "–"}</td><td class="n">${r.lineup_ppg == null ? "–" : Number(r.lineup_ppg).toFixed(1)}</td><td class="n">${tr.filter(t => t.season === r.season).length || ""}</td></tr>`).join("")}
+    </tbody></table></div>
+    <details class="pad"><summary>${tr.length} trades</summary><div class="meta" style="margin-top:6px">Each trade's payout is graded on its own (the seasons re-run without that one trade), so trades that helped the same title each get credit for it and the amounts don't add up to a total.</div><div class="trades" style="margin-top:8px">${tr.map(t => tradeCard(t, o)).join("") || '<div class="meta">None recorded.</div>'}</div></details>`;
+}
+function hSearch() {
+  const box = $("#h-results"), q = $("#h-q").value.trim();
+  if (!H) return;
+  if (!q) { box.className = "meta"; box.textContent = `${H.trades.length} trades, ${new Set(H.seasons.map(r => r.season)).size} seasons and ${new Set(H.seasons.map(r => r.owner)).size} owners on record. Type to search.`; return; }
+  const owners = [...new Set([...H.seasons.map(r => r.owner), ...H.trades.flatMap(t => (t.sides || []).map(s => s.owner))])];
+  const toks = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const years = toks.filter(t => /^(19|20)\d\d$/.test(t)).map(Number);
+  const who = owners.filter(o => toks.includes(o.toLowerCase()));
+  const words = toks.filter(t => !/^(19|20)\d\d$/.test(t) && !owners.some(o => o.toLowerCase() === t));
+  const norm = s => String(s).toLowerCase().replace(/[^a-z0-9$ ]/g, "");
+  const trades = H.trades.filter(t => (!years.length || years.includes(t.season)) &&
+    who.every(o => (t.sides || []).some(s => s.owner === o)) &&
+    words.every(w => (t.sides || []).some(s => s.got.some(a => norm(a).includes(norm(w)))) || norm(t.note || "").includes(norm(w))))
+    .sort((a, b) => b.season - a.season || String(b.date).localeCompare(String(a.date)));
+  let html = "";
+  if (years.length && !words.length) years.forEach(y => {
+    const st = H.seasons.filter(r => r.season === y).sort((a, b) => a.finish - b.finish);
+    const cur = y === (H.current || {}).season ? H.current.standings : null;
+    if (st.length) html += `<div class="card"><div class="pad"><b>${y} final standings</b></div><div class="tw"><table><thead><tr><th class="n">Finish</th><th>Owner</th><th>Playoffs</th><th class="n">Net prize</th><th class="n">Lineup rank</th></tr></thead><tbody>
+      ${st.map(r => `<tr class="${r.owner === ME() ? "me" : ""}"><td class="n">${r.finish}</td><td>${esc(r.owner)}</td><td>${esc(r.playoff)}</td><td class="n">${sgn(r.net)}</td><td class="n">${r.lineup_rank ?? "–"}</td></tr>`).join("")}</tbody></table></div></div>`;
+    else if (cur) html += `<div class="card"><div class="pad"><b>${y} so far</b> <span class="meta">(through Week ${cur[0]?.weeks})</span></div><div class="tw"><table><thead><tr><th class="n">Place</th><th>Owner</th><th class="n">W-L</th><th class="n">Points</th></tr></thead><tbody>
+      ${cur.map(r => `<tr class="${r.owner === ME() ? "me" : ""}"><td class="n">${r.place}</td><td>${esc(r.owner)}</td><td class="n">${r.wins}-${r.losses}</td><td class="n">${r.pf.toFixed(1)}</td></tr>`).join("")}</tbody></table></div></div>`;
+    else html += `<div class="meta">No standings on record for ${y}.</div>`;
+  });
+  if (who.length === 1 && !words.length && !years.length && who[0] !== hOwner) { hOwner = who[0]; $("#h-owner-sel").value = hOwner; hTrend(); hOwnerRecord(); }
+  if (who.length === 1 && !words.length && !years.length) html += `<div class="meta">${esc(who[0])}'s season-by-season record is below, under "${who[0] === ME() ? "Your record" : who[0] + "'s record"}".</div>`;
+  html += trades.length ? `<div class="meta">${trades.length} trade${trades.length === 1 ? "" : "s"}${trades.length > 40 ? " (newest 40 shown)" : ""}</div><div class="trades">${trades.slice(0, 40).map(t => tradeCard(t, who[0])).join("")}</div>`
+    : (words.length || who.length ? `<div class="meta">No trades match${years.length ? " in " + years.join(", ") : ""}. The 2017 season's trades are not in the records.</div>` : "");
+  box.className = ""; box.style.display = "grid"; box.style.gap = "8px"; box.innerHTML = html;
+}
+function renderHistory() {
+  if (!H) return;
+  const owners = [...new Set(H.seasons.map(r => r.owner))].sort((a, b) => (a === ME() ? -1 : b === ME() ? 1 : a.localeCompare(b)));
+  $("#h-owner-sel").innerHTML = owners.map(o => `<option value="${esc(o)}" ${o === hOwner ? "selected" : ""}>${esc(o)}${o === ME() ? " (you)" : ""}</option>`).join("");
+  safely("history board", () => { hEras(); hBoard(); });
+  safely("history trend", hTrend);
+  safely("history owner", hOwnerRecord);
+  safely("history search", hSearch);
+}
+$("#h-owner-sel").addEventListener("change", e => { hOwner = e.target.value; safely("history trend", hTrend); safely("history owner", hOwnerRecord); });
+let hT = null;
+$("#h-q").addEventListener("input", () => { clearTimeout(hT); hT = setTimeout(() => safely("history search", hSearch), 150); });
 
 // ---------------------------------------------------------------- future
 function renderFuture(f) {
@@ -1085,6 +1277,7 @@ function renderRequests() {
   db.collection("requests").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v && v.id) requests[v.id] = v; }); renderRequests(); }, () => {});
   db.collection("notes").onSnapshot(s => renderSent(s.docs.map(d => d.data()).filter(Boolean)), () => {});
   db.collection("answers").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v) answers[v.id] = v; }); if (window._brief) renderQuestions(B().questions || []); }, () => {});
+  db.doc("history/all").onSnapshot(s => { const v = s.data(); if (v && v.json) { try { H = parseLoose(v.json); } catch (e) { console.error("history", e); return; } safely("history", renderHistory); } }, () => {});
   db.doc("pff/weekly").onSnapshot(s => { const v = s.data(); pff = v || null; if (window._brief) safely("decisions", () => renderDecisions(B().decisions || [])); }, () => {});
   db.doc("brief/today").onSnapshot(s => {
     clearTimeout(timer);
