@@ -1,6 +1,6 @@
 # Roster spots, Week 15 (Jordan)
 
-Rosters as of 2026-12-21T12:42:16+00:00.
+Rosters as of 2026-12-21T17:53:34+00:00.
 
 - Bucky Irving (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-61.11).
 - Sione Vaki (Out, likely back Week 15) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $+0.16).
