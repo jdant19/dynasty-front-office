@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-21T12:47:00+00:00",
+ "made_at": "2026-12-21T12:48:46+00:00",
  "week": 15,
  "decisions": [
   {
@@ -523,7 +523,7 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-21T12:44:30+00:00",
-   "age_hours": 0.0,
+   "age_hours": 0.1,
    "limit": "36h",
    "stale": false
   },
@@ -537,8 +537,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-20T21:53:41+00:00",
-   "age_hours": 14.9,
+   "as_of": "2026-12-21T12:47:00+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
