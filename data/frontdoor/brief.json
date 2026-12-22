@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-22T21:47:04+00:00",
+ "made_at": "2026-12-22T21:48:28+00:00",
  "week": 16,
  "decisions": [
   {
@@ -547,8 +547,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-22T17:59:43+00:00",
-   "age_hours": 3.8,
+   "as_of": "2026-12-22T21:47:04+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
