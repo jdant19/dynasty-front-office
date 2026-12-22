@@ -137,7 +137,14 @@ def test_nothing_for_nothing_is_worth_nothing():
     from dfo.decide.trades import Assets, Trade, live
     st = live()
     e = st.evaluate(Trade("Jordan", "Ben", Assets(), Assets()))
-    assert (e.payout.abs() < 1e-6).all() and e.legal.all()
+    assert (e.payout.abs() < 1e-6).all()
+    # Legal while the deadline is open; after it (live state from Week 16 on) every trade, even this one,
+    # is refused for the deadline alone (2026-12-22: the test assumed an in-season date).
+    from dfo.decide.trades import DEADLINE_WEEK
+    if st.week0 > DEADLINE_WEEK + 1:
+        assert (~e.legal).all() and (e.salary_rule == "after the Week 14 deadline").all()
+    else:
+        assert e.legal.all()
 
 
 def test_outlook_fits_under_the_cap_every_season():
