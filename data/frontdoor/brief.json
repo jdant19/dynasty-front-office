@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-22T22:19:56+00:00",
+ "made_at": "2026-12-22T22:21:54+00:00",
  "week": 16,
  "decisions": [
   {
@@ -540,15 +540,15 @@
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 16 (scraped 2026-12-22)",
-   "age_hours": 22.3,
+   "age_hours": 22.4,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-22T21:47:04+00:00",
-   "age_hours": 0.5,
+   "as_of": "2026-12-22T22:19:56+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -781,7 +781,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-22T22:19:53+00:00",
+  "made_at": "2026-12-22T22:21:48+00:00",
   "weeks_left": [
    16,
    17,
@@ -1936,7 +1936,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-22T22:19:55+00:00",
+  "made_at": "2026-12-22T22:21:50+00:00",
   "years": [
    {
     "season": 2027,
