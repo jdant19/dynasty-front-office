@@ -5,28 +5,28 @@
   {
    "kind": "dead",
    "player": "Bucky Irving",
-   "text": "Bucky Irving (Out, last game's status, no report for Week 16 yet; 6% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-60.34).",
+   "text": "Bucky Irving (Out, last game's status, no report for Week 16 yet; 6% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-59.94).",
    "back": 17,
    "later": 107.0
   },
   {
    "kind": "dead",
    "player": "Sione Vaki",
-   "text": "Sione Vaki (Out, last game's status, no report for Week 16 yet; 65% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Matt Gay (K), net $+0.77.",
+   "text": "Sione Vaki (Out, last game's status, no report for Week 16 yet; 65% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Matt Gay (K), net $+1.07.",
    "back": 16,
    "later": 0.0
   },
   {
    "kind": "dead",
    "player": "Ollie Gordon",
-   "text": "Ollie Gordon (Out, last game's status, no report for Week 16 yet; 64% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.24).",
+   "text": "Ollie Gordon (Out, last game's status, no report for Week 16 yet; 62% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.95).",
    "back": 16,
    "later": -8.0
   },
   {
    "kind": "dead",
    "player": "Wan'Dale Robinson",
-   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.93).",
+   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.63).",
    "back": null,
    "later": -7.5
   },
@@ -34,7 +34,7 @@
    "kind": "handcuff",
    "player": "Sione Vaki",
    "lead": "Jahmyr Gibbs",
-   "text": "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.1 (vs 2.9 usually; your next-best fill 10.6). Rest of season he adds 0.0 lineup points ($0.00); on your roster.",
+   "text": "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.1 (vs 2.8 usually; your next-best fill 10.3). Rest of season he adds 0.0 lineup points ($0.00); on your roster.",
    "gain": 0.0,
    "holder": "Jordan"
   },
@@ -42,11 +42,11 @@
    "kind": "handcuff",
    "player": "Sean Tucker",
    "lead": "Bucky Irving",
-   "text": "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 13.5 (vs 8.8 usually; your next-best fill 10.6). Rest of season he adds 4.6 lineup points ($4.41); on your roster.",
-   "gain": 4.6,
+   "text": "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 14.0 (vs 9.3 usually; your next-best fill 10.3). Rest of season he adds 6.0 lineup points ($6.34); on your roster.",
+   "gain": 6.0,
    "holder": "Jordan"
   }
  ],
- "made_at": "2026-12-22T17:59:23+00:00",
- "rosters_as_of": "2026-12-22T12:42:04+00:00"
+ "made_at": "2026-12-22T21:46:51+00:00",
+ "rosters_as_of": "2026-12-22T21:42:12+00:00"
 }

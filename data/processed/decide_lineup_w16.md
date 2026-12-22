@@ -1,7 +1,7 @@
 # Start/sit, Week 16 vs Matt
 
-Projections made 2026-12-22T17:57:41+00:00 (stats through 2026-12-22T15:16:26+00:00).
-Win probability 82%: our median 139.6 (sd 24.0) vs Matt 110.1 (sd 21.7).
+Projections made 2026-12-22T21:45:49+00:00 (stats through 2026-12-22T15:16:26+00:00).
+Win probability 82%: our median 141.2 (sd 24.0) vs Matt 111.0 (sd 21.7).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
 |---|---|---|---|---|---|---|---|
@@ -12,15 +12,15 @@ Win probability 82%: our median 139.6 (sd 24.0) vs Matt 110.1 (sd 21.7).
 | WR | CeeDee Lamb | DAL vs JAX | Sun 7:20pm | WR3 | 15.0 | 5-26 |  |
 | WR | Parker Washington | JAX vs DAL | Sun 7:20pm | WR8 | 13.6 | 4-26 |  |
 | TE | George Kittle | SF vs KC | Sun 3:25pm | TE3 | 10.2 | 3-20 |  |
-| FLEX | Sean Tucker | TB vs ATL | Sun 12:00pm | RB15 | 9.6 | 3-21 |  |
-| K | Jason Sanders | NYJ vs NE | Sun 12:00pm | K4 | 8.8 | 4-15 |  |
+| FLEX | Sean Tucker | TB vs ATL | Sun 12:00pm | RB14 | 11.2 | 4-22 |  |
+| K | Jason Sanders | NYJ vs NE | Sun 12:00pm | K7 | 8.8 | 4-15 |  |
 | DEF | Buccaneers | TB vs ATL | Sun 12:00pm | DEF3 | 8.0 | 3-17 |  |
 
-Check the news first: Deebo Samuel Sr. (FantasyPros rank fell 20 places since last week), Ollie Gordon II (FantasyPros rank rose 20 places since last week)
+Check the news first: Deebo Samuel Sr. (FantasyPros rank fell 27 places since last week)
 
 Close calls (swap the bench player in):
 
 | Slot | Starter | Bench | Median change | Win prob change |
 |---|---|---|---|---|
-| FLEX | Sean Tucker (9.6) | Harold Fannin Jr. (9.3) | -0.3 | -0.2% |
 | TE | George Kittle (10.2) | Harold Fannin Jr. (9.3) | -0.9 | -0.7% |
+| FLEX | Sean Tucker (11.2) | Harold Fannin Jr. (9.3) | -1.9 | -1.5% |
