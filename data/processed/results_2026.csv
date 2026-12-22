@@ -69,11 +69,11 @@ season,week,team_a,team_b,score_a,score_b,winner,basis,source
 2026,14,Qasim,Ben,137.18,93.74,Qasim,screenshot,screenshots/2026/2026-12-15_N1797375004418_2.png
 2026,14,Johnny,Matt,135.64,123.48,Johnny,screenshot,screenshots/2026/2026-12-15_N1797375004418_2.png
 2026,14,Mike,Russ,83.44,105.08,Russ,screenshot,screenshots/2026/2026-12-15_N1797375004418_2.png
-2026,15,Jordan,Johnny,,,,scheduled,screenshots/2026 (repeat of week 6)
-2026,15,Ryan,Qasim,,,,scheduled,screenshots/2026 (repeat of week 6)
-2026,15,Zach,Matt,,,,scheduled,screenshots/2026 (repeat of week 6)
-2026,15,Mike,Max,,,,scheduled,screenshots/2026 (repeat of week 6)
-2026,15,Russ,Ben,,,,scheduled,screenshots/2026 (repeat of week 6)
+2026,15,Jordan,Johnny,160.1,123.1,Jordan,screenshot,screenshots/2026/2026-12-22_N1797977565098_2.png
+2026,15,Ryan,Qasim,104.14,146.24,Qasim,screenshot,screenshots/2026/2026-12-22_N1797977565098_2.png
+2026,15,Zach,Matt,131.44,91.98,Zach,screenshot,screenshots/2026/2026-12-22_N1797977565098_2.png
+2026,15,Mike,Max,117.34,99.68,Mike,screenshot,screenshots/2026/2026-12-22_N1797977565098_2.png
+2026,15,Russ,Ben,115.28,119.96,Ben,screenshot,screenshots/2026/2026-12-22_N1797977565098_2.png
 2026,16,Jordan,Matt,,,,scheduled,screenshots/2026 (repeat of week 7)
 2026,16,Ryan,Russ,,,,scheduled,screenshots/2026 (repeat of week 7)
 2026,16,Qasim,Zach,,,,scheduled,screenshots/2026 (repeat of week 7)
