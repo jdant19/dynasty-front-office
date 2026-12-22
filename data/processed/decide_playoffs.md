@@ -24,7 +24,7 @@ Likely seeds: 1. Jordan, 2. Johnny, 3. Russ, 4. Zach (simulator's most likely to
 | Bears | DEF | CHI | draft | 2.0 | 15 |
 | Chuba Hubbard | RB | CAR | keep | 1.7 | 29 |
 
-Your players by playoff value (whose NFL teams go deep): Jahmyr Gibbs 37, Chuba Hubbard 29, Patrick Mahomes 27, Ja'Marr Chase 27, Parker Washington 24, George Kittle 17, Jaxson Dart 17, Deebo Samuel Sr. 15, Chiefs 13, Sione Vaki 8, Harold Fannin Jr. 4, Chris Brazzell II 3.
+Your players by playoff value (whose NFL teams go deep): Jahmyr Gibbs 37, Chuba Hubbard 29, Ja'Marr Chase 27, Patrick Mahomes 27, Parker Washington 24, George Kittle 17, Jaxson Dart 17, Deebo Samuel Sr. 15, Chiefs 13, Sione Vaki 8, Harold Fannin Jr. 4, Chris Brazzell II 3.
 
 ## Who is worth adding before the end of the regular season
 
@@ -33,19 +33,19 @@ Change in your title chance and expected playoff payout if he is on your roster 
 | Player | Pos | NFL | Now with | NFL playoff chance | Expected games | Title change | Payout change |
 |---|---|---|---|---|---|---|---|
 | Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.1 | +8.8% | $+12 |
-| James Cook | RB | BUF | Matt | 100% | 2.1 | +4.2% | $+7 |
-| Cam Little | K | JAX | Qasim | 100% | 2.1 | +4.2% | $+7 |
-| Jaxon Smith-Njigba | WR | SEA | Zach (playoff rival) | 78% | 1.6 | +5.3% | $+6 |
+| James Cook | RB | BUF | Matt | 100% | 2.1 | +4.2% | $+8 |
+| Cam Little | K | JAX | Qasim | 100% | 2.1 | +4.2% | $+8 |
+| Jaxon Smith-Njigba | WR | SEA | Zach (playoff rival) | 78% | 1.6 | +5.4% | $+6 |
 | Jared Goff | QB | DET | Johnny (playoff rival) | 99% | 1.9 | +4.1% | $+6 |
 | Joe Burrow | QB | CIN | Russ (playoff rival) | 98% | 1.9 | +5.1% | $+6 |
 | Broncos | DEF | DEN | Zach (playoff rival) | 100% | 2.1 | +2.9% | $+6 |
-| Christian McCaffrey | RB | SF | Johnny (playoff rival) | 100% | 2.0 | +4.4% | $+5 |
+| Christian McCaffrey | RB | SF | Johnny (playoff rival) | 100% | 2.0 | +4.5% | $+5 |
 | Kenneth Walker III | RB | KC | Ben | 99% | 1.8 | +4.7% | $+5 |
-| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 99% | 1.9 | +4.3% | $+4 |
+| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 99% | 1.9 | +4.4% | $+5 |
 | Will Reichard | K | MIN | Johnny (playoff rival) | 95% | 1.8 | +0.9% | $+4 |
-| Tyler Bass | K | BUF | Matt | 100% | 2.1 | +1.9% | $+4 |
-| Wil Lutz | K | DEN | free agent | 100% | 2.1 | +1.5% | $+4 |
-| Evan McPherson | K | CIN | Ben | 98% | 1.9 | +1.2% | $+3 |
-| Cairo Santos | K | CHI | free agent | 100% | 2.0 | +1.2% | $+3 |
+| Tyler Bass | K | BUF | Matt | 100% | 2.1 | +2.0% | $+4 |
+| Wil Lutz | K | DEN | free agent | 100% | 2.1 | +1.4% | $+4 |
+| Evan McPherson | K | CIN | Ben | 98% | 1.9 | +1.1% | $+2 |
+| Cairo Santos | K | CHI | free agent | 100% | 2.0 | +1.1% | $+2 |
 
 Known limits: the seeds are the most likely four in the most likely order; trades and waivers by other teams before Week 18 are not modeled; the league's injury replacement (next player on the depth chart) is not, so injured starters score 0 here.

@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-22T15:17:38+00:00",
+ "made_at": "2026-12-22T17:59:43+00:00",
  "week": 16,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
    "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank fell 20 places since last week), Ollie Gordon II (FantasyPros rank rose 20 places since last week)",
-   "made_at": "2026-12-22T12:45:18+00:00",
+   "made_at": "2026-12-22T17:57:41+00:00",
    "headline": "Win chance 82%",
    "detail": {
     "type": "lineup",
@@ -170,7 +170,7 @@
    "deadline": "Tuesday 11:59pm Pacific",
    "title": "Waiver claims",
    "recommendation": "add Matt Gay, drop Jason Sanders",
-   "value": "+0.8 pts, $0.85",
+   "value": "+0.8 pts, $0.77",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
@@ -180,12 +180,12 @@
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Bucky Irving (Out, last game's status, no report for Week 16 yet; 6% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-60.48).",
-     "Sione Vaki (Out, last game's status, no report for Week 16 yet; 65% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Matt Gay (K), net $+0.85.",
-     "Ollie Gordon (Out, last game's status, no report for Week 16 yet; 64% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.16).",
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.85).",
+     "Bucky Irving (Out, last game's status, no report for Week 16 yet; 6% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 17) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-60.34).",
+     "Sione Vaki (Out, last game's status, no report for Week 16 yet; 65% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Matt Gay (K), net $+0.77.",
+     "Ollie Gordon (Out, last game's status, no report for Week 16 yet; 64% to play Week 16 from his FantasyPros rank against his usual one, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.24).",
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.93).",
      "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.1 (vs 2.9 usually; your next-best fill 10.6). Rest of season he adds 0.0 lineup points ($0.00); on your roster.",
-     "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 13.5 (vs 8.8 usually; your next-best fill 10.6). Rest of season he adds 4.6 lineup points ($4.86); on your roster."
+     "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 13.5 (vs 8.8 usually; your next-best fill 10.6). Rest of season he adds 4.6 lineup points ($4.41); on your roster."
     ],
     "rows": [
      {
@@ -194,7 +194,7 @@
       "drop": "Jason Sanders",
       "drop_pos": "K",
       "pts": 0.8,
-      "net": 0.85,
+      "net": 0.77,
       "before": "Sun 12:00pm"
      }
     ]
@@ -206,7 +206,7 @@
    "deadline": "end of Week 18 (trades: Week 14)",
    "title": "Worth adding for the league playoffs",
    "recommendation": "James Cook (Matt); Cam Little (Qasim)",
-   "value": "title +4%, $+7; title +4%, $+7",
+   "value": "title +4%, $+8; title +4%, $+8",
    "confidence": "low",
    "reason": "Keeps are free; owning a player also frees your first draft pick.",
    "change": "NFL playoff odds moving, or the seeds changing.",
@@ -232,7 +232,7 @@
       "rival": false,
       "games": 2.1,
       "title": 0.042,
-      "payout": 7
+      "payout": 8
      },
      {
       "player": "Cam Little",
@@ -242,7 +242,7 @@
       "rival": false,
       "games": 2.1,
       "title": 0.042,
-      "payout": 7
+      "payout": 8
      },
      {
       "player": "Jaxon Smith-Njigba",
@@ -251,7 +251,7 @@
       "owner": "Zach",
       "rival": true,
       "games": 1.6,
-      "title": 0.053,
+      "title": 0.054,
       "payout": 6
      },
      {
@@ -291,7 +291,7 @@
       "owner": "Johnny",
       "rival": true,
       "games": 2.0,
-      "title": 0.044,
+      "title": 0.045,
       "payout": 5
      }
     ]
@@ -315,10 +315,10 @@
   }
  ],
  "posture": {
-  "p_first": 0.814,
+  "p_first": 0.813,
   "p_top4": 1.0,
-  "p_title": 0.41,
-  "exp_payout": 474,
+  "p_title": 0.417,
+  "exp_payout": 477,
   "mean_wins": 14.1,
   "stance": "push",
   "moved": {
@@ -330,17 +330,17 @@
   "league": [
    {
     "owner": "Jordan",
-    "p_first": 0.814,
+    "p_first": 0.813,
     "p_top4": 1.0,
-    "p_title": 0.41,
-    "exp_payout": 474,
+    "p_title": 0.417,
+    "exp_payout": 477,
     "posture": "push"
    },
    {
     "owner": "Johnny",
-    "p_first": 0.183,
+    "p_first": 0.184,
     "p_top4": 1.0,
-    "p_title": 0.199,
+    "p_title": 0.193,
     "exp_payout": 278,
     "posture": "push"
    },
@@ -348,23 +348,23 @@
     "owner": "Russ",
     "p_first": 0.002,
     "p_top4": 0.961,
-    "p_title": 0.162,
+    "p_title": 0.165,
     "exp_payout": 141,
     "posture": "push"
    },
    {
     "owner": "Zach",
     "p_first": 0.001,
-    "p_top4": 0.859,
-    "p_title": 0.196,
-    "exp_payout": 94,
+    "p_top4": 0.862,
+    "p_title": 0.193,
+    "exp_payout": 92,
     "posture": "push"
    },
    {
     "owner": "Matt",
     "p_first": 0.0,
-    "p_top4": 0.174,
-    "p_title": 0.032,
+    "p_top4": 0.172,
+    "p_title": 0.03,
     "exp_payout": 12,
     "posture": "build"
    },
@@ -518,7 +518,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-22T12:42:04+00:00",
-   "age_hours": 2.6,
+   "age_hours": 5.3,
    "limit": "24h",
    "stale": false
   },
@@ -533,22 +533,22 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-22T15:16:26+00:00",
-   "age_hours": 0.0,
+   "age_hours": 2.7,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 16 (scraped 2026-12-22)",
-   "age_hours": 15.3,
+   "age_hours": 18.0,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-22T12:46:44+00:00",
-   "age_hours": 2.5,
+   "as_of": "2026-12-22T15:17:38+00:00",
+   "age_hours": 2.7,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -777,11 +777,11 @@
    }
   ],
   "flags": [],
-  "made_at": "2026-12-22T15:17:18+00:00",
+  "made_at": "2026-12-22T17:57:46+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-22T12:46:43+00:00",
+  "made_at": "2026-12-22T17:59:42+00:00",
   "weeks_left": [
    15,
    16,
@@ -795,7 +795,7 @@
   },
   "projected": {
    "wins": 14.1,
-   "p_win_out": 0.784
+   "p_win_out": 0.783
   },
   "path": [
    {
@@ -808,16 +808,16 @@
    {
     "week": 16,
     "opp": "Matt",
-    "p_win": 0.805,
+    "p_win": 0.804,
     "me": 139.9,
-    "them": 112.0
+    "them": 112.2
    },
    {
     "week": 17,
     "opp": "Zach",
-    "p_win": 0.697,
+    "p_win": 0.696,
     "me": 142.7,
-    "them": 125.8
+    "them": 125.9
    },
    {
     "week": 18,
@@ -836,10 +836,10 @@
     "t": 0,
     "pf": 2082.8,
     "wins": 14.1,
-    "p_first": 0.814,
+    "p_first": 0.813,
     "p_top4": 1.0,
-    "p_title": 0.41,
-    "exp_payout": 474,
+    "p_title": 0.417,
+    "exp_payout": 477,
     "posture": "push"
    },
    {
@@ -850,9 +850,9 @@
     "t": 0,
     "pf": 1844.4,
     "wins": 13.4,
-    "p_first": 0.183,
+    "p_first": 0.184,
     "p_top4": 1.0,
-    "p_title": 0.199,
+    "p_title": 0.193,
     "exp_payout": 278,
     "posture": "push"
    },
@@ -866,7 +866,7 @@
     "wins": 11.6,
     "p_first": 0.002,
     "p_top4": 0.961,
-    "p_title": 0.162,
+    "p_title": 0.165,
     "exp_payout": 141,
     "posture": "push"
    },
@@ -879,9 +879,9 @@
     "pf": 1844.3,
     "wins": 11.0,
     "p_first": 0.001,
-    "p_top4": 0.859,
-    "p_title": 0.197,
-    "exp_payout": 94,
+    "p_top4": 0.862,
+    "p_title": 0.193,
+    "exp_payout": 92,
     "posture": "push"
    },
    {
@@ -893,8 +893,8 @@
     "pf": 1599.6,
     "wins": 9.9,
     "p_first": 0.0,
-    "p_top4": 0.174,
-    "p_title": 0.032,
+    "p_top4": 0.172,
+    "p_title": 0.03,
     "exp_payout": 12,
     "posture": "build"
    },
@@ -908,7 +908,7 @@
     "wins": 7.7,
     "p_first": 0.0,
     "p_top4": 0.002,
-    "p_title": 0.0,
+    "p_title": 0.001,
     "exp_payout": 0,
     "posture": "build"
    },
@@ -1057,9 +1057,9 @@
     },
     {
      "week": 14,
-     "p_first": 0.814,
+     "p_first": 0.813,
      "p_top4": 1.0,
-     "p_title": 0.41
+     "p_title": 0.417
     }
    ],
    "as_run": [
@@ -1938,7 +1938,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-22T12:46:43+00:00",
+  "made_at": "2026-12-22T17:59:42+00:00",
   "years": [
    {
     "season": 2027,

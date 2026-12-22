@@ -1,6 +1,6 @@
 # Start/sit, Week 16 vs Matt
 
-Projections made 2026-12-22T12:45:18+00:00 (stats through 2026-12-22T12:44:18+00:00).
+Projections made 2026-12-22T17:57:41+00:00 (stats through 2026-12-22T15:16:26+00:00).
 Win probability 82%: our median 139.6 (sd 24.0) vs Matt 110.1 (sd 21.7).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
@@ -22,5 +22,5 @@ Close calls (swap the bench player in):
 
 | Slot | Starter | Bench | Median change | Win prob change |
 |---|---|---|---|---|
-| FLEX | Sean Tucker (9.6) | Harold Fannin Jr. (9.2) | -0.4 | -0.3% |
-| TE | George Kittle (10.2) | Harold Fannin Jr. (9.2) | -1.0 | -0.8% |
+| FLEX | Sean Tucker (9.6) | Harold Fannin Jr. (9.3) | -0.3 | -0.2% |
+| TE | George Kittle (10.2) | Harold Fannin Jr. (9.3) | -0.9 | -0.7% |
