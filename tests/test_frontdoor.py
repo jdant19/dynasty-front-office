@@ -74,3 +74,17 @@ def test_missing_results_flags_finished_unscored_weeks():
     res = pd.DataFrame(dict(week=[11, 11, 12, 13, 14], score_a=[100.0, 90.0, None, None, None]))
     assert missing_results(res, 14) == [12, 13]     # weeks 12-13 played but not entered: flagged
     assert missing_results(res, 12) == []           # week 12 still ahead: not a gap
+
+
+def test_playoff_adds_after_deadline_are_free_agents_only():
+    from dfo.frontdoor import export
+    ad = pd.DataFrame(dict(player=["A", "B", "C", "D"], owner=["Zach", "Qasim", "free agent", "free agent"],
+                           on_playoff_rival=[True, False, False, False], payout_change=[12, 9, 5, 3]))
+    a, shown = export.playoff_add_rows(ad, wk=14, deadline_wk=14)
+    assert list(a.player) == ["B", "C"] and list(shown.player) == ["A", "B", "C", "D"]
+    a, shown = export.playoff_add_rows(ad, wk=16, deadline_wk=14)
+    assert list(a.player) == ["C", "D"] and list(shown.player) == ["C", "D"]
+    small = ad.assign(payout_change=[12, 9, 0.7, 0.2])
+    a, _ = export.playoff_add_rows(small, wk=16, deadline_wk=14)
+    assert list(a.player) == ["C"]                      # $0.7 rounds to $1; $0.2 is noise
+    assert export.trade_deadline_week() == 14

@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-23T21:47:07+00:00",
+ "made_at": "2026-12-23T21:49:10+00:00",
  "week": 16,
  "decisions": [
   {
@@ -221,96 +221,96 @@
   {
    "id": "playoffs-16",
    "kind": "Playoff prep",
-   "deadline": "end of Week 18 (trades: Week 14)",
+   "deadline": "end of Week 18 (waivers only)",
    "title": "Worth adding for the league playoffs",
-   "recommendation": "Caleb Williams (Qasim); Kenneth Walker III (Ben)",
-   "value": "title +2%, $+3; title +3%, $+2",
+   "recommendation": "Wil Lutz (free agent); Jaguars (free agent)",
+   "value": "title +2%, $+2; title +1%, $+1",
    "confidence": "low",
    "reason": "Keeps are free; owning a player also frees your first draft pick.",
    "change": "NFL playoff odds moving, or the seeds changing.",
-   "headline": "Caleb Williams: title +2%",
+   "headline": "Wil Lutz: title +2%",
    "detail": {
     "type": "playoffs",
     "rows": [
      {
-      "player": "Josh Allen",
-      "pos": "QB",
-      "nfl": "BUF",
-      "owner": "Zach",
-      "rival": true,
-      "games": 2.1,
-      "title": 0.086,
-      "payout": 13
-     },
-     {
-      "player": "Joe Burrow",
-      "pos": "QB",
-      "nfl": "CIN",
-      "owner": "Russ",
-      "rival": true,
-      "games": 1.9,
-      "title": 0.045,
-      "payout": 8
-     },
-     {
-      "player": "Christian McCaffrey",
-      "pos": "RB",
-      "nfl": "SF",
-      "owner": "Johnny",
-      "rival": true,
-      "games": 2.0,
-      "title": 0.048,
-      "payout": 4
-     },
-     {
-      "player": "Caleb Williams",
-      "pos": "QB",
-      "nfl": "CHI",
-      "owner": "Qasim",
-      "rival": false,
-      "games": 2.0,
-      "title": 0.02,
-      "payout": 3
-     },
-     {
-      "player": "Kenneth Walker III",
-      "pos": "RB",
-      "nfl": "KC",
-      "owner": "Ben",
-      "rival": false,
-      "games": 1.8,
-      "title": 0.026,
-      "payout": 2
-     },
-     {
-      "player": "Cam Little",
+      "player": "Wil Lutz",
       "pos": "K",
-      "nfl": "JAX",
-      "owner": "Qasim",
+      "nfl": "DEN",
+      "owner": "free agent",
       "rival": false,
       "games": 2.1,
-      "title": 0.026,
+      "title": 0.017,
       "payout": 2
      },
      {
-      "player": "Broncos",
+      "player": "Jaguars",
       "pos": "DEF",
-      "nfl": "DEN",
-      "owner": "Zach",
-      "rival": true,
-      "games": 2.1,
-      "title": 0.035,
-      "payout": 2
-     },
-     {
-      "player": "James Cook",
-      "pos": "RB",
-      "nfl": "BUF",
-      "owner": "Matt",
+      "nfl": "JAX",
+      "owner": "free agent",
       "rival": false,
       "games": 2.1,
       "title": 0.012,
-      "payout": 2
+      "payout": 1
+     },
+     {
+      "player": "Justin Tucker",
+      "pos": "K",
+      "nfl": "KC",
+      "owner": "free agent",
+      "rival": false,
+      "games": 1.8,
+      "title": 0.01,
+      "payout": 0
+     },
+     {
+      "player": "Cairo Santos",
+      "pos": "K",
+      "nfl": "CHI",
+      "owner": "free agent",
+      "rival": false,
+      "games": 2.0,
+      "title": 0.01,
+      "payout": 0
+     },
+     {
+      "player": "Jake Bates",
+      "pos": "K",
+      "nfl": "DET",
+      "owner": "free agent",
+      "rival": false,
+      "games": 1.9,
+      "title": 0.01,
+      "payout": 0
+     },
+     {
+      "player": "Bengals",
+      "pos": "DEF",
+      "nfl": "CIN",
+      "owner": "free agent",
+      "rival": false,
+      "games": 1.9,
+      "title": 0.0,
+      "payout": 0
+     },
+     {
+      "player": "Lions",
+      "pos": "DEF",
+      "nfl": "DET",
+      "owner": "free agent",
+      "rival": false,
+      "games": 1.9,
+      "title": 0.0,
+      "payout": 0
+     },
+     {
+      "player": "Brenton Strange",
+      "pos": "TE",
+      "nfl": "JAX",
+      "owner": "free agent",
+      "rival": false,
+      "games": 2.1,
+      "title": -0.032,
+      "payout": -6
      }
     ]
    }
@@ -335,22 +335,22 @@
  "posture": {
   "p_first": 0.974,
   "p_top4": 1.0,
-  "p_title": 0.418,
+  "p_title": 0.417,
   "exp_payout": 509,
   "mean_wins": 14.5,
   "stance": "push",
   "moved": {
-   "since": "2026-12-21",
-   "p_first": 0.02,
-   "p_title": 0.028,
-   "payout": 8
+   "since": "2026-12-23",
+   "p_first": 0.0,
+   "p_title": 0.001,
+   "payout": 0
   },
   "league": [
    {
     "owner": "Jordan",
     "p_first": 0.974,
     "p_top4": 1.0,
-    "p_title": 0.418,
+    "p_title": 0.417,
     "exp_payout": 509,
     "posture": "push"
    },
@@ -366,7 +366,7 @@
     "owner": "Zach",
     "p_first": 0.001,
     "p_top4": 0.99,
-    "p_title": 0.26,
+    "p_title": 0.261,
     "exp_payout": 149,
     "posture": "push"
    },
@@ -374,8 +374,8 @@
     "owner": "Russ",
     "p_first": 0.0,
     "p_top4": 0.908,
-    "p_title": 0.15,
-    "exp_payout": 92,
+    "p_title": 0.151,
+    "exp_payout": 93,
     "posture": "push"
    },
    {
@@ -511,11 +511,11 @@
    "rental": false
   },
   {
-   "player": "Jonah Coleman",
-   "owner": "Ben",
-   "pos": "RB",
-   "gain": 5.0,
-   "salary": 3,
+   "player": "Dak Prescott",
+   "owner": "Ryan",
+   "pos": "QB",
+   "gain": 4.1,
+   "salary": 2,
    "rental": false
   }
  ],
@@ -551,7 +551,7 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-23T12:44:37+00:00",
-   "age_hours": 9.0,
+   "age_hours": 9.1,
    "limit": "36h",
    "stale": false
   },
@@ -565,8 +565,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-23T19:24:38+00:00",
-   "age_hours": 2.4,
+   "as_of": "2026-12-23T21:47:07+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -799,7 +799,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-23T21:47:06+00:00",
+  "made_at": "2026-12-23T21:49:05+00:00",
   "weeks_left": [
    16,
    17,
@@ -848,7 +848,7 @@
     "wins": 14.5,
     "p_first": 0.974,
     "p_top4": 1.0,
-    "p_title": 0.418,
+    "p_title": 0.417,
     "exp_payout": 509,
     "posture": "push"
    },
@@ -890,8 +890,8 @@
     "wins": 10.6,
     "p_first": 0.0,
     "p_top4": 0.908,
-    "p_title": 0.15,
-    "exp_payout": 92,
+    "p_title": 0.151,
+    "exp_payout": 93,
     "posture": "push"
    },
    {
@@ -1075,7 +1075,7 @@
      "week": 15,
      "p_first": 0.974,
      "p_top4": 1.0,
-     "p_title": 0.418
+     "p_title": 0.417
     }
    ],
    "as_run": [
@@ -1953,6 +1953,13 @@
      "p_first": 0.974,
      "p_title": 0.416,
      "exp_payout": 509
+    },
+    {
+     "at": "2026-12-23T21:48",
+     "week": 16,
+     "p_first": 0.974,
+     "p_title": 0.417,
+     "exp_payout": 509
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1961,7 +1968,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-23T21:47:06+00:00",
+  "made_at": "2026-12-23T21:49:06+00:00",
   "years": [
    {
     "season": 2027,

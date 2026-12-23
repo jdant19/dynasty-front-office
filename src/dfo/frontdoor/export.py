@@ -43,6 +43,23 @@ def _week() -> int:
     return int(_read("proj_week.csv").week.iloc[0])
 
 
+def trade_deadline_week() -> int:
+    """The last week trades are allowed, from config/league.yaml (season.trade_deadline: end_of_week_N)."""
+    return int(re.search(r"(\d+)$", str(load_config("league")["season"]["trade_deadline"])).group(1))
+
+
+def playoff_add_rows(ad: pd.DataFrame, wk: int, deadline_wk: int) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(recommended adds, rows for the details table) for the playoff-prep card.
+
+    Before the trade deadline: anyone not on a rival playoff team (others' players by trade). After it,
+    only free agents can be added (Jordan 2026-12-23: past the deadline, show waiver-wire options only).
+    """
+    if wk > deadline_wk:
+        ad = ad[ad.owner.astype(str) == "free agent"]
+    pick = ad[~ad.on_playoff_rival.astype(bool) & (ad.payout_change.round() >= 1)]   # whole dollars: under $1 is noise
+    return pick.head(2), ad.head(8)
+
+
 def waiver_deadline(now: dt.datetime | None = None) -> str:
     """The waiver card's deadline. FAAB closes Tuesday 23:59 PT (config/league.yaml in_season.faab.closes);
     from Wednesday to Monday the week's waivers have run and only $0 adds by waiver priority remain
@@ -192,14 +209,15 @@ def decisions() -> list[dict]:
         an = an[pd.to_datetime(an.expires, utc=True) > pd.Timestamp.now(tz="UTC")]
         if len(an):
             ts = an
-    if len(ts) and wk <= 14:
+    dl = trade_deadline_week()
+    if len(ts) and wk <= dl:
         good = ts[ts.works_for_both] if "works_for_both" in ts else ts
         for r in good.head(3).itertuples():
             age = (pd.Timestamp.now(tz="UTC") - pd.Timestamp(r.inputs)).days
             terms = list(dict.fromkeys([str(r.opening), str(r.target), str(r.walk_away)]))   # identical terms shown once
             stale = f" STALE: built from {str(r.inputs)[:10]} projections ({age} days old); re-run before acting." if age >= 3 else ""
             out.append(dict(id=f"trade-{r.partner}-{re.sub(r'[^a-z]', '', str(r.you_get).lower())[:20]}", kind="Trade idea",
-                            deadline="end of Week 14", title=f"{r.partner}: {r.you_get}",
+                            deadline=f"end of Week {dl}", title=f"{r.partner}: {r.you_get}",
                             recommendation=f"Offer {r.you_give} for {r.you_get}. " + "; ".join(terms),
                             value=(f"you {r.jordan:+.0f} (this season {r.jordan_now:+.0f}, later {r.jordan_later:+.0f}), "
                                    f"him {r.partner_gain:+.0f}; your 1st place {r.your_1st}, title {r.your_title}"),
@@ -212,9 +230,20 @@ def decisions() -> list[dict]:
                             detail=_trade_detail(r)))
     ad = _read("decide_playoffs_adds.csv")
     if len(ad):
-        a = ad[~ad.on_playoff_rival].head(2)
+        a, shown = playoff_add_rows(ad, wk, dl)
+        if not len(a) and wk > dl:
+            out.append(dict(id=f"playoffs-{wk}", kind="Playoff prep", deadline="end of Week 18 (waivers only)",
+                            title="Worth adding for the league playoffs",
+                            recommendation="Nothing: no free agent adds $1 or more to your expected playoff payout",
+                            value="", confidence="low", reason="Past the trade deadline only free agents can be added.",
+                            change="NFL playoff odds moving, or the seeds changing.", headline="No waiver add worth $1+",
+                            detail=dict(type="playoffs", rows=[dict(player=r.player, pos=r.pos, nfl=r.nfl, owner=r.owner,
+                                                                     rival=bool(r.on_playoff_rival), games=round(float(r.exp_games), 1),
+                                                                     title=round(float(r.title_change), 3), payout=int(round(r.payout_change)))
+                                                                for r in shown.itertuples()])))
         if len(a):
-            out.append(dict(id=f"playoffs-{wk}", kind="Playoff prep", deadline="end of Week 18 (trades: Week 14)",
+            out.append(dict(id=f"playoffs-{wk}", kind="Playoff prep",
+                            deadline=f"end of Week 18 (trades: Week {dl})" if wk <= dl else "end of Week 18 (waivers only)",
                             title="Worth adding for the league playoffs",
                             recommendation="; ".join(f"{r.player} ({r.owner})" for r in a.itertuples()),
                             value="; ".join(f"title {r.title_change:+.0%}, ${r.payout_change:+.0f}" for r in a.itertuples()),
@@ -224,7 +253,7 @@ def decisions() -> list[dict]:
                             detail=dict(type="playoffs", rows=[dict(player=r.player, pos=r.pos, nfl=r.nfl, owner=r.owner,
                                                                      rival=bool(r.on_playoff_rival), games=round(float(r.exp_games), 1),
                                                                      title=round(float(r.title_change), 3), payout=int(round(r.payout_change)))
-                                                                for r in ad.head(8).itertuples()])))
+                                                                for r in shown.itertuples()])))
     off = _read("decide_offseason_2027.csv")
     if len(off):
         b = off.iloc[0]
