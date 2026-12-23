@@ -1,7 +1,7 @@
 # Start/sit, Week 16 vs Matt
 
-Projections made 2026-12-23T17:51:18+00:00 (stats through 2026-12-23T12:44:37+00:00).
-Win probability 85%: our median 138.9 (sd 23.5) vs Matt 105.6 (sd 21.4).
+Projections made 2026-12-23T21:45:35+00:00 (stats through 2026-12-23T12:44:37+00:00).
+Win probability 85%: our median 138.5 (sd 23.5) vs Matt 105.6 (sd 21.4).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
 |---|---|---|---|---|---|---|---|
@@ -14,9 +14,9 @@ Win probability 85%: our median 138.9 (sd 23.5) vs Matt 105.6 (sd 21.4).
 | TE | George Kittle | SF vs KC | Sun 3:25pm | TE3 | 10.1 | 3-20 |  |
 | FLEX | Sean Tucker | TB vs ATL | Sun 12:00pm | RB11 | 11.8 | 4-23 |  |
 | K | Jason Sanders | NYJ vs NE | Sun 12:00pm | K6 | 8.8 | 4-15 |  |
-| DEF | Buccaneers | TB vs ATL | Sun 12:00pm | DEF4 | 7.9 | 3-17 |  |
+| DEF | Buccaneers | TB vs ATL | Sun 12:00pm | DEF5 | 7.5 | 2-16 |  |
 
-Check the news first: Deebo Samuel Sr. (FantasyPros rank fell 42 places since last week), Ollie Gordon II (FantasyPros rank rose 20 places since last week), Chiefs (FantasyPros rank fell 22 places since last week)
+Check the news first: Deebo Samuel Sr. (FantasyPros rank fell 46 places since last week), Ollie Gordon II (FantasyPros rank rose 20 places since last week)
 
 Close calls (swap the bench player in):
 
