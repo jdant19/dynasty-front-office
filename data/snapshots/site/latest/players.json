@@ -1,6 +1,6 @@
 {
  "table": "players",
- "as_of": "2026-12-22T22:14:03+00:00",
+ "as_of": "2026-12-23T00:27:44+00:00",
  "rows": [
   {
    "id": "def-ARI",
@@ -130796,17 +130796,17 @@
    "name": "Michael Mayer",
    "position": "TE",
    "nfl_team": "LV",
-   "team_id": "team-2",
-   "salary_year1": 1,
+   "team_id": null,
+   "salary_year1": 0,
    "salary_year2": 0,
    "salary_year3": 0,
    "salary_year4": 0,
    "salary_year5": 0,
    "salary_start_year": 2026,
    "free_agency_year": null,
-   "extension_eligibility": "Restricted Free Agent, Franchise Tag, Mid-Level Extension",
+   "extension_eligibility": null,
    "created_at": "2026-04-19T02:40:20.547607+00:00",
-   "updated_at": "2026-12-22T08:15:35.400995+00:00",
+   "updated_at": "2026-12-22T22:25:34.311414+00:00",
    "sleeper_id": "9482",
    "injury_status": null,
    "injury_body_part": null,
@@ -130818,9 +130818,9 @@
    "depth_chart_order": 2,
    "last_synced_at": "2026-12-22T08:15:08.106+00:00",
    "is_hidden": false,
-   "signed_year": 2026,
-   "acquisition_type": "in_season_fa",
-   "cap_exempt": true
+   "signed_year": null,
+   "acquisition_type": null,
+   "cap_exempt": false
   },
   {
    "id": "sl-9483",

@@ -1,6 +1,6 @@
 {
  "table": "team_lineups",
- "as_of": "2026-12-22T22:14:03+00:00",
+ "as_of": "2026-12-23T00:27:44+00:00",
  "rows": [
   {
    "id": "0009e24d-af7f-4e3e-b262-abb4c8384ac4",
@@ -1549,15 +1549,6 @@
    "slot_index": 4,
    "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
    "updated_at": "2026-04-20T15:20:23.394135+00:00"
-  },
-  {
-   "id": "cacb72f3-89c8-460e-91ce-caffb1f7e1f7",
-   "team_id": "team-2",
-   "player_id": "sl-9482",
-   "slot": "BN",
-   "slot_index": 10,
-   "user_id": "3ad8fd20-be1b-4702-b2dc-cd9bb236b89e",
-   "updated_at": "2026-12-10T22:30:25.66152+00:00"
   },
   {
    "id": "cb0a3c3d-6309-489d-ba01-10fbd0707434",
