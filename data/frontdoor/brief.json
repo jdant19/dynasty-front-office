@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-23T12:47:58+00:00",
+ "made_at": "2026-12-23T12:50:12+00:00",
  "week": 16,
  "decisions": [
   {
@@ -322,10 +322,10 @@
   "mean_wins": 14.4,
   "stance": "push",
   "moved": {
-   "since": "2026-12-20",
-   "p_first": 0.189,
-   "p_title": -0.037,
-   "payout": 40
+   "since": "2026-12-21",
+   "p_first": 0.02,
+   "p_title": 0.028,
+   "payout": 8
   },
   "league": [
    {
@@ -440,65 +440,65 @@
    "player": "Kenneth Walker III",
    "owner": "Ben",
    "pos": "RB",
-   "gain": 24.6,
+   "gain": 16.0,
    "salary": 67,
+   "rental": false
+  },
+  {
+   "player": "Tony Pollard",
+   "owner": "Qasim",
+   "pos": "RB",
+   "gain": 11.8,
+   "salary": 15,
+   "rental": true
+  },
+  {
+   "player": "James Cook",
+   "owner": "Matt",
+   "pos": "RB",
+   "gain": 9.3,
+   "salary": 79,
    "rental": false
   },
   {
    "player": "Justin Jefferson",
    "owner": "Qasim",
    "pos": "WR",
-   "gain": 22.4,
+   "gain": 8.9,
    "salary": 92,
    "rental": false
   },
   {
-   "player": "James Cook",
-   "owner": "Matt",
+   "player": "Ashton Jeanty",
+   "owner": "Max",
    "pos": "RB",
-   "gain": 16.0,
-   "salary": 79,
+   "gain": 7.7,
+   "salary": 6,
    "rental": false
   },
   {
    "player": "Jonathan Taylor",
    "owner": "Matt",
    "pos": "RB",
-   "gain": 15.1,
+   "gain": 7.6,
    "salary": 90,
    "rental": true
   },
   {
-   "player": "Tony Pollard",
-   "owner": "Qasim",
+   "player": "Brock Purdy",
+   "owner": "Matt",
+   "pos": "QB",
+   "gain": 5.9,
+   "salary": 1,
+   "rental": false
+  },
+  {
+   "player": "Jonah Coleman",
+   "owner": "Ben",
    "pos": "RB",
-   "gain": 13.4,
-   "salary": 15,
-   "rental": true
-  },
-  {
-   "player": "Chris Olave",
-   "owner": "Max",
-   "pos": "WR",
-   "gain": 13.3,
-   "salary": 15,
+   "gain": 5.0,
+   "salary": 3,
    "rental": false
-  },
-  {
-   "player": "George Pickens",
-   "owner": "Ryan",
-   "pos": "WR",
-   "gain": 12.9,
-   "salary": 71,
-   "rental": false
-  },
-  {
-   "player": "Nico Collins",
-   "owner": "Max",
-   "pos": "WR",
-   "gain": 10.3,
-   "salary": 91,
-   "rental": true
   }
  ],
  "questions": [
@@ -547,8 +547,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-22T22:19:56+00:00",
-   "age_hours": 14.5,
+   "as_of": "2026-12-23T12:47:58+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -781,7 +781,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-23T12:47:56+00:00",
+  "made_at": "2026-12-23T12:50:08+00:00",
   "weeks_left": [
    16,
    17,
@@ -1928,6 +1928,13 @@
      "p_first": 0.954,
      "p_title": 0.388,
      "exp_payout": 501
+    },
+    {
+     "at": "2026-12-23T12:50",
+     "week": 16,
+     "p_first": 0.974,
+     "p_title": 0.416,
+     "exp_payout": 509
     }
    ],
    "note": "Replay: the simulator re-run with the results through each week and today's player projections (what the results did to your odds, not what was known then). As run: what the daily runs said."
@@ -1936,7 +1943,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-23T12:47:57+00:00",
+  "made_at": "2026-12-23T12:50:09+00:00",
   "years": [
    {
     "season": 2027,
