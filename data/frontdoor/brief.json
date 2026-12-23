@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-23T12:50:12+00:00",
+ "made_at": "2026-12-23T17:52:38+00:00",
  "week": 16,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
    "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank fell 42 places since last week), Ollie Gordon II (FantasyPros rank rose 20 places since last week), Chiefs (FantasyPros rank fell 22 places since last week)",
-   "made_at": "2026-12-23T12:46:00+00:00",
+   "made_at": "2026-12-23T17:51:18+00:00",
    "headline": "Win chance 85%",
    "detail": {
     "type": "lineup",
@@ -518,7 +518,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-23T12:42:15+00:00",
-   "age_hours": 0.1,
+   "age_hours": 5.2,
    "limit": "24h",
    "stale": false
   },
@@ -533,14 +533,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-23T12:44:37+00:00",
-   "age_hours": 0.1,
+   "age_hours": 5.1,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 16 (scraped 2026-12-23)",
-   "age_hours": 12.8,
+   "age_hours": 17.9,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -548,7 +548,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-23T12:47:58+00:00",
-   "age_hours": 0.0,
+   "age_hours": 5.1,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -777,11 +777,11 @@
    }
   ],
   "flags": [],
-  "made_at": "2026-12-23T12:46:05+00:00",
+  "made_at": "2026-12-23T17:51:22+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-23T12:50:08+00:00",
+  "made_at": "2026-12-23T17:52:37+00:00",
   "weeks_left": [
    16,
    17,
@@ -1943,7 +1943,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-23T12:50:09+00:00",
+  "made_at": "2026-12-23T17:52:38+00:00",
   "years": [
    {
     "season": 2027,
