@@ -1,6 +1,6 @@
 {
  "table": "transactions",
- "as_of": "2026-12-23T21:42:04+00:00",
+ "as_of": "2026-12-24T00:19:17+00:00",
  "rows": [
   {
    "id": "001dc00c-702e-4ece-b524-5dd7acc95662",
@@ -199,6 +199,25 @@
    },
    "source_id": null,
    "created_at": "2026-08-10T13:07:38.17799+00:00"
+  },
+  {
+   "id": "066104fd-34bf-4963-9368-9e92f23b1255",
+   "occurred_at": "2026-12-23T23:24:24.753255+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-9754",
+   "player_name": "Quentin Johnston",
+   "from_team_id": null,
+   "to_team_id": "team-10",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "WR",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:24:24.753255+00:00"
   },
   {
    "id": "0697f066-3409-48dc-a952-d4dbf9b4cdea",
@@ -1769,6 +1788,24 @@
    "created_at": "2026-10-16T20:53:03.679274+00:00"
   },
   {
+   "id": "321d1e90-75c0-4ec2-b048-43f4d5605ab7",
+   "occurred_at": "2026-12-23T23:22:19.495635+00:00",
+   "type": "drop",
+   "player_id": "def-KC",
+   "player_name": "Kansas City Chiefs D/ST",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "DEF",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:22:19.495635+00:00"
+  },
+  {
    "id": "336d2913-b4b3-47ea-a059-1c06a39da2e0",
    "occurred_at": "2026-12-18T22:50:59.103097+00:00",
    "type": "drop",
@@ -2515,6 +2552,24 @@
    "created_at": "2026-11-18T19:38:17.75895+00:00"
   },
   {
+   "id": "51341768-cf37-46e3-a43f-ac823366edb7",
+   "occurred_at": "2026-12-23T23:23:01.365739+00:00",
+   "type": "drop",
+   "player_id": "sl-4943",
+   "player_name": "Sam Darnold",
+   "from_team_id": "team-10",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "QB",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:23:01.365739+00:00"
+  },
+  {
    "id": "51792afe-fa70-4aed-8b04-ce5c98589dc4",
    "occurred_at": "2026-10-16T02:11:02.491224+00:00",
    "type": "fa_signing",
@@ -2857,6 +2912,25 @@
    },
    "source_id": null,
    "created_at": "2026-09-02T21:37:31.596752+00:00"
+  },
+  {
+   "id": "5d52f0b7-fb2d-402b-abc0-0d0765da5be5",
+   "occurred_at": "2026-12-23T23:22:38.214937+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-4147",
+   "player_name": "Samaje Perine",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "RB",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:22:38.214937+00:00"
   },
   {
    "id": "5f049683-30f8-4401-ab4b-7d884c8340a5",
@@ -3520,6 +3594,24 @@
    "created_at": "2026-10-16T20:59:33.923813+00:00"
   },
   {
+   "id": "6ef0d760-2636-4fd2-a7d5-19dee1a61ce7",
+   "occurred_at": "2026-12-23T23:23:07.534571+00:00",
+   "type": "drop",
+   "player_id": "def-SF",
+   "player_name": "San Francisco 49ers D/ST",
+   "from_team_id": "team-10",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "DEF",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:23:07.534571+00:00"
+  },
+  {
    "id": "70de4c62-bbbf-4aa1-be33-431d18e0aeb2",
    "occurred_at": "2026-08-03T03:31:54.536968+00:00",
    "type": "rfa",
@@ -4157,6 +4249,25 @@
    },
    "source_id": null,
    "created_at": "2026-11-12T03:10:38.232345+00:00"
+  },
+  {
+   "id": "866ddec6-027f-47d1-87bd-09d4ee562272",
+   "occurred_at": "2026-12-23T23:24:18.395663+00:00",
+   "type": "fa_signing",
+   "player_id": "def-BAL",
+   "player_name": "Baltimore Ravens D/ST",
+   "from_team_id": null,
+   "to_team_id": "team-10",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "DEF",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:24:18.395663+00:00"
   },
   {
    "id": "86c70e13-d61f-4468-8a22-9497fd8745bb",
@@ -6546,6 +6657,25 @@
    "created_at": "2026-09-02T21:37:31.596752+00:00"
   },
   {
+   "id": "d22db280-2e16-49e5-bbff-d9b33742ebd5",
+   "occurred_at": "2026-12-23T23:24:33.541312+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-7694",
+   "player_name": "Tommy Tremble",
+   "from_team_id": null,
+   "to_team_id": "team-10",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "TE",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:24:33.541312+00:00"
+  },
+  {
    "id": "d2752ad7-102d-44be-85eb-d41b3ab7c139",
    "occurred_at": "2026-12-07T22:47:34.414348+00:00",
    "type": "fa_signing",
@@ -7271,6 +7401,24 @@
    "created_at": "2026-10-26T23:13:54.909555+00:00"
   },
   {
+   "id": "eb6d6105-955b-428a-a933-ac193a429376",
+   "occurred_at": "2026-12-23T23:21:42.20253+00:00",
+   "type": "drop",
+   "player_id": "sl-8136",
+   "player_name": "Rachaad White",
+   "from_team_id": "team-1",
+   "to_team_id": null,
+   "amount": 1,
+   "details": {
+    "season": 2026,
+    "position": "RB",
+    "cap_exempt": false,
+    "dead_money": 1
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:21:42.20253+00:00"
+  },
+  {
    "id": "ebd6e50c-5bb9-49b9-9d28-9a66b35a2467",
    "occurred_at": "2026-12-14T22:45:50.255185+00:00",
    "type": "drop",
@@ -7462,6 +7610,25 @@
    },
    "source_id": null,
    "created_at": "2026-10-16T15:47:51.05022+00:00"
+  },
+  {
+   "id": "eece8e50-7cb4-495e-aa83-38b05b4294af",
+   "occurred_at": "2026-12-23T23:22:07.423341+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-11435",
+   "player_name": "Emanuel Wilson",
+   "from_team_id": null,
+   "to_team_id": "team-1",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "RB",
+    "in_season": true,
+    "cap_exempt": false,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:22:07.423341+00:00"
   },
   {
    "id": "efb20f2a-a212-4d9d-aac4-e62b5fdd31a4",
@@ -8061,6 +8228,24 @@
    "created_at": "2026-11-12T03:14:52.445792+00:00"
   },
   {
+   "id": "ff3a0cac-261b-4b66-8536-61c308814d6f",
+   "occurred_at": "2026-12-23T23:23:41.994669+00:00",
+   "type": "drop",
+   "player_id": "sl-8110",
+   "player_name": "Jake Ferguson",
+   "from_team_id": "team-10",
+   "to_team_id": null,
+   "amount": 6,
+   "details": {
+    "season": 2026,
+    "position": "TE",
+    "cap_exempt": false,
+    "dead_money": 6
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:23:41.994669+00:00"
+  },
+  {
    "id": "ffd423a5-508b-42e3-a28b-6bfbc2c348d1",
    "occurred_at": "2026-11-18T19:38:49.955321+00:00",
    "type": "drop",
@@ -8077,6 +8262,24 @@
    },
    "source_id": null,
    "created_at": "2026-11-18T19:38:49.955321+00:00"
+  },
+  {
+   "id": "ffe27b03-0d7d-4e8e-8d30-23f888bf7421",
+   "occurred_at": "2026-12-23T23:23:35.070471+00:00",
+   "type": "drop",
+   "player_id": "sl-5849",
+   "player_name": "Kyler Murray",
+   "from_team_id": "team-10",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "QB",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-23T23:23:35.070471+00:00"
   }
  ]
 }

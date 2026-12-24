@@ -1,6 +1,6 @@
 {
  "table": "team_dead_money",
- "as_of": "2026-12-23T21:42:04+00:00",
+ "as_of": "2026-12-24T00:19:17+00:00",
  "rows": [
   {
    "id": "00b07175-4aae-4de1-9f03-59fd63a7adbc",
@@ -169,6 +169,18 @@
    "amount_year5": 0,
    "salary_start_year": 2026,
    "created_at": "2026-10-16T20:44:02.710669+00:00"
+  },
+  {
+   "id": "322946cc-825c-4020-87b3-7ec6d6d85c6c",
+   "team_id": "team-10",
+   "label": "Jake Ferguson (dropped 2026/2027)",
+   "amount_year1": 2,
+   "amount_year2": 2,
+   "amount_year3": 2,
+   "amount_year4": 0,
+   "amount_year5": 0,
+   "salary_start_year": 2026,
+   "created_at": "2026-12-23T23:23:41.994669+00:00"
   },
   {
    "id": "32fd00d7-f553-4048-ac6d-a35303fcf9e4",
@@ -397,6 +409,18 @@
    "amount_year5": 0,
    "salary_start_year": 2026,
    "created_at": "2026-04-05T19:39:28.248552+00:00"
+  },
+  {
+   "id": "61b560e5-899c-4df0-80aa-f03dba884ec0",
+   "team_id": "team-1",
+   "label": "Rachaad White (dropped 2026/2027)",
+   "amount_year1": 1,
+   "amount_year2": 0,
+   "amount_year3": 0,
+   "amount_year4": 0,
+   "amount_year5": 0,
+   "salary_start_year": 2026,
+   "created_at": "2026-12-23T23:21:42.20253+00:00"
   },
   {
    "id": "635d008f-3d79-47fc-89bb-230c776ef3a6",
