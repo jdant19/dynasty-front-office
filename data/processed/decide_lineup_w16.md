@@ -1,11 +1,11 @@
 # Start/sit, Week 16 vs Matt
 
-Projections made 2026-12-24T12:52:14+00:00 (stats through 2026-12-24T12:50:25+00:00).
-Win probability 83%: our median 138.6 (sd 23.5) vs Matt 108.5 (sd 21.4).
+Projections made 2026-12-24T17:40:22+00:00 (stats through 2026-12-24T17:38:58+00:00).
+Win probability 83%: our median 138.7 (sd 23.5) vs Matt 108.4 (sd 21.4).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
 |---|---|---|---|---|---|---|---|
-| QB | Jordan Love | GB vs CHI | Fri 12:00pm | QB7 | 18.4 | 9-28 |  |
+| QB | Jordan Love | GB vs CHI | Fri 12:00pm | QB7 | 18.5 | 9-28 |  |
 | RB | Jahmyr Gibbs | DET vs NYG | Mon 7:15pm | RB1 | 20.6 | 6-28 |  |
 | RB | Chuba Hubbard | CAR vs PIT | Sun 12:00pm | RB2 | 17.8 | 6-28 |  |
 | WR | Ja'Marr Chase | CIN vs IND | Sat 3:30pm | WR2 | 16.2 | 5-26 |  |
@@ -22,4 +22,4 @@ Close calls (swap the bench player in):
 
 | Slot | Starter | Bench | Median change | Win prob change |
 |---|---|---|---|---|
-| TE | George Kittle (10.2) | Harold Fannin Jr. (9.2) | -1.0 | -0.8% |
+| TE | George Kittle (10.2) | Harold Fannin Jr. (9.3) | -0.9 | -0.7% |

@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-24T12:53:47+00:00",
+ "made_at": "2026-12-24T17:42:22+00:00",
  "weeks_left": [
   16,
   17,
@@ -12,29 +12,29 @@
  },
  "projected": {
   "wins": 14.4,
-  "p_win_out": 0.788
+  "p_win_out": 0.785
  },
  "path": [
   {
    "week": 16,
    "opp": "Matt",
-   "p_win": 0.793,
-   "me": 144.4,
-   "them": 117.2
+   "p_win": 0.794,
+   "me": 144.5,
+   "them": 117.1
   },
   {
    "week": 17,
    "opp": "Zach",
-   "p_win": 0.655,
-   "me": 138.9,
-   "them": 125.8
+   "p_win": 0.648,
+   "me": 138.3,
+   "them": 125.7
   },
   {
    "week": 18,
    "opp": "Mike",
-   "p_win": 0.915,
-   "me": 138.4,
-   "them": 93.4
+   "p_win": 0.913,
+   "me": 138.0,
+   "them": 92.5
   }
  ],
  "standings": [
@@ -48,8 +48,8 @@
    "wins": 14.4,
    "p_first": 0.968,
    "p_top4": 1.0,
-   "p_title": 0.407,
-   "exp_payout": 501,
+   "p_title": 0.385,
+   "exp_payout": 499,
    "posture": "push"
   },
   {
@@ -62,8 +62,8 @@
    "wins": 13.1,
    "p_first": 0.031,
    "p_top4": 1.0,
-   "p_title": 0.169,
-   "exp_payout": 248,
+   "p_title": 0.192,
+   "exp_payout": 250,
    "posture": "push"
   },
   {
@@ -75,8 +75,8 @@
    "pf": 1975.7,
    "wins": 11.4,
    "p_first": 0.001,
-   "p_top4": 0.988,
-   "p_title": 0.262,
+   "p_top4": 0.987,
+   "p_title": 0.267,
    "exp_payout": 155,
    "posture": "push"
   },
@@ -89,9 +89,9 @@
    "pf": 2003.6,
    "wins": 10.5,
    "p_first": 0.0,
-   "p_top4": 0.893,
-   "p_title": 0.138,
-   "exp_payout": 88,
+   "p_top4": 0.888,
+   "p_title": 0.131,
+   "exp_payout": 87,
    "posture": "push"
   },
   {
@@ -103,8 +103,8 @@
    "pf": 1691.6,
    "wins": 9.5,
    "p_first": 0.0,
-   "p_top4": 0.089,
-   "p_title": 0.019,
+   "p_top4": 0.096,
+   "p_title": 0.022,
    "exp_payout": 7,
    "posture": "build"
   },
@@ -119,7 +119,7 @@
    "p_first": 0.0,
    "p_top4": 0.029,
    "p_title": 0.004,
-   "exp_payout": 2,
+   "exp_payout": 1,
    "posture": "build"
   },
   {
@@ -275,7 +275,7 @@
     "week": 15,
     "p_first": 0.968,
     "p_top4": 1.0,
-    "p_title": 0.407
+    "p_title": 0.385
    }
   ],
   "as_run": [
