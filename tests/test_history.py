@@ -15,6 +15,7 @@ def test_history_build():
         for r in rows:
             assert r["net"] == r["prize"] - r["fee"]
             assert isinstance(r["net"], int)                               # whole dollars
+            assert r["net_today"] in (-100, 0, 100, 200, 300, 400, 500)     # today's table: rankings compare eras
     full = [y for y, rows in by.items() if len(rows) == 10]
     for y in full:                                                         # today's table pays out every entry fee
         assert sum(r["net"] for r in by[y]) == 0, y

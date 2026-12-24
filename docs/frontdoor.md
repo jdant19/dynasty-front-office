@@ -172,4 +172,11 @@ finishes, and to compare owners on results ("who's the best owner we've had and 
 - Record: an owner's seasons (2026 in progress from results_2026.csv) and his trades with each side's
   payout $. Each trade is graded alone (seasons re-run without that one trade), so trades that helped the
   same title each get the credit; the page says they don't add to a total and never sums them.
+- Ranked questions in the search box (Jordan 2026-12-23): "10 best trades", "10 worst trades", "most
+  lopsided trades", "best seasons", "worst seasons 2019-2023", "best 3 season run", "best 5 season run since
+  2019", "Jordan's best trades", with an optional count, owner and years. Trades rank on each side's graded
+  payout (lopsided: winner's payout less the other side's). Seasons and runs rank on net profit at today's
+  prize table (`net_today`) so eras compare, ties to the better regular-season finish / more regular-season
+  titles; the dollars actually paid show beside it. A run is N straight seasons by one owner; an owner's
+  overlapping runs show once. Parsing is plain rules in the page (`hParseRank`), no model call.
 - Gaps shown on the page: no 2017 trades in the records; trades from the last two seasons are not graded yet.

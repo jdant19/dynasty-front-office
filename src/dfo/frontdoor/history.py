@@ -55,6 +55,7 @@ def seasons() -> pd.DataFrame:
     s["prize"] = s.regular_season_finish.map(lambda f: reg.get(int(f), 0)) + \
         s.playoff_result.map({"champion": po.get(1, 0), "runner_up": po.get(2, 0)}).fillna(0)
     s["net"] = s.prize - fee
+    s["net_today"] = s.net.astype(int)           # at today's table: compares seasons across eras (rankings)
     # actual dollars: earlier seasons paid today's structure at a fraction (league.yaml payouts.history)
     scale = s.season.map(lambda y: payout_scale(int(y), pay))
     s["prize"] = (s.prize * scale).round().astype(int)
@@ -131,7 +132,7 @@ def build() -> dict:
         prizes=dict(regular_season=pay["regular_season"], playoffs=pay["playoffs"], entry_fee=pay["entry_fee"],
                     history=pay.get("history", [])),
         seasons=[dict(season=int(r.season), owner=r.owner, finish=int(r.regular_season_finish),
-                      playoff=PLAYOFF.get(r.playoff_result, r.playoff_result), prize=int(r.prize), net=int(r.net), fee=int(r.entry_fee),
+                      playoff=PLAYOFF.get(r.playoff_result, r.playoff_result), prize=int(r.prize), net=int(r.net), fee=int(r.entry_fee), net_today=int(r.net_today),
                       lineup_rank=None if pd.isna(r.lineup_rank) else int(r.lineup_rank),
                       lineup_ppg=None if pd.isna(r.lineup_ppg) else round(float(r.lineup_ppg), 1))
                  for r in s.itertuples()],

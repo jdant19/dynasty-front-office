@@ -141,6 +141,7 @@ tr:last-child td { border-bottom: 0 }
 .h-era { display: flex; flex-wrap: wrap; gap: 6px }
 .h-pick { display: flex; align-items: center; gap: 8px } .h-pick select { width: auto; min-width: 140px }
 th.sort { cursor: pointer }
+td.hwrap { white-space: normal; min-width: 170px; max-width: 280px; font-size: 13px; line-height: 1.35 }
 .hsticky th:first-child, .hsticky td:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1 }
 .hscroll { overflow-x: auto } .hscroll svg { min-width: 560px } th.sort[aria-sort] { color: var(--ink) }
 .hgrid td { text-align: center; padding: 4px 6px; font-family: var(--mono); font-size: 12px }
@@ -323,7 +324,13 @@ th.sort { cursor: pointer }
   <div class="tab" id="tab-history" role="tabpanel" hidden>
     <section>
       <h2>Search the league's history</h2>
-      <input type="text" id="h-q" placeholder="A player, owner, season or trade: Mahomes · Russ 2021 · 2019 · Rodgers" autocomplete="off" aria-label="Search trades, seasons and owners">
+      <input type="text" id="h-q" placeholder="A player, owner, season or a ranking: Rodgers · Russ 2021 · 2019 · 10 best trades · best 5 season run since 2019" autocomplete="off" aria-label="Search trades, seasons and owners">
+      <div class="h-era" id="h-try" role="group" aria-label="Try a ranked search" style="margin-top:8px">
+        <span class="meta" style="align-self:center">Try</span>
+        <button data-q="10 best trades">10 best trades</button><button data-q="10 worst trades">10 worst trades</button>
+        <button data-q="most lopsided trades">Most lopsided trades</button><button data-q="best 3 season run">Best 3-season run</button>
+        <button data-q="best seasons">Best seasons</button><button data-q="Jordan best trades">My best trades</button>
+      </div>
       <div id="h-results" class="meta">Loads with the history data.</div>
     </section>
     <section>
@@ -757,10 +764,95 @@ function hOwnerRecord() {
     </tbody></table></div>
     <details class="pad"><summary>${tr.length} trades</summary><div class="meta" style="margin-top:6px">Each trade's payout is graded on its own (the seasons re-run without that one trade), so trades that helped the same title each get credit for it and the amounts don't add up to a total.</div><div class="trades" style="margin-top:8px">${tr.map(t => tradeCard(t, o)).join("") || '<div class="meta">None recorded.</div>'}</div></details>`;
 }
+// ---- ranked questions in the search box (Jordan 2026-12-23: "10 best trades", "best 3 season run by an owner")
+// Seasons and runs rank on net profit at today's prize table so eras compare (the same rule as trade payouts);
+// the dollars actually paid are shown beside it. Trades rank on each side's graded payout.
+const PO_ORDER = { "Champion": 0, "Runner-up": 1, "Semifinal": 2, "Missed": 3 };
+const WORDNUM = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, fifteen: 15, twenty: 20 };
+function hParseRank(q) {
+  let t = " " + q.toLowerCase().replace(/[’']s\b/g, "").replace(/[^a-z0-9\- ]/g, " ").replace(/\s+/g, " ") + " ";
+  Object.entries(WORDNUM).forEach(([w, n]) => { t = t.replace(new RegExp(" " + w + "(?=[ -])", "g"), " " + n); });
+  if (!/\b(best|worst|top|bottom|lopsided|greatest|biggest|luckiest|ugliest)\b/.test(t)) return null;
+  const owners = [...new Set(H.seasons.map(r => r.owner))];
+  const who = owners.filter(o => new RegExp("\\b" + o.toLowerCase() + "\\b").test(t));
+  let from = 0, to = 9999, m;
+  if ((m = t.match(/\b(20\d\d)\s*(?:-|to|through|thru)\s*(20\d\d)\b/))) { from = +m[1]; to = +m[2]; t = t.replace(m[0], " "); }
+  else if ((m = t.match(/\b(?:since|from|after)\s+(20\d\d)\b/))) { from = +m[1] + (/after/.test(m[0]) ? 1 : 0); t = t.replace(m[0], " "); }
+  else if ((m = t.match(/\b(?:before|until|through)\s+(20\d\d)\b/))) { to = +m[1] - (/before/.test(m[0]) ? 1 : 0); t = t.replace(m[0], " "); }
+  else if ((m = t.match(/\b(20\d\d)\b/))) { from = to = +m[1]; t = t.replace(m[0], " "); }
+  const worst = /\b(worst|bottom|ugliest)\b/.test(t);
+  let len = null;
+  if ((m = t.match(/\b(\d+)[ -]?(?:season|year|yr)s?\b/)) && /\b(run|stretch|span|streak|window|straight|consecutive|in a row)\b/.test(t)) { len = +m[1]; t = t.replace(m[0], " "); }
+  else if (/\b(run|stretch|span|streak|window)\b/.test(t)) len = 3;
+  const kind = /\btrade/.test(t) ? (/\b(lopsided|biggest)\b/.test(t) ? "lopsided" : "trades") : len ? "runs" : /\bseason|\byear/.test(t) ? "seasons" : null;
+  if (!kind) return null;
+  const nm = t.match(/\b(\d{1,2})\b/);
+  const n = Math.min(50, nm ? +nm[1] : 10);
+  return { kind, n, worst, who, from, to, len: Math.max(2, Math.min(13, len || 3)) };
+}
+function hRankTitle(p, what) {
+  const span = p.from === p.to ? ` in ${p.from}` : p.from && p.to < 9999 ? `, ${p.from}–${p.to}` : p.from ? ` since ${p.from}` : p.to < 9999 ? ` through ${p.to}` : "";
+  return `${p.worst ? "Worst" : "Best"} ${p.n} ${what}${p.who.length ? " by " + p.who.join(" or ") : ""}${span}`;
+}
+function hRank(q) {
+  const p = hParseRank(q); if (!p) return null;
+  const inSpan = y => y >= p.from && y <= p.to, mine = o => !p.who.length || p.who.includes(o);
+  const row = (o, cells) => `<tr class="${o === ME() ? "me" : ""}">${cells}</tr>`;
+  const table = (title, head, rows, note) => `<div class="card"><div class="pad"><b>${esc(title)}</b></div><div class="tw"><table class="hsticky"><thead><tr>${head}</tr></thead><tbody>${rows || `<tr><td colspan="9" class="meta">Nothing on record matches.</td></tr>`}</tbody></table></div><div class="pad meta">${note}</div></div>`;
+  if (p.kind === "trades" || p.kind === "lopsided") {
+    let list = [];
+    (H.trades || []).filter(t => inSpan(t.season)).forEach(t => (t.sides || []).forEach(s => {
+      if (s.payout == null || !mine(s.owner)) return;
+      const others = t.sides.filter(x => x !== s);
+      const gap = s.payout - Math.max(...others.map(x => x.payout ?? 0));
+      list.push({ t, s, others, gap });
+    }));
+    if (p.kind === "lopsided") { list = list.filter(x => x.gap >= 0); list.sort((a, b) => b.gap - a.gap); }
+    else list.sort((a, b) => p.worst ? a.s.payout - b.s.payout : b.s.payout - a.s.payout);
+    const top = list.slice(0, p.n);
+    const ungraded = (H.trades || []).filter(t => inSpan(t.season) && (t.sides || []).every(s => s.payout == null)).length;
+    return table(p.kind === "lopsided" ? `Most lopsided ${p.n} trades${p.who.length ? " won by " + p.who.join(" or ") : ""}` : hRankTitle(p, "trades"),
+      `<th class="n">#</th><th>Owner</th><th class="n">Season</th><th class="n">${p.kind === "lopsided" ? "Gap" : "Payout"}</th><th>Got</th><th>Other side</th>`,
+      top.map((x, i) => row(x.s.owner, `<td class="n">${i + 1}</td><td><b>${esc(x.s.owner)}</b></td><td class="n">${x.t.season}</td><td class="n ${(p.kind === "lopsided" ? x.gap : x.s.payout) > 0 ? "pos-up" : (x.s.payout < 0 ? "pos-down" : "")}">${sgn(p.kind === "lopsided" ? x.gap : x.s.payout)}</td>
+        <td class="hwrap">${esc(x.s.got.join("; "))}</td><td class="hwrap meta">${x.others.map(o => `${esc(o.owner)} ${o.payout == null ? "(not graded)" : sgn(o.payout)}: ${esc(o.got.join("; "))}`).join("<br>")}</td>`)).join(""),
+      `Payout: the dollars that owner won or lost from the trade, against the same seasons re-run without it (prizes at today's table so trades from different years compare; the trade season and two after). ${p.kind === "lopsided" ? "Gap: the winner's payout less the other side's. " : ""}Ranked on ${list.length} graded trade sides${ungraded ? `; ${ungraded} trades in this span aren't graded yet (the last two seasons) or are missing terms` : ""}. No 2017 trades are in the records.`);
+  }
+  const S = H.seasons.filter(r => inSpan(r.season));
+  const better = (a, b) => (b.net_today - a.net_today) || (a.finish - b.finish) || (PO_ORDER[a.playoff] - PO_ORDER[b.playoff]) || ((a.lineup_rank ?? 9) - (b.lineup_rank ?? 9));
+  if (p.kind === "seasons") {
+    const list = S.filter(r => mine(r.owner)).sort((a, b) => p.worst ? better(b, a) : better(a, b)).slice(0, p.n);
+    return table(hRankTitle(p, "seasons"),
+      `<th class="n">#</th><th>Owner</th><th class="n">Season</th><th class="n">Finish</th><th>Playoffs</th><th class="n">Net (today's table)</th><th class="n">Net (paid)</th><th class="n">Lineup rank</th>`,
+      list.map((r, i) => row(r.owner, `<td class="n">${i + 1}</td><td><b>${esc(r.owner)}</b></td><td class="n">${r.season}</td><td class="n">${ordinal(r.finish)}${r.finish === 1 ? " 🏆" : ""}</td><td>${esc(r.playoff)}</td><td class="n">${sgn(r.net_today)}</td><td class="n meta">${sgn(r.net)}</td><td class="n">${r.lineup_rank ?? "–"}</td>`)).join(""),
+      `Ranked on net profit at today's prize table, so seasons from different eras compare; ties go to the better regular-season finish, then the playoff result, then lineup rank. 🏆 regular-season title. Net (paid): the dollars actually paid that season. 2013–2025; 2026 is in progress.`);
+  }
+  // runs: N consecutive seasons by one owner, best total; an owner's overlapping windows are skipped
+  const by = {}; S.forEach(r => (by[r.owner] ||= []).push(r));
+  let wins = [];
+  Object.entries(by).forEach(([o, rs]) => {
+    if (!mine(o)) return; rs.sort((a, b) => a.season - b.season);
+    for (let i = 0; i + p.len <= rs.length; i++) {
+      const w = rs.slice(i, i + p.len); if (w[w.length - 1].season - w[0].season !== p.len - 1) continue;
+      wins.push({ o, w, a: w[0].season, b: w[w.length - 1].season, tot: w.reduce((x, r) => x + r.net_today, 0), paid: w.reduce((x, r) => x + r.net, 0),
+        reg: w.filter(r => r.finish === 1).length, po: w.filter(r => r.playoff === "Champion").length, avg: w.reduce((x, r) => x + r.finish, 0) / w.length });
+    }
+  });
+  const cmp = (x, y) => (y.tot - x.tot) || (y.reg - x.reg) || (y.po - x.po) || (x.avg - y.avg);
+  wins.sort((x, y) => p.worst ? cmp(y, x) : cmp(x, y));
+  const picked = [];
+  for (const w of wins) { if (picked.length >= p.n) break; if (picked.some(x => x.o === w.o && !(w.b < x.a || w.a > x.b))) continue; picked.push(w); }
+  return table(hRankTitle(p, `${p.len}-season runs`),
+    `<th class="n">#</th><th>Owner</th><th class="n">Seasons</th><th class="n">Net (today's table)</th><th class="n">Net (paid)</th><th class="n">Reg. season titles</th><th class="n">Playoff titles</th><th>Finishes</th>`,
+    picked.map((x, i) => row(x.o, `<td class="n">${i + 1}</td><td><b>${esc(x.o)}</b></td><td class="n">${x.a}–${String(x.b).slice(2)}</td><td class="n">${sgn(x.tot)}</td><td class="n meta">${sgn(x.paid)}</td><td class="n">${x.reg}</td><td class="n">${x.po}</td>
+      <td class="num">${x.w.map(r => `${r.finish}${r.playoff === "Champion" ? "★" : r.playoff === "Runner-up" ? "◇" : ""}`).join(" · ")}</td>`)).join(""),
+    `${p.len} straight seasons by one owner, ranked on total net profit at today's prize table (eras compare); ties go to more regular-season titles, then playoff titles, then average finish. An owner's overlapping stretches are shown once (his best). Finishes: regular-season place each year; ★ playoff title, ◇ runner-up. Change the length by asking, e.g. "best 5 season run".`);
+}
 function hSearch() {
   const box = $("#h-results"), q = $("#h-q").value.trim();
   if (!H) return;
   if (!q) { box.className = "meta"; box.textContent = `${H.trades.length} trades, ${new Set(H.seasons.map(r => r.season)).size} seasons and ${new Set(H.seasons.map(r => r.owner)).size} owners on record. Type to search.`; return; }
+  const ranked = hRank(q);
+  if (ranked) { box.className = ""; box.style.display = "grid"; box.style.gap = "8px"; box.innerHTML = ranked; return; }
   const owners = [...new Set([...H.seasons.map(r => r.owner), ...H.trades.flatMap(t => (t.sides || []).map(s => s.owner))])];
   const toks = q.toLowerCase().split(/\s+/).filter(Boolean);
   const years = toks.filter(t => /^(19|20)\d\d$/.test(t)).map(Number);
@@ -797,6 +889,7 @@ function renderHistory() {
   safely("history search", hSearch);
 }
 $("#h-owner-sel").addEventListener("change", e => { hOwner = e.target.value; safely("history trend", hTrend); safely("history owner", hOwnerRecord); });
+document.querySelectorAll("#h-try button").forEach(b => b.addEventListener("click", () => { $("#h-q").value = b.dataset.q; safely("history search", hSearch); }));
 let hT = null;
 $("#h-q").addEventListener("input", () => { clearTimeout(hT); hT = setTimeout(() => safely("history search", hSearch), 150); });
 
