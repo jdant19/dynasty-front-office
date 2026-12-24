@@ -99,3 +99,14 @@ def test_mixture_range_respects_the_zero_atom_when_the_range_dips_below_zero():
         for a, x in ((0.1, out.low), (0.9, out.high)):
             assert cdf(x) >= a - 1e-6 and cdf(x - 1e-6) <= a + 1e-6, (p, a, x)
         assert out.high >= 0
+
+
+def test_ros_availability_respects_status_with_no_games_left():
+    # 2026-12-24: an IR player released by his NFL team (no team games left) showed the healthy rate
+    wk = pd.DataFrame([dict(player_id="a", team=np.nan, pos="WR", injury_status="IR", games_missed=14,
+                            ir_games=15, play_prob=0.0, status_pending=False),
+                       dict(player_id="b", team=np.nan, pos="WR", injury_status=np.nan, games_missed=0,
+                            ir_games=0, play_prob=1.0, status_pending=False)])
+    avail, _ = injury.ros_availability(wk, {}, set(), pd.Series({"WR": 0.9}))
+    assert avail.iloc[0] < 0.5
+    assert avail.iloc[1] == 0.9

@@ -416,7 +416,10 @@ def ros_availability(wk: pd.DataFrame, game_weeks: dict, done: set, healthy: pd.
         h = float(healthy.get(r.pos, 0.85))
         st, miss, k = getattr(r, "injury_status", ""), int(getattr(r, "games_missed", 0)), int(getattr(r, "ir_games", 0))
         if not gw:
-            avail.append(h)
+            # no team game left (e.g. released from his NFL team): the status still decides, so an IR player
+            # is not shown at the healthy rate (2026-12-24: Stribling, IR with no NFL team, showed 0.94)
+            pp = getattr(r, "play_prob", np.nan)
+            avail.append(float(pp) if isinstance(st, str) and st and pd.notna(pp) else h)
             continue
         if not st and miss == 0:
             avail.append(h)
