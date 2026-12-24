@@ -1,6 +1,6 @@
 {
  "table": "rookie_prospects",
- "as_of": "2026-12-24T00:19:17+00:00",
+ "as_of": "2026-12-24T11:27:09+00:00",
  "rows": [
   {
    "id": "0087ff16-4b1c-4d47-8825-a4cf4b526857",
@@ -4641,11 +4641,11 @@
    "sleeper_id": "13430",
    "name": "RJ Maryland",
    "position": "TE",
-   "nfl_team": "FA",
+   "nfl_team": "PIT",
    "years_exp": 0,
-   "status": "Inactive",
+   "status": "Active",
    "created_at": "2026-04-16T03:03:34.715812+00:00",
-   "synced_at": "2026-09-10T07:15:06.793+00:00",
+   "synced_at": "2026-12-24T07:00:09.559+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
@@ -4991,11 +4991,11 @@
    "sleeper_id": "13292",
    "name": "Lake McRee",
    "position": "TE",
-   "nfl_team": "PIT",
+   "nfl_team": "ARI",
    "years_exp": 0,
    "status": "Active",
    "created_at": "2026-04-16T03:03:34.571908+00:00",
-   "synced_at": "2026-04-16T03:03:31.858+00:00",
+   "synced_at": "2026-12-24T07:00:09.559+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
@@ -5719,11 +5719,11 @@
    "sleeper_id": "14041",
    "name": "Anderson Castle",
    "position": "RB",
-   "nfl_team": "FA",
+   "nfl_team": "TB",
    "years_exp": 0,
    "status": "Active",
    "created_at": "2026-05-22T16:49:51.931601+00:00",
-   "synced_at": "2026-09-24T07:00:07.88+00:00",
+   "synced_at": "2026-12-24T07:00:09.559+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
