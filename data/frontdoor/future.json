@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-23T21:49:06+00:00",
+ "made_at": "2026-12-24T12:48:06+00:00",
  "years": [
   {
    "season": 2027,
@@ -26,7 +26,7 @@
    "league_median": 1934,
    "p_first": 0.026,
    "p_top4": 0.202,
-   "exp_payout": 38,
+   "exp_payout": 39,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -231,19 +231,6 @@
    "pts2027": 176
   },
   {
-   "player": "Kansas City Chiefs",
-   "pos": "DEF",
-   "s2026": 1,
-   "slot": "BN",
-   "s2027": 0,
-   "d2027": "",
-   "s2028": 0,
-   "d2028": "",
-   "s2029": 0,
-   "d2029": "",
-   "pts2027": null
-  },
-  {
    "player": "Tampa Bay Buccaneers",
    "pos": "DEF",
    "s2026": 1,
@@ -281,6 +268,19 @@
    "s2029": 0,
    "d2029": "",
    "pts2027": 62
+  },
+  {
+   "player": "Samaje Perine",
+   "pos": "RB",
+   "s2026": 1,
+   "slot": "BN",
+   "s2027": 0,
+   "d2027": "",
+   "s2028": 0,
+   "d2028": "",
+   "s2029": 0,
+   "d2029": "",
+   "pts2027": null
   },
   {
    "player": "Jason Sanders",
@@ -408,8 +408,8 @@
    "year": 2027,
    "round": 2,
    "original": "Max",
-   "slot": 3.3,
-   "overall": 13.3,
+   "slot": 3.2,
+   "overall": 13.2,
    "tier": "10-30",
    "points": 44
   },
