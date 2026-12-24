@@ -1,6 +1,6 @@
 # Start/sit, Week 16 vs Matt
 
-Projections made 2026-12-24T17:40:22+00:00 (stats through 2026-12-24T17:38:58+00:00).
+Projections made 2026-12-24T20:45:37+00:00 (stats through 2026-12-24T17:38:58+00:00).
 Win probability 83%: our median 138.7 (sd 23.5) vs Matt 108.4 (sd 21.4).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
