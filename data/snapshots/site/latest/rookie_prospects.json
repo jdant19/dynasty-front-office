@@ -1,6 +1,6 @@
 {
  "table": "rookie_prospects",
- "as_of": "2026-12-25T05:58:28+00:00",
+ "as_of": "2026-12-25T12:42:22+00:00",
  "rows": [
   {
    "id": "0087ff16-4b1c-4d47-8825-a4cf4b526857",
@@ -1199,9 +1199,9 @@
    "position": "RB",
    "nfl_team": "ARI",
    "years_exp": 0,
-   "status": "Inactive",
+   "status": "Active",
    "created_at": "2026-04-16T03:03:34.571908+00:00",
-   "synced_at": "2026-11-04T07:00:08.375+00:00",
+   "synced_at": "2026-12-25T07:00:10.21+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-01T22:30:32.564+00:00",
    "drafted_at": "2026-09-01T22:00:13.700357+00:00"
