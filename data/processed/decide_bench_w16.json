@@ -5,7 +5,7 @@
   {
    "kind": "dead",
    "player": "Wan'Dale Robinson",
-   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.01).",
+   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.04).",
    "back": null,
    "later": -7.5
   },
@@ -21,11 +21,11 @@
    "kind": "handcuff",
    "player": "Sean Tucker",
    "lead": "Bucky Irving",
-   "text": "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 12.7 (vs 9.3 usually; your next-best fill 10.7). Rest of season he adds 3.7 lineup points ($3.22); on your roster.",
-   "gain": 3.7,
+   "text": "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 12.7 (vs 9.3 usually; your next-best fill 10.6). Rest of season he adds 3.8 lineup points ($3.12); on your roster.",
+   "gain": 3.8,
    "holder": "Jordan"
   }
  ],
- "made_at": "2026-12-25T17:40:27+00:00",
- "rosters_as_of": "2026-12-25T15:42:40+00:00"
+ "made_at": "2026-12-25T21:47:00+00:00",
+ "rosters_as_of": "2026-12-25T21:41:58+00:00"
 }
