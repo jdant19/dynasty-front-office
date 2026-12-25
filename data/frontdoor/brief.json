@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-24T21:48:00+00:00",
+ "made_at": "2026-12-25T00:00:13+00:00",
  "week": 16,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
    "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank fell 48 places since last week), Ollie Gordon II (FantasyPros rank rose 23 places since last week)",
-   "made_at": "2026-12-24T21:46:00+00:00",
+   "made_at": "2026-12-24T23:58:48+00:00",
    "headline": "Win chance 83%",
    "detail": {
     "type": "lineup",
@@ -26,7 +26,7 @@
       "pos": "QB",
       "team": "GB",
       "opp": "CHI",
-      "proj": 18.5,
+      "proj": 18.6,
       "low": 9.0,
       "high": 28.2,
       "inj": "",
@@ -54,7 +54,7 @@
       "pos": "RB",
       "team": "CAR",
       "opp": "PIT",
-      "proj": 17.8,
+      "proj": 17.7,
       "low": 6.4,
       "high": 28.4,
       "inj": "",
@@ -96,7 +96,7 @@
       "pos": "WR",
       "team": "JAX",
       "opp": "DAL",
-      "proj": 12.8,
+      "proj": 12.7,
       "low": 3.8,
       "high": 24.3,
       "inj": "",
@@ -111,7 +111,7 @@
       "team": "SF",
       "opp": "KC",
       "proj": 10.2,
-      "low": 3.0,
+      "low": 2.9,
       "high": 20.2,
       "inj": "",
       "played": false,
@@ -170,11 +170,11 @@
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
    "recommendation": "add Matt Gay, drop Jason Sanders; add Saints, drop Buccaneers",
-   "value": "+0.8 pts, $0.65; +0.6 pts, $0.49",
+   "value": "+0.8 pts, $0.65; +0.7 pts, $0.57",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-24T21:42:08+00:00",
+   "made_at": "2026-12-24T23:52:06+00:00",
    "headline": "Add Matt Gay, drop Jason Sanders",
    "detail": {
     "type": "waivers",
@@ -199,8 +199,8 @@
       "add_pos": "DEF",
       "drop": "Buccaneers",
       "drop_pos": "DEF",
-      "pts": 0.6,
-      "net": 0.49,
+      "pts": 0.7,
+      "net": 0.57,
       "before": "Sun 12:00pm"
      }
     ]
@@ -523,7 +523,7 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-24T21:42:08+00:00",
+   "as_of": "2026-12-24T23:52:06+00:00",
    "age_hours": 0.1,
    "limit": "24h",
    "stale": false
@@ -538,23 +538,23 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-24T17:38:58+00:00",
-   "age_hours": 4.2,
+   "as_of": "2026-12-24T23:54:20+00:00",
+   "age_hours": 0.1,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 16 (scraped 2026-12-24)",
-   "age_hours": 21.8,
+   "age_hours": 24.0,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-24T20:45:53+00:00",
-   "age_hours": 1.0,
+   "as_of": "2026-12-24T21:48:00+00:00",
+   "age_hours": 2.2,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -783,7 +783,7 @@
    }
   ],
   "flags": [],
-  "made_at": "2026-12-24T21:46:05+00:00",
+  "made_at": "2026-12-24T23:58:57+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {

@@ -1,21 +1,21 @@
 # Waivers, Week 16 (Jordan)
 
-Rest-of-season projections made 2026-12-24T21:46:00+00:00. A lineup point is worth $0.81 of expected payout to you this season (your finish odds from today's standings) and $0.53 in later seasons (league average: 0.011 places a point x $47.50 a place).
+Rest-of-season projections made 2026-12-24T23:58:48+00:00. A lineup point is worth $0.81 of expected payout to you this season (your finish odds from today's standings) and $0.53 in later seasons (league average: 0.011 places a point x $47.50 a place).
 
-Cap room: $-15 (salary $306, dead money $9, traded cap $0; site as of 2026-12-24T21:42:08+00:00). At or over the cap, only $0 adds are allowed, so every claim below is $0 and goes by waiver priority.
+Cap room: $-15 (salary $306, dead money $9, traded cap $0; site as of 2026-12-24T23:52:06+00:00). At or over the cap, only $0 adds are allowed, so every claim below is $0 and goes by waiver priority.
 
 | Add | Drop | Lineup points rest of season | Payout now | Later seasons | Net | Bid | Do it before |
 |---|---|---|---|---|---|---|---|
 | Matt Gay (K) | Jason Sanders (K) | +0.8 | $+0.65 | $+0.00 | $+0.65 | $0 | Sun 12:00pm |
-| Saints (DEF) | Buccaneers (DEF) | +0.6 | $+0.49 | $+0.00 | $+0.49 | $0 | Sun 12:00pm |
+| Saints (DEF) | Buccaneers (DEF) | +0.7 | $+0.57 | $+0.00 | $+0.57 | $0 | Sun 12:00pm |
 
 Next best free agents (with the drop each would need):
 
 | Free agent | Drop | Lineup points | Net |
 |---|---|---|---|
 | Justin Herbert (QB) | Samaje Perine | +0.0 | $+0.00 |
-| Jacoby Brissett (QB) | Samaje Perine | +0.0 | $+0.00 |
 | Spencer Rattler (QB) | Samaje Perine | +0.0 | $+0.00 |
+| Jacoby Brissett (QB) | Samaje Perine | +0.0 | $+0.00 |
 | Baker Mayfield (QB) | Samaje Perine | +0.0 | $+0.00 |
 | Sam Darnold (QB) | Samaje Perine | +0.0 | $+0.00 |
 | Malik Willis (QB) | Samaje Perine | +0.0 | $+0.00 |
