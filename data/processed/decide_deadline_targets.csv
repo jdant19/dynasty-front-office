@@ -1,20 +1,31 @@
 owner,player,pos,salary_2026,your_lineup_gain,payout_now,rental,later_value_to_him
-Ben,Kenneth Walker III,RB,67,16.0,14,False,8
-Qasim,Tony Pollard,RB,15,11.8,11,True,0
-Matt,James Cook,RB,79,9.3,8,False,7
-Qasim,Justin Jefferson,WR,92,8.9,8,False,0
-Max,Ashton Jeanty,RB,6,7.7,7,False,94
-Matt,Jonathan Taylor,RB,90,7.6,7,True,0
-Matt,Brock Purdy,QB,1,5.9,5,False,0
-Ryan,Dak Prescott,QB,2,4.1,4,False,-4
-Ryan,Derrick Henry,RB,33,3.5,3,False,-12
-Ben,Jonah Coleman,RB,3,3.4,3,False,129
-Max,Chris Olave,WR,15,3.3,3,False,8
-Mike,Texans,DEF,2,3.3,3,True,0
-Ryan,George Pickens,WR,71,2.8,2,False,-20
-Qasim,Caleb Williams,QB,5,2.3,2,False,-5
-Qasim,Cam Little,K,1,2.3,2,True,0
-Ryan,Omarion Hampton,RB,6,2.0,2,False,79
-Qasim,Malik Nabers,WR,7,1.5,1,False,37
-Max,Nico Collins,WR,91,1.0,1,True,0
-Max,Seahawks,DEF,1,1.0,1,True,0
+Ben,Kenneth Walker III,RB,67,18.1,15,False,8
+Qasim,Tony Pollard,RB,15,14.0,12,True,0
+Matt,James Cook,RB,79,11.5,9,False,7
+Matt,Jonathan Taylor,RB,90,11.3,9,True,0
+Qasim,Justin Jefferson,WR,92,11.2,9,False,0
+Max,Ashton Jeanty,RB,6,10.0,8,False,94
+Qasim,Josh Jacobs,RB,3,8.5,7,False,17
+Matt,Brock Purdy,QB,1,6.4,5,False,0
+Ryan,Derrick Henry,RB,33,5.8,5,False,-12
+Max,Chris Olave,WR,15,5.7,5,False,8
+Ben,Jonah Coleman,RB,3,5.1,4,False,129
+Ryan,George Pickens,WR,71,5.0,4,False,-20
+Ryan,Dak Prescott,QB,2,4.6,4,False,-4
+Ryan,Omarion Hampton,RB,6,4.2,3,False,79
+Qasim,Malik Nabers,WR,7,3.8,3,False,37
+Ryan,DeVonta Smith,WR,51,3.6,3,True,0
+Mike,Texans,DEF,2,2.8,2,True,0
+Max,Jaylen Warren,RB,11,2.7,2,False,12
+Ryan,Travis Etienne,RB,20,2.7,2,True,5
+Ryan,Rome Odunze,WR,7,2.4,2,False,29
+Qasim,Trevor Lawrence,QB,1,2.3,2,False,0
+Ben,Cam Skattebo,RB,4,2.3,2,False,37
+Qasim,Garrett Wilson,WR,51,2.2,2,False,-8
+Max,Nico Collins,WR,91,2.1,2,True,0
+Mike,DJ Moore,WR,22,2.1,2,False,-26
+Qasim,Cam Little,K,1,2.0,2,True,0
+Ben,Breece Hall,RB,65,1.8,2,False,-9
+Matt,Luther Burden III,WR,4,1.6,1,False,54
+Matt,Braelon Allen,RB,3,1.5,1,False,17
+Qasim,Caleb Williams,QB,5,1.0,1,False,-5

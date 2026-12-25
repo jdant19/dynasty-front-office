@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-25T21:47:19+00:00",
+ "made_at": "2026-12-25T21:49:21+00:00",
  "week": 16,
  "decisions": [
   {
@@ -329,9 +329,9 @@
   "stance": "push",
   "moved": {
    "since": "2026-12-23",
-   "p_first": 0.0,
-   "p_title": 0.001,
-   "payout": 0
+   "p_first": -0.013,
+   "p_title": -0.035,
+   "payout": -11
   },
   "league": [
    {
@@ -446,7 +446,7 @@
    "player": "Kenneth Walker III",
    "owner": "Ben",
    "pos": "RB",
-   "gain": 16.0,
+   "gain": 18.1,
    "salary": 67,
    "rental": false
   },
@@ -454,7 +454,7 @@
    "player": "Tony Pollard",
    "owner": "Qasim",
    "pos": "RB",
-   "gain": 11.8,
+   "gain": 14.0,
    "salary": 15,
    "rental": true
   },
@@ -462,15 +462,23 @@
    "player": "James Cook",
    "owner": "Matt",
    "pos": "RB",
-   "gain": 9.3,
+   "gain": 11.5,
    "salary": 79,
    "rental": false
+  },
+  {
+   "player": "Jonathan Taylor",
+   "owner": "Matt",
+   "pos": "RB",
+   "gain": 11.3,
+   "salary": 90,
+   "rental": true
   },
   {
    "player": "Justin Jefferson",
    "owner": "Qasim",
    "pos": "WR",
-   "gain": 8.9,
+   "gain": 11.2,
    "salary": 92,
    "rental": false
   },
@@ -478,32 +486,24 @@
    "player": "Ashton Jeanty",
    "owner": "Max",
    "pos": "RB",
-   "gain": 7.7,
+   "gain": 10.0,
    "salary": 6,
    "rental": false
   },
   {
-   "player": "Jonathan Taylor",
-   "owner": "Matt",
+   "player": "Josh Jacobs",
+   "owner": "Qasim",
    "pos": "RB",
-   "gain": 7.6,
-   "salary": 90,
-   "rental": true
+   "gain": 8.5,
+   "salary": 3,
+   "rental": false
   },
   {
    "player": "Brock Purdy",
    "owner": "Matt",
    "pos": "QB",
-   "gain": 5.9,
+   "gain": 6.4,
    "salary": 1,
-   "rental": false
-  },
-  {
-   "player": "Dak Prescott",
-   "owner": "Ryan",
-   "pos": "QB",
-   "gain": 4.1,
-   "salary": 2,
    "rental": false
   }
  ],
@@ -539,7 +539,7 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-25T12:45:07+00:00",
-   "age_hours": 9.0,
+   "age_hours": 9.1,
    "limit": "36h",
    "stale": false
   },
@@ -553,8 +553,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-25T17:40:46+00:00",
-   "age_hours": 4.1,
+   "as_of": "2026-12-25T21:47:19+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
