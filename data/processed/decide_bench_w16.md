@@ -1,6 +1,6 @@
 # Roster spots, Week 16 (Jordan)
 
-Rosters as of 2026-12-26T17:07:06+00:00.
+Rosters as of 2026-12-26T20:02:24+00:00.
 
 - Bucky Irving (Out, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-58.34).
 - Deebo Samuel (Out, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Matt Gay (K), net $+0.71.

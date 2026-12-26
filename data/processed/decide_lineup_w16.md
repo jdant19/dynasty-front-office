@@ -1,13 +1,13 @@
 # Start/sit, Week 16 vs Matt
 
-Projections made 2026-12-26T17:10:26+00:00 (stats through 2026-12-26T17:08:46+00:00).
-Win probability 95%: our median 139.1 (sd 22.3) vs Matt 92.7 (sd 16.9).
+Projections made 2026-12-26T20:05:36+00:00 (stats through 2026-12-26T20:03:57+00:00).
+Win probability 95%: our median 139.2 (sd 22.3) vs Matt 92.7 (sd 16.8).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
 |---|---|---|---|---|---|---|---|
 | QB | Jordan Love | GB vs CHI | Fri 12:00pm | QB8 | 17.2 | 17-17 |  locked |
 | RB | Jahmyr Gibbs | DET vs NYG | Mon 7:15pm | RB1 | 20.6 | 6-28 |  |
-| RB | Chuba Hubbard | CAR vs PIT | Sun 12:00pm | RB2 | 17.7 | 6-28 |  |
+| RB | Chuba Hubbard | CAR vs PIT | Sun 12:00pm | RB2 | 17.8 | 6-28 |  |
 | WR | Ja'Marr Chase | CIN vs IND | Sat 3:30pm | WR1 | 17.6 | 5-26 |  |
 | WR | CeeDee Lamb | DAL vs JAX | Sun 7:20pm | WR3 | 15.1 | 5-26 |  |
 | WR | Parker Washington | JAX vs DAL | Sun 7:20pm | WR6 | 12.7 | 4-24 |  |
