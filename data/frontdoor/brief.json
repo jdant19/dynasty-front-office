@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-26T12:48:41+00:00",
+ "made_at": "2026-12-26T16:51:51+00:00",
  "week": 16,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
    "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank fell 88 places since last week), Ollie Gordon II (FantasyPros rank rose 23 places since last week)",
-   "made_at": "2026-12-26T12:45:58+00:00",
+   "made_at": "2026-12-26T16:50:44+00:00",
    "headline": "Win chance 95%",
    "detail": {
     "type": "lineup",
@@ -174,7 +174,7 @@
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-26T12:42:32+00:00",
+   "made_at": "2026-12-26T14:53:46+00:00",
    "headline": "Add Matt Gay, drop Jason Sanders",
    "detail": {
     "type": "waivers",
@@ -525,8 +525,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-26T12:42:32+00:00",
-   "age_hours": 0.1,
+   "as_of": "2026-12-26T14:53:46+00:00",
+   "age_hours": 2.0,
    "limit": "24h",
    "stale": false
   },
@@ -541,14 +541,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-26T12:45:08+00:00",
-   "age_hours": 0.1,
+   "age_hours": 4.1,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 16 (scraped 2026-12-26)",
-   "age_hours": 12.8,
+   "age_hours": 16.9,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -556,7 +556,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-26T12:47:06+00:00",
-   "age_hours": 0.0,
+   "age_hours": 4.1,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -785,11 +785,11 @@
    }
   ],
   "flags": [],
-  "made_at": "2026-12-26T12:46:02+00:00",
+  "made_at": "2026-12-26T16:50:49+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-26T12:47:05+00:00",
+  "made_at": "2026-12-26T16:51:50+00:00",
   "weeks_left": [
    16,
    17,
@@ -1965,7 +1965,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-26T12:47:06+00:00",
+  "made_at": "2026-12-26T16:51:51+00:00",
   "years": [
    {
     "season": 2027,
