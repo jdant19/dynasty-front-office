@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-25T21:47:19+00:00",
+ "made_at": "2026-12-26T12:47:06+00:00",
  "years": [
   {
    "season": 2027,
@@ -8,10 +8,10 @@
    "cap_room": 98,
    "strength": 1950,
    "rank": 6,
-   "league_median": 1966,
-   "p_first": 0.071,
-   "p_top4": 0.345,
-   "exp_payout": 80,
+   "league_median": 1962,
+   "p_first": 0.073,
+   "p_top4": 0.352,
+   "exp_payout": 81,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -23,8 +23,8 @@
    "cap_room": 228,
    "strength": 1828,
    "rank": 9,
-   "league_median": 1931,
-   "p_first": 0.025,
+   "league_median": 1932,
+   "p_first": 0.024,
    "p_top4": 0.198,
    "exp_payout": 37,
    "note": "",
@@ -40,7 +40,7 @@
    "rank": 5,
    "league_median": 1875,
    "p_first": 0.049,
-   "p_top4": 0.336,
+   "p_top4": 0.337,
    "exp_payout": 70,
    "note": "",
    "released": "",
