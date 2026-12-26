@@ -1,13 +1,13 @@
 # Waivers, Week 16 (Jordan)
 
-Rest-of-season projections made 2026-12-26T16:50:44+00:00. A lineup point is worth $0.71 of expected payout to you this season (your finish odds from today's standings) and $0.53 in later seasons (league average: 0.011 places a point x $47.50 a place).
+Rest-of-season projections made 2026-12-26T17:10:26+00:00. A lineup point is worth $0.71 of expected payout to you this season (your finish odds from today's standings) and $0.53 in later seasons (league average: 0.011 places a point x $47.50 a place).
 
-Cap room: $-15 (salary $306, dead money $9, traded cap $0; site as of 2026-12-26T14:53:46+00:00). At or over the cap, only $0 adds are allowed, so every claim below is $0 and goes by waiver priority.
+Cap room: $-15 (salary $306, dead money $9, traded cap $0; site as of 2026-12-26T17:07:06+00:00). At or over the cap, only $0 adds are allowed, so every claim below is $0 and goes by waiver priority.
 
 | Add | Drop | Lineup points rest of season | Payout now | Later seasons | Net | Bid | Do it before |
 |---|---|---|---|---|---|---|---|
-| Matt Gay (K) | Jason Sanders (K) | +0.8 | $+0.57 | $+0.00 | $+0.57 | $0 | Sun 12:00pm |
-| Saints (DEF) | Buccaneers (DEF) | +0.4 | $+0.28 | $+0.00 | $+0.28 | $0 | Sun 12:00pm |
+| Matt Gay (K) | Jason Sanders (K) | +1.0 | $+0.71 | $+0.00 | $+0.71 | $0 | Sun 12:00pm |
+| Saints (DEF) | Buccaneers (DEF) | +0.5 | $+0.35 | $+0.00 | $+0.35 | $0 | Sun 12:00pm |
 
 Next best free agents (with the drop each would need):
 
