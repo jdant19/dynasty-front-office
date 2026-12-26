@@ -1,22 +1,22 @@
 team,player,pos,nfl,how,playoff_value,exp_games
-Jordan,Brock Purdy,QB,SF,draft,35.2,1.98
+Jordan,Trevor Lawrence,QB,JAX,draft,35.5,2.13
 Jordan,Jahmyr Gibbs,RB,DET,keep,37.9,1.92
 Jordan,Chuba Hubbard,RB,CAR,keep,28.6,1.7
 Jordan,Ja'Marr Chase,WR,CIN,keep,29.4,1.93
 Jordan,Parker Washington,WR,JAX,keep,25.0,2.13
 Jordan,Justin Jefferson,WR,MIN,draft,23.0,1.74
-Jordan,George Kittle,TE,SF,keep,17.4,1.98
+Jordan,George Kittle,TE,SF,keep,17.5,1.98
 Jordan,Cam Little,K,JAX,draft,21.3,2.13
 Jordan,Jaguars,DEF,JAX,draft,15.3,2.13
-Jordan,Chase Brown,RB,CIN,draft,20.2,1.93
-Johnny,Trevor Lawrence,QB,JAX,draft,34.3,2.13
+Jordan,Rome Odunze,WR,CHI,draft,20.7,2.01
+Johnny,Brock Purdy,QB,SF,draft,34.0,1.98
 Johnny,Christian McCaffrey,RB,SF,keep,31.6,1.98
 Johnny,James Cook,RB,BUF,draft,27.5,2.05
 Johnny,DJ Moore,WR,BUF,draft,20.9,2.05
 Johnny,Amon-Ra St. Brown,WR,DET,keep,20.3,1.92
 Johnny,Tetairoa McMillan,WR,CAR,keep,19.7,1.7
 Johnny,Travis Kelce,TE,KC,draft,14.4,1.85
-Johnny,Cairo Santos,K,CHI,draft,18.3,2.01
+Johnny,Cairo Santos,K,CHI,draft,18.5,2.01
 Johnny,49ers,DEF,SF,draft,14.5,1.98
 Johnny,Khalil Shakir,WR,BUF,draft,19.4,2.05
 Zach,Josh Allen,QB,BUF,keep,40.0,2.05
@@ -34,8 +34,8 @@ Russ,Bhayshul Tuten,RB,JAX,keep,26.9,2.13
 Russ,D'Andre Swift,RB,CHI,keep,24.9,2.01
 Russ,Tee Higgins,WR,CIN,keep,23.3,1.93
 Russ,Jameson Williams,WR,DET,keep,20.8,1.92
-Russ,Rome Odunze,WR,CHI,draft,20.7,2.01
+Russ,Luther Burden III,WR,CHI,draft,19.8,2.01
 Russ,Sam LaPorta,TE,DET,draft,14.2,1.92
 Russ,Tyler Bass,K,BUF,draft,19.5,2.05
 Russ,Seahawks,DEF,SEA,draft,15.1,1.97
-Russ,Luther Burden III,WR,CHI,draft,19.8,2.01
+Russ,Chase Brown,RB,CIN,draft,21.3,1.93
