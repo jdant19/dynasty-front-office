@@ -1,6 +1,6 @@
 add,add_player,add_pos,drop,drop_player,drop_pos,lineup_points,payout_now,payout_later,net_payout,rosters_as_of
-00-0035269,Matt Gay,K,00-0034794,Jason Sanders,K,0.9,0.69,0.0,0.69,2026-12-27T17:07:22+00:00
-DEF-NO,Saints,DEF,DEF-TB,Buccaneers,DEF,0.6,0.46,0.0,0.46,2026-12-27T17:07:22+00:00
+00-0035269,Matt Gay,K,00-0034794,Jason Sanders,K,1.0,0.77,0.0,0.77,2026-12-27T17:07:22+00:00
+DEF-NO,Saints,DEF,DEF-TB,Buccaneers,DEF,0.5,0.39,0.0,0.39,2026-12-27T17:07:22+00:00
 00-0036355,Justin Herbert,QB,00-0033526,Samaje Perine,RB,0.0,0.0,0.0,0.0,2026-12-27T17:07:22+00:00
 00-0039376,Spencer Rattler,QB,00-0033526,Samaje Perine,RB,0.0,0.0,0.0,0.0,2026-12-27T17:07:22+00:00
 00-0033119,Jacoby Brissett,QB,00-0033526,Samaje Perine,RB,0.0,0.0,0.0,0.0,2026-12-27T17:07:22+00:00

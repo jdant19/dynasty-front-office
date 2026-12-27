@@ -1,40 +1,40 @@
 team,player,pos,nfl,how,playoff_value,exp_games
 Jordan,Trevor Lawrence,QB,JAX,draft,35.3,2.11
 Jordan,Jahmyr Gibbs,RB,DET,keep,38.1,1.93
-Jordan,Chuba Hubbard,RB,CAR,keep,28.2,1.67
-Jordan,Ja'Marr Chase,WR,CIN,keep,29.6,1.96
-Jordan,Parker Washington,WR,JAX,keep,24.8,2.11
-Jordan,DJ Moore,WR,BUF,draft,21.2,2.07
+Jordan,Chuba Hubbard,RB,CAR,keep,27.5,1.67
+Jordan,Ja'Marr Chase,WR,CIN,keep,29.7,1.96
+Jordan,Parker Washington,WR,JAX,keep,24.9,2.11
+Jordan,Rome Odunze,WR,CHI,draft,21.1,2.05
 Jordan,George Kittle,TE,SF,keep,17.5,1.98
 Jordan,Cam Little,K,JAX,draft,21.1,2.11
 Jordan,Seahawks,DEF,SEA,draft,15.8,2.02
-Jordan,Rome Odunze,WR,CHI,draft,21.1,2.05
-Johnny,Brock Purdy,QB,SF,draft,34.0,1.98
-Johnny,Christian McCaffrey,RB,SF,keep,31.6,1.98
+Jordan,Zach Charbonnet,RB,SEA,draft,22.9,2.02
+Johnny,Brock Purdy,QB,SF,draft,34.1,1.98
+Johnny,Christian McCaffrey,RB,SF,keep,32.5,1.98
 Johnny,Kenneth Walker III,RB,KC,draft,29.2,1.81
-Johnny,Amon-Ra St. Brown,WR,DET,keep,22.0,1.93
+Johnny,Amon-Ra St. Brown,WR,DET,keep,22.9,1.93
 Johnny,Justin Jefferson,WR,MIN,draft,21.2,1.61
-Johnny,Khalil Shakir,WR,BUF,draft,19.6,2.07
+Johnny,Luther Burden III,WR,CHI,draft,20.1,2.05
 Johnny,Sam LaPorta,TE,DET,draft,14.3,1.93
 Johnny,Cairo Santos,K,CHI,draft,18.8,2.05
 Johnny,Jaguars,DEF,JAX,draft,15.4,2.11
-Johnny,Emanuel Wilson,RB,SEA,keep,19.7,2.02
-Zach,Josh Allen,QB,BUF,keep,40.5,2.07
-Zach,James Cook,RB,BUF,draft,27.8,2.07
+Johnny,Emanuel Wilson,RB,SEA,keep,19.8,2.02
+Zach,Josh Allen,QB,BUF,keep,40.6,2.07
+Zach,James Cook,RB,BUF,draft,27.9,2.07
 Zach,Jonah Coleman,RB,DEN,draft,23.4,2.06
 Zach,Jaxon Smith-Njigba,WR,SEA,keep,30.8,2.02
+Zach,DJ Moore,WR,BUF,draft,21.1,2.07
 Zach,Pat Bryant,WR,DEN,keep,20.9,2.06
-Zach,Jakobi Meyers,WR,JAX,keep,19.9,2.11
 Zach,Travis Kelce,TE,KC,draft,14.1,1.81
 Zach,Wil Lutz,K,DEN,draft,18.7,2.06
 Zach,Broncos,DEF,DEN,keep,15.0,2.06
-Zach,Zach Charbonnet,RB,SEA,draft,22.8,2.02
-Russ,Joe Burrow,QB,CIN,keep,35.0,1.96
+Zach,Kyle Monangai,RB,CHI,keep,20.7,2.05
+Russ,Joe Burrow,QB,CIN,keep,35.1,1.96
 Russ,Bhayshul Tuten,RB,JAX,keep,26.8,2.11
-Russ,D'Andre Swift,RB,CHI,keep,25.4,2.05
-Russ,Tee Higgins,WR,CIN,keep,23.3,1.96
+Russ,D'Andre Swift,RB,CHI,keep,25.5,2.05
+Russ,Tee Higgins,WR,CIN,keep,23.4,1.96
 Russ,Jameson Williams,WR,DET,keep,21.0,1.93
-Russ,Luther Burden III,WR,CHI,draft,20.2,2.05
+Russ,Mike Evans,WR,SF,keep,20.3,1.98
 Russ,Dalton Kincaid,TE,BUF,draft,14.0,2.07
 Russ,Tyler Bass,K,BUF,draft,19.7,2.07
 Russ,Bengals,DEF,CIN,draft,15.5,1.96
