@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-27T12:49:30+00:00",
+ "made_at": "2026-12-27T17:11:57+00:00",
  "week": 16,
  "decisions": [
   {
@@ -11,8 +11,8 @@
    "value": "win probability 96%",
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
-   "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Samaje Perine (FantasyPros rank rose 21 places since last week), Deebo Samuel Sr. (FantasyPros rank fell 104 places since last week), Ollie Gordon II (FantasyPros rank rose 24 places since last week)",
-   "made_at": "2026-12-27T12:46:02+00:00",
+   "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Samaje Perine (FantasyPros rank rose 21 places since last week), Ollie Gordon II (FantasyPros rank rose 24 places since last week)",
+   "made_at": "2026-12-27T17:11:02+00:00",
    "headline": "Win chance 96%",
    "detail": {
     "type": "lineup",
@@ -40,7 +40,7 @@
       "pos": "RB",
       "team": "DET",
       "opp": "NYG",
-      "proj": 20.6,
+      "proj": 20.7,
       "low": 6.4,
       "high": 28.4,
       "inj": "",
@@ -54,13 +54,13 @@
       "pos": "RB",
       "team": "CAR",
       "opp": "PIT",
-      "proj": 17.7,
+      "proj": 17.1,
       "low": 6.4,
       "high": 28.4,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "RB2"
+      "fp": "RB3"
      },
      {
       "slot": "WR",
@@ -96,7 +96,7 @@
       "pos": "WR",
       "team": "JAX",
       "opp": "DAL",
-      "proj": 12.8,
+      "proj": 12.7,
       "low": 3.8,
       "high": 24.3,
       "inj": "",
@@ -112,7 +112,7 @@
       "opp": "KC",
       "proj": 10.1,
       "low": 2.9,
-      "high": 20.2,
+      "high": 20.1,
       "inj": "",
       "played": false,
       "kickoff": "Sun 3:25pm",
@@ -126,7 +126,7 @@
       "opp": "ATL",
       "proj": 11.8,
       "low": 3.8,
-      "high": 22.8,
+      "high": 22.7,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -138,9 +138,9 @@
       "pos": "K",
       "team": "NYJ",
       "opp": "NE",
-      "proj": 8.8,
+      "proj": 9.0,
       "low": 4.0,
-      "high": 15.3,
+      "high": 15.5,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -153,7 +153,7 @@
       "team": "TB",
       "opp": "ATL",
       "proj": 7.5,
-      "low": 2.6,
+      "low": 2.7,
       "high": 16.1,
       "inj": "",
       "played": false,
@@ -170,21 +170,20 @@
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
    "recommendation": "add Matt Gay, drop Jason Sanders; add Saints, drop Buccaneers",
-   "value": "+1.0 pts, $0.77; +0.5 pts, $0.39",
+   "value": "+0.9 pts, $0.69; +0.6 pts, $0.46",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-27T12:41:57+00:00",
+   "made_at": "2026-12-27T17:07:22+00:00",
    "headline": "Add Matt Gay, drop Jason Sanders",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Bucky Irving (Out, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-58.27).",
-     "Deebo Samuel (Out, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Matt Gay (K), net $+0.77.",
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.93).",
-     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.4 (vs 3.1 usually; your next-best fill 9.3). Rest of season he adds 0.0 lineup points ($0.01); on your roster.",
-     "Sean Tucker backs up Bucky Irving (TB): if Bucky Irving misses a game, Sean Tucker projects about 12.7 (vs 9.3 usually; your next-best fill 10.7). Rest of season he adds 4.1 lineup points ($3.14); on your roster."
+     "Bucky Irving (Out, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-58.56).",
+     "Deebo Samuel (Out, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Matt Gay (K), net $+0.69.",
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.00).",
+     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.4 (vs 3.1 usually; your next-best fill 10.7). Rest of season he adds 0.0 lineup points ($0.00); on your roster."
     ],
     "rows": [
      {
@@ -192,8 +191,8 @@
       "add_pos": "K",
       "drop": "Jason Sanders",
       "drop_pos": "K",
-      "pts": 1.0,
-      "net": 0.77,
+      "pts": 0.9,
+      "net": 0.69,
       "before": "Sun 12:00pm"
      },
      {
@@ -201,8 +200,8 @@
       "add_pos": "DEF",
       "drop": "Buccaneers",
       "drop_pos": "DEF",
-      "pts": 0.5,
-      "net": 0.39,
+      "pts": 0.6,
+      "net": 0.46,
       "before": "Sun 12:00pm"
      }
     ]
@@ -525,7 +524,7 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-27T12:41:57+00:00",
+   "as_of": "2026-12-27T17:07:22+00:00",
    "age_hours": 0.1,
    "limit": "24h",
    "stale": false
@@ -540,15 +539,15 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-27T12:44:58+00:00",
-   "age_hours": 0.1,
+   "as_of": "2026-12-27T17:09:40+00:00",
+   "age_hours": 0.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 17 (scraped 2026-12-27)",
-   "age_hours": 12.8,
+   "age_hours": 17.2,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -556,7 +555,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-27T12:47:34+00:00",
-   "age_hours": 0.0,
+   "age_hours": 4.4,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -785,7 +784,7 @@
    }
   ],
   "flags": [],
-  "made_at": "2026-12-27T12:46:07+00:00",
+  "made_at": "2026-12-27T17:11:09+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
