@@ -1,17 +1,17 @@
 {
- "made_at": "2026-12-28T12:47:55+00:00",
+ "made_at": "2026-12-28T21:29:08+00:00",
  "years": [
   {
    "season": 2027,
    "contracted": 10,
    "committed": 194,
    "cap_room": 98,
-   "strength": 1953,
+   "strength": 1962,
    "rank": 7,
-   "league_median": 1964,
-   "p_first": 0.074,
-   "p_top4": 0.35,
-   "exp_payout": 82,
+   "league_median": 1983,
+   "p_first": 0.067,
+   "p_top4": 0.33,
+   "exp_payout": 76,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -19,14 +19,14 @@
   {
    "season": 2028,
    "contracted": 6,
-   "committed": 60,
-   "cap_room": 228,
-   "strength": 1828,
+   "committed": 76,
+   "cap_room": 212,
+   "strength": 1894,
    "rank": 9,
-   "league_median": 1933,
-   "p_first": 0.025,
-   "p_top4": 0.198,
-   "exp_payout": 37,
+   "league_median": 1939,
+   "p_first": 0.044,
+   "p_top4": 0.268,
+   "exp_payout": 56,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -36,12 +36,12 @@
    "contracted": 4,
    "committed": 73,
    "cap_room": 213,
-   "strength": 1881,
-   "rank": 5,
-   "league_median": 1874,
-   "p_first": 0.049,
-   "p_top4": 0.338,
-   "exp_payout": 70,
+   "strength": 1940,
+   "rank": 4,
+   "league_median": 1930,
+   "p_first": 0.059,
+   "p_top4": 0.355,
+   "exp_payout": 77,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -59,7 +59,20 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 232
+   "pts2027": 228
+  },
+  {
+   "player": "Harold Fannin",
+   "pos": "TE",
+   "s2026": 21,
+   "slot": "TE",
+   "s2027": 22,
+   "d2027": "",
+   "s2028": 19,
+   "d2028": "tag",
+   "s2029": 0,
+   "d2029": "",
+   "pts2027": 139
   },
   {
    "player": "Jaxson Dart",
@@ -72,7 +85,7 @@
    "d2028": "",
    "s2029": 15,
    "d2029": "",
-   "pts2027": 163
+   "pts2027": 167
   },
   {
    "player": "Parker Washington",
@@ -85,20 +98,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 162
-  },
-  {
-   "player": "Harold Fannin",
-   "pos": "TE",
-   "s2026": 21,
-   "slot": "TE",
-   "s2027": 22,
-   "d2027": "",
-   "s2028": 0,
-   "d2028": "",
-   "s2029": 0,
-   "d2029": "",
-   "pts2027": 138
+   "pts2027": 158
   },
   {
    "player": "Zachariah Branch",
@@ -111,7 +111,7 @@
    "d2028": "",
    "s2029": 6,
    "d2029": "",
-   "pts2027": 62
+   "pts2027": 64
   },
   {
    "player": "Chris Brazzell",
@@ -137,7 +137,7 @@
    "d2028": "",
    "s2029": 4,
    "d2029": "",
-   "pts2027": 280
+   "pts2027": 270
   },
   {
    "player": "Wan'Dale Robinson",
@@ -163,20 +163,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 94
-  },
-  {
-   "player": "George Kittle",
-   "pos": "TE",
-   "s2026": 1,
-   "slot": "BN",
-   "s2027": 2,
-   "d2027": "",
-   "s2028": 3,
-   "d2028": "rfa",
-   "s2029": 0,
-   "d2029": "",
-   "pts2027": 126
+   "pts2027": 104
   },
   {
    "player": "Bucky Irving",
@@ -189,7 +176,20 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 201
+   "pts2027": 196
+  },
+  {
+   "player": "George Kittle",
+   "pos": "TE",
+   "s2026": 1,
+   "slot": "BN",
+   "s2027": 2,
+   "d2027": "",
+   "s2028": 0,
+   "d2028": "",
+   "s2029": 0,
+   "d2029": "",
+   "pts2027": 123
   },
   {
    "player": "CeeDee Lamb",
@@ -202,7 +202,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 212
+   "pts2027": 207
   },
   {
    "player": "Ja'Marr Chase",
@@ -215,7 +215,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 226
+   "pts2027": 228
   },
   {
    "player": "Chuba Hubbard",
@@ -228,10 +228,10 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 176
+   "pts2027": 197
   },
   {
-   "player": "Tampa Bay Buccaneers",
+   "player": "New Orleans Saints",
    "pos": "DEF",
    "s2026": 1,
    "slot": "BN",
@@ -254,7 +254,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 98
+   "pts2027": 96
   },
   {
    "player": "Sione Vaki",
@@ -280,20 +280,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": null
-  },
-  {
-   "player": "Jason Sanders",
-   "pos": "K",
-   "s2026": 1,
-   "slot": "BN",
-   "s2027": 0,
-   "d2027": "",
-   "s2028": 0,
-   "d2028": "",
-   "s2029": 0,
-   "d2029": "",
-   "pts2027": null
+   "pts2027": 77
   },
   {
    "player": "Deebo Samuel",
@@ -306,7 +293,20 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 82
+   "pts2027": 95
+  },
+  {
+   "player": "Matt Gay",
+   "pos": "K",
+   "s2026": 1,
+   "slot": "BN",
+   "s2027": 0,
+   "d2027": "",
+   "s2028": 0,
+   "d2028": "",
+   "s2029": 0,
+   "d2029": "",
+   "pts2027": null
   },
   {
    "player": "Jordan Love",
@@ -319,7 +319,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 262
+   "pts2027": 264
   },
   {
    "player": "Sean Tucker",
@@ -332,7 +332,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 60
+   "pts2027": 58
   }
  ],
  "offseason": {
@@ -352,9 +352,9 @@
    },
    {
     "offseason": 2028,
-    "action": "Match the RFA bid on",
-    "player": "George Kittle",
-    "salary": 3
+    "action": "Franchise tag",
+    "player": "Harold Fannin Jr.",
+    "salary": 19
    }
   ],
   "scenarios": [

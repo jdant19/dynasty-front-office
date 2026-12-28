@@ -5,21 +5,21 @@
   {
    "kind": "dead",
    "player": "Bucky Irving",
-   "text": "Bucky Irving (Out, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +107 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-57.98).",
+   "text": "Bucky Irving (Out, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +101 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-56.07).",
    "back": 16,
-   "later": 107.0
+   "later": 101.4
   },
   {
    "kind": "dead",
    "player": "Deebo Samuel",
-   "text": "Deebo Samuel (Out, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). Best use of the spot: add Matt Gay (K), net $+1.06.",
+   "text": "Deebo Samuel (Out, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $+0.00).",
    "back": 18,
    "later": 0.0
   },
   {
    "kind": "dead",
    "player": "Wan'Dale Robinson",
-   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.64).",
+   "text": "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.70).",
    "back": null,
    "later": -7.5
   },
@@ -32,6 +32,6 @@
    "holder": "Jordan"
   }
  ],
- "made_at": "2026-12-28T12:47:35+00:00",
- "rosters_as_of": "2026-12-28T12:42:06+00:00"
+ "made_at": "2026-12-28T21:28:54+00:00",
+ "rosters_as_of": "2026-12-28T18:59:22+00:00"
 }
