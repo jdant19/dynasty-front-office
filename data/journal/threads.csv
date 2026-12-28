@@ -899,3 +899,84 @@ playoffs-16@2026-12-23T17:48:13.064Z@you,playoffs-16,you,"(Disagree, 2026-12-23)
 playoffs-16@2026-12-23T21:55:00Z@sync,playoffs-16,sync,"Do: Nothing required; Wil Lutz (K, DEN, free agent) is the only add worth about $2 if a roster spot is spare by Week 18. Fixed the card to show free agents only after the Week 14 deadline, and gains under $1 are no longer recommended.",2026-12-23T21:55:00Z,answered
 adhoc-20261228-week16-odds@@you,adhoc-20261228-week16-odds,you,Why do the Today tab (96%) and the Season tab (63%) disagree on my Week 16 odds? Later: I started Gay and the Saints over Sanders and the Bucs; Matt ended with 111.64. My score matches yours (101.6). Don't fix the opponent-score gap yet: post-week screenshots cover it.,,answered
 adhoc-20261228-week16-odds@2026-12-28T13:30:00Z@sync,adhoc-20261228-week16-odds,sync,"Do: nothing; Gibbs needs 10.04 tonight (model ~89%). Today counts played games at actual points; Season tab projects the whole week. Matt beat our estimate by 6.2; Gay/Saints swap +2.0. No fix for now per Jordan. Sources: points_2026.csv, proj_week.csv 2026-12-28; Matt 111.64 per Jordan.",2026-12-28T13:30:00Z,answered
+strat-20261228182753@2026-12-28T18:28:49.197Z@you,strat-20261228182753,you,"Thinking about next year. What are the top 10 RFAs (expected prices), all expected franchise tags (and prices), everyone's remaining money at free agent draft and the projected prices for the top 20 free agent players",2026-12-28T18:28:49.197Z,answered
+strat-20261228182753@2026-12-28T19:05:00Z@analyst,strat-20261228182753,analyst,"**Do:** Nothing yet: this maps the 2027 auction; your plan (tag Gibbs) stands.
+**By:** No deadline (tags June-July, RFA bids in August).
+**Why:** You're the richest team at the auction ($106 vs Ryan's $73 on average), so 2027 pays you $145 if you pay full market for Chase, up to $276 if the simulated bargains hold.
+
+- Top RFAs: JSN $131, Nacua $130, Bijan $126, Cook $122 (kept 52%). McCaffrey ($104) leaves Johnny 3 in 4.
+- Tags: St. Brown, Jefferson, London $96 each; McBride $19; Gibbs $75.
+- Other teams have $27-73 on average; Russ and Zach start over the cap.
+- Top auction prizes: Chase $74 (market $95), Lamb $73, Taylor $56.
+
+---
+**Top RFAs** (others' likely designations; 120 simulated offseasons; price = expected winning bid, 10-90% range)
+| # | Player | Owner | Opening bid | Expected price | Owner keeps |
+|---|---|---|---|---|---|
+| 1 | Jaxon Smith-Njigba WR | Zach | $9 | $131 ($115-137) | 97% |
+| 2 | Puka Nacua WR | Russ | $50 | $130 ($117-137) | 58% |
+| 3 | Bijan Robinson RB | Russ | $9 | $126 ($108-137) | 96% |
+| 4 | James Cook RB | Matt | $87 | $122 ($107-137) | 52% |
+| 5 | Christian McCaffrey RB | Johnny | $75 | $104 ($86-125) | 24% |
+| 6 | Brock Purdy QB | Matt | $2 | $62 ($51-75) | 77% |
+| 7 | Christian Watson WR | Zach | $30 | $47 ($38-57) | 74% |
+| 8 | Zay Flowers WR | Johnny | $9 | $47 ($38-56) | 78% |
+| 9 | Chase Brown RB | Max | $5 | $31 ($26-38) | 60% |
+| 10 | De'Von Achane RB | Max | $9 | $31 ($25-37) | 77% |
+Next: Charbonnet $20, Lawrence $14, Q. Johnston $9, McGowan $7, Sampson $4. An RFA who isn't matched signs with the bidder; he does not reach the auction. Mike is the usual top bidder for the big four, so a missed match drains Mike's money.
+
+**Franchise tags** (cost = mean of the position's top five 2026 salaries: WR $96, RB $75, QB $31, TE $19)
+| Player | Owner | Tag cost | Market value | Chance |
+|---|---|---|---|---|
+| Amon-Ra St. Brown WR | Johnny | $96 | $95 | 90% |
+| Justin Jefferson WR | Qasim | $96 | $95 | 90% |
+| Drake London WR | Zach | $96 | $95 | 90% |
+| Jahmyr Gibbs RB | you (plan) | $75 | $88 | your call |
+| Trey McBride TE | Russ | $19 | $82 | 90% |
+Ben, Matt, Max, Mike and Ryan are not expected to tag anyone. Chase can't be designated (you tagged him in 2026).
+
+**Money at the auction** ($300 cap minus everything committed after tags and RFAs: contracts, dead money, traded cap, rookie salaries)
+| Owner | Likely path | Average (10-90%) | Open spots |
+|---|---|---|---|
+| You | $106 | $106 | 5 |
+| Ryan | $81 | $73 ($49-81) | 2 |
+| Ben | $66 | $69 ($63-75) | 1 |
+| Qasim | $44 | $50 ($34-69) | 2 |
+| Johnny | $87 | $48 (-$13 to $85) | 6 |
+| Matt | $24 | $46 ($8-91) | 2 |
+| Max | $76 | $42 (-$16 to $88) | 1 |
+| Mike | $29 | $27 (-$5 to $89) | 2 |
+| Zach | -$34 | -$4 (-$42 to $62) | 4 |
+| Russ | -$133 | -$62 (-$128 to $4) | 3 |
+The wide ranges come from the RFAs: Johnny is rich if McCaffrey walks, and Mike or Matt go broke if they win Nacua or Cook. Your $106 is fixed by your plan.
+
+**Top 20 auction players** (in the pool in at least half the paths; market = what that production has cost in this league; simulated = this offseason's money)
+| # | Player | From | 2027 pts | Market | Simulated (10-90%) |
+|---|---|---|---|---|---|
+| 1 | Ja'Marr Chase WR | you | 228 | $95 | $74 ($62-80) |
+| 2 | CeeDee Lamb WR | you | 207 | $95 | $73 ($61-80) |
+| 3 | Jonathan Taylor RB | Matt | 206 | $62 | $56 ($45-62) |
+| 4 | Chuba Hubbard RB | you | 197 | $62 | $41 ($13-62) |
+| 5 | Javonte Williams RB | Johnny | 195 | $62 | $28 ($1-56) |
+| 6 | D'Andre Swift RB | Russ | 188 | $62 | $24 ($1-54) |
+| 7 | Kyren Williams RB | Qasim | 181 | $45 | $16 ($1-39) |
+| 8 | Josh Allen QB | Zach | 320 | $42 | $2 ($1-1) |
+| 9 | DeVonta Smith WR | Ryan | 163 | $32 | $9 ($1-32) |
+| 10 | Nico Collins WR | Max | 159 | $32 | $1 |
+| 11 | Rashee Rice WR | Matt | 150 | $20 | $7 ($1-20) |
+| 12 | Isaiah Likely TE | Zach | 139 | $17 | $3 ($1-9) |
+| 13 | Sam LaPorta TE | Max | 124 | $17 | $1 |
+| 14 | Travis Etienne RB | Ryan | 140 | $15 | $1 |
+| 15 | Jalen Coker WR | Matt | 141 | $14 | $1 |
+| 16 | Tony Pollard RB | Qasim | 128 | $14 | $1 |
+| 17 | Josh Downs WR | Russ | 119 | $14 | $1 |
+| 18 | Tre Tucker WR | Max | 117 | $14 | $1 |
+| 19 | Jordan Love QB | you | 264 | $11 | $1 |
+| 20 | Jakobi Meyers WR | Zach | 113 | $7 | $1 |
+Only if a tag is skipped (10-14% each): St. Brown ~$79, London ~$71, Jefferson ~$69, McBride ~$71.
+
+**Read the simulated prices with care.** The other nine teams have about $400 they can spend and historically spend about 75% of it, so the model runs out of money after the first six or so players. Everything after that sells for $1-10 in the simulation. In a real room, players come up in any order and someone with $5 bids on Josh Allen. Budget from the Market column for anyone you actually need. That's the gap in the Why line: the likely path buys Chase $80, Swift $23, Allen, Collins and K. Williams at $1 each (1st, 37% to win, $276). Paying full market for anyone worth $30+ gets you Chase at $95 plus $1 fillers (2nd, 15%, $145).
+
+**Fixed along the way:** today's projections listed Velus Jones Jr. at both RB and WR. That duplicate id broke the outlook and every offseason model. Projections now keep one row per player (his position in player_ids.csv), with a test. Prices were rebuilt.
+
+Source: new module decide.offseason_market (Auction.play from decide.offseason; other owners from decide.owner_plans with your corrections), 120 drawn offseasons plus the likely path, payouts from the future simulator (6,000 sims). Prices from valuation.build, run 2026-12-28 ~18:35 UTC. Site snapshot 2026-12-28 12:42 UTC. FantasyCalc dynasty values set the RFA order. Tables: data/processed/decide_offseason_market_2027.md and _rfa/_tags/_room/_auction.csv.",2026-12-28T19:05:00Z,answered

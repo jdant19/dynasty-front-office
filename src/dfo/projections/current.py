@@ -88,6 +88,20 @@ def availability(df: pd.DataFrame, week: int) -> pd.Series:
     return h.groupby("pos").played.mean()
 
 
+
+def one_row_per_player(d: pd.DataFrame, by: str) -> pd.DataFrame:
+    """One row per player_id. A source can list a player at two positions (2026-12-28: Velus Jones Jr. as
+    RB and WR, FantasyPros), which made player_id non-unique in prices.csv and broke the outlook and every
+    module that indexes by it. Keep the row at the position player_ids.csv gives him, else the one with
+    the larger `by`."""
+    if not d.player_id.duplicated().any():
+        return d
+    ids_pos = pd.read_csv(PROCESSED / "player_ids.csv", dtype=str).drop_duplicates("canonical_id") \
+        .set_index("canonical_id").pos
+    k = d.assign(_home=(d.pos == d.player_id.map(ids_pos)).astype(int), _by=d[by].fillna(-1))
+    k = k.sort_values(["_home", "_by"], ascending=False).drop_duplicates("player_id")
+    return k.drop(columns=["_home", "_by"]).loc[[i for i in d.index if i in k.index]]
+
 def main() -> None:
     week = next_week()
     ros_tbl = rostered()
@@ -172,6 +186,7 @@ def main() -> None:
         qb_role=wk.qb_role, rank_move=wk.rank_move, news_weight=wk.news_weight,
         ranks_note=ranks_note, stats_as_of=inputs_as_of,
         status_as_of=status_as_of + "; " + str(qb.chart_as_of.iloc[0] if len(qb) else ""), made_at=stamp))
+    out_week = one_row_per_player(out_week, "proj")
     out_week.sort_values(["pos", "proj"], ascending=[True, False]).to_csv(PROCESSED / "proj_week.csv", index=False)
     # keep the last projection made before each player's game, for the weekly scorecard
     from dfo.projections import scorecard
@@ -204,6 +219,7 @@ def main() -> None:
         team=wk.team, owner=wk.player_id.map(owner).fillna(""), ros_ppg=wk.ros_ppg.round(2),
         games_left=wk.games_left, availability=wk.availability.round(2), ros_points=wk.ros_points.round(1),
         fp_rank_week=rank_week.astype("Int64"), stats_as_of=inputs_as_of, made_at=stamp))
+    out_ros = one_row_per_player(out_ros, "ros_points")
     out_ros.sort_values("ros_points", ascending=False).to_csv(PROCESSED / "proj_ros.csv", index=False)
 
     fut = predict_future(SEASON)

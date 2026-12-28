@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-28T12:50:21+00:00",
+ "made_at": "2026-12-28T18:50:52+00:00",
  "week": 16,
  "decisions": [
   {
@@ -525,7 +525,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-28T12:42:06+00:00",
-   "age_hours": 0.1,
+   "age_hours": 6.1,
    "limit": "24h",
    "stale": false
   },
@@ -540,14 +540,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-28T12:44:37+00:00",
-   "age_hours": 0.1,
+   "age_hours": 6.1,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 17 (scraped 2026-12-28)",
-   "age_hours": 12.8,
+   "age_hours": 18.8,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -555,7 +555,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-28T12:47:55+00:00",
-   "age_hours": 0.0,
+   "age_hours": 6.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
