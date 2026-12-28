@@ -1,6 +1,6 @@
 {
  "table": "transactions",
- "as_of": "2026-12-28T12:42:06+00:00",
+ "as_of": "2026-12-28T18:59:22+00:00",
  "rows": [
   {
    "id": "001dc00c-702e-4ece-b524-5dd7acc95662",
@@ -1417,6 +1417,25 @@
    },
    "source_id": null,
    "created_at": "2026-10-16T02:12:57.493404+00:00"
+  },
+  {
+   "id": "265d46c7-0239-4c85-97c0-b2a0c91ed2d3",
+   "occurred_at": "2026-12-28T17:07:38.817331+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-11565",
+   "player_name": "J.J. McCarthy",
+   "from_team_id": null,
+   "to_team_id": "team-10",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "QB",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-28T17:07:38.817331+00:00"
   },
   {
    "id": "26704f57-976f-446e-900a-1255ba3d3242",
@@ -5601,6 +5620,24 @@
    "created_at": "2026-11-24T03:22:43.674902+00:00"
   },
   {
+   "id": "b2b1a885-2dfd-4076-a4bb-783a16ecc016",
+   "occurred_at": "2026-12-28T17:05:28.65696+00:00",
+   "type": "drop",
+   "player_id": "sl-5119",
+   "player_name": "Jason Sanders",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "K",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-28T17:05:28.65696+00:00"
+  },
+  {
    "id": "b38c0c6e-8359-4c66-a8a1-b561d02cbced",
    "occurred_at": "2026-11-05T22:13:09.60945+00:00",
    "type": "drop",
@@ -6274,6 +6311,25 @@
    "created_at": "2026-08-05T21:33:26.453873+00:00"
   },
   {
+   "id": "c61dff5e-929c-4cb3-9e23-196f0b757756",
+   "occurred_at": "2026-12-28T17:06:30.028072+00:00",
+   "type": "fa_signing",
+   "player_id": "def-NO",
+   "player_name": "New Orleans Saints D/ST",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "DEF",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-28T17:06:30.028072+00:00"
+  },
+  {
    "id": "c692d138-5e11-4125-a009-aa7ef1a30a92",
    "occurred_at": "2026-10-16T02:24:56.896617+00:00",
    "type": "fa_signing",
@@ -6400,6 +6456,25 @@
    },
    "source_id": null,
    "created_at": "2026-12-17T04:23:23.107942+00:00"
+  },
+  {
+   "id": "ca29b8a7-a8e6-4835-ae85-82c6bd03bc1f",
+   "occurred_at": "2026-12-28T17:05:16.676601+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-8154",
+   "player_name": "Brian Robinson",
+   "from_team_id": null,
+   "to_team_id": "team-2",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "RB",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-28T17:05:16.676601+00:00"
   },
   {
    "id": "ca4af6f4-64f0-4c93-846d-0b2619155963",
@@ -6802,6 +6877,24 @@
    "created_at": "2026-11-25T22:25:50.723651+00:00"
   },
   {
+   "id": "d76492ab-9a20-4ae7-a4ba-0977c650193f",
+   "occurred_at": "2026-12-28T17:05:24.310488+00:00",
+   "type": "drop",
+   "player_id": "def-TB",
+   "player_name": "Tampa Bay Buccaneers D/ST",
+   "from_team_id": "team-4",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "DEF",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-28T17:05:24.310488+00:00"
+  },
+  {
    "id": "d7ae0686-30c1-46dd-841f-5d39e1bcd9e4",
    "occurred_at": "2026-11-10T16:54:54.004488+00:00",
    "type": "drop",
@@ -6890,6 +6983,25 @@
    },
    "source_id": null,
    "created_at": "2026-08-10T18:56:14.349257+00:00"
+  },
+  {
+   "id": "d9e92259-bead-48de-8ecc-d9eb1f79f8fc",
+   "occurred_at": "2026-12-28T17:06:21.604378+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-6083",
+   "player_name": "Matt Gay",
+   "from_team_id": null,
+   "to_team_id": "team-4",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "K",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-28T17:06:21.604378+00:00"
   },
   {
    "id": "da3a33ca-8052-4d46-86fc-89618e541d66",
@@ -8153,6 +8265,24 @@
    },
    "source_id": null,
    "created_at": "2026-12-17T04:22:35.787964+00:00"
+  },
+  {
+   "id": "fcfc6ac6-dcf2-4f4c-a0d7-31a7fde6e96b",
+   "occurred_at": "2026-12-28T17:07:20.306974+00:00",
+   "type": "drop",
+   "player_id": "sl-7694",
+   "player_name": "Tommy Tremble",
+   "from_team_id": "team-10",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "TE",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-28T17:07:20.306974+00:00"
   },
   {
    "id": "fd00a954-857c-4789-9895-e52b7d29bf76",
