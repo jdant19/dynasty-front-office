@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-28T21:29:09+00:00",
+ "made_at": "2026-12-28T21:48:13+00:00",
  "week": 16,
  "decisions": [
   {
@@ -174,7 +174,7 @@
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-28T18:59:22+00:00",
+   "made_at": "2026-12-28T21:44:09+00:00",
    "headline": "No claim worth making",
    "detail": {
     "type": "waivers",
@@ -183,7 +183,7 @@
      "Bucky Irving (Out, likely back Week 16) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +101 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-56.07).",
      "Deebo Samuel (Out, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus +0 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $+0.00).",
      "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.70).",
-     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.4 (vs 3.1 usually; your next-best fill 10.8). Rest of season he adds 0.0 lineup points ($0.00); on your roster."
+     "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.4 (vs 3.2 usually; your next-best fill 10.8). Rest of season he adds 0.0 lineup points ($0.00); on your roster."
     ],
     "rows": []
    }
@@ -303,10 +303,10 @@
   }
  ],
  "posture": {
-  "p_first": 0.944,
+  "p_first": 0.949,
   "p_top4": 1.0,
-  "p_title": 0.374,
-  "exp_payout": 492,
+  "p_title": 0.37,
+  "exp_payout": 494,
   "mean_wins": 14.3,
   "stance": "push",
   "moved": {
@@ -318,17 +318,17 @@
   "league": [
    {
     "owner": "Jordan",
-    "p_first": 0.944,
+    "p_first": 0.949,
     "p_top4": 1.0,
-    "p_title": 0.374,
-    "exp_payout": 492,
+    "p_title": 0.37,
+    "exp_payout": 494,
     "posture": "push"
    },
    {
     "owner": "Johnny",
-    "p_first": 0.055,
+    "p_first": 0.05,
     "p_top4": 1.0,
-    "p_title": 0.201,
+    "p_title": 0.217,
     "exp_payout": 260,
     "posture": "push"
    },
@@ -336,23 +336,23 @@
     "owner": "Zach",
     "p_first": 0.001,
     "p_top4": 0.998,
-    "p_title": 0.24,
-    "exp_payout": 167,
+    "p_title": 0.249,
+    "exp_payout": 169,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "p_first": 0.0,
-    "p_top4": 0.862,
-    "p_title": 0.152,
-    "exp_payout": 72,
+    "p_top4": 0.863,
+    "p_title": 0.133,
+    "exp_payout": 68,
     "posture": "push"
    },
    {
     "owner": "Matt",
     "p_first": 0.0,
-    "p_top4": 0.138,
-    "p_title": 0.032,
+    "p_top4": 0.137,
+    "p_title": 0.03,
     "exp_payout": 9,
     "posture": "build"
    },
@@ -360,7 +360,7 @@
     "owner": "Qasim",
     "p_first": 0.0,
     "p_top4": 0.003,
-    "p_title": 0.001,
+    "p_title": 0.0,
     "exp_payout": 0,
     "posture": "build"
    },
@@ -505,8 +505,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-28T18:59:22+00:00",
-   "age_hours": 2.5,
+   "as_of": "2026-12-28T21:44:09+00:00",
+   "age_hours": 0.1,
    "limit": "24h",
    "stale": false
   },
@@ -521,22 +521,22 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-28T12:44:37+00:00",
-   "age_hours": 8.7,
+   "age_hours": 9.1,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 17 (scraped 2026-12-28)",
-   "age_hours": 21.5,
+   "age_hours": 21.8,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-28T12:47:55+00:00",
-   "age_hours": 8.7,
+   "as_of": "2026-12-28T21:29:09+00:00",
+   "age_hours": 0.3,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -765,11 +765,11 @@
    }
   ],
   "flags": [],
-  "made_at": "2026-12-28T21:28:18+00:00",
+  "made_at": "2026-12-28T21:47:27+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-28T21:29:08+00:00",
+  "made_at": "2026-12-28T21:48:12+00:00",
   "weeks_left": [
    16,
    17,
@@ -782,7 +782,7 @@
   },
   "projected": {
    "wins": 14.3,
-   "p_win_out": 0.766
+   "p_win_out": 0.767
   },
   "path": [
    {
@@ -802,9 +802,9 @@
    {
     "week": 18,
     "opp": "Mike",
-    "p_win": 0.929,
-    "me": 143.2,
-    "them": 94.7
+    "p_win": 0.932,
+    "me": 142.5,
+    "them": 93.6
    }
   ],
   "standings": [
@@ -816,10 +816,10 @@
     "t": 0,
     "pf": 2242.9,
     "wins": 14.3,
-    "p_first": 0.944,
+    "p_first": 0.949,
     "p_top4": 1.0,
-    "p_title": 0.374,
-    "exp_payout": 492,
+    "p_title": 0.37,
+    "exp_payout": 494,
     "posture": "push"
    },
    {
@@ -830,9 +830,9 @@
     "t": 0,
     "pf": 1967.5,
     "wins": 13.3,
-    "p_first": 0.055,
+    "p_first": 0.05,
     "p_top4": 1.0,
-    "p_title": 0.201,
+    "p_title": 0.217,
     "exp_payout": 260,
     "posture": "push"
    },
@@ -846,8 +846,8 @@
     "wins": 11.8,
     "p_first": 0.001,
     "p_top4": 0.998,
-    "p_title": 0.24,
-    "exp_payout": 167,
+    "p_title": 0.249,
+    "exp_payout": 169,
     "posture": "push"
    },
    {
@@ -859,9 +859,9 @@
     "pf": 2003.6,
     "wins": 10.4,
     "p_first": 0.0,
-    "p_top4": 0.862,
-    "p_title": 0.152,
-    "exp_payout": 72,
+    "p_top4": 0.863,
+    "p_title": 0.133,
+    "exp_payout": 68,
     "posture": "push"
    },
    {
@@ -873,8 +873,8 @@
     "pf": 1691.6,
     "wins": 9.6,
     "p_first": 0.0,
-    "p_top4": 0.138,
-    "p_title": 0.032,
+    "p_top4": 0.137,
+    "p_title": 0.03,
     "exp_payout": 9,
     "posture": "build"
    },
@@ -1043,9 +1043,9 @@
     },
     {
      "week": 15,
-     "p_first": 0.944,
+     "p_first": 0.949,
      "p_top4": 1.0,
-     "p_title": 0.374
+     "p_title": 0.37
     }
    ],
    "as_run": [
@@ -1945,7 +1945,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-28T21:29:08+00:00",
+  "made_at": "2026-12-28T21:48:12+00:00",
   "years": [
    {
     "season": 2027,
