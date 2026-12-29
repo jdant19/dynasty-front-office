@@ -1,17 +1,17 @@
 {
- "made_at": "2026-12-28T21:48:12+00:00",
+ "made_at": "2026-12-29T12:47:17+00:00",
  "years": [
   {
    "season": 2027,
    "contracted": 10,
    "committed": 194,
    "cap_room": 98,
-   "strength": 1962,
-   "rank": 7,
+   "strength": 1960,
+   "rank": 9,
    "league_median": 1983,
-   "p_first": 0.067,
-   "p_top4": 0.33,
-   "exp_payout": 76,
+   "p_first": 0.066,
+   "p_top4": 0.326,
+   "exp_payout": 74,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -25,7 +25,7 @@
    "rank": 9,
    "league_median": 1939,
    "p_first": 0.044,
-   "p_top4": 0.268,
+   "p_top4": 0.269,
    "exp_payout": 56,
    "note": "",
    "released": "",
@@ -408,8 +408,8 @@
    "year": 2027,
    "round": 2,
    "original": "Max",
-   "slot": 3.3,
-   "overall": 13.3,
+   "slot": 3.2,
+   "overall": 13.2,
    "tier": "10-30",
    "points": 44
   },
