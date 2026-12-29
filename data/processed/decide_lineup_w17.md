@@ -1,6 +1,6 @@
 # Start/sit, Week 17 vs Zach
 
-Projections made 2026-12-29T12:45:48+00:00 (stats through 2026-12-29T12:44:27+00:00).
+Projections made 2026-12-29T18:44:17+00:00 (stats through 2026-12-29T12:44:27+00:00).
 Win probability 50%: our median 128.3 (sd 22.8) vs Zach 128.5 (sd 22.6).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
