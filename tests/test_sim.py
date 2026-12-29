@@ -45,6 +45,17 @@ def test_dial():
     assert (d.per_point_2029_haircut <= d.per_point_2029 + 1e-9).all()
 
 
+def test_dial_regular_season_point_excludes_playoffs():
+    """A weekly lineup point moves seeding and the regular payouts only; with the regular-season places
+    settled (1st clinched) it is worth nothing (2026-12-29: the full probe read $1.06 for Jordan)."""
+    d = _csv("dial.csv").set_index("owner")
+    assert "per_point_2026_regular" in d
+    assert (d.per_point_2026_regular >= 0).all()
+    s = _csv("sim_2026.csv").set_index("owner")
+    settled = s.index[(s[["p_first", "p_second", "p_third"]].max(axis=1) >= 0.999) | (s.p_top4 <= 0.001)]
+    assert (d.loc[settled, "per_point_2026_regular"] < 0.15).all()
+
+
 def test_parameters_are_stamped():
     for f in ["params_absence.csv", "params_future_sim.csv"]:
         assert _csv(f).fit_date.notna().all(), f

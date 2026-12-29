@@ -980,3 +980,33 @@ Only if a tag is skipped (10-14% each): St. Brown ~$79, London ~$71, Jefferson ~
 **Fixed along the way:** today's projections listed Velus Jones Jr. at both RB and WR. That duplicate id broke the outlook and every offseason model. Projections now keep one row per player (his position in player_ids.csv), with a test. Prices were rebuilt.
 
 Source: new module decide.offseason_market (Auction.play from decide.offseason; other owners from decide.owner_plans with your corrections), 120 drawn offseasons plus the likely path, payouts from the future simulator (6,000 sims). Prices from valuation.build, run 2026-12-28 ~18:35 UTC. Site snapshot 2026-12-28 12:42 UTC. FantasyCalc dynasty values set the RFA order. Tables: data/processed/decide_offseason_market_2027.md and _rfa/_tags/_room/_auction.csv.",2026-12-28T19:05:00Z,answered
+strat-20261229231927@2026-12-29T23:19:52.922Z@you,strat-20261229231927,you,"Given I have all but locked up first place, are there any playoff or dynasty waiver moves I should make?",2026-12-29T23:19:52.922Z,answered
+strat-20261229231927@2026-12-29T23:35:00Z@analyst,strat-20261229231927,analyst,"**Do:** No waiver moves. Optional: 49ers DEF for Saints, worth about $1.
+**By:** No deadline (rosters lock end of Week 18).
+**Why:** With 1st clinched ($400), the best free agent is worth about $1 to you; none has 2027+ value ($0).
+
+Changed since last time: today's waiver card showed the 49ers swap at +$3.86, which was a system error. It's fixed, and Week 17-18 points are now worth $0 to you.
+
+- You pick first in every playoff-draft round, so free agents only help as keeps, and those are worth +$1 at most.
+- Don't add a kicker: the model scores each one at -$7.
+- Dynasty: 0 of 359 free agents are worth an RFA slot. Buy them for about $1 at the August auction instead.
+- The big gains (Walker +$19, Cook +$15) needed trades, and the deadline has passed.
+
+---
+**Where the numbers come from**
+| Measure | Value | Source |
+|---|---|---|
+| Your 1st place | 100% of 4,000 simulated seasons | sim/dial, 2026-12-29 23:22 UTC |
+| Value of a Week 17-18 lineup point to you | $0.00 (was shown as $1.06) | dial.csv per_point_2026_regular |
+| Your title / 2nd / expected playoff payout | 35% / 29% / $99 | decide.playoffs, 3,000 sims |
+| Best free agent playoff keep | Bengals, Chiefs, 49ers DEF: +$0.6-1.3 (+1% title) | decide_playoffs_adds.csv, two runs today |
+| Kicker keeps (Myers, Bates, Lutz, Santos) | -$6.6 to -$7.1 | same |
+| Free agents with an RFA option value for 2027 or later | 0 of 359 | waivers._later_values on prices.csv (2026-12-28 18:38 UTC; FantasyCalc 2026-12-28) |
+
+**Why kickers read negative:** keeping a kicker changes your draft order in the model. Cam Little (Qasim's, so draftable) then goes to a rival before your pick. In a real draft you'd just take Little anyway. Either way, adding a kicker gains you nothing.
+
+**The fix:** the dial's +10-points-a-week probe was added to the remaining regular-season weeks and to the playoff total together. That is right for team strength, but a waiver add's weekly points don't move your playoff lineup, which is built from the players you keep and draft. The dial now also gives per_point_2026_regular (the regular-season weeks only), and the waiver and roster-spot cards use it. Your value is $0.00. Zach's is $1.04, Johnny's $1.00 and Russ's $0.93, since their seeding is still open. There's a test for it. The playoff value of an add is still the Playoff prep card's.
+
+**Unscored, worth its own conversation:** cutting a contract that loses money (e.g. Jaxson Dart, $12 in 2027) before rosters lock. A cut now charges 75% of 2027 salary as dead money. A cut after the season may charge 100% of it. Start a new conversation if you want it scored.
+
+Rosters: site snapshot 2026-12-29 22:13 UTC (cap room -$15, so only $0 adds). Projections 2026-12-29 21:46 UTC.",2026-12-29T23:35:00Z,answered

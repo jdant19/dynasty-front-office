@@ -79,12 +79,16 @@ def _stream(g: pd.DataFrame, weeks: list[int]) -> pd.DataFrame:
 
 
 def _weights(owner: str) -> tuple[float, float]:
-    """This season: the simulator's change in expected payout for a few more lineup points, from the
-    actual standings (the small-move form of re-running the season, P18). Later seasons: the
-    league-average value of a point (valuation/conversions.py), the same for every team."""
+    """This season: the simulator's change in expected payout for a few more regular-season lineup
+    points, from the actual standings (the small-move form of re-running the season, P18), without the
+    league-playoff effect: the playoff lineup is kept and drafted players, valued in decide.playoffs.
+    Before 2026-12-29 the full probe was used, so with 1st clinched a Week 17 defense swap read +$3.86
+    for Jordan when his regular-season points were worth $0. Later seasons: the league-average value of
+    a point (valuation/conversions.py), the same for every team."""
     from dfo.valuation import conversions
     d = pd.read_csv(PROCESSED / "dial.csv").set_index("owner")
-    return float(d.per_point_2026.get(owner, 1.0)), float(conversions.load()["dollars_per_point_later"])
+    col = "per_point_2026_regular" if "per_point_2026_regular" in d else "per_point_2026"
+    return float(d[col].get(owner, 1.0)), float(conversions.load()["dollars_per_point_later"])
 
 
 def _later_values(prices: pd.DataFrame) -> tuple[pd.Series, pd.Series]:

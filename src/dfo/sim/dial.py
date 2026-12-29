@@ -6,6 +6,9 @@ Probe: +10 starting-lineup points a week. This season: added to every remaining 
 and to the playoff total (about two playoff games); later seasons: +180 season points. Same random
 draws with and without the probe, so the difference is the probe, not luck.
 
+per_point_2026_regular: the same probe on the regular-season weeks only (no playoff effect). Weekly
+lineup moves (waivers, bench) use it; a roster's playoff value is decide.playoffs's.
+
 Output, per team and season: payout per point (payout dollars, P15, for one more regular-season
 lineup point that season, its playoff effect included); later seasons also after the 0.88-a-year
 haircut (P1). A move's worth = points it adds or costs in each season x that season's payout per
@@ -30,9 +33,13 @@ PROBE = 10.0
 N_NOW, N_FUTURE = 4000, 8000
 
 
-def season_payouts(boost=None, state=None, n=N_NOW, moves=None, inputs=None) -> tuple[pd.DataFrame, dict]:
+def season_payouts(boost=None, state=None, n=N_NOW, moves=None, inputs=None,
+                   playoff_boost: bool = True) -> tuple[pd.DataFrame, dict]:
+    """playoff_boost=False applies the probe to the regular-season weeks only (seeding and regular
+    payouts), not to the league-playoff total."""
     s = season.simulate(n, seed=21, boost=boost, state=state)
-    place = playoffs.simulate(s["rank"], s["owners"], seed=22, boost=boost, moves=moves, inputs=inputs)
+    place = playoffs.simulate(s["rank"], s["owners"], seed=22, boost=boost if playoff_boost else None,
+                              moves=moves, inputs=inputs)
     reg = season.summarize(s)
     po = playoffs.summarize(place, s["owners"])
     out = reg.merge(po, on="owner")
@@ -74,8 +81,14 @@ def build() -> pd.DataFrame:
         up, _ = season_payouts(boost={o: PROBE}, state=state)
         now = float(up.set_index("owner").exp_payout[o] - base.set_index("owner").exp_payout[o])
         weeks_left = len(state[2])
+        # A point in a remaining regular-season lineup moves only seeding and the regular payouts: the
+        # league-playoff lineup is the kept and drafted players (decide.playoffs values those). With 1st
+        # clinched it is worth $0; the full probe read $1.06 for Jordan on 2026-12-29 (strat-20261229231927).
+        reg, _ = season_payouts(boost={o: PROBE}, state=state, playoff_boost=False)
+        now_reg = float(reg.set_index("owner").exp_payout[o] - base.set_index("owner").exp_payout[o])
         rec = dict(owner=o, payout_2026=float(base.set_index("owner").exp_payout[o]),
-                   per_point_2026=now / (PROBE * weeks_left))
+                   per_point_2026=now / (PROBE * weeks_left),
+                   per_point_2026_regular=max(0.0, now_reg / (PROBE * weeks_left)))
         for k, y in enumerate(future.FUTURE, start=1):
             fu = future.odds(st, n=N_FUTURE, boost={(y, o): PROBE * 18})
             b0 = fut_base[(fut_base.season == y) & (fut_base.owner == o)].exp_payout.iloc[0]
