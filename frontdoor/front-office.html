@@ -383,12 +383,32 @@ function pffRank(name, pos) {
     (p === "DST" ? nm(r.name).split(" ").includes(last) || nm(r.team) === key : nm(r.name) === key));
   return hit ? `${p}${hit.rank}` : "";
 }
+const pffWhen = t => t ? new Date(t).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
+// pff/weekly: read_at = last successful read (the rows), checked_at = last attempt, status = that attempt's result
 function pffNote(week) {
   if (!pff) return "PFF: not read yet (read through your Chrome before each game window).";
-  const when = pff.read_at ? new Date(pff.read_at).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) : "";
-  if (pff.status && pff.status !== "ok") return `PFF: last read ${when} failed (${pff.status}).`;
-  if (week && pff.week && +pff.week !== +week) return `PFF: ranks are for Week ${pff.week} (read ${when}), not this week; not shown.`;
-  return `PFF column: PFF's Week ${pff.week} ${pff.scoring || ""} ranks, read ${when} through your Chrome. A second opinion only; the projections don't use it.`;
+  const got = pff.read_at ? `read ${pffWhen(pff.read_at)}` : (pff.pff_updated ? `PFF ${pff.pff_updated.replace(/^Updated\s*-\s*/, "updated ")}` : "");
+  const chk = pffWhen(pff.checked_at || pff.read_at);
+  if (week && pff.week && +pff.week !== +week)
+    return `PFF: no Week ${week} ranks yet (last check ${chk}: ${pff.status || "ok"}); its Week ${pff.week} ranks (${got}) are not shown.`;
+  if (pff.status && pff.status !== "ok") return `PFF column: Week ${pff.week} ranks (${got}); the latest check ${chk} did not refresh them (${pff.status}).`;
+  return `PFF column: PFF's Week ${pff.week} ${pff.scoring || ""} ranks, ${got} through your Chrome. A second opinion only; the projections don't use it.`;
+}
+// PFF on the Data tab's data-health table: it lives only in the page database (never in the repo), so the page adds it
+function pffHealth(week) {
+  if (!pff) return { source: "pff (your Chrome, page only)", as_of: "never read", age: "", limit: "this week's ranks before each game window", stale: true, note: "No PFF read yet." };
+  const ok = !pff.status || pff.status === "ok", cur = !week || !pff.week || +pff.week === +week;
+  const base = pff.read_at || (pff.pff_updated ? Date.parse(pff.pff_updated.replace(/^Updated\s*-\s*/, "").replace(/(\d)(am|pm)/i, "$1 $2")) : null);
+  const age = base && !isNaN(new Date(base)) ? Math.round((Date.now() - new Date(base)) / 36e5) + "h" : "";
+  return { source: "pff (your Chrome, page only)", as_of: `Week ${pff.week} ${pff.scoring || ""} ranks${pff.pff_updated ? " · " + pff.pff_updated.replace(/^Updated\s*-\s*/, "PFF updated ") : ""}`,
+    age, limit: "this week's ranks before each game window", stale: !cur || !ok,
+    note: `${cur ? "" : `Week ${week} not read yet. `}Last check ${pffWhen(pff.checked_at || pff.read_at)}: ${ok ? "ok" : pff.status}. ${(pff.rows || []).length} ranks kept. A second opinion only; the projections don't use it.` };
+}
+function renderHealth() {
+  const b = window._brief; if (!b) return;
+  const h = (b.health || []).map(r => ({ ...r, age: r.age_hours == null ? "" : r.age_hours + "h", as_of: String(r.as_of).slice(0, 16).replace("T", " ") }));
+  h.push(pffHealth(b.week));
+  $("#health tbody").innerHTML = h.map(r => `<tr><td>${r.stale ? `<span class="chip bad">stale</span> ` : ""}${esc(r.source)}</td><td class="num">${esc(r.as_of)}</td><td class="n">${esc(r.age)}</td><td>${esc(r.limit)}</td><td>${esc(r.note || "")}</td></tr>`).join("");
 }
 const openRows = new Set(), openChats = new Set(), threads = {}, pending = {}, ctls = {};
 const B = () => window._brief || {};
@@ -427,8 +447,7 @@ function renderBrief(b) {
   safely("season", () => renderSeason(b.season));
   safely("future", () => renderFuture(b.future));
   safely("calibration", () => renderCalibration(b.calibration));
-  const h = b.health || [];
-  if (h.length) $("#health tbody").innerHTML = h.map(r => `<tr><td>${r.stale ? `<span class="chip bad">stale</span> ` : ""}${esc(r.source)}</td><td class="num">${esc(String(r.as_of).slice(0, 16).replace("T", " "))}</td><td class="n">${r.age_hours == null ? "" : r.age_hours + "h"}</td><td>${esc(r.limit)}</td><td>${esc(r.note || "")}</td></tr>`).join("");
+  safely("data health", renderHealth);
 }
 
 // ---------------------------------------------------------------- projection scorecard (Data tab)
@@ -1372,7 +1391,7 @@ function renderRequests() {
   db.collection("notes").onSnapshot(s => renderSent(s.docs.map(d => d.data()).filter(Boolean)), () => {});
   db.collection("answers").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v) answers[v.id] = v; }); if (window._brief) renderQuestions(B().questions || []); }, () => {});
   db.doc("history/all").onSnapshot(s => { const v = s.data(); if (v && v.json) { try { H = parseLoose(v.json); } catch (e) { console.error("history", e); return; } safely("history", renderHistory); } }, () => {});
-  db.doc("pff/weekly").onSnapshot(s => { const v = s.data(); pff = v || null; if (window._brief) safely("decisions", () => renderDecisions(B().decisions || [])); }, () => {});
+  db.doc("pff/weekly").onSnapshot(s => { const v = s.data(); pff = v || null; if (window._brief) { safely("decisions", () => renderDecisions(B().decisions || [])); safely("data health", renderHealth); } }, () => {});
   db.doc("brief/today").onSnapshot(s => {
     clearTimeout(timer);
     const v = s.data();

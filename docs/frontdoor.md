@@ -139,11 +139,22 @@ weekly follow report is the next step.
 ## PFF ranks (a supplement, 2026-12-13)
 Two scheduled tasks bound to Jordan's computer read PFF's weekly rankings (Half PPR) through his signed-in
 Chrome about 25 minutes before each game-day update: Sat/Sun 10:41am and 1:41pm, Mon/Thu/Sat 5:26pm Central.
-They write the page database document `pff/weekly` ({season, week, scoring, pff_updated, read_at, status,
-source, rows: [{name, pos, team, rank}]}); a failed read updates only status and read_at. The page shows a PFF
+They write the page database document `pff/weekly` ({season, week, scoring, pff_updated, read_at, checked_at,
+status, source, rows: [{name, pos, team, rank}]}): read_at is the last good read, checked_at the last attempt;
+a check that gets no new ranks updates only status and checked_at, keeping the last good rows. The page shows a PFF
 column on the lineup card and PFF's rank beside waiver adds, with when it was read. It is a second opinion
 only: nothing in the engine reads it, and PFF's rows are never saved to this repository (it is public;
 PFF's rankings are subscriber content). The runs need his Mac awake with Chrome and the extension running.
+
+2026-12-29 fix (every read since Week 15 had failed). Tested in Jordan's Chrome: PFF's page keeps its tab busy
+10-30 seconds after each load, so screenshots and page reads time out and calls drop the connection; the runs
+gave up after about 1.5 minutes. Midweek the page also shows "New Rankings Coming Soon!", which the runs read
+as a failure. The runs now open `weekly?pos=<P>&scoring=halfPPR` per position (the address sets Half PPR; no
+clicking), read the ranks with one script that waits inside the page for at most 25 seconds and scrolls to
+load more (`collectors/pff/read_rankings.js`, kept in the task prompts too; read 100 WRs in 19 seconds in the
+test), retry a timed-out step up to 4 times, and record "not published yet" as such. PFF's own data API needs
+a key and is not used. The Data tab's data-health table now lists PFF (page side, from `pff/weekly`): stale when
+the ranks are not this week's or the latest check failed.
 
 ## Fresh FantasyPros ranks on game day (2026-12-13)
 Dispatched collect runs (the game-day runs, just after inactives, and the syncs) also read FantasyPros' weekly
