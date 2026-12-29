@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-29T21:47:00+00:00",
+ "made_at": "2026-12-29T21:49:03+00:00",
  "week": 17,
  "decisions": [
   {
@@ -322,11 +322,11 @@
   }
  ],
  "posture": {
-  "p_first": 0.922,
+  "p_first": 1.0,
   "p_top4": 1.0,
-  "p_title": 0.35,
-  "exp_payout": 483,
-  "mean_wins": 14.1,
+  "p_title": 0.355,
+  "exp_payout": 499,
+  "mean_wins": 14.3,
   "stance": "push",
   "moved": {
    "since": "2026-12-23",
@@ -337,54 +337,46 @@
   "league": [
    {
     "owner": "Jordan",
-    "p_first": 0.922,
+    "p_first": 1.0,
     "p_top4": 1.0,
-    "p_title": 0.35,
-    "exp_payout": 483,
-    "posture": "push"
-   },
-   {
-    "owner": "Johnny",
-    "p_first": 0.075,
-    "p_top4": 1.0,
-    "p_title": 0.209,
-    "exp_payout": 262,
+    "p_title": 0.355,
+    "exp_payout": 499,
     "posture": "push"
    },
    {
     "owner": "Zach",
-    "p_first": 0.003,
-    "p_top4": 0.984,
-    "p_title": 0.278,
-    "exp_payout": 161,
+    "p_first": 0.0,
+    "p_top4": 1.0,
+    "p_title": 0.338,
+    "exp_payout": 235,
+    "posture": "push"
+   },
+   {
+    "owner": "Johnny",
+    "p_first": 0.0,
+    "p_top4": 1.0,
+    "p_title": 0.143,
+    "exp_payout": 177,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "p_first": 0.0,
-    "p_top4": 0.847,
-    "p_title": 0.135,
-    "exp_payout": 84,
+    "p_top4": 1.0,
+    "p_title": 0.164,
+    "exp_payout": 88,
     "posture": "push"
    },
    {
-    "owner": "Matt",
-    "p_first": 0.0,
-    "p_top4": 0.14,
-    "p_title": 0.024,
-    "exp_payout": 9,
-    "posture": "build"
-   },
-   {
-    "owner": "Qasim",
-    "p_first": 0.0,
-    "p_top4": 0.029,
-    "p_title": 0.004,
-    "exp_payout": 2,
-    "posture": "build"
-   },
-   {
     "owner": "Ben",
+    "p_first": 0.0,
+    "p_top4": 0.0,
+    "p_title": 0.0,
+    "exp_payout": 0,
+    "posture": "build"
+   },
+   {
+    "owner": "Matt",
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -401,6 +393,14 @@
    },
    {
     "owner": "Max",
+    "p_first": 0.0,
+    "p_top4": 0.0,
+    "p_title": 0.0,
+    "exp_payout": 0,
+    "posture": "build"
+   },
+   {
+    "owner": "Qasim",
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -519,17 +519,6 @@
    "status": "open",
    "answer": "",
    "answered_at": ""
-  },
-  {
-   "id": "Q2026-12-29-01",
-   "asked_at": "2026-12-29",
-   "topic": "results",
-   "question": "Send the Week 16 scoreboard and your Week 16 matchup page (screenshots via Notes).",
-   "why_it_matters": "Week 16 is final (Monday 12/28) but the site snapshot (2026-12-29 12:42Z) has no matchup scores, so results stop at Week 15 and the playoff odds simulate Week 16 as unplayed.",
-   "deadline": "2026-12-31",
-   "status": "open",
-   "answer": "",
-   "answered_at": ""
   }
  ],
  "health": [
@@ -542,16 +531,16 @@
   },
   {
    "source": "yahoo_league",
-   "as_of": "through Week 15",
+   "as_of": "through Week 16",
    "age_hours": null,
    "limit": "every finished week scored",
-   "stale": true,
-   "note": "Week 16 finished but not entered: the odds simulate it as unplayed. Upload the scoreboard and your matchup page."
+   "stale": false,
+   "note": "all finished weeks entered"
   },
   {
    "source": "nflverse",
    "as_of": "2026-12-29T12:44:27+00:00",
-   "age_hours": 9.0,
+   "age_hours": 9.1,
    "limit": "36h",
    "stale": false
   },
@@ -565,8 +554,8 @@
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-29T18:45:21+00:00",
-   "age_hours": 3.0,
+   "as_of": "2026-12-29T21:47:00+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -813,137 +802,115 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-29T21:46:59+00:00",
+  "made_at": "2026-12-29T21:48:57+00:00",
   "weeks_left": [
-   16,
    17,
    18
   ],
   "record": {
-   "w": 12,
+   "w": 13,
    "l": 3,
    "t": 0
   },
   "projected": {
-   "wins": 14.1,
-   "p_win_out": 0.693
+   "wins": 14.3,
+   "p_win_out": 0.661
   },
   "path": [
    {
-    "week": 16,
-    "opp": "Matt",
-    "p_win": 0.701,
-    "me": 140.0,
-    "them": 122.3
-   },
-   {
     "week": 17,
     "opp": "Zach",
-    "p_win": 0.502,
-    "me": 126.9,
-    "them": 126.4
+    "p_win": 0.424,
+    "me": 123.7,
+    "them": 130.1
    },
    {
     "week": 18,
     "opp": "Mike",
-    "p_win": 0.876,
-    "me": 132.9,
-    "them": 96.4
+    "p_win": 0.898,
+    "me": 132.7,
+    "them": 92.2
    }
   ],
   "standings": [
    {
     "owner": "Jordan",
     "team": "Ja'Jah Pachulia",
-    "w": 12,
+    "w": 13,
     "l": 3,
     "t": 0,
-    "pf": 2242.9,
-    "wins": 14.1,
-    "p_first": 0.922,
+    "pf": 2366.9,
+    "wins": 14.3,
+    "p_first": 1.0,
     "p_top4": 1.0,
-    "p_title": 0.35,
-    "exp_payout": 483,
+    "p_title": 0.355,
+    "exp_payout": 499,
+    "posture": "push"
+   },
+   {
+    "owner": "Zach",
+    "team": "In the Nix of Time",
+    "w": 11,
+    "l": 5,
+    "t": 0,
+    "pf": 2128.7,
+    "wins": 12.2,
+    "p_first": 0.0,
+    "p_top4": 1.0,
+    "p_title": 0.338,
+    "exp_payout": 235,
     "posture": "push"
    },
    {
     "owner": "Johnny",
     "team": "Hello Fascism",
     "w": 11,
-    "l": 4,
-    "t": 0,
-    "pf": 1967.5,
-    "wins": 13.1,
-    "p_first": 0.075,
-    "p_top4": 1.0,
-    "p_title": 0.209,
-    "exp_payout": 262,
-    "posture": "push"
-   },
-   {
-    "owner": "Zach",
-    "team": "In the Nix of Time",
-    "w": 10,
     "l": 5,
     "t": 0,
-    "pf": 1975.7,
-    "wins": 11.5,
-    "p_first": 0.003,
-    "p_top4": 0.984,
-    "p_title": 0.279,
-    "exp_payout": 161,
+    "pf": 2069.6,
+    "wins": 12.3,
+    "p_first": 0.0,
+    "p_top4": 1.0,
+    "p_title": 0.143,
+    "exp_payout": 177,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "team": "STEIN DYNASTY",
-    "w": 9,
+    "w": 10,
     "l": 6,
     "t": 0,
-    "pf": 2003.6,
-    "wins": 10.5,
+    "pf": 2112.2,
+    "wins": 10.8,
     "p_first": 0.0,
-    "p_top4": 0.847,
-    "p_title": 0.135,
-    "exp_payout": 84,
+    "p_top4": 1.0,
+    "p_title": 0.165,
+    "exp_payout": 88,
     "posture": "push"
    },
    {
     "owner": "Matt",
     "team": "REESE MODE",
     "w": 8,
-    "l": 7,
+    "l": 8,
     "t": 0,
-    "pf": 1691.6,
-    "wins": 9.8,
+    "pf": 1803.2,
+    "wins": 9.4,
     "p_first": 0.0,
-    "p_top4": 0.14,
-    "p_title": 0.024,
-    "exp_payout": 9,
+    "p_top4": 0.0,
+    "p_title": 0.0,
+    "exp_payout": 0,
     "posture": "build"
    },
    {
     "owner": "Qasim",
     "team": "Dayton Triangles",
     "w": 7,
-    "l": 8,
-    "t": 0,
-    "pf": 1733.8,
-    "wins": 8.7,
-    "p_first": 0.0,
-    "p_top4": 0.029,
-    "p_title": 0.004,
-    "exp_payout": 2,
-    "posture": "build"
-   },
-   {
-    "owner": "Ryan",
-    "team": "Duck Prescott",
-    "w": 6,
     "l": 9,
     "t": 0,
-    "pf": 1696.7,
-    "wins": 7.5,
+    "pf": 1858.1,
+    "wins": 8.2,
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -953,11 +920,25 @@
    {
     "owner": "Max",
     "team": "Top of the Food Achane",
-    "w": 6,
+    "w": 7,
     "l": 9,
     "t": 0,
-    "pf": 1618.1,
-    "wins": 7.2,
+    "pf": 1707.0,
+    "wins": 7.7,
+    "p_first": 0.0,
+    "p_top4": 0.0,
+    "p_title": 0.0,
+    "exp_payout": 0,
+    "posture": "build"
+   },
+   {
+    "owner": "Ryan",
+    "team": "Duck Prescott",
+    "w": 6,
+    "l": 10,
+    "t": 0,
+    "pf": 1780.9,
+    "wins": 7.1,
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -968,10 +949,10 @@
     "owner": "Ben",
     "team": "Who Dey White House",
     "w": 5,
-    "l": 10,
+    "l": 11,
     "t": 0,
-    "pf": 1550.6,
-    "wins": 6.2,
+    "pf": 1634.6,
+    "wins": 5.7,
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -981,11 +962,11 @@
    {
     "owner": "Mike",
     "team": "Mike's Swell Team",
-    "w": 1,
+    "w": 2,
     "l": 14,
     "t": 0,
-    "pf": 1363.7,
-    "wins": 1.5,
+    "pf": 1467.1,
+    "wins": 2.3,
     "p_first": 0.0,
     "p_top4": 0.0,
     "p_title": 0.0,
@@ -1087,9 +1068,15 @@
     },
     {
      "week": 15,
-     "p_first": 0.922,
+     "p_first": 0.97,
      "p_top4": 1.0,
-     "p_title": 0.35
+     "p_title": 0.425
+    },
+    {
+     "week": 16,
+     "p_first": 1.0,
+     "p_top4": 1.0,
+     "p_title": 0.355
     }
    ],
    "as_run": [
@@ -1989,7 +1976,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-29T21:47:00+00:00",
+  "made_at": "2026-12-29T21:48:59+00:00",
   "years": [
    {
     "season": 2027,
@@ -2000,7 +1987,7 @@
     "rank": 9,
     "league_median": 1983,
     "p_first": 0.066,
-    "p_top4": 0.326,
+    "p_top4": 0.325,
     "exp_payout": 74,
     "note": "",
     "released": "",
@@ -2015,7 +2002,7 @@
     "rank": 9,
     "league_median": 1939,
     "p_first": 0.044,
-    "p_top4": 0.269,
+    "p_top4": 0.27,
     "exp_payout": 56,
     "note": "",
     "released": "",
@@ -2026,12 +2013,12 @@
     "contracted": 4,
     "committed": 73,
     "cap_room": 213,
-    "strength": 1940,
-    "rank": 4,
-    "league_median": 1930,
-    "p_first": 0.059,
-    "p_top4": 0.355,
-    "exp_payout": 77,
+    "strength": 1919,
+    "rank": 7,
+    "league_median": 1925,
+    "p_first": 0.048,
+    "p_top4": 0.312,
+    "exp_payout": 65,
     "note": "",
     "released": "",
     "source": "three-year outlook"
@@ -2389,8 +2376,8 @@
     "year": 2027,
     "round": 2,
     "original": "Jordan",
-    "slot": 9.9,
-    "overall": 19.9,
+    "slot": 10.0,
+    "overall": 20.0,
     "tier": "10-30",
     "points": 44
    },
@@ -2398,8 +2385,8 @@
     "year": 2027,
     "round": 2,
     "original": "Max",
-    "slot": 3.2,
-    "overall": 13.2,
+    "slot": 3.7,
+    "overall": 13.7,
     "tier": "10-30",
     "points": 44
    },
@@ -2407,8 +2394,8 @@
     "year": 2027,
     "round": 3,
     "original": "Jordan",
-    "slot": 9.9,
-    "overall": 29.9,
+    "slot": 10.0,
+    "overall": 30.0,
     "tier": "10-30",
     "points": 44
    },
