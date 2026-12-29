@@ -670,3 +670,21 @@ July values; the auction for every team from August values, money and roster spo
   below this week). The lineup treats pending players as startable at their chance (they were excluded as Out).
 - Week 15 now: Gibbs 72% (FantasyPros RB1, usual RB1), Washington 62% (WR17 vs usual WR7-10); Gibbs starts at
   FLEX (13.2 expected; win chance 67% -> 72%). Coefficients: params_rank_play.csv; check: val_rank_play.md.
+
+## 2026-12-29: December free agents' dynasty upside (Jordan, strat-20261229231927: "no dynasty value at all? Not even high-upside players?")
+
+`waivers._later_values` prices a free agent's RFA option from today's 2027 expectation: 0.88 x max(0,
+lineup_2027 - what his RFA price buys at the auction). That ignores news between December and the
+June-July designation, and the option is only used if he has risen by then, so the real value is
+E[max(0, ...)] over that news, which is at least as high. Measured, not assumed:
+- The option pays only near the top: from today's prices, RB about top 30, WR top 24, TE top 11, QB top 5
+  by June redraft rank (his RFA price rises with him, and a $1-2 auction buy already brings 36-64 lineup
+  points). Inside that tier it averages $5-7 to Jordan ($0.53 per discounted 2027 point), up to $15.
+- 2019-2025: of the 15 best-scoring free agents per position each year (scoring no more than today's
+  best free agents), 1 of 420 reached that tier the next June (a TE). Of the 15 best-ranked unrostered
+  dynasty prospects per position (2020-2025), 9 of 360 did, and only 2 of them had scored little that
+  season (the others were most likely in-season pickups the history does not record). Hit rate 0.3-2%.
+  Output: `data/processed/analyst_dec_fa_rfa_upside_backtest_20261229.csv`.
+- So the omitted part is worth about $0.10 per stash, under the rounding to whole dollars. Not added to
+  the code: it would put +$0.1 on every stash card without changing a decision. Revisit if the hit rate
+  is re-measured with December rankings (none collected before 2026).
