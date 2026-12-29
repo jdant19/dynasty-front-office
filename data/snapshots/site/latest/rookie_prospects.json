@@ -1,6 +1,6 @@
 {
  "table": "rookie_prospects",
- "as_of": "2026-12-29T02:56:17+00:00",
+ "as_of": "2026-12-29T12:29:01+00:00",
  "rows": [
   {
    "id": "0087ff16-4b1c-4d47-8825-a4cf4b526857",
@@ -2021,13 +2021,13 @@
   {
    "id": "4a7c2793-7506-428b-b8dc-78d70b3319d9",
    "sleeper_id": "13850",
-   "name": "Octavian Smith",
+   "name": "Octavian Smith Jr.",
    "position": "WR",
-   "nfl_team": "FA",
+   "nfl_team": "BAL",
    "years_exp": 0,
    "status": "Active",
    "created_at": "2026-04-29T07:00:21.204994+00:00",
-   "synced_at": "2026-09-01T07:00:05.726+00:00",
+   "synced_at": "2026-12-29T07:00:22.207+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
