@@ -1087,3 +1087,17 @@ waivers-17@2026-12-30T22:20:00Z@sync,waivers-17,sync,"**Do:** Still add the Jagu
 
 ---
 Week 17 odds use the lineup card's model (124.4 vs 130.0, sd 22.5 each); the season simulator reads 39.5%, and the 0.3-point change is the same in both. The waiver model scores the defense only on this week's game. For Week 18 it assumes you'd stream a defense either way (P10), which is why the card shows -0.3. Week 18 here is a normal approximation from the season simulator (131.8 vs 92.1, 87.9%) with the 0.8-point rate gap (rest-of-season 7.0 vs 6.2 per game). Sources: decide_lineup_w17.md, proj_week.csv, proj_ros.csv (projections 21:46 UTC), season.json (sim 21:47 UTC), decide_playoffs_adds.csv.",2026-12-30T22:20:00Z,answered
+waivers-17@2026-12-30T22:45:00Z@you,waivers-17,you,"Other non-playoff fantasy teams' defenses will be available, so if the Jags aren't a top-4 defense for the playoffs this isn't worth it (only 4 defenses will be in the playoffs).",2026-12-30T22:45:00Z,answered
+waivers-17@2026-12-30T22:45:00Z@sync,waivers-17,sync,"**Do:** Nothing yet. Keep the Saints for Week 17, then pick up the best available defense for Week 18 once the betting lines are out.
+**By:** No deadline.
+**Why:** Keeping the Jaguars is worth about $0 in the playoffs, not +$4. Starting the Saints in Week 17 gains you 0.3 points.
+
+Changed since last time: the model's playoff draft has every team grab a kicker or defense in the early rounds. A sensible drafter takes them last, and so would you.
+
+- The model's draft: you take Cam Little (K) in round 1 and the Jaguars in round 2. That's why keeping a defense looked like it saved you a pick.
+- With kickers and defenses taken last: you still get the Jaguars with your round-5 pick. Your lineup projects 256.7 points with or without the keep.
+- Zach, Johnny and Russ already have defenses they'll keep. If someone did take the Jaguars, the Bills (15.2) or Seahawks (15.1) would cost you about 0.6 points.
+- Kicker card: its +$11 for Lutz or Myers has the same flaw (-1.6 points with kickers drafted last), so skip them too.
+
+---
+Your expected playoff lineup points: model draft rule 244.1 with no keep vs 247.8 keeping the Jaguars; kickers and defenses last 256.7 vs 256.7. The model's draft habit also costs you about 12.6 points in your own simulated playoff lineup, so your 32.9% title chance is probably too low. The model hasn't been changed yet: waiting on your answer about whether owners here take kickers and defenses last in the playoff draft. Sources: proj_ros.csv (projections 21:46 UTC), site_rosters.csv (21:42 UTC), sim/playoffs.py draft rule.",2026-12-30T22:45:00Z,answered
