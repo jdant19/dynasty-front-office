@@ -1,35 +1,35 @@
 team,player,pos,nfl,how,playoff_value,exp_games
 Jordan,Brock Purdy,QB,SF,draft,34.5,1.97
-Jordan,Jahmyr Gibbs,RB,DET,keep,38.3,1.95
+Jordan,Jahmyr Gibbs,RB,DET,keep,38.4,1.95
 Jordan,Chuba Hubbard,RB,CAR,keep,26.6,1.68
 Jordan,Ja'Marr Chase,WR,CIN,keep,28.1,1.97
 Jordan,Parker Washington,WR,JAX,keep,23.7,2.14
 Jordan,DJ Moore,WR,BUF,draft,21.1,2.06
 Jordan,George Kittle,TE,SF,keep,18.0,1.97
 Jordan,Cam Little,K,JAX,draft,21.6,2.14
-Jordan,49ers,DEF,SF,draft,16.0,1.97
+Jordan,Jaguars,DEF,JAX,draft,16.0,2.14
 Jordan,Khalil Shakir,WR,BUF,draft,19.8,2.06
 Zach,Josh Allen,QB,BUF,keep,40.4,2.06
 Zach,Kenneth Walker III,RB,KC,draft,31.6,1.88
 Zach,Zach Charbonnet,RB,SEA,draft,23.4,2.01
 Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2,2.01
-Zach,Pat Bryant,WR,DEN,keep,20.9,2.02
+Zach,Pat Bryant,WR,DEN,keep,20.8,2.01
 Zach,Jakobi Meyers,WR,JAX,keep,19.6,2.14
 Zach,Dalton Kincaid,TE,BUF,draft,14.1,2.06
 Zach,Cairo Santos,K,CHI,draft,18.6,2.05
-Zach,Broncos,DEF,DEN,keep,15.3,2.02
-Zach,Jonah Coleman,RB,DEN,draft,22.6,2.02
+Zach,Bills,DEF,BUF,draft,15.3,2.06
+Zach,Jonah Coleman,RB,DEN,draft,22.5,2.01
 Johnny,Caleb Williams,QB,CHI,draft,33.8,2.05
 Johnny,Christian McCaffrey,RB,SF,keep,31.0,1.97
 Johnny,James Cook,RB,BUF,draft,29.6,2.06
-Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2,1.95
-Johnny,Rome Odunze,WR,CHI,draft,21.1,2.05
+Johnny,Amon-Ra St. Brown,WR,DET,keep,27.1,1.95
+Johnny,Rome Odunze,WR,CHI,draft,21.0,2.05
 Johnny,Tetairoa McMillan,WR,CAR,keep,19.6,1.68
-Johnny,Travis Kelce,TE,KC,draft,15.2,1.88
+Johnny,Travis Kelce,TE,KC,draft,14.7,1.88
 Johnny,Evan McPherson,K,CIN,draft,18.6,1.97
-Johnny,Seahawks,DEF,SEA,draft,15.3,2.01
-Johnny,Keenan Allen,WR,SF,keep,17.4,1.97
-Russ,Joe Burrow,QB,CIN,keep,35.3,1.97
+Johnny,Seahawks,DEF,SEA,draft,15.1,2.01
+Johnny,Chase Brown,RB,CIN,draft,19.0,1.97
+Russ,Joe Burrow,QB,CIN,keep,35.4,1.97
 Russ,D'Andre Swift,RB,CHI,keep,27.2,2.05
 Russ,Bhayshul Tuten,RB,JAX,keep,25.0,2.14
 Russ,Tee Higgins,WR,CIN,keep,22.3,1.97
@@ -37,5 +37,5 @@ Russ,Jameson Williams,WR,DET,keep,21.2,1.95
 Russ,Luther Burden III,WR,CHI,draft,20.1,2.05
 Russ,Colston Loveland,TE,CHI,draft,14.7,2.05
 Russ,Tyler Bass,K,BUF,draft,20.1,2.06
-Russ,Jaguars,DEF,JAX,draft,15.9,2.14
+Russ,49ers,DEF,SF,draft,15.9,1.97
 Russ,Justin Jefferson,WR,MIN,draft,19.5,1.61
