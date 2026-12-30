@@ -367,3 +367,19 @@ def test_room_above_zero_is_not_free_auction_players():
     # real players (explicitly, at $1-10). The old cliff was ~150 points credited for nothing bought.
     assert lo - hi < 120
     assert lo == hi or a_lo["jordan_bought"]
+
+
+def test_free_points_take_costless_moves_only(monkeypatch):
+    """Jordan 2026-12-30: with 1st clinched, still try to win when it does not hurt the playoffs. A $0 move is
+    made for points only if nothing is lost later and the drop's NFL team is out of the playoffs."""
+    from dfo.decide import waivers as W
+    from dfo.decide import playoffs as D
+    monkeypatch.setattr(D, "exp_games", lambda n=4000: ({}, {"NO": 0.0, "DET": 1.0, "LV": 0.0}))
+    monkeypatch.setattr(pd, "read_csv", lambda *a, **k: pd.DataFrame(
+        dict(player_id=["saints", "vaki", "gay", "x"], team=["NO", "DET", "LV", "NO"])))
+    every = pd.DataFrame(dict(add=["a", "b", "c", "d", "e"], drop=["saints", "vaki", "gay", "x", "saints"],
+                              lineup_points=[2.0, 3.0, 1.0, 0.2, 4.0], payout_later=[0.0, 0.0, -0.4, 0.0, 0.0],
+                              net_payout=[0.0, 0.0, -0.4, 0.0, -1.0]))
+    free = W.free_points(every)
+    assert list(free["add"]) == ["a"]     # b drops a Detroit (playoff) player, c costs later value, d is too small, e costs $1
+    assert not len(W.free_points(every, owner="Zach"))

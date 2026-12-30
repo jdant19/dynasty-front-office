@@ -205,6 +205,23 @@ def bid(best: pd.DataFrame, max_bid: int | None = None) -> pd.Series:
     return b.clip(upper=max_bid) if max_bid is not None else b
 
 
+def free_points(best: pd.DataFrame, owner: str = "Jordan") -> pd.DataFrame:
+    """Moves that cost nothing and add lineup points, most points first (settings objective.free_points_min;
+    Jordan 2026-12-30: keep trying to win when it does not hurt the playoffs). Nothing lost later
+    (payout_later >= 0), nothing lost in the league playoffs (the drop's NFL team is out, the same test as the
+    playoff keep credit), and no dollar cost. With 1st clinched these are worth $0: points, not a verdict."""
+    if owner != "Jordan" or not len(best):
+        return best.iloc[0:0]
+    lo = float(load_config("settings")["objective"].get("free_points_min", 0.5))
+    pool = pd.read_csv(PROCESSED / "proj_ros.csv").drop_duplicates("player_id").set_index("player_id")
+    from dfo.decide.playoffs import exp_games
+    _, p_in = exp_games()
+    team = best["drop"].map(pool.team).replace({"LAR": "LA", "JAC": "JAX", "WSH": "WAS"})
+    out_of_playoffs = team.map(lambda t: p_in.get(t, 0.0) == 0.0)
+    ok = (best.lineup_points >= lo) & (best.payout_later >= -0.005) & (best.net_payout >= -0.005) & out_of_playoffs
+    return best[ok].sort_values("lineup_points", ascending=False)
+
+
 def plan_moves(owner: str, ros: pd.DataFrame, rostered: set[str], mine: set[str], prices: pd.DataFrame,
                week0: int, max_moves: int = 3, min_net: float = 0.25, first: pd.Series | None = None):
     """Moves one at a time: take the best (add, drop), update the roster, look again; stop when no
@@ -212,11 +229,19 @@ def plan_moves(owner: str, ros: pd.DataFrame, rostered: set[str], mine: set[str]
     mine, rostered = set(mine), set(rostered)
     moves, look, credit = [], None, True
     for _ in range(max_moves):
-        best, _ = evaluate(owner, ros, rostered, mine, prices, week0, first, playoff_credit=credit)
+        best, every = evaluate(owner, ros, rostered, mine, prices, week0, first, playoff_credit=credit)
         look = best if look is None else look
-        if not len(best) or best.net_payout.iloc[0] < min_net:
+        if not len(best):
             break
-        m = best.iloc[0]
+        if best.net_payout.iloc[0] >= min_net:
+            m = best.iloc[0].copy()
+            m["why"] = "payout"
+        else:
+            free = free_points(every, owner)
+            if not len(free):
+                break
+            m = free.iloc[0].copy()
+            m["why"] = "free points"
         moves.append(m)
         credit = credit and not m.get("payout_playoffs", 0) > 0
         mine = (mine - {m["drop"]}) | {m["add"]}
@@ -284,6 +309,10 @@ def to_markdown(res: dict, owner: str = "Jordan") -> str:
         for _, x in p.iterrows():
             L.append(f"| {x.add_player} ({x.add_pos}) | {x.drop_player} ({x.drop_pos}) | {x.lineup_points:+.1f} | "
                      f"${x.payout_now:+.2f} | ${x.get('payout_playoffs', 0.0):+.2f} | ${x.payout_later:+.2f} | ${x.net_payout:+.2f} | ${int(x.bid)} | {deadline(x, res['week'])} |")
+        if (p.get("why", pd.Series(dtype=str)) == "free points").any():
+            L += ["", "Moves marked by $0.00 net are free points: they cost nothing later or in the league playoffs and "
+                      "add lineup points this season (Jordan 2026-12-30: keep trying to win when it does not hurt the "
+                      "playoffs). With 1st clinched a regular-season win pays $0, so they are points, not dollars."]
     L += ["", "Next best free agents (with the drop each would need):", "",
           "| Free agent | Drop | Lineup points | Net |", "|---|---|---|---|"]
     rest = res["best"][~res["best"]["add"].isin(p["add"] if len(p) else [])].head(8)
@@ -426,4 +455,6 @@ if __name__ == "__main__":
         rost_as_of = str(pd.read_csv(PROCESSED / "site_rosters.csv").as_of.max())
         res["best"].assign(rosters_as_of=rost_as_of).to_csv(PROCESSED / f"decide_waivers_w{res['week']}.csv", index=False)
         res["every"].assign(rosters_as_of=rost_as_of).to_csv(PROCESSED / f"decide_waivers_w{res['week']}_all.csv", index=False)
+        # the plan itself (moves that can be made together, in order): the waiver card reads it (2026-12-30)
+        res["plan"].assign(rosters_as_of=rost_as_of).to_csv(PROCESSED / f"decide_waivers_w{res['week']}_plan.csv", index=False)
         print(md)

@@ -4,6 +4,11 @@ objective:
   measure: expected_payout_dollars       # pure payout, no title bonus (Jordan, 2026-10-23)
   horizon_seasons: 4                     # current + 3 (longest contract)
   confidence_haircut_per_year: 0.88      # start here, adjust if the data says so (Jordan)
+  # Second objective, after dollars (Jordan, 2026-12-30: "we should still be trying to win, so long as it
+  # doesn't hurt us in the playoffs"): when a waiver move costs $0 (no later-season value lost, the drop's NFL
+  # team out of the playoffs so no playoff keep lost), make it if it adds this many lineup points or more.
+  # Wins with 1st clinched pay $0 (league.yaml payouts), so these moves are labeled points, never dollars.
+  free_points_min: 0.5
 
 brief:
   delivery: front_door_only              # Jordan

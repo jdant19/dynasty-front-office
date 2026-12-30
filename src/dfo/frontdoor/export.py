@@ -198,11 +198,14 @@ def decisions() -> list[dict]:
     if len(wv):
         from dfo.decide.waivers import deadline as _deadline
         top = waiver_moves(wv)
+        plan = _read(f"decide_waivers_w{wk}_plan.csv")
+        if len(plan) and "rosters_as_of" in plan and str(plan.rosters_as_of.iloc[0]) == str(wv.rosters_as_of.iloc[0]):
+            top = plan.head(3)          # the plan's moves, free-point ones included (2026-12-30)
         bid = "$0 (over the cap)" if room is not None and room <= 0 else "$1 if worth $1+, else $0"
         out.append(dict(id=f"waivers-{wk}", kind="Waivers", deadline=waiver_deadline(),
                         title="Waiver claims", recommendation="; ".join(
                             f"add {r.add_player}, drop {r.drop_player}" for r in top.itertuples()) or "no claim worth making",
-                        value="; ".join(f"+{r.lineup_points:.1f} pts, ${r.net_payout:.2f}" for r in top.itertuples()),
+                        value="; ".join(f"+{r.lineup_points:.1f} pts, " + ("$0, free points" if getattr(r, "why", "") == "free points" else f"${r.net_payout:.2f}") for r in top.itertuples()),
                         confidence="medium" if not _ranks_missing() else "low (no ranks yet)",
                         reason=f"Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids {bid}."
                                + (" Includes the league-playoff keep value from the playoff prep card (a free agent on your roster at the end of Week 18 is a free keep), counted when the drop's NFL team is out of the playoffs." if "payout_playoffs" in wv and (top.get("payout_playoffs", pd.Series(dtype=float)) > 0).any() else "")
