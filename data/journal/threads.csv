@@ -1036,3 +1036,42 @@ Changed since last time: still $0. You were right that the first answer left out
 **No code change:** adding it would put +$0.1 on every stash card without changing any decision. The reasoning is in docs/decisions.md. The backtest is in data/processed/analyst_dec_fa_rfa_upside_backtest_20261229.csv.
 
 Sources: prices.csv (2026-12-28 18:38 UTC, FantasyCalc 2026-12-28), points_2026 through Week 16, ranks_at_rfa (June FantasyPros 2020-2026), owner_season_rosters 2019-2025, config/owner_plans.yaml (Gibbs tag; Lamb and Hubbard to auction), decide_playoffs.md (2026-12-29).",2026-12-29T23:42:48Z,answered
+waivers-17@@you,waivers-17,you,Shouldnt the 49ers defense be a suggested add?,,answered
+waivers-17@2026-12-30T14:24:00Z@sync,waivers-17,sync,"**Do:** Add the 49ers DEF, drop the Saints ($0 bid, you're over the cap).
+**By:** Before the Saints kick off, Sun 12:00pm (so the 49ers also start Week 17). For the playoffs alone, any time before the end of Week 18.
+**Why:** +$4 expected playoff payout to you. The 49ers are a free keep for the league playoffs, and the Saints miss the NFL playoffs.
+
+Changed since last time: you were right. The card said ""no claim"" because it priced only regular-season points, which are worth $0 now that 1st is clinched. It never counted the playoff-keep value that the playoff prep card already showed (fixed and tested).
+
+- The 49ers, Jaguars, Chiefs and Bengals are all about +$4. The differences are within the sim's ±$1 noise.
+- The 49ers win the tie with +3.7 Week 17 points over the Saints (Jaguars +0.3).
+- Only one DEF is worth it: the value comes from a keep freeing a draft pick, not from the specific team.
+
+---
+Re-ran the league-site refresh (rosters as of 14:11 UTC), the waivers job, and playoff prep. In a seed check, the 49ers' keep value read $4.7, $6.2 and $5.0 on three seeds, and the Jaguars' $5.8, $5.7 and $4.5. With the 49ers kept, your sim draft takes Jonah Coleman instead of Khalil Shakir, and Zach loses Coleman. Fixes: decide/waivers.py now adds the playoff-keep value (whole dollars; only when the drop's NFL team is out of the playoffs) and breaks dollar ties on lineup points. The card now lists only moves that can be made together. Sources: decide_playoffs_adds.csv and decide_waivers_w17.md (projections 14:15 UTC); sim_2026.csv (P(1st) = 100%).",2026-12-30T14:24:00Z,answered
+waivers-17@@you,waivers-17,you,"Well yes, we have the 1 seed clinched, but we should still be trying to win (so long as it doesn't hurt us in the playoffs). Can you re-run with that info",,answered
+waivers-17@2026-12-30T14:45:00Z@sync,waivers-17,sync,"**Do:** Same as before: add the 49ers DEF, drop the Saints ($0). Nothing else.
+**By:** Sun 12:00pm (Saints kickoff).
+**Why:** +$4 playoff keep. It's also the most Week 17 points any free move adds (+3.7). No other move adds points without costing playoff or later-season value.
+
+Changed since last time: the recommendation didn't change, but the rule did. Waivers now take $0 moves for points (0.5+ lineup points) when nothing is lost later and the dropped player's NFL team is out of the playoffs. That applies to Week 18 too.
+
+- Kickers: every free agent projects below Matt Gay, so no swap.
+- Other DEFs after the 49ers: none adds points.
+- Start/sit already maximizes your win chance vs Zach (49% before the 49ers).
+- A win with 1st clinched pays $0 (payouts 400/200/100 for places), so these show as points, not dollars.
+
+---
+What would have qualified but was blocked: 49ers for Vaki, Perine or Deebo Samuel (+3.7 pts each). Their NFL teams (DET, CIN, SF) make the playoffs, so dropping them could cost you a playoff keep. Saved as strategy note sn-20261230-win-when-free (retire after Week 18). Settings: objective.free_points_min 0.5. Sources: decide_waivers_w17.md and decide_waivers_w17_all.csv (projections 14:15 UTC, rosters 14:11 UTC); config/league.yaml payouts.",2026-12-30T14:45:00Z,answered
+waivers-17@2026-12-30T22:05:00Z@sync,waivers-17,sync,"**Do:** Add the Jaguars DEF instead, drop the Saints ($0 bid).
+**By:** Sat 3:30pm Central (Jaguars kickoff).
+**Why:** +$4 expected playoff payout to you, the same keep value the 49ers had.
+
+Changed since last time: Johnny signed the 49ers D/ST at 10:02am Central today (site transactions), after the answer above, so they're gone.
+
+- Jaguars net +$4; Bengals also +$4 but -0.9 Week 17 points vs -0.3 for the Jaguars.
+- No free DEF is both a keep and a points gain now: Steelers add +0.7 points but $0 (no keep value), so the Jaguars win on dollars.
+- Kickers unchanged: no swap.
+
+---
+Sources: decide_waivers_w17.md (projections 21:46 UTC), site_transactions.csv and site_rosters.csv (as of 21:42 UTC), engine daily run 21:49 UTC.",2026-12-30T22:05:00Z,answered
