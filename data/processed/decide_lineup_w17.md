@@ -1,7 +1,7 @@
 # Start/sit, Week 17 vs Zach
 
-Projections made 2026-12-30T18:24:29+00:00 (stats through 2026-12-30T12:44:56+00:00).
-Win probability 47%: our median 125.8 (sd 22.5) vs Zach 128.4 (sd 22.5).
+Projections made 2026-12-30T21:46:10+00:00 (stats through 2026-12-30T12:44:56+00:00).
+Win probability 43%: our median 124.4 (sd 22.5) vs Zach 130.0 (sd 22.5).
 
 | Slot | Player | Team | Kickoff | FP rank | Median | 80% range | Status |
 |---|---|---|---|---|---|---|---|
@@ -11,16 +11,17 @@ Win probability 47%: our median 125.8 (sd 22.5) vs Zach 128.4 (sd 22.5).
 | WR | Ja'Marr Chase | CIN vs BAL | Thu 7:15pm | WR2 | 16.5 | 5-26 |  |
 | WR | Parker Washington | JAX vs WAS | Sat 3:30pm | WR12 | 11.3 | 3-22 |  |
 | WR | Xavier Hutchinson | HOU vs GB | Mon 7:15pm | WR49 | 6.0 | 0-14 |  |
-| TE | George Kittle | SF vs PHI | Sun 3:25pm | TE2 | 11.7 | 3-20 |  |
+| TE | George Kittle | SF vs PHI | Sun 3:25pm | TE3 | 10.3 | 3-20 |  |
 | FLEX | Sean Tucker | TB vs LA | Sun 12:00pm | RB14 | 12.1 | 4-23 |  |
 | K | Matt Gay | LV vs ARI | Sun 3:05pm | K4 | 9.1 | 4-16 |  |
-| DEF | Saints | NO vs ATL | Sun 12:00pm | DEF6 | 6.9 | 2-16 |  |
+| DEF | Saints | NO vs ATL | Sun 12:00pm | DEF8 | 6.9 | 2-16 |  |
 
-Check the news first: CeeDee Lamb (FantasyPros rank fell 76 places since last week)
+Check the news first: CeeDee Lamb (FantasyPros rank fell 83 places since last week)
 
 Close calls (swap the bench player in):
 
 | Slot | Starter | Bench | Median change | Win prob change |
 |---|---|---|---|---|
 | QB | Patrick Mahomes (18.7) | Jordan Love (18.3) | -0.4 | -0.5% |
+| TE | George Kittle (10.3) | Harold Fannin Jr. (9.4) | -0.9 | -1.1% |
 | WR | Xavier Hutchinson (6.0) | Zachariah Branch (4.0) | -2.0 | -2.5% |
