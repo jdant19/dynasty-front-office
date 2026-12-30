@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-30T18:25:32+00:00",
+ "made_at": "2026-12-30T19:59:27+00:00",
  "week": 17,
  "decisions": [
   {
@@ -359,8 +359,8 @@
  "posture": {
   "p_first": 1.0,
   "p_top4": 1.0,
-  "p_title": 0.349,
-  "exp_payout": 498,
+  "p_title": 0.332,
+  "exp_payout": 496,
   "mean_wins": 14.3,
   "stance": "push",
   "moved": {
@@ -374,32 +374,32 @@
     "owner": "Jordan",
     "p_first": 1.0,
     "p_top4": 1.0,
-    "p_title": 0.349,
-    "exp_payout": 498,
+    "p_title": 0.332,
+    "exp_payout": 496,
     "posture": "push"
    },
    {
     "owner": "Zach",
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.305,
-    "exp_payout": 229,
+    "p_title": 0.306,
+    "exp_payout": 228,
     "posture": "push"
    },
    {
     "owner": "Johnny",
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.187,
-    "exp_payout": 188,
+    "p_title": 0.2,
+    "exp_payout": 189,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.16,
-    "exp_payout": 85,
+    "p_title": 0.161,
+    "exp_payout": 87,
     "posture": "push"
    },
    {
@@ -559,8 +559,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-30T16:03:43+00:00",
-   "age_hours": 2.4,
+   "as_of": "2026-12-30T18:43:09+00:00",
+   "age_hours": 1.3,
    "limit": "24h",
    "stale": false
   },
@@ -575,22 +575,22 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-30T12:44:56+00:00",
-   "age_hours": 5.7,
+   "age_hours": 7.2,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 17 (scraped 2026-12-30)",
-   "age_hours": 18.4,
+   "age_hours": 20.0,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-30T14:15:12+00:00",
-   "age_hours": 4.2,
+   "as_of": "2026-12-30T18:25:32+00:00",
+   "age_hours": 1.6,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -833,11 +833,11 @@
    }
   ],
   "flags": [],
-  "made_at": "2026-12-30T18:24:33+00:00",
+  "made_at": "2026-12-30T19:57:49+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-30T18:25:31+00:00",
+  "made_at": "2026-12-30T19:59:26+00:00",
   "weeks_left": [
    17,
    18
@@ -878,8 +878,8 @@
     "wins": 14.3,
     "p_first": 1.0,
     "p_top4": 1.0,
-    "p_title": 0.349,
-    "exp_payout": 498,
+    "p_title": 0.332,
+    "exp_payout": 496,
     "posture": "push"
    },
    {
@@ -892,8 +892,8 @@
     "wins": 12.2,
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.305,
-    "exp_payout": 229,
+    "p_title": 0.306,
+    "exp_payout": 228,
     "posture": "push"
    },
    {
@@ -906,8 +906,8 @@
     "wins": 12.3,
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.187,
-    "exp_payout": 188,
+    "p_title": 0.2,
+    "exp_payout": 189,
     "posture": "push"
    },
    {
@@ -920,8 +920,8 @@
     "wins": 10.9,
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.16,
-    "exp_payout": 85,
+    "p_title": 0.161,
+    "exp_payout": 87,
     "posture": "push"
    },
    {
@@ -1111,7 +1111,7 @@
      "week": 16,
      "p_first": 1.0,
      "p_top4": 1.0,
-     "p_title": 0.349
+     "p_title": 0.332
     }
    ],
    "as_run": [
@@ -2018,19 +2018,19 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-30T18:25:32+00:00",
+  "made_at": "2026-12-30T19:59:27+00:00",
   "years": [
    {
     "season": 2027,
     "contracted": 10,
     "committed": 194,
     "cap_room": 98,
-    "strength": 1960,
-    "rank": 9,
-    "league_median": 1983,
-    "p_first": 0.066,
-    "p_top4": 0.325,
-    "exp_payout": 74,
+    "strength": 1965,
+    "rank": 7,
+    "league_median": 1982,
+    "p_first": 0.071,
+    "p_top4": 0.339,
+    "exp_payout": 78,
     "note": "",
     "released": "",
     "source": "three-year outlook"
@@ -2040,12 +2040,12 @@
     "contracted": 6,
     "committed": 76,
     "cap_room": 212,
-    "strength": 1894,
+    "strength": 1895,
     "rank": 9,
-    "league_median": 1939,
-    "p_first": 0.044,
-    "p_top4": 0.27,
-    "exp_payout": 56,
+    "league_median": 1946,
+    "p_first": 0.042,
+    "p_top4": 0.266,
+    "exp_payout": 55,
     "note": "",
     "released": "",
     "source": "three-year outlook"
@@ -2078,7 +2078,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 228
+    "pts2027": 232
    },
    {
     "player": "Harold Fannin",
@@ -2286,7 +2286,7 @@
     "d2028": "",
     "s2029": 0,
     "d2029": "",
-    "pts2027": 62
+    "pts2027": 63
    },
    {
     "player": "Samaje Perine",

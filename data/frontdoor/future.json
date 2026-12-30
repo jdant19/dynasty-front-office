@@ -1,17 +1,17 @@
 {
- "made_at": "2026-12-30T18:25:32+00:00",
+ "made_at": "2026-12-30T19:59:27+00:00",
  "years": [
   {
    "season": 2027,
    "contracted": 10,
    "committed": 194,
    "cap_room": 98,
-   "strength": 1960,
-   "rank": 9,
-   "league_median": 1983,
-   "p_first": 0.066,
-   "p_top4": 0.325,
-   "exp_payout": 74,
+   "strength": 1965,
+   "rank": 7,
+   "league_median": 1982,
+   "p_first": 0.071,
+   "p_top4": 0.339,
+   "exp_payout": 78,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -21,12 +21,12 @@
    "contracted": 6,
    "committed": 76,
    "cap_room": 212,
-   "strength": 1894,
+   "strength": 1895,
    "rank": 9,
-   "league_median": 1939,
-   "p_first": 0.044,
-   "p_top4": 0.27,
-   "exp_payout": 56,
+   "league_median": 1946,
+   "p_first": 0.042,
+   "p_top4": 0.266,
+   "exp_payout": 55,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -59,7 +59,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 228
+   "pts2027": 232
   },
   {
    "player": "Harold Fannin",
@@ -267,7 +267,7 @@
    "d2028": "",
    "s2029": 0,
    "d2029": "",
-   "pts2027": 62
+   "pts2027": 63
   },
   {
    "player": "Samaje Perine",
