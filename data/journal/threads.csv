@@ -1075,3 +1075,15 @@ Changed since last time: Johnny signed the 49ers D/ST at 10:02am Central today (
 
 ---
 Sources: decide_waivers_w17.md (projections 21:46 UTC), site_transactions.csv and site_rosters.csv (as of 21:42 UTC), engine daily run 21:49 UTC.",2026-12-30T22:05:00Z,answered
+waivers-17@2026-12-30T22:20:00Z@you,waivers-17,you,How does adding Jacksonville affect my chances this week and next?,2026-12-30T22:20:00Z,answered
+waivers-17@2026-12-30T22:20:00Z@sync,waivers-17,sync,"**Do:** Still add the Jaguars, drop the Saints ($0).
+**By:** Sat 3:30pm Central (Jaguars kickoff).
+**Why:** +$4 playoff keep. Win odds barely move either week, and wins pay $0 with 1st clinched.
+
+- Week 17 vs Zach: 43.0% → 42.7% (Jaguars 6.6 vs WAS, Saints 6.9 vs ATL: -0.3 pts).
+- Week 18 vs Mike: about 88% → 88–89%. Rough estimate: the Jaguars average about 0.8 pts/game more, but Week 18 lines aren't out (JAX at IND, NO vs TB).
+- League playoffs: the Jaguars as a keep raise your title odds +2.3%, worth $5 before rounding.
+- Week 18 risk: the Jaguars have clinched an NFL playoff spot and could rest starters if their seed is set.
+
+---
+Week 17 odds use the lineup card's model (124.4 vs 130.0, sd 22.5 each); the season simulator reads 39.5%, and the 0.3-point change is the same in both. The waiver model scores the defense only on this week's game. For Week 18 it assumes you'd stream a defense either way (P10), which is why the card shows -0.3. Week 18 here is a normal approximation from the season simulator (131.8 vs 92.1, 87.9%) with the 0.8-point rate gap (rest-of-season 7.0 vs 6.2 per game). Sources: decide_lineup_w17.md, proj_week.csv, proj_ros.csv (projections 21:46 UTC), season.json (sim 21:47 UTC), decide_playoffs_adds.csv.",2026-12-30T22:20:00Z,answered
