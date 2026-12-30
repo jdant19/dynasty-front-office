@@ -60,6 +60,18 @@ def playoff_add_rows(ad: pd.DataFrame, wk: int, deadline_wk: int) -> tuple[pd.Da
     return pick.head(2), ad.head(8)
 
 
+def waiver_moves(wv: pd.DataFrame, n: int = 3) -> pd.DataFrame:
+    """The waiver card's moves: worth $0.25+, one per dropped player, and at most one priced on league-playoff
+    keep value (those values are each against today's roster, as in waivers.plan_moves). The CSV is one line
+    per free agent, so its top three are alternatives: on 2026-12-30 the card read "add 49ers, drop Saints;
+    add Jaguars, drop Saints; add Chiefs, drop Saints"."""
+    w = wv[wv.net_payout >= 0.25].drop_duplicates("drop")
+    if "payout_playoffs" in w:
+        keep = w.payout_playoffs > 0
+        w = w[~keep | (keep.cumsum() == 1)]
+    return w.head(n)
+
+
 def waiver_deadline(now: dt.datetime | None = None) -> str:
     """The waiver card's deadline. FAAB closes Tuesday 23:59 PT (config/league.yaml in_season.faab.closes);
     from Wednesday to Monday the week's waivers have run and only $0 adds by waiver priority remain
@@ -185,7 +197,7 @@ def decisions() -> list[dict]:
     spots = [x["text"] for x in _json.loads(bf.read_text())["items"]] if bf.exists() else []
     if len(wv):
         from dfo.decide.waivers import deadline as _deadline
-        top = wv[wv.net_payout >= 0.25].head(3)
+        top = waiver_moves(wv)
         bid = "$0 (over the cap)" if room is not None and room <= 0 else "$1 if worth $1+, else $0"
         out.append(dict(id=f"waivers-{wk}", kind="Waivers", deadline=waiver_deadline(),
                         title="Waiver claims", recommendation="; ".join(
@@ -193,6 +205,7 @@ def decisions() -> list[dict]:
                         value="; ".join(f"+{r.lineup_points:.1f} pts, ${r.net_payout:.2f}" for r in top.itertuples()),
                         confidence="medium" if not _ranks_missing() else "low (no ranks yet)",
                         reason=f"Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids {bid}."
+                               + (" Includes the league-playoff keep value from the playoff prep card (a free agent on your roster at the end of Week 18 is a free keep), counted when the drop's NFL team is out of the playoffs." if "payout_playoffs" in wv and (top.get("payout_playoffs", pd.Series(dtype=float)) > 0).any() else "")
                                + (" This week's FantasyPros ranks are not out yet: defense and kicker projections are weak without them, so check the betting line and consensus ranks before choosing between close options." if _ranks_missing() else ""),
                         change="A player's role changing, or a better free agent after the weekend.", made_at=str(wv.rosters_as_of.iloc[0]),
                         headline=(f"Add {top.iloc[0].add_player}, drop {top.iloc[0].drop_player}" if len(top) else "No claim worth making"),

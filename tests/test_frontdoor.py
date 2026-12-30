@@ -88,3 +88,13 @@ def test_playoff_adds_after_deadline_are_free_agents_only():
     a, _ = export.playoff_add_rows(small, wk=16, deadline_wk=14)
     assert list(a.player) == ["C"]                      # $0.7 rounds to $1; $0.2 is noise
     assert export.trade_deadline_week() == 14
+
+
+def test_waiver_card_lists_moves_that_can_be_made_together():
+    """2026-12-30: three DEF alternatives all dropping the Saints read as three moves."""
+    from dfo.frontdoor.export import waiver_moves
+    wv = pd.DataFrame(dict(add_player=["49ers", "Jaguars", "Myers", "Chiefs", "Lamb"],
+                           drop_player=["Saints", "Saints", "Gay", "Saints", "Vaki"],
+                           drop=["NO", "NO", "GAY", "NO", "VAKI"],
+                           payout_playoffs=[4.0, 4.0, 1.0, 4.0, 0.0], net_payout=[4.0, 4.0, 1.0, 4.0, 0.6]))
+    assert list(waiver_moves(wv).add_player) == ["49ers", "Lamb"]

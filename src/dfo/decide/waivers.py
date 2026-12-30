@@ -91,6 +91,27 @@ def _weights(owner: str) -> tuple[float, float]:
     return float(d[col].get(owner, 1.0)), float(conversions.load()["dollars_per_point_later"])
 
 
+def _playoff_keeps(owner: str, pool: pd.DataFrame) -> tuple[dict[str, float], set[str]]:
+    """League-playoff keep value (dollars) of adding each free agent, from decide.playoffs (his change in
+    expected playoff payout if he is on the roster at the end of the regular season), and the players whose
+    drop costs nothing in the playoffs (their NFL team has no playoff chance). A drop whose NFL team can
+    make the playoffs has an unpriced playoff cost, so such a pair gets no playoff credit (conservative).
+    Before 2026-12-30 the waiver card left this out: with 1st clinched (regular-season points worth $0) it
+    read "no claim worth making" while the playoff card had the 49ers and Jaguars at about +$5 each."""
+    f = PROCESSED / "decide_playoffs_adds.csv"
+    if owner != "Jordan" or not f.exists():          # decide.playoffs is built for Jordan only
+        return {}, set()
+    a = pd.read_csv(f)
+    a = a[(a.owner == "free agent") & (a.payout_change > 0)]
+    by_name = {(r.player, r.pos): float(r.payout_change) for r in a.itertuples()}
+    add = {pid: by_name[(p.player, p.pos)] for pid, p in pool.iterrows() if (p.player, p.pos) in by_name}
+    from dfo.decide.playoffs import exp_games
+    _, p_in = exp_games()
+    team = pool.team.replace({"LAR": "LA", "JAC": "JAX", "WSH": "WAS"})
+    free_drop = {pid for pid, t in team.items() if p_in.get(t, 0.0) == 0.0}
+    return add, free_drop
+
+
 def _later_values(prices: pd.DataFrame) -> tuple[pd.Series, pd.Series]:
     """(option value of adding him, cost of dropping him) in later-season lineup points."""
     from dfo.owners.grades import PriceCurve, _load
@@ -120,8 +141,9 @@ def _candidates(pool: pd.DataFrame, rostered: set[str]) -> pd.DataFrame:
 
 
 def evaluate(owner: str, ros: pd.DataFrame, rostered: set[str], mine: set[str], prices: pd.DataFrame,
-             week0: int, first: pd.Series | None = None) -> pd.DataFrame:
-    """Every (add, drop) pair worth considering, best first."""
+             week0: int, first: pd.Series | None = None, playoff_credit: bool = True) -> pd.DataFrame:
+    """Every (add, drop) pair worth considering, best first. playoff_credit=False once a planned move has
+    used the playoff keep values (they are priced against today's roster, one add at a time)."""
     ros = ros.copy()
     ros["rate_play"] = calibrate.shrink(ros.ros_ppg, ros.pos, "ros")
     ros["rate"] = ros.rate_play * ros.availability
@@ -142,6 +164,7 @@ def evaluate(owner: str, ros: pd.DataFrame, rostered: set[str], mine: set[str], 
     base = lineup_points(team)
     w_now, w_later = _weights(owner)
     option, drop_later = _later_values(prices)
+    keep_add, free_drop = _playoff_keeps(owner, pool) if playoff_credit else ({}, set())
     loss = {pid: base - lineup_points(team.drop(index=pid)) for pid in team.index.difference(waiver.index)}
     fa = _candidates(pool, rostered)
     g_fa = _stream(_grid(fa.reset_index(), weeks, plays, first, adj), weeks)
@@ -153,19 +176,23 @@ def evaluate(owner: str, ros: pd.DataFrame, rostered: set[str], mine: set[str], 
             gain = lineup_points(with_add.drop(index=drop)) - base
             now = w_now * gain
             later = w_later * (float(option.get(add, 0.0)) - float(drop_later.get(drop, 0.0)))
+            # whole dollars: the playoff sim's keep values move about $1 between random seeds (2026-12-30: the
+            # 49ers read +$4.7, +$6.2, +$5.0 and the Jaguars +$5.8, +$5.7, +$4.5 on seeds 31, 7, 99)
+            playoffs = float(round(keep_add.get(add, 0.0))) if drop in free_drop else 0.0
             rows.append(dict(add=add, add_player=names.get(add, add), add_pos=pool.pos.get(add),
                              drop=drop, drop_player=names.get(drop, drop), drop_pos=pool.pos.get(drop),
                              lineup_points=round(gain, 1), payout_now=round(now, 2), payout_later=round(later, 2),
-                             net_payout=round(now + later, 2)))
+                             payout_playoffs=round(playoffs, 2), net_payout=round(now + later + playoffs, 2)))
     if not rows:   # no free agents in the projection pool: an empty plan, not a crash
         return pd.DataFrame(columns=["add", "add_player", "add_pos", "drop", "drop_player", "drop_pos",
-                                     "lineup_points", "payout_now", "payout_later", "net_payout"])
+                                     "lineup_points", "payout_now", "payout_later", "payout_playoffs", "net_payout"])
     out = pd.DataFrame(rows)
     # near-ties (within 5 cents): drop the streamed K/DEF being replaced rather than a bench player, who
     # keeps value the model does not price (injury cover, a role change); a streamed unit is worth nothing
     # after this week (P10)
     out["_tie"] = out.net_payout.round(1) + np.where(out.drop_pos.isin(STREAM) & (out.drop_pos == out.add_pos), 0.05, 0.0)
-    out = out.sort_values(["_tie", "net_payout"], ascending=False).drop(columns="_tie")
+    # then more lineup points: equal dollars, the unit that also scores more this week (49ers +3.7 vs Jaguars +0.3)
+    out = out.sort_values(["_tie", "net_payout", "lineup_points"], ascending=False).drop(columns="_tie")
     # one line per free agent (his best drop), then keep moves that are worth making
     best = out.drop_duplicates("add")
     return best.reset_index(drop=True), out
@@ -183,14 +210,15 @@ def plan_moves(owner: str, ros: pd.DataFrame, rostered: set[str], mine: set[str]
     """Moves one at a time: take the best (add, drop), update the roster, look again; stop when no
     move is worth min_net of expected payout. Returns (moves, the first look's full free-agent list)."""
     mine, rostered = set(mine), set(rostered)
-    moves, look = [], None
+    moves, look, credit = [], None, True
     for _ in range(max_moves):
-        best, _ = evaluate(owner, ros, rostered, mine, prices, week0, first)
+        best, _ = evaluate(owner, ros, rostered, mine, prices, week0, first, playoff_credit=credit)
         look = best if look is None else look
         if not len(best) or best.net_payout.iloc[0] < min_net:
             break
         m = best.iloc[0]
         moves.append(m)
+        credit = credit and not m.get("payout_playoffs", 0) > 0
         mine = (mine - {m["drop"]}) | {m["add"]}
         rostered = (rostered - {m["drop"]}) | {m["add"]}
     p = pd.DataFrame(moves)
@@ -236,7 +264,9 @@ def to_markdown(res: dict, owner: str = "Jordan") -> str:
     L = [f"# Waivers, Week {res['week']} ({owner})", "",
          f"Rest-of-season projections made {res['made_at']}. A lineup point is worth ${w_now:.2f} of expected "
          f"payout to you this season (your finish odds from today's standings) and ${w_later:.2f} in later seasons "
-         f"(league average: 0.011 places a point x $47.50 a place).", ""]
+         f"(league average: 0.011 places a point x $47.50 a place). A free agent on your roster at the end of "
+         f"the regular season is also a free keep for the league playoffs (his value from the playoff prep card, "
+         f"counted only when the drop's NFL team has no playoff chance).", ""]
     from dfo.rules.cap import cap_room
     cr = cap_room().set_index("owner")
     if owner in cr.index:
@@ -249,11 +279,11 @@ def to_markdown(res: dict, owner: str = "Jordan") -> str:
     if not len(p):
         L += ["No add beats your current roster by enough to be worth a move this week."]
     else:
-        L += ["| Add | Drop | Lineup points rest of season | Payout now | Later seasons | Net | Bid | Do it before |",
-              "|---|---|---|---|---|---|---|---|"]
+        L += ["| Add | Drop | Lineup points rest of season | Payout now | League playoffs (keep) | Later seasons | Net | Bid | Do it before |",
+              "|---|---|---|---|---|---|---|---|---|"]
         for _, x in p.iterrows():
             L.append(f"| {x.add_player} ({x.add_pos}) | {x.drop_player} ({x.drop_pos}) | {x.lineup_points:+.1f} | "
-                     f"${x.payout_now:+.2f} | ${x.payout_later:+.2f} | ${x.net_payout:+.2f} | ${int(x.bid)} | {deadline(x, res['week'])} |")
+                     f"${x.payout_now:+.2f} | ${x.get('payout_playoffs', 0.0):+.2f} | ${x.payout_later:+.2f} | ${x.net_payout:+.2f} | ${int(x.bid)} | {deadline(x, res['week'])} |")
     L += ["", "Next best free agents (with the drop each would need):", "",
           "| Free agent | Drop | Lineup points | Net |", "|---|---|---|---|"]
     rest = res["best"][~res["best"]["add"].isin(p["add"] if len(p) else [])].head(8)

@@ -263,6 +263,25 @@ def test_playoff_prep_lineups_are_legal():
     assert not lu.player.duplicated().any()           # nobody starts for two playoff teams
 
 
+def test_waivers_count_playoff_keep_value_with_a_free_drop_only(tmp_path, monkeypatch):
+    """2026-12-30: with 1st clinched the waiver card read "no claim" while the playoff card had the 49ers DEF
+    at +$5 as a keep. The waiver net now includes that keep value, but only when the dropped player's NFL
+    team has no playoff chance (any other drop's playoff cost is unpriced)."""
+    from dfo.decide import waivers as W
+    from dfo.decide import playoffs as D
+    pd.DataFrame(dict(player=["49ers", "Gesicki", "Broncos"], pos=["DEF", "TE", "DEF"], nfl=["SF", "CIN", "DEN"],
+                      owner=["free agent", "free agent", "Zach"], payout_change=[4.7, 0.0, 6.0])
+                 ).to_csv(tmp_path / "decide_playoffs_adds.csv", index=False)
+    monkeypatch.setattr(W, "PROCESSED", tmp_path)
+    monkeypatch.setattr(D, "exp_games", lambda n=4000: ({}, {"SF": 1.0, "CIN": 1.0, "DEN": 1.0, "NO": 0.0, "DET": 1.0}))
+    pool = pd.DataFrame(dict(player=["49ers", "Gesicki", "Broncos", "Saints", "Gibbs"], pos=["DEF", "TE", "DEF", "DEF", "RB"],
+                             team=["SF", "CIN", "DEN", "NO", "DET"]), index=["DEF-SF", "g", "DEF-DEN", "DEF-NO", "gibbs"])
+    add, free_drop = W._playoff_keeps("Jordan", pool)
+    assert add == {"DEF-SF": 4.7}                       # rival-owned and worthless adds get nothing
+    assert free_drop == {"DEF-NO"}                       # Gibbs (Detroit, in the playoffs) is not a free drop
+    assert W._playoff_keeps("Zach", pool) == ({}, set())  # the playoff card is Jordan's
+
+
 def test_every_free_agent_stream_unit_is_evaluated():
     from dfo.decide import waivers as W
     n = W.TOP_FA + 5
