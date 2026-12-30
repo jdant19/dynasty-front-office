@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-30T14:28:26+00:00",
+ "made_at": "2026-12-30T18:25:32+00:00",
  "week": 17,
  "decisions": [
   {
@@ -8,12 +8,12 @@
    "deadline": "first kickoff of each game window",
    "title": "Week 17 lineup vs Zach",
    "recommendation": "QB Patrick Mahomes, RB Jahmyr Gibbs, RB Chuba Hubbard, WR Ja'Marr Chase, WR Parker Washington, WR Xavier Hutchinson, TE George Kittle, FLEX Sean Tucker, K Matt Gay, DEF Saints",
-   "value": "win probability 49%",
+   "value": "win probability 47%",
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
-   "change": "An injury or inactive report, or a rank jump flagged below. Flagged: CeeDee Lamb (FantasyPros rank fell 71 places since last week)",
-   "made_at": "2026-12-30T12:45:55+00:00",
-   "headline": "Win chance 49%",
+   "change": "An injury or inactive report, or a rank jump flagged below. Flagged: CeeDee Lamb (FantasyPros rank fell 76 places since last week)",
+   "made_at": "2026-12-30T18:24:29+00:00",
+   "headline": "Win chance 47%",
    "detail": {
     "type": "lineup",
     "note": "",
@@ -54,13 +54,13 @@
       "pos": "RB",
       "team": "CAR",
       "opp": "SEA",
-      "proj": 15.8,
-      "low": 6.3,
-      "high": 28.1,
+      "proj": 14.2,
+      "low": 5.6,
+      "high": 26.4,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "RB5"
+      "fp": "RB6"
      },
      {
       "slot": "WR",
@@ -130,7 +130,7 @@
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "RB13"
+      "fp": "RB14"
      },
      {
       "slot": "K",
@@ -158,7 +158,7 @@
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "DEF7"
+      "fp": "DEF6"
      }
     ],
     "bench": []
@@ -169,31 +169,22 @@
    "kind": "Waivers",
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
-   "recommendation": "add 49ers, drop Saints",
-   "value": "+3.7 pts, $4.00",
+   "recommendation": "add Jaguars, drop Saints",
+   "value": "+0.3 pts, $4.00",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap). Includes the league-playoff keep value from the playoff prep card (a free agent on your roster at the end of Week 18 is a free keep), counted when the drop's NFL team is out of the playoffs.",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-30T14:11:21+00:00",
-   "headline": "Add 49ers, drop Saints",
+   "made_at": "2026-12-30T16:03:43+00:00",
+   "headline": "Add Jaguars, drop Saints",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
      "Bucky Irving (Out, last game's status, no report for Week 17 yet; 11% to play Week 17 from his FantasyPros rank against his usual one, likely back Week 18) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +101 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-52.07).",
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). Best use of the spot: add 49ers (DEF), net $+1.30.",
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). Best use of the spot: add Jaguars (DEF), net $+1.30.",
      "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.4 (vs 3.2 usually; your next-best fill 10.2). Rest of season he adds 0.0 lineup points ($0.00); on your roster."
     ],
     "rows": [
-     {
-      "add": "49ers",
-      "add_pos": "DEF",
-      "drop": "Saints",
-      "drop_pos": "DEF",
-      "pts": 3.7,
-      "net": 4.0,
-      "before": "Sun 12:00pm"
-     },
      {
       "add": "Jaguars",
       "add_pos": "DEF",
@@ -238,6 +229,15 @@
       "pts": -1.1,
       "net": 1.0,
       "before": "Sun 3:05pm"
+     },
+     {
+      "add": "Wil Lutz",
+      "add_pos": "K",
+      "drop": "Matt Gay",
+      "drop_pos": "K",
+      "pts": -1.3,
+      "net": 1.0,
+      "before": "Sun 3:05pm"
      }
     ]
    }
@@ -248,11 +248,11 @@
    "deadline": "end of Week 18 (waivers only)",
    "title": "Worth adding for the league playoffs",
    "recommendation": "Jaguars (free agent); Bengals (free agent)",
-   "value": "title +3%, $+4; title +2%, $+4",
+   "value": "title +4%, $+4; title +1%, $+4",
    "confidence": "low",
    "reason": "Keeps are free; owning a player also frees your first draft pick.",
    "change": "NFL playoff odds moving, or the seeds changing.",
-   "headline": "Jaguars: title +3%",
+   "headline": "Jaguars: title +4%",
    "detail": {
     "type": "playoffs",
     "rows": [
@@ -263,7 +263,7 @@
       "owner": "free agent",
       "rival": false,
       "games": 2.1,
-      "title": 0.03,
+      "title": 0.035,
       "payout": 4
      },
      {
@@ -273,7 +273,7 @@
       "owner": "free agent",
       "rival": false,
       "games": 2.0,
-      "title": 0.02,
+      "title": 0.014,
       "payout": 4
      },
      {
@@ -283,17 +283,7 @@
       "owner": "free agent",
       "rival": false,
       "games": 1.9,
-      "title": 0.02,
-      "payout": 4
-     },
-     {
-      "player": "49ers",
-      "pos": "DEF",
-      "nfl": "SF",
-      "owner": "free agent",
-      "rival": false,
-      "games": 2.0,
-      "title": 0.02,
+      "title": 0.014,
       "payout": 4
      },
      {
@@ -303,7 +293,7 @@
       "owner": "free agent",
       "rival": false,
       "games": 2.0,
-      "title": -0.001,
+      "title": 0.005,
       "payout": 1
      },
      {
@@ -313,7 +303,7 @@
       "owner": "free agent",
       "rival": false,
       "games": 2.0,
-      "title": -0.001,
+      "title": 0.005,
       "payout": 1
      },
      {
@@ -323,7 +313,7 @@
       "owner": "free agent",
       "rival": false,
       "games": 1.9,
-      "title": -0.001,
+      "title": 0.005,
       "payout": 1
      },
      {
@@ -333,7 +323,17 @@
       "owner": "free agent",
       "rival": false,
       "games": 2.0,
-      "title": -0.006,
+      "title": -0.004,
+      "payout": 0
+     },
+     {
+      "player": "Kyle Allen",
+      "pos": "QB",
+      "nfl": "BUF",
+      "owner": "free agent",
+      "rival": false,
+      "games": 2.1,
+      "title": 0.0,
       "payout": 0
      }
     ]
@@ -359,8 +359,8 @@
  "posture": {
   "p_first": 1.0,
   "p_top4": 1.0,
-  "p_title": 0.368,
-  "exp_payout": 501,
+  "p_title": 0.349,
+  "exp_payout": 498,
   "mean_wins": 14.3,
   "stance": "push",
   "moved": {
@@ -374,15 +374,15 @@
     "owner": "Jordan",
     "p_first": 1.0,
     "p_top4": 1.0,
-    "p_title": 0.368,
-    "exp_payout": 501,
+    "p_title": 0.349,
+    "exp_payout": 498,
     "posture": "push"
    },
    {
     "owner": "Zach",
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.31,
+    "p_title": 0.305,
     "exp_payout": 229,
     "posture": "push"
    },
@@ -390,16 +390,16 @@
     "owner": "Johnny",
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.175,
-    "exp_payout": 187,
+    "p_title": 0.187,
+    "exp_payout": 188,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.147,
-    "exp_payout": 83,
+    "p_title": 0.16,
+    "exp_payout": 85,
     "posture": "push"
    },
    {
@@ -559,8 +559,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-30T14:11:21+00:00",
-   "age_hours": 0.3,
+   "as_of": "2026-12-30T16:03:43+00:00",
+   "age_hours": 2.4,
    "limit": "24h",
    "stale": false
   },
@@ -575,14 +575,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-30T12:44:56+00:00",
-   "age_hours": 1.7,
+   "age_hours": 5.7,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 17 (scraped 2026-12-30)",
-   "age_hours": 14.5,
+   "age_hours": 18.4,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -590,7 +590,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-30T14:15:12+00:00",
-   "age_hours": 0.2,
+   "age_hours": 4.2,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -833,11 +833,11 @@
    }
   ],
   "flags": [],
-  "made_at": "2026-12-30T14:15:03+00:00",
+  "made_at": "2026-12-30T18:24:33+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-30T14:28:19+00:00",
+  "made_at": "2026-12-30T18:25:31+00:00",
   "weeks_left": [
    17,
    18
@@ -878,8 +878,8 @@
     "wins": 14.3,
     "p_first": 1.0,
     "p_top4": 1.0,
-    "p_title": 0.368,
-    "exp_payout": 501,
+    "p_title": 0.349,
+    "exp_payout": 498,
     "posture": "push"
    },
    {
@@ -892,7 +892,7 @@
     "wins": 12.2,
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.31,
+    "p_title": 0.305,
     "exp_payout": 229,
     "posture": "push"
    },
@@ -906,8 +906,8 @@
     "wins": 12.3,
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.175,
-    "exp_payout": 187,
+    "p_title": 0.187,
+    "exp_payout": 188,
     "posture": "push"
    },
    {
@@ -920,8 +920,8 @@
     "wins": 10.9,
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.147,
-    "exp_payout": 83,
+    "p_title": 0.16,
+    "exp_payout": 85,
     "posture": "push"
    },
    {
@@ -1111,7 +1111,7 @@
      "week": 16,
      "p_first": 1.0,
      "p_top4": 1.0,
-     "p_title": 0.368
+     "p_title": 0.349
     }
    ],
    "as_run": [
@@ -2018,7 +2018,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-30T14:28:20+00:00",
+  "made_at": "2026-12-30T18:25:32+00:00",
   "years": [
    {
     "season": 2027,

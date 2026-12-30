@@ -4,10 +4,10 @@ Likely seeds: 1. Jordan, 2. Zach, 3. Johnny, 4. Russ (simulator's most likely to
 
 | Team | Title | 2nd | Expected playoff payout | Lineup expected points |
 |---|---|---|---|---|
-| Jordan | 33% | 27% | $94 | 246 |
-| Zach | 32% | 20% | $84 | 238 |
-| Johnny | 21% | 29% | $70 | 230 |
-| Russ | 14% | 24% | $53 | 221 |
+| Jordan | 32% | 28% | $92 | 246 |
+| Zach | 31% | 20% | $82 | 238 |
+| Johnny | 22% | 28% | $72 | 230 |
+| Russ | 15% | 24% | $53 | 221 |
 
 ## Your playoff lineup if the seeds hold
 
@@ -32,20 +32,20 @@ Change in your title chance and expected playoff payout if he is on your roster 
 
 | Player | Pos | NFL | Now with | NFL playoff chance | Expected games | Title change | Payout change |
 |---|---|---|---|---|---|---|---|
-| Jaxon Smith-Njigba | WR | SEA | Zach (playoff rival) | 98% | 2.0 | +11.7% | $+19 |
-| Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.1 | +5.2% | $+18 |
-| Christian McCaffrey | RB | SF | Johnny (playoff rival) | 100% | 2.0 | +9.1% | $+17 |
-| Kenneth Walker III | RB | KC | Ben | 100% | 1.9 | +7.3% | $+16 |
-| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 100% | 1.9 | +7.2% | $+15 |
-| James Cook | RB | BUF | Matt | 100% | 2.1 | +6.3% | $+13 |
-| D'Andre Swift | RB | CHI | Russ (playoff rival) | 100% | 2.0 | +2.7% | $+7 |
-| Eddy Pineiro | K | SF | Zach (playoff rival) | 100% | 2.0 | +0.3% | $+7 |
-| Tee Higgins | WR | CIN | Russ (playoff rival) | 100% | 2.0 | +3.7% | $+6 |
+| Christian McCaffrey | RB | SF | Johnny (playoff rival) | 100% | 2.0 | +10.9% | $+20 |
+| Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.1 | +6.1% | $+19 |
+| Jaxon Smith-Njigba | WR | SEA | Zach (playoff rival) | 98% | 2.0 | +11.2% | $+18 |
+| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 100% | 1.9 | +8.2% | $+17 |
+| Kenneth Walker III | RB | KC | Ben | 100% | 1.9 | +7.1% | $+15 |
+| James Cook | RB | BUF | Matt | 100% | 2.1 | +6.7% | $+12 |
+| Eddy Pineiro | K | SF | Zach (playoff rival) | 100% | 2.0 | +0.6% | $+8 |
+| D'Andre Swift | RB | CHI | Russ (playoff rival) | 100% | 2.0 | +2.4% | $+7 |
+| Tee Higgins | WR | CIN | Russ (playoff rival) | 100% | 2.0 | +3.9% | $+6 |
+| 49ers | DEF | SF | Johnny (playoff rival) | 100% | 2.0 | +3.1% | $+5 |
+| DJ Moore | WR | BUF | Mike | 100% | 2.1 | +3.3% | $+5 |
+| Jonah Coleman | RB | DEN | Ben | 100% | 2.0 | +3.3% | $+5 |
 | Brock Purdy | QB | SF | Matt | 100% | 2.0 | +1.9% | $+5 |
-| Jonah Coleman | RB | DEN | Ben | 100% | 2.0 | +3.1% | $+5 |
-| DJ Moore | WR | BUF | Mike | 100% | 2.1 | +3.1% | $+5 |
-| Bills | DEF | BUF | Ryan | 100% | 2.1 | +2.2% | $+4 |
-| Zach Charbonnet | RB | SEA | Qasim | 98% | 2.0 | +3.0% | $+4 |
-| Cam Little | K | JAX | Qasim | 100% | 2.1 | +3.0% | $+4 |
+| Zach Charbonnet | RB | SEA | Qasim | 98% | 2.0 | +3.5% | $+4 |
+| Cam Little | K | JAX | Qasim | 100% | 2.1 | +3.5% | $+4 |
 
 Known limits: the seeds are the most likely four in the most likely order; trades and waivers by other teams before Week 18 are not modeled; the league's injury replacement (next player on the depth chart) is not, so injured starters score 0 here.
