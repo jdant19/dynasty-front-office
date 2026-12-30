@@ -1,6 +1,6 @@
 {
  "table": "transactions",
- "as_of": "2026-12-30T16:03:43+00:00",
+ "as_of": "2026-12-30T18:43:09+00:00",
  "rows": [
   {
    "id": "001dc00c-702e-4ece-b524-5dd7acc95662",
@@ -831,6 +831,24 @@
    "created_at": "2026-10-16T02:07:35.653348+00:00"
   },
   {
+   "id": "157cdb6f-8984-426a-a39c-51db6f5e20ec",
+   "occurred_at": "2026-12-30T17:15:59.231981+00:00",
+   "type": "drop",
+   "player_id": "sl-13545",
+   "player_name": "Trey Smack",
+   "from_team_id": "team-2",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "K",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-30T17:15:59.231981+00:00"
+  },
+  {
    "id": "159f7fc0-5be7-48a4-8330-6a1df160947c",
    "occurred_at": "2026-12-07T22:49:48.869387+00:00",
    "type": "fa_signing",
@@ -1453,6 +1471,25 @@
    },
    "source_id": "220d7eac-9e7b-49ad-9d2d-0aac74595761",
    "created_at": "2026-08-05T21:33:26.453873+00:00"
+  },
+  {
+   "id": "26aea6b6-af35-4ca9-95d7-1b543263d111",
+   "occurred_at": "2026-12-30T17:16:24.505838+00:00",
+   "type": "fa_signing",
+   "player_id": "def-KC",
+   "player_name": "Kansas City Chiefs D/ST",
+   "from_team_id": null,
+   "to_team_id": "team-2",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "DEF",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-30T17:16:24.505838+00:00"
   },
   {
    "id": "27bad117-aa04-4e46-9784-6997bd68d7a9",
@@ -6932,6 +6969,24 @@
    "created_at": "2026-12-28T17:05:24.310488+00:00"
   },
   {
+   "id": "d79d98dc-25e8-4f05-99a4-bfac93800b6c",
+   "occurred_at": "2026-12-30T17:15:53.233253+00:00",
+   "type": "drop",
+   "player_id": "def-GB",
+   "player_name": "Green Bay Packers D/ST",
+   "from_team_id": "team-2",
+   "to_team_id": null,
+   "amount": 0,
+   "details": {
+    "season": 2026,
+    "position": "DEF",
+    "cap_exempt": true,
+    "dead_money": 0
+   },
+   "source_id": null,
+   "created_at": "2026-12-30T17:15:53.233253+00:00"
+  },
+  {
    "id": "d7ae0686-30c1-46dd-841f-5d39e1bcd9e4",
    "occurred_at": "2026-11-10T16:54:54.004488+00:00",
    "type": "drop",
@@ -7076,6 +7131,25 @@
    },
    "source_id": null,
    "created_at": "2026-11-25T22:26:32.199559+00:00"
+  },
+  {
+   "id": "dccf9324-0cd7-4720-8170-dd9e6defdc3b",
+   "occurred_at": "2026-12-30T17:16:33.655329+00:00",
+   "type": "fa_signing",
+   "player_id": "sl-5119",
+   "player_name": "Jason Sanders",
+   "from_team_id": null,
+   "to_team_id": "team-2",
+   "amount": 1,
+   "details": {
+    "source": "commissioner_add",
+    "position": "K",
+    "in_season": true,
+    "cap_exempt": true,
+    "season_year": 2026
+   },
+   "source_id": null,
+   "created_at": "2026-12-30T17:16:33.655329+00:00"
   },
   {
    "id": "dcfb972d-4895-41e9-b84f-b77d3707c5d2",
