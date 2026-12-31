@@ -205,31 +205,48 @@ BACKSTOP = {"QB": 4, "TE": 4, "K": 4, "DEF": 4, "RB": 8, "WR": 12}   # Jordan 20
 
 
 def depth(pl: pd.DataFrame, picks: pd.DataFrame, orders: pd.DataFrame) -> pd.DataFrame:
-    """By position: the best player in the draft pool, the best still there at Jordan's 2nd pick (in the
-    optimal draft of his best order), and the backstop (the Nth best of all players, kept or not), in
-    expected playoff points. Strat-20261231030606: compare with the next available, not only the 4th."""
-    best = orders[orders.order != "Jordan by the optimal rule too"].groupby("order", sort=False)[f"payout_{ME}"].mean().idxmax()
+    """By position, in expected playoff points: the best player in the draft pool; the best still there at
+    Jordan's 2nd pick if he does NOT take that position first (from the best-paying priced order whose
+    first pick is another position; 2026-12-31: it was read from the draft where he did take it, so the
+    RB row showed the 10th RB after he'd taken Walker); the backstop (Nth best of all players, kept or not:
+    4 QB/TE/K/DEF, 8 RB, 12 WR, Jordan 2026-12-31); and how many of the position start across the four
+    playoff lineups in that draft (FLEX makes RB/WR demand deeper than the backstop)."""
     sd = orders.rollout_seed.iloc[0]
-    p = picks[(picks.order == best) & (picks.rollout_seed == sd)]
-    kept = set(p[p.how == "keep"].player)
-    dr = p[p.how == "draft"].sort_values("pick")
-    mine = dr[dr.team == ME].pick.tolist()
-    before = set(dr[dr.pick < mine[1]].player) if len(mine) > 1 else set(dr.player)
-    keeper = dict(zip(p[p.how == "keep"].player, p[p.how == "keep"].team))
+    ranked = (orders[orders.order != "Jordan by the optimal rule too"].groupby("order", sort=False)[f"payout_{ME}"]
+              .mean().sort_values(ascending=False).index.tolist())
+    pos_of = dict(zip(pl.player, pl.pos))
+
+    def draft_of(order):
+        p = picks[(picks.order == order) & (picks.rollout_seed == sd)]
+        return p, p[p.how == "draft"].sort_values("pick")
+
+    keeper = {}
     rows = []
     for pos, n in BACKSTOP.items():
+        # the best order whose first pick is not this position
+        order = next((o for o in ranked if pos_of.get(draft_of(o)[1].query("team == @ME").player.iat[0]) != pos), ranked[0])
+        p, dr = draft_of(order)
+        kept = set(p[p.how == "keep"].player)
+        keeper = dict(zip(p[p.how == "keep"].player, p[p.how == "keep"].team))
+        mine = dr[dr.team == ME].pick.tolist()
+        before = set(dr[dr.pick < mine[1]].player) if len(mine) > 1 else set(dr.player)
         allp = pl[pl.pos == pos].sort_values("playoff_value", ascending=False)
         pool = allp[~allp.player.isin(kept)]
         left = pool[~pool.player.isin(before)]
         b = allp.iloc[n - 1] if len(allp) >= n else None
+        best_order = ranked[0]
+        bp, _ = draft_of(best_order)
         rows.append(dict(pos=pos, best=pool.player.iat[0], best_pts=round(pool.playoff_value.iat[0], 1),
                          left_at_2nd=left.player.iat[0], left_pts=round(left.playoff_value.iat[0], 1),
+                         left_rank=int((allp.playoff_value > left.playoff_value.iat[0]).sum() + 1),
+                         if_first=dr[dr.team == ME].player.iat[0],
                          backstop_n=n, backstop=None if b is None else b.player,
                          backstop_pts=None if b is None else round(b.playoff_value, 1),
                          backstop_kept_by=None if b is None else keeper.get(b.player, ""),
                          drop_to_backstop=None if b is None else round(pool.playoff_value.iat[0] - b.playoff_value, 1),
-                         drop_by_2nd=round(pool.playoff_value.iat[0] - left.playoff_value.iat[0], 1), order=best))
-    return pd.DataFrame(rows).sort_values("drop_to_backstop", ascending=False)
+                         drop_by_2nd=round(pool.playoff_value.iat[0] - left.playoff_value.iat[0], 1),
+                         starters=int((bp.pos == pos).sum()), order=order))
+    return pd.DataFrame(rows).sort_values("drop_by_2nd", ascending=False)
 
 
 if __name__ == "__main__":

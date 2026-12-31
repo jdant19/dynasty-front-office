@@ -714,3 +714,12 @@ E[max(0, ...)] over that news, which is at least as high. Measured, not assumed:
 - So the omitted part is worth about $0.10 per stash, under the rounding to whole dollars. Not added to
   the code: it would put +$0.1 on every stash card without changing a decision. Revisit if the hit rate
   is re-measured with December rankings (none collected before 2026).
+
+## 2026-12-31 Playoff draft: "left at your 2nd pick" now means "if you wait on that position"
+Jordan asked how the RB left at his next pick (Chase Brown, 20.0) could be below the backstop (8th RB,
+Charbonnet 23.4). Two faults, both fixed: the depth table read that column from the draft where he took Walker
+first (so it showed the 10th RB, a player he would never draft), and the draft-day helper removed the player
+he'd skip from the rivals' pool. Both now answer "if you take something else first": the best RB left at pick 5
+is Coleman 22.5 (the 9th RB), drop 9.1. That still sits below the 8th because 5 RBs are kept and 3 go in round 1
+(Walker, Cook, Charbonnet); with FLEX, 10 RBs start across the four lineups (14 WRs), so the 8th/12th backstop is
+shallower than playoff demand. The table now shows each player's rank at his position and how many start.
