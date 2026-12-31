@@ -1,8 +1,8 @@
 {
- "made_at": "2026-12-31T20:17+00:00",
+ "made_at": "2026-12-31T21:50+00:00",
  "p_top4": 1.0,
  "clinch": 0.995,
- "sim_as_of": "2026-12-31T14:58+00:00",
+ "sim_as_of": "2026-12-31T21:45+00:00",
  "note": "",
  "open": true,
  "seeds": [
@@ -17,26 +17,26 @@
    "seed": 1,
    "p_first": 1.0,
    "p_top4": 1.0,
-   "p_title": 0.437,
-   "p_second": 0.267,
-   "payout": 114
+   "p_title": 0.42,
+   "p_second": 0.274,
+   "payout": 111
   },
   {
    "owner": "Zach",
    "seed": 2,
    "p_first": 0.0,
    "p_top4": 1.0,
-   "p_title": 0.244,
-   "p_second": 0.2,
-   "payout": 69
+   "p_title": 0.251,
+   "p_second": 0.207,
+   "payout": 71
   },
   {
    "owner": "Johnny",
    "seed": 3,
    "p_first": 0.0,
    "p_top4": 1.0,
-   "p_title": 0.146,
-   "p_second": 0.289,
+   "p_title": 0.141,
+   "p_second": 0.294,
    "payout": 58
   },
   {
@@ -44,85 +44,85 @@
    "seed": 4,
    "p_first": 0.0,
    "p_top4": 1.0,
-   "p_title": 0.172,
-   "p_second": 0.243,
-   "payout": 59
+   "p_title": 0.188,
+   "p_second": 0.225,
+   "payout": 60
   }
  ],
  "orders_optimal": [
   {
-   "order": "Kenneth Walker III, K, DEF, WR, QB",
-   "points": 255.7,
-   "picks": "Kenneth Walker III, Cam Little, Jaguars, Rome Odunze, Caleb Williams",
+   "order": "Kenneth Walker III, WR, K, DEF, QB (QB last)",
+   "points": 254.1,
+   "picks": "Kenneth Walker III, DJ Moore, Evan McPherson, Bills, Caleb Williams",
    "payout": {
     "Jordan": 105,
-    "Zach": 75,
-    "Johnny": 62,
+    "Zach": 77,
+    "Johnny": 60,
     "Russ": 59
-   }
-  },
-  {
-   "order": "Kenneth Walker III, QB, WR, K, DEF",
-   "points": 253.9,
-   "picks": "Kenneth Walker III, Brock Purdy, DJ Moore, Tyler Bass, Bills",
-   "payout": {
-    "Jordan": 104,
-    "Zach": 75,
-    "Johnny": 57,
-    "Russ": 63
-   }
-  },
-  {
-   "order": "Kenneth Walker III, WR, K, DEF, QB (QB last)",
-   "points": 253.8,
-   "picks": "Kenneth Walker III, DJ Moore, Tyler Bass, Bills, Caleb Williams",
-   "payout": {
-    "Jordan": 103,
-    "Zach": 72,
-    "Johnny": 62,
-    "Russ": 63
    }
   },
   {
    "order": "Kenneth Walker III, WR, QB, K, DEF",
    "points": 253.8,
-   "picks": "Kenneth Walker III, DJ Moore, Caleb Williams, Tyler Bass, Bills",
+   "picks": "Kenneth Walker III, DJ Moore, Brock Purdy, Evan McPherson, Bills",
+   "payout": {
+    "Jordan": 104,
+    "Zach": 79,
+    "Johnny": 57,
+    "Russ": 60
+   }
+  },
+  {
+   "order": "Kenneth Walker III, QB, WR, K, DEF",
+   "points": 253.8,
+   "picks": "Kenneth Walker III, Brock Purdy, DJ Moore, Evan McPherson, Jaguars",
    "payout": {
     "Jordan": 103,
-    "Zach": 73,
-    "Johnny": 62,
-    "Russ": 62
+    "Zach": 80,
+    "Johnny": 55,
+    "Russ": 61
+   }
+  },
+  {
+   "order": "Kenneth Walker III, K, DEF, WR, QB",
+   "points": 253.7,
+   "picks": "Kenneth Walker III, Tyler Bass, Jaguars, Luther Burden III, Caleb Williams",
+   "payout": {
+    "Jordan": 102,
+    "Zach": 76,
+    "Johnny": 61,
+    "Russ": 61
    }
   },
   {
    "order": "Cam Little (K) first",
-   "points": 245.7,
-   "picks": "Cam Little, Jonah Coleman, Caleb Williams, Rome Odunze, Bills",
+   "points": 245.6,
+   "picks": "Cam Little, Jonah Coleman, Caleb Williams, Luther Burden III, Bills",
    "payout": {
-    "Jordan": 91,
-    "Zach": 77,
-    "Johnny": 70,
+    "Jordan": 90,
+    "Zach": 78,
+    "Johnny": 69,
     "Russ": 62
    }
   },
   {
    "order": "Jordan by the optimal rule too",
-   "points": 255.3,
-   "picks": "Kenneth Walker III, Cam Little, DJ Moore, Bills, Caleb Williams",
+   "points": 253.2,
+   "picks": "Kenneth Walker III, Justin Jefferson, DJ Moore, Jason Myers, Bills, Caleb Williams, Evan McPherson",
    "payout": {
-    "Jordan": 104,
-    "Zach": 74,
-    "Johnny": 62,
-    "Russ": 61
+    "Jordan": 103,
+    "Zach": 79,
+    "Johnny": 58,
+    "Russ": 60
    }
   }
  ],
- "best_order": "Kenneth Walker III, K, DEF, WR, QB",
+ "best_order": "Kenneth Walker III, WR, K, DEF, QB (QB last)",
  "rec": {
-  "do": "Draft Kenneth Walker III first. After him the order is a wash (within $2); the best was K, DEF, WR, QB.",
+  "do": "Draft Kenneth Walker III first. After him the order is a wash (within $3); the best was WR, K, DEF, QB (QB last).",
   "by": "The playoff draft after Week 18",
-  "why": "Against rivals who all draft optimally, this order pays you $105 vs $91 with a kicker first.",
-  "spread": 2
+  "why": "Against rivals who all draft optimally, this order pays you $105 vs $90 with a kicker first.",
+  "spread": 3
  },
  "keeps": {
   "Jordan": [
@@ -177,6 +177,12 @@
     "pts": 20.8
    },
    {
+    "player": "Jakobi Meyers",
+    "pos": "WR",
+    "nfl": "JAX",
+    "pts": 19.7
+   },
+   {
     "player": "Broncos",
     "pos": "DEF",
     "nfl": "DEN",
@@ -203,12 +209,6 @@
     "pts": 19.6
    },
    {
-    "player": "Keenan Allen",
-    "pos": "WR",
-    "nfl": "SF",
-    "pts": 17.4
-   },
-   {
     "player": "49ers",
     "pos": "DEF",
     "nfl": "SF",
@@ -232,7 +232,7 @@
     "player": "Bhayshul Tuten",
     "pos": "RB",
     "nfl": "JAX",
-    "pts": 24.9
+    "pts": 25.0
    },
    {
     "player": "Tee Higgins",
@@ -271,28 +271,28 @@
    "round": 1,
    "pick": 3,
    "team": "Johnny",
-   "player": "Jonah Coleman",
-   "pos": "RB",
-   "nfl": "DEN",
-   "pts": 22.5
+   "player": "Travis Kelce",
+   "pos": "TE",
+   "nfl": "KC",
+   "pts": 14.7
   },
   {
    "round": 1,
    "pick": 4,
    "team": "Russ",
-   "player": "Zach Charbonnet",
-   "pos": "RB",
-   "nfl": "SEA",
-   "pts": 23.4
+   "player": "Cam Little",
+   "pos": "K",
+   "nfl": "JAX",
+   "pts": 21.6
   },
   {
    "round": 2,
    "pick": 5,
    "team": "Jordan",
-   "player": "Cam Little",
-   "pos": "K",
-   "nfl": "JAX",
-   "pts": 21.6
+   "player": "DJ Moore",
+   "pos": "WR",
+   "nfl": "BUF",
+   "pts": 21.0
   },
   {
    "round": 2,
@@ -307,91 +307,91 @@
    "round": 2,
    "pick": 7,
    "team": "Johnny",
-   "player": "Brock Purdy",
-   "pos": "QB",
-   "nfl": "SF",
-   "pts": 34.5
+   "player": "Jonah Coleman",
+   "pos": "RB",
+   "nfl": "DEN",
+   "pts": 22.5
   },
   {
    "round": 2,
    "pick": 8,
    "team": "Russ",
-   "player": "Luther Burden III",
-   "pos": "WR",
-   "nfl": "CHI",
-   "pts": 20.0
+   "player": "Zach Charbonnet",
+   "pos": "RB",
+   "nfl": "SEA",
+   "pts": 23.5
   },
   {
    "round": 3,
    "pick": 9,
    "team": "Jordan",
-   "player": "Jaguars",
-   "pos": "DEF",
-   "nfl": "JAX",
-   "pts": 15.8
-  },
-  {
-   "round": 3,
-   "pick": 10,
-   "team": "Zach",
-   "player": "DJ Moore",
-   "pos": "WR",
-   "nfl": "BUF",
-   "pts": 20.7
-  },
-  {
-   "round": 3,
-   "pick": 11,
-   "team": "Johnny",
-   "player": "Justin Jefferson",
-   "pos": "WR",
-   "nfl": "MIN",
-   "pts": 19.6
-  },
-  {
-   "round": 3,
-   "pick": 12,
-   "team": "Russ",
-   "player": "Colston Loveland",
-   "pos": "TE",
-   "nfl": "CHI",
-   "pts": 14.7
-  },
-  {
-   "round": 4,
-   "pick": 13,
-   "team": "Jordan",
-   "player": "Rome Odunze",
-   "pos": "WR",
-   "nfl": "CHI",
-   "pts": 20.3
-  },
-  {
-   "round": 4,
-   "pick": 14,
-   "team": "Zach",
-   "player": "Travis Kelce",
-   "pos": "TE",
-   "nfl": "KC",
-   "pts": 14.7
-  },
-  {
-   "round": 4,
-   "pick": 15,
-   "team": "Johnny",
    "player": "Evan McPherson",
    "pos": "K",
    "nfl": "CIN",
    "pts": 18.7
   },
   {
+   "round": 3,
+   "pick": 10,
+   "team": "Zach",
+   "player": "Dalton Kincaid",
+   "pos": "TE",
+   "nfl": "BUF",
+   "pts": 14.1
+  },
+  {
+   "round": 3,
+   "pick": 11,
+   "team": "Johnny",
+   "player": "Brock Purdy",
+   "pos": "QB",
+   "nfl": "SF",
+   "pts": 34.5
+  },
+  {
+   "round": 3,
+   "pick": 12,
+   "team": "Russ",
+   "player": "Jaguars",
+   "pos": "DEF",
+   "nfl": "JAX",
+   "pts": 15.8
+  },
+  {
+   "round": 4,
+   "pick": 13,
+   "team": "Jordan",
+   "player": "Bills",
+   "pos": "DEF",
+   "nfl": "BUF",
+   "pts": 15.2
+  },
+  {
+   "round": 4,
+   "pick": 14,
+   "team": "Zach",
+   "player": "Khalil Shakir",
+   "pos": "WR",
+   "nfl": "BUF",
+   "pts": 19.8
+  },
+  {
+   "round": 4,
+   "pick": 15,
+   "team": "Johnny",
+   "player": "Rome Odunze",
+   "pos": "WR",
+   "nfl": "CHI",
+   "pts": 20.0
+  },
+  {
    "round": 4,
    "pick": 16,
    "team": "Russ",
-   "player": "Jason Myers",
-   "pos": "K",
-   "nfl": "SEA",
-   "pts": 18.7
+   "player": "Luther Burden III",
+   "pos": "WR",
+   "nfl": "CHI",
+   "pts": 20.0
   },
   {
    "round": 5,
@@ -406,28 +406,28 @@
    "round": 5,
    "pick": 18,
    "team": "Zach",
-   "player": "Khalil Shakir",
-   "pos": "WR",
-   "nfl": "BUF",
-   "pts": 19.8
+   "player": "Colston Loveland",
+   "pos": "TE",
+   "nfl": "CHI",
+   "pts": 14.7
   },
   {
    "round": 5,
    "pick": 19,
    "team": "Johnny",
-   "player": "Dalton Kincaid",
-   "pos": "TE",
-   "nfl": "BUF",
-   "pts": 14.1
+   "player": "Jason Myers",
+   "pos": "K",
+   "nfl": "SEA",
+   "pts": 18.7
   },
   {
    "round": 5,
    "pick": 20,
    "team": "Russ",
-   "player": "Bills",
-   "pos": "DEF",
-   "nfl": "BUF",
-   "pts": 15.2
+   "player": "Sam LaPorta",
+   "pos": "TE",
+   "nfl": "DET",
+   "pts": 13.5
   },
   {
    "round": 6,
@@ -436,12 +436,21 @@
    "player": "Chase Brown",
    "pos": "RB",
    "nfl": "CIN",
-   "pts": 20.0
+   "pts": 20.6
+  },
+  {
+   "round": 6,
+   "pick": 22,
+   "team": "Johnny",
+   "player": "Justin Jefferson",
+   "pos": "WR",
+   "nfl": "MIN",
+   "pts": 19.6
   }
  ],
  "lineups_optimal": {
   "Jordan": {
-   "points": 255.6,
+   "points": 252.8,
    "players": [
     {
      "player": "Jahmyr Gibbs",
@@ -480,16 +489,16 @@
      "pts": 23.7
     },
     {
-     "player": "Cam Little",
-     "pos": "K",
-     "how": "draft",
-     "pts": 21.6
-    },
-    {
-     "player": "Rome Odunze",
+     "player": "DJ Moore",
      "pos": "WR",
      "how": "draft",
-     "pts": 20.3
+     "pts": 21.0
+    },
+    {
+     "player": "Evan McPherson",
+     "pos": "K",
+     "how": "draft",
+     "pts": 18.7
     },
     {
      "player": "George Kittle",
@@ -498,15 +507,15 @@
      "pts": 17.1
     },
     {
-     "player": "Jaguars",
+     "player": "Bills",
      "pos": "DEF",
      "how": "draft",
-     "pts": 15.8
+     "pts": 15.2
     }
    ]
   },
   "Zach": {
-   "points": 233.2,
+   "points": 246.9,
    "players": [
     {
      "player": "Josh Allen",
@@ -533,20 +542,14 @@
      "pts": 20.8
     },
     {
-     "player": "DJ Moore",
-     "pos": "WR",
+     "player": "Chase Brown",
+     "pos": "RB",
      "how": "draft",
-     "pts": 20.7
+     "pts": 20.6
     },
     {
      "player": "Tyler Bass",
      "pos": "K",
-     "how": "draft",
-     "pts": 20.0
-    },
-    {
-     "player": "Chase Brown",
-     "pos": "RB",
      "how": "draft",
      "pts": 20.0
     },
@@ -557,21 +560,33 @@
      "pts": 19.8
     },
     {
+     "player": "Jakobi Meyers",
+     "pos": "WR",
+     "how": "keep",
+     "pts": 19.7
+    },
+    {
      "player": "Broncos",
      "pos": "DEF",
      "how": "keep",
      "pts": 15.3
     },
     {
-     "player": "Travis Kelce",
+     "player": "Colston Loveland",
      "pos": "TE",
      "how": "draft",
      "pts": 14.7
+    },
+    {
+     "player": "Dalton Kincaid",
+     "pos": "TE",
+     "how": "draft",
+     "pts": 14.1
     }
    ]
   },
   "Johnny": {
-   "points": 220.4,
+   "points": 223.6,
    "players": [
     {
      "player": "Brock Purdy",
@@ -598,6 +613,12 @@
      "pts": 22.5
     },
     {
+     "player": "Rome Odunze",
+     "pos": "WR",
+     "how": "draft",
+     "pts": 20.0
+    },
+    {
      "player": "Tetairoa McMillan",
      "pos": "WR",
      "how": "keep",
@@ -610,16 +631,10 @@
      "pts": 19.6
     },
     {
-     "player": "Evan McPherson",
+     "player": "Jason Myers",
      "pos": "K",
      "how": "draft",
      "pts": 18.7
-    },
-    {
-     "player": "Keenan Allen",
-     "pos": "WR",
-     "how": "keep",
-     "pts": 17.4
     },
     {
      "player": "49ers",
@@ -628,15 +643,15 @@
      "pts": 15.9
     },
     {
-     "player": "Dalton Kincaid",
+     "player": "Travis Kelce",
      "pos": "TE",
      "how": "draft",
-     "pts": 14.1
+     "pts": 14.7
     }
    ]
   },
   "Russ": {
-   "points": 223.9,
+   "points": 226.4,
    "players": [
     {
      "player": "Joe Burrow",
@@ -654,19 +669,25 @@
      "player": "Bhayshul Tuten",
      "pos": "RB",
      "how": "keep",
-     "pts": 24.9
+     "pts": 25.0
     },
     {
      "player": "Zach Charbonnet",
      "pos": "RB",
      "how": "draft",
-     "pts": 23.4
+     "pts": 23.5
     },
     {
      "player": "Tee Higgins",
      "pos": "WR",
      "how": "keep",
      "pts": 23.0
+    },
+    {
+     "player": "Cam Little",
+     "pos": "K",
+     "how": "draft",
+     "pts": 21.6
     },
     {
      "player": "Jameson Williams",
@@ -681,27 +702,21 @@
      "pts": 20.0
     },
     {
-     "player": "Jason Myers",
-     "pos": "K",
-     "how": "draft",
-     "pts": 18.7
-    },
-    {
-     "player": "Bills",
+     "player": "Jaguars",
      "pos": "DEF",
      "how": "draft",
-     "pts": 15.2
+     "pts": 15.8
     },
     {
-     "player": "Colston Loveland",
+     "player": "Sam LaPorta",
      "pos": "TE",
      "how": "draft",
-     "pts": 14.7
+     "pts": 13.5
     }
    ]
   }
  },
- "optimal_as_of": "2026-12-31T20:16+00:00",
+ "optimal_as_of": "2026-12-31T21:50+00:00",
  "default_rule": "kdef_last",
  "board_default": [
   {
@@ -731,7 +746,7 @@
    "player": "Zach Charbonnet",
    "pos": "RB",
    "nfl": "SEA",
-   "pts": 23.4,
+   "pts": 23.5,
    "from_owner": "Qasim"
   },
   {
@@ -751,7 +766,7 @@
    "player": "DJ Moore",
    "pos": "WR",
    "nfl": "BUF",
-   "pts": 20.7,
+   "pts": 21.0,
    "from_owner": "Mike"
   },
   {
@@ -761,7 +776,7 @@
    "player": "Chase Brown",
    "pos": "RB",
    "nfl": "CIN",
-   "pts": 20.0,
+   "pts": 20.6,
    "from_owner": "Max"
   },
   {
@@ -808,21 +823,21 @@
    "round": 3,
    "pick": 11,
    "team": "Johnny",
-   "player": "Rome Odunze",
-   "pos": "WR",
-   "nfl": "CHI",
-   "pts": 20.3,
-   "from_owner": "Ryan"
-  },
-  {
-   "round": 3,
-   "pick": 12,
-   "team": "Russ",
    "player": "Luther Burden III",
    "pos": "WR",
    "nfl": "CHI",
    "pts": 20.0,
    "from_owner": "Matt"
+  },
+  {
+   "round": 3,
+   "pick": 12,
+   "team": "Russ",
+   "player": "Rome Odunze",
+   "pos": "WR",
+   "nfl": "CHI",
+   "pts": 20.0,
+   "from_owner": "Ryan"
   },
   {
    "round": 4,
@@ -838,6 +853,16 @@
    "round": 4,
    "pick": 14,
    "team": "Zach",
+   "player": "Tyler Bass",
+   "pos": "K",
+   "nfl": "BUF",
+   "pts": 20.0,
+   "from_owner": "Matt"
+  },
+  {
+   "round": 4,
+   "pick": 15,
+   "team": "Johnny",
    "player": "Khalil Shakir",
    "pos": "WR",
    "nfl": "BUF",
@@ -846,28 +871,8 @@
   },
   {
    "round": 4,
-   "pick": 15,
-   "team": "Johnny",
-   "player": "Dalton Kincaid",
-   "pos": "TE",
-   "nfl": "BUF",
-   "pts": 14.1,
-   "from_owner": "Qasim"
-  },
-  {
-   "round": 4,
    "pick": 16,
    "team": "Russ",
-   "player": "Tyler Bass",
-   "pos": "K",
-   "nfl": "BUF",
-   "pts": 20.0,
-   "from_owner": "Matt"
-  },
-  {
-   "round": 5,
-   "pick": 17,
-   "team": "Jordan",
    "player": "Jaguars",
    "pos": "DEF",
    "nfl": "JAX",
@@ -876,18 +881,18 @@
   },
   {
    "round": 5,
-   "pick": 18,
-   "team": "Zach",
-   "player": "Evan McPherson",
-   "pos": "K",
-   "nfl": "CIN",
-   "pts": 18.7,
-   "from_owner": "Ben"
+   "pick": 17,
+   "team": "Jordan",
+   "player": "Bills",
+   "pos": "DEF",
+   "nfl": "BUF",
+   "pts": 15.2,
+   "from_owner": "Ryan"
   },
   {
    "round": 5,
-   "pick": 19,
-   "team": "Johnny",
+   "pick": 18,
+   "team": "Zach",
    "player": "Justin Jefferson",
    "pos": "WR",
    "nfl": "MIN",
@@ -896,13 +901,23 @@
   },
   {
    "round": 5,
+   "pick": 19,
+   "team": "Johnny",
+   "player": "Dalton Kincaid",
+   "pos": "TE",
+   "nfl": "BUF",
+   "pts": 14.1,
+   "from_owner": "Qasim"
+  },
+  {
+   "round": 5,
    "pick": 20,
    "team": "Russ",
-   "player": "Bills",
-   "pos": "DEF",
-   "nfl": "BUF",
-   "pts": 15.2,
-   "from_owner": "Ryan"
+   "player": "Evan McPherson",
+   "pos": "K",
+   "nfl": "CIN",
+   "pts": 18.7,
+   "from_owner": "Ben"
   },
   {
    "round": 6,
@@ -917,7 +932,7 @@
  ],
  "lineups_default": {
   "Jordan": {
-   "points": 256.0,
+   "points": 255.7,
    "players": [
     {
      "player": "Jahmyr Gibbs",
@@ -965,7 +980,7 @@
      "player": "DJ Moore",
      "pos": "WR",
      "how": "draft",
-     "pts": 20.7
+     "pts": 21.0
     },
     {
      "player": "George Kittle",
@@ -974,15 +989,15 @@
      "pts": 17.1
     },
     {
-     "player": "Jaguars",
+     "player": "Bills",
      "pos": "DEF",
      "how": "draft",
-     "pts": 15.8
+     "pts": 15.2
     }
    ]
   },
   "Zach": {
-   "points": 231.0,
+   "points": 232.6,
    "players": [
     {
      "player": "Josh Allen",
@@ -1012,25 +1027,25 @@
      "player": "Chase Brown",
      "pos": "RB",
      "how": "draft",
-     "pts": 20.0
+     "pts": 20.6
     },
     {
-     "player": "Khalil Shakir",
-     "pos": "WR",
+     "player": "Tyler Bass",
+     "pos": "K",
      "how": "draft",
-     "pts": 19.8
+     "pts": 20.0
     },
     {
      "player": "Jakobi Meyers",
      "pos": "WR",
      "how": "keep",
-     "pts": 19.8
+     "pts": 19.7
     },
     {
-     "player": "Evan McPherson",
-     "pos": "K",
+     "player": "Justin Jefferson",
+     "pos": "WR",
      "how": "draft",
-     "pts": 18.7
+     "pts": 19.6
     },
     {
      "player": "Broncos",
@@ -1071,19 +1086,19 @@
      "player": "Zach Charbonnet",
      "pos": "RB",
      "how": "draft",
-     "pts": 23.4
+     "pts": 23.5
     },
     {
-     "player": "Rome Odunze",
+     "player": "Luther Burden III",
      "pos": "WR",
      "how": "draft",
-     "pts": 20.3
+     "pts": 20.0
     },
     {
-     "player": "Justin Jefferson",
+     "player": "Khalil Shakir",
      "pos": "WR",
      "how": "draft",
-     "pts": 19.6
+     "pts": 19.8
     },
     {
      "player": "Tetairoa McMillan",
@@ -1112,7 +1127,7 @@
    ]
   },
   "Russ": {
-   "points": 224.3,
+   "points": 223.7,
    "players": [
     {
      "player": "Joe Burrow",
@@ -1130,7 +1145,7 @@
      "player": "Bhayshul Tuten",
      "pos": "RB",
      "how": "keep",
-     "pts": 24.9
+     "pts": 25.0
     },
     {
      "player": "Tee Higgins",
@@ -1151,22 +1166,22 @@
      "pts": 21.2
     },
     {
-     "player": "Luther Burden III",
+     "player": "Rome Odunze",
      "pos": "WR",
      "how": "draft",
      "pts": 20.0
     },
     {
-     "player": "Tyler Bass",
+     "player": "Evan McPherson",
      "pos": "K",
      "how": "draft",
-     "pts": 20.0
+     "pts": 18.7
     },
     {
-     "player": "Bills",
+     "player": "Jaguars",
      "pos": "DEF",
      "how": "draft",
-     "pts": 15.2
+     "pts": 15.8
     },
     {
      "player": "Travis Kelce",
@@ -1179,33 +1194,33 @@
  },
  "orders_default": {
   "n": 120,
-  "top": 256.0,
-  "bottom": 238.4,
+  "top": 256.2,
+  "bottom": 238.1,
   "rows": [
    {
-    "order": "RB > QB > K > WR > DEF",
-    "points": 256.0,
-    "picks": "Kenneth Walker III, Brock Purdy, Cam Little, Luther Burden III, Jaguars"
-   },
-   {
-    "order": "RB > QB > WR > K > DEF",
-    "points": 256.0,
-    "picks": "Kenneth Walker III, Brock Purdy, Luther Burden III, Cam Little, Jaguars"
-   },
-   {
-    "order": "RB > K > QB > WR > DEF",
-    "points": 256.0,
-    "picks": "Kenneth Walker III, Cam Little, Brock Purdy, Luther Burden III, Jaguars"
-   },
-   {
     "order": "RB > WR > DEF > K > QB",
-    "points": 255.9,
+    "points": 256.2,
     "picks": "Kenneth Walker III, DJ Moore, Jaguars, Cam Little, Caleb Williams"
    },
    {
+    "order": "RB > WR > K > DEF > QB",
+    "points": 256.2,
+    "picks": "Kenneth Walker III, DJ Moore, Cam Little, Jaguars, Caleb Williams"
+   },
+   {
     "order": "RB > WR > K > QB > DEF",
-    "points": 255.9,
-    "picks": "Kenneth Walker III, DJ Moore, Cam Little, Caleb Williams, Jaguars"
+    "points": 255.6,
+    "picks": "Kenneth Walker III, DJ Moore, Cam Little, Caleb Williams, Bills"
+   },
+   {
+    "order": "RB > WR > QB > K > DEF",
+    "points": 255.6,
+    "picks": "Kenneth Walker III, DJ Moore, Caleb Williams, Cam Little, Bills"
+   },
+   {
+    "order": "RB > DEF > QB > K > WR",
+    "points": 255.5,
+    "picks": "Kenneth Walker III, Jaguars, Brock Purdy, Cam Little, Justin Jefferson"
    }
   ]
  },
@@ -1220,12 +1235,29 @@
    "if_first": "Cam Little",
    "backstop_n": 7,
    "backstop_max": 12,
-   "backstop": "Emanuel Wilson",
+   "backstop": "Samaje Perine",
    "backstop_pts": 15.6,
    "backstop_kept_by": null,
    "drop_to_backstop": 16.0,
    "drop_by_2nd": 9.1,
    "starters": 10
+  },
+  {
+   "pos": "K",
+   "best": "Cam Little",
+   "best_pts": 21.6,
+   "left_at_2nd": "Tyler Bass",
+   "left_pts": 20.0,
+   "left_rank": 2,
+   "if_first": "Kenneth Walker III",
+   "backstop_n": 4,
+   "backstop_max": 4,
+   "backstop": "Jason Myers",
+   "backstop_pts": 18.7,
+   "backstop_kept_by": null,
+   "drop_to_backstop": 2.9,
+   "drop_by_2nd": 1.6,
+   "starters": 4
   },
   {
    "pos": "QB",
@@ -1247,17 +1279,17 @@
   {
    "pos": "WR",
    "best": "DJ Moore",
-   "best_pts": 20.7,
+   "best_pts": 21.0,
    "left_at_2nd": "DJ Moore",
-   "left_pts": 20.7,
-   "left_rank": 8,
+   "left_pts": 21.0,
+   "left_rank": 7,
    "if_first": "Kenneth Walker III",
    "backstop_n": 7,
    "backstop_max": 16,
    "backstop": "Jaylen Waddle",
    "backstop_pts": 15.6,
    "backstop_kept_by": null,
-   "drop_to_backstop": 5.1,
+   "drop_to_backstop": 5.4,
    "drop_by_2nd": 0.0,
    "starters": 14
   },
@@ -1265,9 +1297,9 @@
    "pos": "TE",
    "best": "Travis Kelce",
    "best_pts": 14.7,
-   "left_at_2nd": "Travis Kelce",
+   "left_at_2nd": "Colston Loveland",
    "left_pts": 14.7,
-   "left_rank": 2,
+   "left_rank": 3,
    "if_first": "Kenneth Walker III",
    "backstop_n": 7,
    "backstop_max": 8,
@@ -1276,24 +1308,7 @@
    "backstop_kept_by": null,
    "drop_to_backstop": 2.2,
    "drop_by_2nd": 0.0,
-   "starters": 4
-  },
-  {
-   "pos": "K",
-   "best": "Cam Little",
-   "best_pts": 21.6,
-   "left_at_2nd": "Cam Little",
-   "left_pts": 21.6,
-   "left_rank": 1,
-   "if_first": "Kenneth Walker III",
-   "backstop_n": 4,
-   "backstop_max": 4,
-   "backstop": "Jason Myers",
-   "backstop_pts": 18.7,
-   "backstop_kept_by": null,
-   "drop_to_backstop": 2.9,
-   "drop_by_2nd": 0.0,
-   "starters": 4
+   "starters": 5
   },
   {
    "pos": "DEF",
@@ -1428,16 +1443,16 @@
    "pts": 27.1
   },
   {
-   "player": "Case Keenum",
+   "player": "Kyle Allen",
    "pos": "QB",
-   "nfl": "CHI",
+   "nfl": "BUF",
    "owner": "",
    "pts": 26.7
   },
   {
-   "player": "Kyle Allen",
+   "player": "Case Keenum",
    "pos": "QB",
-   "nfl": "BUF",
+   "nfl": "CHI",
    "owner": "",
    "pts": 26.7
   },
@@ -1463,6 +1478,13 @@
    "pts": 26.1
   },
   {
+   "player": "Joe Flacco",
+   "pos": "QB",
+   "nfl": "CIN",
+   "owner": "",
+   "pts": 25.7
+  },
+  {
    "player": "Joshua Dobbs",
    "pos": "QB",
    "nfl": "DET",
@@ -1477,25 +1499,25 @@
    "pts": 25.1
   },
   {
-   "player": "Bryce Young",
-   "pos": "QB",
-   "nfl": "CAR",
-   "owner": "Matt",
-   "pts": 24.9
-  },
-  {
    "player": "Bhayshul Tuten",
    "pos": "RB",
    "nfl": "JAX",
    "owner": "Russ",
-   "pts": 24.9
+   "pts": 25.0
+  },
+  {
+   "player": "Bryce Young",
+   "pos": "QB",
+   "nfl": "CAR",
+   "owner": "Matt",
+   "pts": 24.7
   },
   {
    "player": "Justin Fields",
    "pos": "QB",
    "nfl": "KC",
    "owner": "",
-   "pts": 24.4
+   "pts": 24.3
   },
   {
    "player": "Parker Washington",
@@ -1509,7 +1531,7 @@
    "pos": "RB",
    "nfl": "SEA",
    "owner": "Qasim",
-   "pts": 23.4
+   "pts": 23.5
   },
   {
    "player": "Tee Higgins",
@@ -1523,7 +1545,7 @@
    "pos": "QB",
    "nfl": "MIN",
    "owner": "Mike",
-   "pts": 22.7
+   "pts": 22.6
   },
   {
    "player": "Jonah Coleman",
@@ -1547,6 +1569,13 @@
    "pts": 21.2
   },
   {
+   "player": "DJ Moore",
+   "pos": "WR",
+   "nfl": "BUF",
+   "owner": "Mike",
+   "pts": 21.0
+  },
+  {
    "player": "Max Brosmer",
    "pos": "QB",
    "nfl": "MIN",
@@ -1561,18 +1590,18 @@
    "pts": 20.8
   },
   {
-   "player": "DJ Moore",
-   "pos": "WR",
-   "nfl": "BUF",
-   "owner": "Mike",
-   "pts": 20.7
+   "player": "Chase Brown",
+   "pos": "RB",
+   "nfl": "CIN",
+   "owner": "Max",
+   "pts": 20.6
   },
   {
    "player": "Rome Odunze",
    "pos": "WR",
    "nfl": "CHI",
    "owner": "Ryan",
-   "pts": 20.3
+   "pts": 20.0
   },
   {
    "player": "Tyler Bass",
@@ -1589,20 +1618,6 @@
    "pts": 20.0
   },
   {
-   "player": "Chase Brown",
-   "pos": "RB",
-   "nfl": "CIN",
-   "owner": "Max",
-   "pts": 20.0
-  },
-  {
-   "player": "Jakobi Meyers",
-   "pos": "WR",
-   "nfl": "JAX",
-   "owner": "Zach",
-   "pts": 19.8
-  },
-  {
    "player": "Khalil Shakir",
    "pos": "WR",
    "nfl": "BUF",
@@ -1610,10 +1625,17 @@
    "pts": 19.8
   },
   {
-   "player": "Kyler Murray",
-   "pos": "QB",
+   "player": "Jakobi Meyers",
+   "pos": "WR",
+   "nfl": "JAX",
+   "owner": "Zach",
+   "pts": 19.7
+  },
+  {
+   "player": "Justin Jefferson",
+   "pos": "WR",
    "nfl": "MIN",
-   "owner": "",
+   "owner": "Qasim",
    "pts": 19.6
   },
   {
@@ -1624,10 +1646,10 @@
    "pts": 19.6
   },
   {
-   "player": "Justin Jefferson",
-   "pos": "WR",
+   "player": "Kyler Murray",
+   "pos": "QB",
    "nfl": "MIN",
-   "owner": "Qasim",
+   "owner": "",
    "pts": 19.6
   },
   {
@@ -1638,11 +1660,11 @@
    "pts": 19.1
   },
   {
-   "player": "Jason Myers",
-   "pos": "K",
-   "nfl": "SEA",
-   "owner": "",
-   "pts": 18.7
+   "player": "RJ Harvey",
+   "pos": "RB",
+   "nfl": "DEN",
+   "owner": "Zach",
+   "pts": 18.8
   },
   {
    "player": "Evan McPherson",
@@ -1652,18 +1674,18 @@
    "pts": 18.7
   },
   {
-   "player": "RJ Harvey",
-   "pos": "RB",
-   "nfl": "DEN",
-   "owner": "Zach",
-   "pts": 18.7
-  },
-  {
    "player": "Cairo Santos",
    "pos": "K",
    "nfl": "CHI",
    "owner": "",
-   "pts": 18.6
+   "pts": 18.7
+  },
+  {
+   "player": "Jason Myers",
+   "pos": "K",
+   "nfl": "SEA",
+   "owner": "",
+   "pts": 18.7
   },
   {
    "player": "Drake Maye",
@@ -1687,17 +1709,17 @@
    "pts": 18.1
   },
   {
-   "player": "Eddy Pineiro",
-   "pos": "K",
-   "nfl": "SF",
-   "owner": "Zach",
-   "pts": 17.5
-  },
-  {
    "player": "Keenan Allen",
    "pos": "WR",
    "nfl": "SF",
    "owner": "Johnny",
+   "pts": 17.4
+  },
+  {
+   "player": "Eddy Pineiro",
+   "pos": "K",
+   "nfl": "SF",
+   "owner": "Zach",
    "pts": 17.4
   },
   {
@@ -1715,17 +1737,17 @@
    "pts": 17.1
   },
   {
-   "player": "49ers",
-   "pos": "DEF",
-   "nfl": "SF",
-   "owner": "Johnny",
-   "pts": 15.9
-  },
-  {
    "player": "Behren Morton",
    "pos": "QB",
    "nfl": "NE",
    "owner": "",
+   "pts": 15.9
+  },
+  {
+   "player": "49ers",
+   "pos": "DEF",
+   "nfl": "SF",
+   "owner": "Johnny",
    "pts": 15.9
   },
   {
@@ -1736,13 +1758,6 @@
    "pts": 15.8
   },
   {
-   "player": "Emanuel Wilson",
-   "pos": "RB",
-   "nfl": "SEA",
-   "owner": "Johnny",
-   "pts": 15.6
-  },
-  {
    "player": "Drew Lock",
    "pos": "QB",
    "nfl": "SEA",
@@ -1750,17 +1765,24 @@
    "pts": 15.6
   },
   {
-   "player": "Jaylen Waddle",
-   "pos": "WR",
-   "nfl": "DEN",
-   "owner": "Ryan",
-   "pts": 15.6
-  },
-  {
    "player": "Samaje Perine",
    "pos": "RB",
    "nfl": "CIN",
    "owner": "Jordan",
+   "pts": 15.6
+  },
+  {
+   "player": "Emanuel Wilson",
+   "pos": "RB",
+   "nfl": "SEA",
+   "owner": "Johnny",
+   "pts": 15.6
+  },
+  {
+   "player": "Jaylen Waddle",
+   "pos": "WR",
+   "nfl": "DEN",
+   "owner": "Ryan",
    "pts": 15.6
   },
   {
@@ -1778,17 +1800,17 @@
    "pts": 15.3
   },
   {
-   "player": "Will Reichard",
-   "pos": "K",
-   "nfl": "MIN",
-   "owner": "Johnny",
-   "pts": 15.2
-  },
-  {
    "player": "Bills",
    "pos": "DEF",
    "nfl": "BUF",
    "owner": "Ryan",
+   "pts": 15.2
+  },
+  {
+   "player": "Will Reichard",
+   "pos": "K",
+   "nfl": "MIN",
+   "owner": "Johnny",
    "pts": 15.2
   },
   {
@@ -1799,17 +1821,17 @@
    "pts": 15.1
   },
   {
-   "player": "Bears",
-   "pos": "DEF",
-   "nfl": "CHI",
-   "owner": "Matt",
-   "pts": 14.8
-  },
-  {
    "player": "Colston Loveland",
    "pos": "TE",
    "nfl": "CHI",
    "owner": "Ryan",
+   "pts": 14.7
+  },
+  {
+   "player": "Bears",
+   "pos": "DEF",
+   "nfl": "CHI",
+   "owner": "Matt",
    "pts": 14.7
   },
   {
@@ -1827,18 +1849,25 @@
    "pts": 14.6
   },
   {
+   "player": "Jalen Coker",
+   "pos": "WR",
+   "nfl": "CAR",
+   "owner": "Matt",
+   "pts": 14.6
+  },
+  {
    "player": "Jaxson Dart",
    "pos": "QB",
    "nfl": "NYG",
    "owner": "Jordan",
-   "pts": 14.6
+   "pts": 14.5
   },
   {
    "player": "Aaron Jones",
    "pos": "RB",
    "nfl": "MIN",
    "owner": "Johnny",
-   "pts": 14.4
+   "pts": 14.5
   },
   {
    "player": "J.J. McCarthy",
@@ -1848,20 +1877,6 @@
    "pts": 14.4
   },
   {
-   "player": "Dalton Kincaid",
-   "pos": "TE",
-   "nfl": "BUF",
-   "owner": "Qasim",
-   "pts": 14.1
-  },
-  {
-   "player": "Jalen Coker",
-   "pos": "WR",
-   "nfl": "CAR",
-   "owner": "Matt",
-   "pts": 14.1
-  },
-  {
    "player": "Bengals",
    "pos": "DEF",
    "nfl": "CIN",
@@ -1869,18 +1884,18 @@
    "pts": 14.1
   },
   {
+   "player": "Dalton Kincaid",
+   "pos": "TE",
+   "nfl": "BUF",
+   "owner": "Qasim",
+   "pts": 14.1
+  },
+  {
    "player": "Jadarian Price",
    "pos": "RB",
    "nfl": "SEA",
    "owner": "Matt",
-   "pts": 14.0
-  },
-  {
-   "player": "J.K. Dobbins",
-   "pos": "RB",
-   "nfl": "JAX",
-   "owner": "Max",
-   "pts": 14.0
+   "pts": 14.1
   },
   {
    "player": "Chiefs",
@@ -1890,38 +1905,38 @@
    "pts": 14.0
   },
   {
-   "player": "Mike Evans",
-   "pos": "WR",
-   "nfl": "SF",
-   "owner": "Russ",
-   "pts": 14.0
-  },
-  {
    "player": "Jameis Winston",
    "pos": "QB",
    "nfl": "NYG",
    "owner": "",
-   "pts": 13.9
+   "pts": 14.0
   },
   {
-   "player": "Lions",
-   "pos": "DEF",
-   "nfl": "DET",
-   "owner": "",
-   "pts": 13.6
-  },
-  {
-   "player": "Sam LaPorta",
-   "pos": "TE",
-   "nfl": "DET",
+   "player": "J.K. Dobbins",
+   "pos": "RB",
+   "nfl": "JAX",
    "owner": "Max",
-   "pts": 13.5
+   "pts": 13.8
   },
   {
    "player": "Brenton Strange",
    "pos": "TE",
    "nfl": "JAX",
    "owner": "",
+   "pts": 13.5
+  },
+  {
+   "player": "Lions",
+   "pos": "DEF",
+   "nfl": "DET",
+   "owner": "",
+   "pts": 13.5
+  },
+  {
+   "player": "Sam LaPorta",
+   "pos": "TE",
+   "nfl": "DET",
+   "owner": "Max",
    "pts": 13.5
   },
   {
@@ -1939,24 +1954,24 @@
    "pts": 13.0
   },
   {
-   "player": "Carson Wentz",
-   "pos": "QB",
-   "nfl": "MIN",
-   "owner": "",
-   "pts": 12.9
-  },
-  {
-   "player": "Deebo Samuel Sr.",
-   "pos": "WR",
-   "nfl": "SF",
-   "owner": "Jordan",
-   "pts": 12.9
-  },
-  {
    "player": "Jaylen Warren",
    "pos": "RB",
    "nfl": "PIT",
    "owner": "Max",
+   "pts": 12.9
+  },
+  {
+   "player": "Mike Evans",
+   "pos": "WR",
+   "nfl": "SF",
+   "owner": "Russ",
+   "pts": 12.9
+  },
+  {
+   "player": "Carson Wentz",
+   "pos": "QB",
+   "nfl": "MIN",
+   "owner": "",
    "pts": 12.9
   },
   {
@@ -1981,13 +1996,6 @@
    "pts": 12.7
   },
   {
-   "player": "Quinn Ewers",
-   "pos": "QB",
-   "nfl": "JAX",
-   "owner": "",
-   "pts": 12.6
-  },
-  {
    "player": "Emmett Johnson",
    "pos": "RB",
    "nfl": "KC",
@@ -1995,9 +2003,9 @@
    "pts": 12.6
   },
   {
-   "player": "Kalif Raymond",
-   "pos": "WR",
-   "nfl": "CHI",
+   "player": "Quinn Ewers",
+   "pos": "QB",
+   "nfl": "JAX",
    "owner": "",
    "pts": 12.6
   },
@@ -2023,6 +2031,13 @@
    "pts": 12.3
   },
   {
+   "player": "Kalif Raymond",
+   "pos": "WR",
+   "nfl": "CHI",
+   "owner": "",
+   "pts": 12.3
+  },
+  {
    "player": "T.J. Hockenson",
    "pos": "TE",
    "nfl": "MIN",
@@ -2044,10 +2059,24 @@
    "pts": 11.9
   },
   {
+   "player": "Demarcus Robinson",
+   "pos": "WR",
+   "nfl": "SF",
+   "owner": "",
+   "pts": 11.8
+  },
+  {
    "player": "Panthers",
    "pos": "DEF",
    "nfl": "CAR",
    "owner": "",
+   "pts": 11.8
+  },
+  {
+   "player": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "nfl": "SF",
+   "owner": "Jordan",
    "pts": 11.8
   },
   {
@@ -2058,39 +2087,11 @@
    "pts": 11.7
   },
   {
-   "player": "Cooper Kupp",
-   "pos": "WR",
-   "nfl": "SEA",
-   "owner": "Russ",
-   "pts": 11.7
-  },
-  {
    "player": "Chris Boswell",
    "pos": "K",
    "nfl": "PIT",
    "owner": "",
    "pts": 11.6
-  },
-  {
-   "player": "Jordan Mason",
-   "pos": "RB",
-   "nfl": "MIN",
-   "owner": "Mike",
-   "pts": 11.4
-  },
-  {
-   "player": "DK Metcalf",
-   "pos": "WR",
-   "nfl": "PIT",
-   "owner": "Qasim",
-   "pts": 11.4
-  },
-  {
-   "player": "Josh Cameron",
-   "pos": "WR",
-   "nfl": "JAX",
-   "owner": "",
-   "pts": 11.4
   },
   {
    "player": "Kaelon Black",
@@ -2100,6 +2101,13 @@
    "pts": 11.4
   },
   {
+   "player": "Tommy DeVito",
+   "pos": "QB",
+   "nfl": "NE",
+   "owner": "",
+   "pts": 11.3
+  },
+  {
    "player": "Courtland Sutton",
    "pos": "WR",
    "nfl": "DEN",
@@ -2107,11 +2115,25 @@
    "pts": 11.3
   },
   {
-   "player": "Tommy DeVito",
-   "pos": "QB",
-   "nfl": "NE",
+   "player": "Josh Cameron",
+   "pos": "WR",
+   "nfl": "JAX",
    "owner": "",
-   "pts": 11.3
+   "pts": 11.2
+  },
+  {
+   "player": "Cooper Kupp",
+   "pos": "WR",
+   "nfl": "SEA",
+   "owner": "Russ",
+   "pts": 11.2
+  },
+  {
+   "player": "Jordan Mason",
+   "pos": "RB",
+   "nfl": "MIN",
+   "owner": "Mike",
+   "pts": 11.1
   },
   {
    "player": "Isiah Pacheco",
@@ -2121,10 +2143,10 @@
    "pts": 11.1
   },
   {
-   "player": "Demarcus Robinson",
+   "player": "DK Metcalf",
    "pos": "WR",
-   "nfl": "SF",
-   "owner": "",
+   "nfl": "PIT",
+   "owner": "Qasim",
    "pts": 10.9
   },
   {
@@ -2149,13 +2171,6 @@
    "pts": 10.5
   },
   {
-   "player": "Xavier Worthy",
-   "pos": "WR",
-   "nfl": "KC",
-   "owner": "Ryan",
-   "pts": 10.1
-  },
-  {
    "player": "Ty Johnson",
    "pos": "RB",
    "nfl": "BUF",
@@ -2177,10 +2192,17 @@
    "pts": 9.9
   },
   {
-   "player": "Steelers",
-   "pos": "DEF",
-   "nfl": "PIT",
+   "player": "Rashid Shaheed",
+   "pos": "WR",
+   "nfl": "SEA",
    "owner": "",
+   "pts": 9.8
+  },
+  {
+   "player": "Xavier Worthy",
+   "pos": "WR",
+   "nfl": "KC",
+   "owner": "Ryan",
    "pts": 9.8
   },
   {
@@ -2191,11 +2213,11 @@
    "pts": 9.8
   },
   {
-   "player": "Rashid Shaheed",
-   "pos": "WR",
-   "nfl": "SEA",
+   "player": "Steelers",
+   "pos": "DEF",
+   "nfl": "PIT",
    "owner": "",
-   "pts": 9.8
+   "pts": 9.7
   },
   {
    "player": "Evan Engram",
@@ -2247,11 +2269,11 @@
    "pts": 8.8
   },
   {
-   "player": "Sam Roush",
-   "pos": "TE",
-   "nfl": "CHI",
+   "player": "Giants",
+   "pos": "DEF",
+   "nfl": "NYG",
    "owner": "",
-   "pts": 8.7
+   "pts": 8.6
   },
   {
    "player": "Andrei Iosivas",
@@ -2261,18 +2283,25 @@
    "pts": 8.6
   },
   {
-   "player": "Giants",
-   "pos": "DEF",
-   "nfl": "NYG",
-   "owner": "",
-   "pts": 8.6
-  },
-  {
    "player": "Salvon Ahmed",
    "pos": "RB",
    "nfl": "CHI",
    "owner": "",
    "pts": 8.6
+  },
+  {
+   "player": "Sam Roush",
+   "pos": "TE",
+   "nfl": "CHI",
+   "owner": "",
+   "pts": 8.6
+  },
+  {
+   "player": "Cyrus Allen",
+   "pos": "WR",
+   "nfl": "KC",
+   "owner": "Zach",
+   "pts": 8.5
   },
   {
    "player": "Patriots",
@@ -2289,23 +2318,16 @@
    "pts": 8.5
   },
   {
-   "player": "Darren Waller",
-   "pos": "TE",
-   "nfl": "CAR",
-   "owner": "",
-   "pts": 8.4
-  },
-  {
-   "player": "Cyrus Allen",
-   "pos": "WR",
-   "nfl": "KC",
-   "owner": "Zach",
-   "pts": 8.3
-  },
-  {
    "player": "Mack Hollins",
    "pos": "WR",
    "nfl": "NE",
+   "owner": "",
+   "pts": 8.3
+  },
+  {
+   "player": "Noah Gray",
+   "pos": "TE",
+   "nfl": "KC",
    "owner": "",
    "pts": 8.3
   },
@@ -2315,6 +2337,20 @@
    "nfl": "CHI",
    "owner": "",
    "pts": 8.3
+  },
+  {
+   "player": "Germie Bernard",
+   "pos": "WR",
+   "nfl": "PIT",
+   "owner": "Matt",
+   "pts": 8.3
+  },
+  {
+   "player": "Darren Waller",
+   "pos": "TE",
+   "nfl": "CAR",
+   "owner": "",
+   "pts": 8.2
   },
   {
    "player": "Jack Endries",
@@ -2338,21 +2374,14 @@
    "pts": 8.2
   },
   {
-   "player": "Noah Gray",
+   "player": "Adam Trautman",
    "pos": "TE",
-   "nfl": "KC",
+   "nfl": "DEN",
    "owner": "",
-   "pts": 8.2
-  },
-  {
-   "player": "Rico Dowdle",
-   "pos": "RB",
-   "nfl": "PIT",
-   "owner": "Qasim",
    "pts": 8.0
   },
   {
-   "player": "Adam Trautman",
+   "player": "Nate Adkins",
    "pos": "TE",
    "nfl": "DEN",
    "owner": "",
@@ -2366,17 +2395,10 @@
    "pts": 8.0
   },
   {
-   "player": "Germie Bernard",
-   "pos": "WR",
+   "player": "Rico Dowdle",
+   "pos": "RB",
    "nfl": "PIT",
-   "owner": "Matt",
-   "pts": 8.0
-  },
-  {
-   "player": "Nate Adkins",
-   "pos": "TE",
-   "nfl": "DEN",
-   "owner": "",
+   "owner": "Qasim",
    "pts": 8.0
   },
   {
@@ -2394,25 +2416,32 @@
    "pts": 7.9
   },
   {
+   "player": "Tanner Koziol",
+   "pos": "TE",
+   "nfl": "JAX",
+   "owner": "",
+   "pts": 7.8
+  },
+  {
+   "player": "DeMario Douglas",
+   "pos": "WR",
+   "nfl": "NE",
+   "owner": "",
+   "pts": 7.8
+  },
+  {
+   "player": "Marvin Mims Jr.",
+   "pos": "WR",
+   "nfl": "DEN",
+   "owner": "",
+   "pts": 7.8
+  },
+  {
    "player": "Hunter Henry",
    "pos": "TE",
    "nfl": "NE",
    "owner": "Mike",
    "pts": 7.7
-  },
-  {
-   "player": "Romeo Doubs",
-   "pos": "WR",
-   "nfl": "NE",
-   "owner": "",
-   "pts": 7.6
-  },
-  {
-   "player": "Tanner Koziol",
-   "pos": "TE",
-   "nfl": "JAX",
-   "owner": "",
-   "pts": 7.6
   },
   {
    "player": "Tory Horton",
@@ -2422,23 +2451,37 @@
    "pts": 7.6
   },
   {
-   "player": "DeMario Douglas",
+   "player": "Romeo Doubs",
    "pos": "WR",
    "nfl": "NE",
    "owner": "",
-   "pts": 7.6
+   "pts": 7.4
   },
   {
    "player": "Josh Palmer",
    "pos": "WR",
    "nfl": "BUF",
    "owner": "",
-   "pts": 7.5
+   "pts": 7.4
   },
   {
    "player": "Dohnte Meyers",
    "pos": "WR",
    "nfl": "CIN",
+   "owner": "",
+   "pts": 7.4
+  },
+  {
+   "player": "Zavion Thomas",
+   "pos": "WR",
+   "nfl": "CHI",
+   "owner": "",
+   "pts": 7.4
+  },
+  {
+   "player": "Mitchell Evans",
+   "pos": "TE",
+   "nfl": "CAR",
    "owner": "",
    "pts": 7.4
   },
@@ -2457,25 +2500,11 @@
    "pts": 7.2
   },
   {
-   "player": "Mitchell Evans",
-   "pos": "TE",
+   "player": "John Metchie III",
+   "pos": "WR",
    "nfl": "CAR",
    "owner": "",
    "pts": 7.2
-  },
-  {
-   "player": "Zavion Thomas",
-   "pos": "WR",
-   "nfl": "CHI",
-   "owner": "",
-   "pts": 7.2
-  },
-  {
-   "player": "Eli Raridon",
-   "pos": "TE",
-   "nfl": "NE",
-   "owner": "",
-   "pts": 7.1
   },
   {
    "player": "Pat Freiermuth",
@@ -2485,11 +2514,11 @@
    "pts": 7.1
   },
   {
-   "player": "Ameer Abdullah",
-   "pos": "RB",
-   "nfl": "JAX",
+   "player": "Eli Raridon",
+   "pos": "TE",
+   "nfl": "NE",
    "owner": "",
-   "pts": 7.0
+   "pts": 7.1
   },
   {
    "player": "Brock Wright",
@@ -2499,9 +2528,9 @@
    "pts": 7.0
   },
   {
-   "player": "Marvin Mims Jr.",
-   "pos": "WR",
-   "nfl": "DEN",
+   "player": "Ameer Abdullah",
+   "pos": "RB",
+   "nfl": "JAX",
    "owner": "",
    "pts": 7.0
   },
@@ -2513,11 +2542,18 @@
    "pts": 6.9
   },
   {
+   "player": "Eric Saubert",
+   "pos": "TE",
+   "nfl": "SEA",
+   "owner": "",
+   "pts": 6.9
+  },
+  {
    "player": "Joe Mixon",
    "pos": "RB",
    "nfl": "SEA",
    "owner": "",
-   "pts": 6.9
+   "pts": 6.8
   },
   {
    "player": "Luke Farrell",
@@ -2531,14 +2567,7 @@
    "pos": "TE",
    "nfl": "BUF",
    "owner": "",
-   "pts": 6.7
-  },
-  {
-   "player": "Eric Saubert",
-   "pos": "TE",
-   "nfl": "SEA",
-   "owner": "",
-   "pts": 6.7
+   "pts": 6.8
   },
   {
    "player": "Jake Browning",
@@ -2548,23 +2577,16 @@
    "pts": 6.7
   },
   {
-   "player": "John Metchie III",
-   "pos": "WR",
-   "nfl": "CAR",
-   "owner": "",
-   "pts": 6.6
-  },
-  {
    "player": "Tyler Conklin",
    "pos": "TE",
    "nfl": "DET",
    "owner": "",
-   "pts": 6.6
+   "pts": 6.7
   },
   {
-   "player": "Quintin Morris",
-   "pos": "TE",
-   "nfl": "JAX",
+   "player": "Brandin Cooks",
+   "pos": "WR",
+   "nfl": "SF",
    "owner": "",
    "pts": 6.5
   },
@@ -2572,6 +2594,13 @@
    "player": "Darnell Washington",
    "pos": "TE",
    "nfl": "PIT",
+   "owner": "",
+   "pts": 6.5
+  },
+  {
+   "player": "Quintin Morris",
+   "pos": "TE",
+   "nfl": "JAX",
    "owner": "",
    "pts": 6.5
   },
@@ -2597,11 +2626,11 @@
    "pts": 6.2
   },
   {
-   "player": "Brandin Cooks",
+   "player": "Colbie Young",
    "pos": "WR",
-   "nfl": "SF",
+   "nfl": "CIN",
    "owner": "",
-   "pts": 6.1
+   "pts": 6.2
   },
   {
    "player": "Cam Grandy",
@@ -2611,18 +2640,25 @@
    "pts": 5.9
   },
   {
+   "player": "Josh Oliver",
+   "pos": "TE",
+   "nfl": "MIN",
+   "owner": "",
+   "pts": 5.8
+  },
+  {
+   "player": "Myles Price",
+   "pos": "WR",
+   "nfl": "MIN",
+   "owner": "",
+   "pts": 5.7
+  },
+  {
    "player": "Ben Yurosek",
    "pos": "TE",
    "nfl": "MIN",
    "owner": "",
-   "pts": 5.9
-  },
-  {
-   "player": "Colbie Young",
-   "pos": "WR",
-   "nfl": "CIN",
-   "owner": "",
-   "pts": 5.8
+   "pts": 5.7
   },
   {
    "player": "Brayden Willis",
@@ -2630,13 +2666,6 @@
    "nfl": "SF",
    "owner": "",
    "pts": 5.7
-  },
-  {
-   "player": "Myles Price",
-   "pos": "WR",
-   "nfl": "MIN",
-   "owner": "",
-   "pts": 5.6
   },
   {
    "player": "Tyrell Shavers",
@@ -2653,6 +2682,13 @@
    "pts": 5.5
   },
   {
+   "player": "Tyler Badie",
+   "pos": "RB",
+   "nfl": "DEN",
+   "owner": "",
+   "pts": 5.5
+  },
+  {
    "player": "Dillon Gabriel",
    "pos": "QB",
    "nfl": "CLE",
@@ -2660,30 +2696,9 @@
    "pts": 5.4
   },
   {
-   "player": "Tyler Badie",
-   "pos": "RB",
-   "nfl": "DEN",
-   "owner": "",
-   "pts": 5.3
-  },
-  {
    "player": "Ja'Tavion Sanders",
    "pos": "TE",
    "nfl": "CAR",
-   "owner": "",
-   "pts": 5.3
-  },
-  {
-   "player": "Xavier Legette",
-   "pos": "WR",
-   "nfl": "CAR",
-   "owner": "",
-   "pts": 5.3
-  },
-  {
-   "player": "Tai Felton",
-   "pos": "WR",
-   "nfl": "MIN",
    "owner": "",
    "pts": 5.3
   },
@@ -2702,16 +2717,16 @@
    "pts": 5.2
   },
   {
-   "player": "LeQuint Allen Jr.",
-   "pos": "RB",
-   "nfl": "JAX",
-   "owner": "",
-   "pts": 5.1
-  },
-  {
    "player": "Cedrick Wilson Jr.",
    "pos": "WR",
    "nfl": "DET",
+   "owner": "",
+   "pts": 5.2
+  },
+  {
+   "player": "Xavier Legette",
+   "pos": "WR",
+   "nfl": "CAR",
    "owner": "",
    "pts": 5.1
   },
@@ -2723,6 +2738,20 @@
    "pts": 5.1
   },
   {
+   "player": "LeQuint Allen Jr.",
+   "pos": "RB",
+   "nfl": "JAX",
+   "owner": "",
+   "pts": 5.1
+  },
+  {
+   "player": "Corey Kiner",
+   "pos": "RB",
+   "nfl": "NE",
+   "owner": "Russ",
+   "pts": 5.0
+  },
+  {
    "player": "Devin Singletary",
    "pos": "RB",
    "nfl": "NYG",
@@ -2730,10 +2759,24 @@
    "pts": 5.0
   },
   {
-   "player": "Corey Kiner",
+   "player": "Tai Felton",
+   "pos": "WR",
+   "nfl": "MIN",
+   "owner": "",
+   "pts": 5.0
+  },
+  {
+   "player": "TreVeyon Henderson",
    "pos": "RB",
    "nfl": "NE",
-   "owner": "Russ",
+   "owner": "Mike",
+   "pts": 4.9
+  },
+  {
+   "player": "Shedeur Sanders",
+   "pos": "QB",
+   "nfl": "CLE",
+   "owner": "Ryan",
    "pts": 4.9
   },
   {
@@ -2741,33 +2784,19 @@
    "pos": "TE",
    "nfl": "NYG",
    "owner": "",
-   "pts": 4.9
-  },
-  {
-   "player": "TreVeyon Henderson",
-   "pos": "RB",
-   "nfl": "NE",
-   "owner": "Mike",
    "pts": 4.8
   },
   {
-   "player": "Shedeur Sanders",
-   "pos": "QB",
-   "nfl": "CLE",
-   "owner": "Ryan",
+   "player": "Jordan James",
+   "pos": "RB",
+   "nfl": "SF",
+   "owner": "",
    "pts": 4.8
   },
   {
    "player": "Devin Culp",
    "pos": "TE",
    "nfl": "MIN",
-   "owner": "",
-   "pts": 4.7
-  },
-  {
-   "player": "Jordan James",
-   "pos": "RB",
-   "nfl": "SF",
    "owner": "",
    "pts": 4.6
   },
@@ -2783,19 +2812,12 @@
    "pos": "TE",
    "nfl": "NYG",
    "owner": "",
-   "pts": 4.3
+   "pts": 4.2
   },
   {
    "player": "Trevor Etienne",
    "pos": "RB",
    "nfl": "CAR",
-   "owner": "",
-   "pts": 4.3
-  },
-  {
-   "player": "Robert Tonyan",
-   "pos": "TE",
-   "nfl": "PIT",
    "owner": "",
    "pts": 4.2
   },
@@ -2803,6 +2825,13 @@
    "player": "Jaydn Ott",
    "pos": "RB",
    "nfl": "KC",
+   "owner": "",
+   "pts": 4.2
+  },
+  {
+   "player": "Robert Tonyan",
+   "pos": "TE",
+   "nfl": "PIT",
    "owner": "",
    "pts": 4.2
   },
@@ -2821,16 +2850,16 @@
    "pts": 3.9
   },
   {
-   "player": "DeeJay Dallas",
-   "pos": "RB",
-   "nfl": "MIN",
+   "player": "Andre Szmyt",
+   "pos": "K",
+   "nfl": "CLE",
    "owner": "",
    "pts": 3.8
   },
   {
-   "player": "Andre Szmyt",
-   "pos": "K",
-   "nfl": "CLE",
+   "player": "Anthony Tyus III",
+   "pos": "RB",
+   "nfl": "CAR",
    "owner": "",
    "pts": 3.8
   },
@@ -2839,7 +2868,28 @@
    "pos": "QB",
    "nfl": "WAS",
    "owner": "",
+   "pts": 3.8
+  },
+  {
+   "player": "DeeJay Dallas",
+   "pos": "RB",
+   "nfl": "MIN",
+   "owner": "",
+   "pts": 3.8
+  },
+  {
+   "player": "Zavier Scott",
+   "pos": "RB",
+   "nfl": "CHI",
+   "owner": "",
    "pts": 3.7
+  },
+  {
+   "player": "Tanner Arkin",
+   "pos": "TE",
+   "nfl": "NE",
+   "owner": "",
+   "pts": 3.6
   },
   {
    "player": "Quinshon Judkins",
@@ -2849,13 +2899,6 @@
    "pts": 3.6
   },
   {
-   "player": "Tanner Arkin",
-   "pos": "TE",
-   "nfl": "NE",
-   "owner": "",
-   "pts": 3.5
-  },
-  {
    "player": "Cameron Latu",
    "pos": "TE",
    "nfl": "NE",
@@ -2863,17 +2906,17 @@
    "pts": 3.5
   },
   {
-   "player": "Harold Fannin Jr.",
-   "pos": "TE",
-   "nfl": "CLE",
-   "owner": "Jordan",
-   "pts": 3.2
-  },
-  {
    "player": "Lan Larison",
    "pos": "RB",
    "nfl": "NE",
    "owner": "",
+   "pts": 3.2
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "pos": "TE",
+   "nfl": "CLE",
+   "owner": "Jordan",
    "pts": 3.2
   },
   {
@@ -2888,26 +2931,26 @@
    "pos": "RB",
    "nfl": "CLE",
    "owner": "Ben",
-   "pts": 3.0
+   "pts": 3.1
   },
   {
    "player": "Jacory Croskey-Merritt",
    "pos": "RB",
    "nfl": "WAS",
    "owner": "Matt",
-   "pts": 3.0
-  },
-  {
-   "player": "Lew Nichols III",
-   "pos": "RB",
-   "nfl": "PIT",
-   "owner": "",
    "pts": 2.9
   },
   {
    "player": "Patrick Ricard",
    "pos": "RB",
    "nfl": "NYG",
+   "owner": "",
+   "pts": 2.9
+  },
+  {
+   "player": "Lew Nichols III",
+   "pos": "RB",
+   "nfl": "PIT",
    "owner": "",
    "pts": 2.9
   },
@@ -2923,7 +2966,7 @@
    "pos": "K",
    "nfl": "WAS",
    "owner": "",
-   "pts": 2.7
+   "pts": 2.6
   },
   {
    "player": "Commanders",
@@ -2940,13 +2983,6 @@
    "pts": 2.0
   },
   {
-   "player": "Chig Okonkwo",
-   "pos": "TE",
-   "nfl": "WAS",
-   "owner": "Ben",
-   "pts": 1.8
-  },
-  {
    "player": "Matthew Stafford",
    "pos": "QB",
    "nfl": "LA",
@@ -2954,11 +2990,18 @@
    "pts": 1.8
   },
   {
+   "player": "Chig Okonkwo",
+   "pos": "TE",
+   "nfl": "WAS",
+   "owner": "Ben",
+   "pts": 1.8
+  },
+  {
    "player": "Blake Corum",
    "pos": "RB",
    "nfl": "LA",
    "owner": "Zach",
-   "pts": 1.6
+   "pts": 1.7
   },
   {
    "player": "Rachaad White",
@@ -2996,9 +3039,9 @@
    "pts": 1.3
   },
   {
-   "player": "Zaire Mitchell-Paden",
-   "pos": "TE",
-   "nfl": "CLE",
+   "player": "Brandon McManus",
+   "pos": "K",
+   "nfl": "LA",
    "owner": "",
    "pts": 1.2
   },
@@ -3010,9 +3053,9 @@
    "pts": 1.2
   },
   {
-   "player": "Brandon McManus",
-   "pos": "K",
-   "nfl": "LA",
+   "player": "Zaire Mitchell-Paden",
+   "pos": "TE",
+   "nfl": "CLE",
    "owner": "",
    "pts": 1.2
   },
@@ -3024,17 +3067,17 @@
    "pts": 1.1
   },
   {
-   "player": "Rams",
-   "pos": "DEF",
-   "nfl": "LA",
-   "owner": "Matt",
-   "pts": 1.0
-  },
-  {
    "player": "Colson Yankoff",
    "pos": "TE",
    "nfl": "WAS",
    "owner": "",
+   "pts": 1.0
+  },
+  {
+   "player": "Rams",
+   "pos": "DEF",
+   "nfl": "LA",
+   "owner": "Matt",
    "pts": 1.0
   },
   {
@@ -3066,8 +3109,8 @@
    "pts": 0.5
   },
   {
-   "player": "Ronnie Rivers",
-   "pos": "RB",
+   "player": "Jack Stoll",
+   "pos": "TE",
    "nfl": "LA",
    "owner": "",
    "pts": 0.4
@@ -3080,13 +3123,6 @@
    "pts": 0.4
   },
   {
-   "player": "Jack Stoll",
-   "pos": "TE",
-   "nfl": "LA",
-   "owner": "",
-   "pts": 0.4
-  },
-  {
    "player": "C.J. Stroud",
    "pos": "QB",
    "nfl": "HOU",
@@ -3094,11 +3130,11 @@
    "pts": 0.4
   },
   {
-   "player": "Josh Jacobs",
+   "player": "Ronnie Rivers",
    "pos": "RB",
-   "nfl": "GB",
-   "owner": "Qasim",
-   "pts": 0.3
+   "nfl": "LA",
+   "owner": "",
+   "pts": 0.4
   },
   {
    "player": "Tyrod Taylor",
@@ -3115,10 +3151,17 @@
    "pts": 0.3
   },
   {
-   "player": "Woody Marks",
-   "pos": "RB",
+   "player": "Tucker Kraft",
+   "pos": "TE",
+   "nfl": "GB",
+   "owner": "Johnny",
+   "pts": 0.2
+  },
+  {
+   "player": "Ka'imi Fairbairn",
+   "pos": "K",
    "nfl": "HOU",
-   "owner": "Zach",
+   "owner": "Max",
    "pts": 0.2
   },
   {
@@ -3134,27 +3177,6 @@
    "nfl": "GB",
    "owner": "",
    "pts": 0.2
-  },
-  {
-   "player": "Ka'imi Fairbairn",
-   "pos": "K",
-   "nfl": "HOU",
-   "owner": "Max",
-   "pts": 0.2
-  },
-  {
-   "player": "Tucker Kraft",
-   "pos": "TE",
-   "nfl": "GB",
-   "owner": "Johnny",
-   "pts": 0.2
-  },
-  {
-   "player": "Brevin Jordan",
-   "pos": "TE",
-   "nfl": "HOU",
-   "owner": "",
-   "pts": 0.1
   }
  ],
  "slots": {
@@ -3174,9 +3196,9 @@
   ]
  },
  "as_of": {
-  "rosters": "2026-12-31T20:16+00:00",
-  "optimal": "2026-12-31T20:16+00:00",
-  "sim": "2026-12-31T14:58+00:00"
+  "rosters": "2026-12-31T21:46+00:00",
+  "optimal": "2026-12-31T21:50+00:00",
+  "sim": "2026-12-31T21:45+00:00"
  },
  "notes": [
   "Each playoff team keeps any of its own players, then drafts just enough to fill its 10 starters, in seed order, no snake (config/league.yaml).",

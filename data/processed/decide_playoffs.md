@@ -5,8 +5,8 @@ Likely seeds: 1. Jordan, 2. Zach, 3. Johnny, 4. Russ (simulator's most likely to
 | Team | Title | 2nd | Expected playoff payout | Lineup expected points |
 |---|---|---|---|---|
 | Jordan | 42% | 25% | $109 | 256 |
-| Zach | 23% | 25% | $71 | 231 |
-| Johnny | 18% | 26% | $63 | 224 |
+| Zach | 23% | 25% | $71 | 233 |
+| Johnny | 19% | 25% | $62 | 224 |
 | Russ | 16% | 25% | $57 | 224 |
 
 ## Your playoff lineup if the seeds hold
@@ -21,10 +21,10 @@ Likely seeds: 1. Jordan, 2. Zach, 3. Johnny, 4. Russ (simulator's most likely to
 | DJ Moore | WR | BUF | draft | 2.1 | 21 |
 | George Kittle | TE | SF | keep | 2.0 | 17 |
 | Cam Little | K | JAX | draft | 2.1 | 22 |
-| Jaguars | DEF | JAX | draft | 2.1 | 16 |
+| Bills | DEF | BUF | draft | 2.1 | 15 |
 | Chuba Hubbard | RB | CAR | keep | 1.7 | 25 |
 
-Your players by playoff value (whose NFL teams go deep): Jahmyr Gibbs 38, Patrick Mahomes 29, Ja'Marr Chase 28, Chuba Hubbard 25, Parker Washington 24, George Kittle 17, Samaje Perine 16, Jaxson Dart 15, Deebo Samuel Sr. 13, Sione Vaki 8, Harold Fannin Jr. 3, Chris Brazzell II 3.
+Your players by playoff value (whose NFL teams go deep): Jahmyr Gibbs 38, Patrick Mahomes 29, Ja'Marr Chase 28, Chuba Hubbard 25, Parker Washington 24, George Kittle 17, Samaje Perine 16, Jaxson Dart 15, Deebo Samuel Sr. 12, Sione Vaki 8, Harold Fannin Jr. 3, Chris Brazzell II 3.
 
 ## Who is worth adding before the end of the regular season
 

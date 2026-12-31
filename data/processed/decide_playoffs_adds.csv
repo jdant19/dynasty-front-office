@@ -1,49 +1,49 @@
 player,pos,nfl,owner,on_playoff_rival,playoff_value,p_nfl_playoffs,exp_games,title_change,payout_change
-Jason Myers,K,SEA,free agent,False,18.7,0.98,2.01,0.004,0.2
+Jason Myers,K,SEA,free agent,False,18.7,0.98,2.01,0.01,0.3
 Kyle Allen,QB,BUF,free agent,False,26.7,1.0,2.06,0.0,0.0
 Sam Darnold,QB,SEA,free agent,False,26.2,0.98,2.01,0.0,0.0
 Case Keenum,QB,CHI,free agent,False,26.7,1.0,2.05,0.0,0.0
 Jarrett Stidham,QB,DEN,free agent,False,26.1,1.0,2.01,0.0,0.0
+Joe Flacco,QB,CIN,free agent,False,25.7,1.0,1.98,0.0,0.0
 Joshua Dobbs,QB,DET,free agent,False,25.3,1.0,1.95,0.0,0.0
-Justin Fields,QB,KC,free agent,False,24.4,1.0,1.88,0.0,0.0
 Jalen Milroe,QB,SEA,free agent,False,26.1,0.98,2.01,0.0,0.0
-Max Brosmer,QB,MIN,free agent,False,20.9,0.93,1.61,0.0,0.0
-Cairo Santos,K,CHI,free agent,False,18.6,1.0,2.05,0.0,0.0
+Justin Fields,QB,KC,free agent,False,24.3,1.0,1.88,0.0,0.0
 Wil Lutz,K,DEN,free agent,False,18.3,1.0,2.01,0.0,0.0
 Jake Bates,K,DET,free agent,False,18.1,1.0,1.95,0.0,0.0
 Justin Tucker,K,KC,free agent,False,17.3,1.0,1.88,0.0,0.0
-Jaguars,DEF,JAX,free agent,False,15.8,1.0,2.14,0.0,0.0
 Bengals,DEF,CIN,free agent,False,14.1,1.0,1.98,0.0,0.0
-Lions,DEF,DET,free agent,False,13.6,1.0,1.95,0.0,0.0
+Jaguars,DEF,JAX,free agent,False,15.8,1.0,2.14,0.0,0.0
+Lions,DEF,DET,free agent,False,13.5,1.0,1.95,0.0,0.0
 Brenton Strange,TE,JAX,free agent,False,13.5,1.0,2.14,0.0,0.0
-Kalif Raymond,WR,CHI,free agent,False,12.6,1.0,2.05,0.0,0.0
+Mike Badgley,K,PIT,free agent,False,9.5,0.86,1.27,0.0,0.0
 AJ Barner,TE,SEA,free agent,False,12.5,0.98,2.01,0.0,0.0
 Mike Gesicki,TE,CIN,free agent,False,12.5,1.0,1.98,0.0,0.0
+Kalif Raymond,WR,CHI,free agent,False,12.3,1.0,2.05,0.0,0.0
 Panthers,DEF,CAR,free agent,False,11.8,1.0,1.68,0.0,0.0
+Demarcus Robinson,WR,SF,free agent,False,11.8,1.0,1.97,0.0,0.0
 Chris Boswell,K,PIT,free agent,False,11.6,0.86,1.27,0.0,0.0
-Josh Cameron,WR,JAX,free agent,False,11.4,1.0,2.14,0.0,0.0
 Courtland Sutton,WR,DEN,free agent,False,11.3,1.0,2.01,0.0,0.0
+Josh Cameron,WR,JAX,free agent,False,11.2,1.0,2.14,0.0,0.0
 Isiah Pacheco,RB,DET,free agent,False,11.1,1.0,1.95,0.0,0.0
-Demarcus Robinson,WR,SF,free agent,False,10.9,1.0,1.97,0.0,0.0
 Tommy Tremble,TE,CAR,free agent,False,10.8,1.0,1.68,0.0,0.0
 Ty Johnson,RB,BUF,free agent,False,10.1,1.0,2.06,0.0,0.0
 Jordan Watkins,WR,SF,free agent,False,9.9,1.0,1.97,0.0,0.0
 Rashid Shaheed,WR,SEA,free agent,False,9.8,0.98,2.01,0.0,0.0
-Steelers,DEF,PIT,free agent,False,9.8,0.86,1.27,0.0,0.0
+Steelers,DEF,PIT,free agent,False,9.7,0.86,1.27,0.0,0.0
 Evan Engram,TE,DEN,free agent,False,9.7,1.0,2.01,0.0,0.0
-Mike Badgley,K,PIT,free agent,False,9.5,0.86,1.27,0.0,0.0
+Roschon Johnson,RB,CHI,free agent,False,8.3,1.0,2.05,0.0,0.0
 Dawson Knox,TE,BUF,free agent,False,8.8,1.0,2.06,0.0,0.0
 Nate Boerkircher,TE,JAX,free agent,False,8.8,1.0,2.14,0.0,0.0
-Sam Roush,TE,CHI,free agent,False,8.7,1.0,2.05,0.0,0.0
-Giants,DEF,NYG,free agent,False,8.6,0.81,1.25,0.0,0.0
 Salvon Ahmed,RB,CHI,free agent,False,8.6,1.0,2.05,0.0,0.0
+Sam Roush,TE,CHI,free agent,False,8.6,1.0,2.05,0.0,0.0
 Andrei Iosivas,WR,CIN,free agent,False,8.6,1.0,1.98,0.0,0.0
+Giants,DEF,NYG,free agent,False,8.6,0.81,1.25,0.0,0.0
 Patriots,DEF,NE,free agent,False,8.5,0.82,1.23,0.0,0.0
-Roschon Johnson,RB,CHI,free agent,False,8.3,1.0,2.05,0.0,0.0
+Joe Mixon,RB,SEA,free agent,False,6.8,0.98,2.01,0.0,0.0
 Mack Hollins,WR,NE,free agent,False,8.3,0.82,1.23,0.0,0.0
 Tyrone Tracy Jr.,RB,NYG,free agent,False,7.9,0.81,1.25,0.0,0.0
 Ameer Abdullah,RB,JAX,free agent,False,7.0,1.0,2.14,0.0,0.0
-Joe Mixon,RB,SEA,free agent,False,6.9,0.98,2.01,0.0,0.0
-Ray Davis,RB,BUF,free agent,False,6.3,1.0,2.06,0.0,0.0
 Andre Szmyt,K,CLE,free agent,False,3.8,0.31,0.41,0.0,0.0
+Ray Davis,RB,BUF,free agent,False,6.3,1.0,2.06,0.0,0.0
 Commanders,DEF,WAS,free agent,False,2.2,0.19,0.32,0.0,0.0
+Cairo Santos,K,CHI,free agent,False,18.7,1.0,2.05,0.0,-0.1

@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-31T18:45:20+00:00",
+ "made_at": "2026-12-31T21:50:58+00:00",
  "weeks_left": [
   17,
   18
@@ -11,22 +11,22 @@
  },
  "projected": {
   "wins": 14.3,
-  "p_win_out": 0.64
+  "p_win_out": 0.637
  },
  "path": [
   {
    "week": 17,
    "opp": "Zach",
-   "p_win": 0.402,
+   "p_win": 0.386,
    "me": 119.5,
-   "them": 127.8
+   "them": 129.2
   },
   {
    "week": 18,
    "opp": "Mike",
-   "p_win": 0.878,
-   "me": 130.8,
-   "them": 91.6
+   "p_win": 0.889,
+   "me": 130.6,
+   "them": 91.0
   }
  ],
  "standings": [
@@ -40,8 +40,8 @@
    "wins": 14.3,
    "p_first": 1.0,
    "p_top4": 1.0,
-   "p_title": 0.437,
-   "exp_payout": 514,
+   "p_title": 0.42,
+   "exp_payout": 511,
    "posture": "push"
   },
   {
@@ -54,8 +54,8 @@
    "wins": 12.2,
    "p_first": 0.0,
    "p_top4": 1.0,
-   "p_title": 0.244,
-   "exp_payout": 216,
+   "p_title": 0.251,
+   "exp_payout": 217,
    "posture": "push"
   },
   {
@@ -68,8 +68,8 @@
    "wins": 12.3,
    "p_first": 0.0,
    "p_top4": 1.0,
-   "p_title": 0.146,
-   "exp_payout": 180,
+   "p_title": 0.141,
+   "exp_payout": 178,
    "posture": "push"
   },
   {
@@ -82,8 +82,8 @@
    "wins": 10.9,
    "p_first": 0.0,
    "p_top4": 1.0,
-   "p_title": 0.172,
-   "exp_payout": 90,
+   "p_title": 0.188,
+   "exp_payout": 93,
    "posture": "push"
   },
   {
@@ -273,7 +273,7 @@
     "week": 16,
     "p_first": 1.0,
     "p_top4": 1.0,
-    "p_title": 0.437
+    "p_title": 0.42
    }
   ],
   "as_run": [
