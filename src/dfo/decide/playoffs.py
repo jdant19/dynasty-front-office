@@ -43,10 +43,11 @@ def exp_games(n: int = 4000) -> dict[str, float]:
     return dict(zip(teams, played.mean(axis=0))), dict(zip(teams, (played > 0).mean(axis=0)))
 
 
-def title_odds(seeds: list[str], moves: dict[str, str] | None = None, n: int = N) -> pd.DataFrame:
+def title_odds(seeds: list[str], moves: dict[str, str] | None = None, n: int = N, rule: str | None = None,
+               force: dict[str, list[str]] | None = None) -> pd.DataFrame:
     owners = list(pd.read_csv(PROCESSED / "sim_2026.csv").owner)
     rank = np.tile(np.array([seeds.index(o) + 1 if o in seeds else 10 for o in owners]), (n, 1))
-    place = P.simulate(rank, owners, seed=31, moves=moves)
+    place = P.simulate(rank, owners, seed=31, moves=moves, rule=rule, force=force)
     return P.summarize(place, owners).set_index("owner").loc[seeds]
 
 
@@ -58,6 +59,16 @@ def run() -> str:
     players["p_nfl_playoffs"] = players.team.map(mk).fillna(0)
     players["playoff_value"] = players.rate * players.avail * players.exp_playoff_games
     lineups = P.draft(tuple(seeds), players, eg)
+    picks = []
+    for rule in ("greedy", "next_available"):
+        log = []
+        P.draft(tuple(seeds), players, eg, rule=rule, log=log)
+        for r in log:
+            p = players.iloc[r["row"]]
+            picks.append(dict(rule=rule, round=r["round"], pick=r["pick"], team=r["team"], player=p.player, pos=p.pos,
+                              nfl=p.team, from_owner=p.owner or "free agent", playoff_value=round(p.playoff_value, 1),
+                              gain=round(r["gain"], 1)))
+    pd.DataFrame(picks).to_csv(PROCESSED / "decide_playoffs_draft.csv", index=False)
     base = title_odds(seeds)
     rows_lu = []
     for o in seeds:
@@ -107,6 +118,7 @@ def run() -> str:
     md = "\n".join(L)
     (PROCESSED / "decide_playoffs.md").write_text(md)
     adds.to_csv(PROCESSED / "decide_playoffs_adds.csv", index=False)
+    # decide_playoffs_draft.csv: the simulated draft pick by pick under both draft rules
     lu.to_csv(PROCESSED / "decide_playoffs_lineups.csv", index=False)
     return md
 

@@ -1,0 +1,43 @@
+rule,round,pick,team,player,pos,nfl,from_owner,playoff_value,gain
+greedy,1,1,Jordan,Cam Little,K,JAX,Qasim,21.6,21.6
+greedy,1,2,Zach,Kenneth Walker III,RB,KC,Ben,31.6,18.7
+greedy,1,3,Johnny,James Cook,RB,BUF,Matt,29.5,15.1
+greedy,1,4,Russ,Tyler Bass,K,BUF,Matt,20.0,20.0
+greedy,2,5,Jordan,Jaguars,DEF,JAX,free agent,15.8,15.8
+greedy,2,6,Zach,Zach Charbonnet,RB,SEA,Qasim,23.4,10.1
+greedy,2,7,Johnny,Travis Kelce,TE,KC,Qasim,14.7,14.5
+greedy,2,8,Russ,Colston Loveland,TE,CHI,Ryan,14.7,14.7
+greedy,3,9,Jordan,DJ Moore,WR,BUF,Mike,20.7,7.7
+greedy,3,10,Zach,Jonah Coleman,RB,DEN,Ben,22.5,3.8
+greedy,3,11,Johnny,Brock Purdy,QB,SF,Matt,34.5,4.8
+greedy,3,12,Russ,Rome Odunze,WR,CHI,Ryan,20.3,6.9
+greedy,4,13,Jordan,Caleb Williams,QB,CHI,Qasim,33.7,4.9
+greedy,4,14,Zach,Dalton Kincaid,TE,BUF,Qasim,14.1,2.4
+greedy,4,15,Johnny,Luther Burden III,WR,CHI,Matt,20.1,4.5
+greedy,4,16,Russ,Chase Brown,RB,CIN,Max,19.9,5.8
+greedy,5,17,Jordan,Khalil Shakir,WR,BUF,Mike,19.8,4.2
+greedy,5,18,Zach,Evan McPherson,K,CIN,Ben,18.7,1.2
+greedy,5,19,Johnny,Jason Myers,K,SEA,free agent,18.7,3.5
+greedy,5,20,Russ,Bills,DEF,BUF,Ryan,15.2,1.2
+greedy,6,21,Johnny,Justin Jefferson,WR,MIN,Qasim,19.5,2.1
+next_available,1,1,Jordan,Kenneth Walker III,RB,KC,Ben,31.6,16.0
+next_available,1,2,Zach,James Cook,RB,BUF,Matt,29.5,16.6
+next_available,1,3,Johnny,Zach Charbonnet,RB,SEA,Qasim,23.4,9.0
+next_available,1,4,Russ,Jonah Coleman,RB,DEN,Ben,22.5,9.2
+next_available,2,5,Jordan,Cam Little,K,JAX,Qasim,21.6,21.6
+next_available,2,6,Zach,Chase Brown,RB,CIN,Max,19.9,6.6
+next_available,2,7,Johnny,Tyler Bass,K,BUF,Matt,20.0,4.8
+next_available,2,8,Russ,DJ Moore,WR,BUF,Mike,20.7,6.6
+next_available,3,9,Jordan,Brock Purdy,QB,SF,Matt,34.5,5.6
+next_available,3,10,Zach,Travis Kelce,TE,KC,Qasim,14.7,3.0
+next_available,3,11,Johnny,Colston Loveland,TE,CHI,Ryan,14.7,14.5
+next_available,3,12,Russ,Jaguars,DEF,JAX,free agent,15.8,1.8
+next_available,4,13,Jordan,Rome Odunze,WR,CHI,Ryan,20.3,7.2
+next_available,4,14,Zach,Luther Burden III,WR,CHI,Matt,20.1,1.3
+next_available,4,15,Johnny,Khalil Shakir,WR,BUF,Mike,19.8,4.2
+next_available,4,16,Russ,Evan McPherson,K,CIN,Ben,18.7,18.7
+next_available,5,17,Jordan,Bills,DEF,BUF,Ryan,15.2,15.2
+next_available,5,18,Zach,Jason Myers,K,SEA,free agent,18.7,1.2
+next_available,5,19,Johnny,Caleb Williams,QB,CHI,Qasim,33.7,4.0
+next_available,5,20,Russ,Dalton Kincaid,TE,BUF,Qasim,14.1,14.1
+next_available,6,21,Johnny,Justin Jefferson,WR,MIN,Qasim,19.5,2.1

@@ -59,33 +59,70 @@ def _best_lineup(idx: list[int], v: np.ndarray, pos: np.ndarray) -> tuple[float,
 _slots_cache = None
 
 
-def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, float]) -> dict[str, list]:
-    """Starting lineups (player row positions) after keeps and the seed-order draft."""
+def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, float],
+          rule: str | None = None, log: list | None = None,
+          force: dict[str, list[str]] | None = None) -> dict[str, list]:
+    """Starting lineups (player row positions) after keeps and the seed-order draft.
+
+    rule "greedy": each pick is the player who adds the most expected points now. That takes a kicker or
+    defense in the first rounds (an empty slot gains his whole value), which no sensible drafter does.
+    rule "next_available" (config/settings.yaml playoffs.draft_rule picks the default): each pick is the
+    player whose gain now most exceeds the gain from the best player at his position likely left at that
+    team's next turn (each other team that would gain from that position takes one first). Positions that
+    run deep (K, DEF) wait. Rounds continue while anyone gains, so a team that still gains always gets
+    another turn; the order of picks changes, not how many.
+    log, if given, receives one dict per pick: round, pick, team, row, gain.
+    force: {team: [player_id, ...]}: that team's next picks, in order, whatever the rule says (to price
+    a pick choice)."""
     global _slots_cache
     _slots_cache = _slots_cache or _slots()
+    rule = rule or load_config("settings").get("playoffs", {}).get("draft_rule", "greedy")
+    fixed, n_flex, _ = _slots_cache
+    n_slots = sum(k for _, k in fixed) + n_flex
     v = (players.rate * players.avail * players.team.map(exp_games).fillna(0)).to_numpy()
     pos = players.pos.to_numpy()
     owner = players.owner.to_numpy()
     rosters = {o: list(np.where(owner == o)[0]) for o in seeds}
     pool = [i for i in np.argsort(-v) if owner[i] not in seeds and v[i] > 0]
     # only the best few left at each position can matter to anyone
-    def candidates():
+    def candidates(depth=3):
         seen, out = {}, []
         for i in pool:
-            if seen.get(pos[i], 0) < 3:
+            if seen.get(pos[i], 0) < depth:
                 seen[pos[i]] = seen.get(pos[i], 0) + 1
                 out.append(i)
         return out
-    for _ in range(9):
+
+    def gain(o, i):
+        return _best_lineup(rosters[o] + [i], v, pos)[0] - _best_lineup(rosters[o], v, pos)[0]
+
+    pick_no = 0
+    for rnd in range(n_slots):
         gained = False
         for o in seeds:
-            cur, _ = _best_lineup(rosters[o], v, pos)
-            best, best_i = 0.0, None
-            for i in candidates():
-                gain = _best_lineup(rosters[o] + [i], v, pos)[0] - cur
-                if gain > best + 1e-9:
-                    best, best_i = gain, i
+            cand = candidates(len(seeds) + 2)
+            gains = {i: gain(o, i) for i in cand}
+            score = dict(gains)
+            if rule == "next_available":
+                for i in cand:
+                    if gains[i] <= 1e-9:
+                        continue
+                    # at this position, best first (i included); the teams picking before my next turn
+                    # that would gain from it each take one; what is left then is what waiting gets me
+                    at_pos = [j for j in cand if pos[j] == pos[i]]
+                    takers = sum(1 for q in seeds if q != o and gain(q, at_pos[0]) > 1e-9)
+                    score[i] = gains[i] - (gain(o, at_pos[takers]) if takers < len(at_pos) else 0.0)
+            best_i = max((i for i in cand if gains[i] > 1e-9), key=lambda i: (score[i], gains[i]), default=None)
+            queue = (force or {}).get(o)
+            if queue:
+                want = queue.pop(0)
+                hit = [i for i in pool if players.player_id.iat[i] == want]
+                best_i = hit[0] if hit else best_i
+                gains.setdefault(best_i, gain(o, best_i) if best_i is not None else 0.0)
             if best_i is not None:
+                pick_no += 1
+                if log is not None:
+                    log.append(dict(round=rnd + 1, pick=pick_no, team=o, row=int(best_i), gain=float(gains[best_i])))
                 rosters[o].append(best_i)
                 pool.remove(best_i)
                 gained = True
@@ -95,7 +132,8 @@ def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, fl
 
 
 def simulate(rank: np.ndarray, owners: list[str], seed: int = 11, boost: dict[str, float] | None = None,
-             moves: dict[str, str] | None = None, inputs: dict | None = None) -> pd.DataFrame:
+             moves: dict[str, str] | None = None, inputs: dict | None = None,
+             rule: str | None = None, force: dict[str, list[str]] | None = None) -> pd.DataFrame:
     """rank: (sims, teams) final regular-season places. Returns per sim the playoff place (1, 2 or 0)
     of each team."""
     n = rank.shape[0]
@@ -113,7 +151,8 @@ def simulate(rank: np.ndarray, owners: list[str], seed: int = 11, boost: dict[st
     oi = {o: j for j, o in enumerate(owners)}
     for seeds, sims in groups.items():
         sims = np.array(sims)
-        lineups = draft(seeds, players, exp_games)
+        lineups = draft(seeds, players, exp_games, rule=rule,
+                        force={k: list(q) for k, q in (force or {}).items()})
         totals = np.zeros((len(sims), 4))
         for k, o in enumerate(seeds):
             for i in lineups[o]:

@@ -1101,3 +1101,60 @@ Changed since last time: the model's playoff draft has every team grab a kicker 
 
 ---
 Your expected playoff lineup points: model draft rule 244.1 with no keep vs 247.8 keeping the Jaguars; kickers and defenses last 256.7 vs 256.7. The model's draft habit also costs you about 12.6 points in your own simulated playoff lineup, so your 32.9% title chance is probably too low. The model hasn't been changed yet: waiting on your answer about whether owners here take kickers and defenses last in the playoff draft. Sources: proj_ros.csv (projections 21:46 UTC), site_rosters.csv (21:42 UTC), sim/playoffs.py draft rule.",2026-12-30T22:45:00Z,answered
+strat-20261231030606@2026-12-31T03:06:38.795Z@you,strat-20261231030606,you,Can we sim the playoff draft and show me the results of the actual draft and the final rosters? I want to see if there is anything we need to tweak before we get to the real thing.,2026-12-31T03:06:38.795Z,answered
+strat-20261231030606@2026-12-31T03:13:00Z@analyst,strat-20261231030606,analyst,"**Do:** In the real draft, take Kenneth Walker III first. Leave your kicker and defense for your last picks.
+**By:** The playoff draft after Week 18.
+**Why:** Walker first is worth about $16 more to you than a kicker first: $108 vs $92 if rivals draft sensibly, and $106 vs $88 if they grab kickers early.
+
+Changed since last time: the model now has a second draft rule where kickers and defenses wait. Under that rule your lineup projects 256 points (244 before) and your expected payout is $108 ($88 before).
+
+- Sim with K/DEF waiting: you take Walker, Little (K), Purdy, Odunze, then the Bills DEF. Rosters are below.
+- **Question 1:** do owners here really leave K/DEF for last? Your answer decides which rule the system uses.
+- **Question 2:** how many picks does each team get? Is it just enough to fill 10 starters after keeps?
+- Not modeled yet: an injured starter scores 0 here. The league actually replaces him with the next player on the depth chart.
+
+---
+**Simulated draft (seeds 1 Jordan, 2 Zach, 3 Johnny, 4 Russ; K/DEF wait)**
+
+| Rd | Jordan | Zach | Johnny | Russ |
+|---|---|---|---|---|
+| 1 | K. Walker (RB KC) | J. Cook (RB BUF) | Z. Charbonnet (RB SEA) | J. Coleman (RB DEN) |
+| 2 | C. Little (K JAX) | C. Brown (RB CIN) | T. Bass (K BUF) | DJ Moore (WR BUF) |
+| 3 | B. Purdy (QB SF) | T. Kelce (TE KC) | C. Loveland (TE CHI) | Jaguars DEF |
+| 4 | R. Odunze (WR CHI) | L. Burden (WR CHI) | K. Shakir (WR BUF) | E. McPherson (K CIN) |
+| 5 | Bills DEF | J. Myers (K SEA) | C. Williams (QB CHI) | D. Kincaid (TE BUF) |
+| 6 | | | J. Jefferson (WR MIN) | |
+
+**Final lineups (expected playoff points; * = drafted)**
+- Jordan 256: QB Purdy* 34, RB Gibbs 38, RB Walker* 32, WR Chase 28, WR P. Washington 24, WR Odunze* 20, TE Kittle 17, FLEX Hubbard 25, K Little* 22, DEF Bills* 15
+- Zach 231: QB Allen 40, RB Cook* 29, RB C. Brown* 20, WR Smith-Njigba 32, WR Bryant 21, WR Burden* 20, TE Kelce* 15, FLEX Meyers 20, K Myers* 19, DEF Broncos 15
+- Johnny 225: QB C. Williams* 34, RB McCaffrey 31, RB Charbonnet* 23, WR St. Brown 27, WR Shakir* 20, WR McMillan 20, TE Loveland* 15, FLEX Jefferson* 19, K Bass* 20, DEF 49ers 16
+- Russ 224: QB Burrow 36, RB Swift 27, RB Tuten 25, WR Higgins 23, WR J. Williams 21, WR Moore* 21, TE Kincaid* 14, FLEX Coleman* 22, K McPherson* 19, DEF Jaguars* 16
+
+**The old rule (still the system default):** every team grabs a K or DEF in rounds 1-2. You take Little, Jaguars, Moore, C. Williams, then Shakir, and your lineup is 244. Zach gets Walker in round 1.
+
+**Title odds, 6,000 sims, same draws**
+
+| | K/DEF wait | Old rule |
+|---|---|---|
+| Jordan | 41% title, $108 | 29% title, $88 |
+| Zach | 21%, $67 | 35%, $93 |
+| Johnny | 23%, $69 | 18%, $61 |
+| Russ | 15%, $56 | 19%, $58 |
+
+**Your first pick, priced (expected playoff payout to you)**
+
+| First pick | Rivals: K/DEF wait | Rivals: old rule |
+|---|---|---|
+| Walker | $108 | $106 |
+| Cook | $104 | $102 |
+| Jaguars | $94 | $84 |
+| Purdy | $93 | $87 |
+| Little | $92 | $88 |
+| C. Williams | $89 | $86 |
+
+If Johnny passes Zach for the 2 seed (31% chance), Walker is still your pick and the payout barely moves ($107 vs $108). Your draft slot is #1 either way.
+
+**Method:** sim/playoffs.py draft. The new rule takes the player whose gain now most exceeds what that position will still offer at your next turn (value over next available). config/settings.yaml playoffs.draft_rule picks the rule, and it stays on the old one until you answer Question 1. A test covers both rules. Sims hold the seeds fixed, so differences of a few dollars are noise.
+
+**Sources:** site_rosters.csv and proj_ros.csv, committed 2026-12-30 22:04 UTC (before any Week 17 waiver moves). Seeds from sim_2026.csv: you are 1st at 100%, and Zach, Johnny and Russ are all in at 100%. decide_playoffs_draft.csv holds every pick under both rules.",2026-12-31T03:13:00Z,answered

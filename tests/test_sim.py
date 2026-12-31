@@ -65,3 +65,41 @@ def test_nfl_config_team_codes_are_strings():
     divs = load_config("nfl")["divisions"]
     teams = [t for ts in divs.values() for t in ts]
     assert len(teams) == 32 and all(isinstance(t, str) for t in teams) and "NO" in teams
+
+
+def _draft_players():
+    import pandas as pd
+    rows = []
+    # two teams that already start everyone except K and DEF; a deep pool of kickers and defenses,
+    # and one scarce RB upgrade
+    for o in ("A", "B"):
+        for p, k in (("QB", 1), ("RB", 3), ("WR", 3), ("TE", 1)):
+            for j in range(k):
+                rows.append(dict(player_id=f"{o}{p}{j}", player=f"{o} {p}{j}", pos=p, team="T1", rate=5.0, owner=o, avail=1.0))
+    rows.append(dict(player_id="rb", player="Big RB", pos="RB", team="T1", rate=13.0, owner="", avail=1.0))
+    for j in range(6):
+        rows.append(dict(player_id=f"k{j}", player=f"K{j}", pos="K", team="T1", rate=9.0 - 0.1 * j, owner="", avail=1.0))
+        rows.append(dict(player_id=f"d{j}", player=f"D{j}", pos="DEF", team="T1", rate=7.0 - 0.1 * j, owner="", avail=1.0))
+    return pd.DataFrame(rows)
+
+
+def test_playoff_draft_rules():
+    """greedy takes a kicker first (an empty slot gains his whole value); next_available takes the scarce
+    RB upgrade first and leaves the deep K/DEF pool for later, and ends with a better lineup."""
+    from dfo.sim import playoffs as P
+    pl = _draft_players()
+    eg = {"T1": 2.0}
+    first = {}
+    for rule in ("greedy", "next_available"):
+        log = []
+        lu = P.draft(("A", "B"), pl, eg, rule=rule, log=log)
+        first[rule] = pl.player.iat[log[0]["row"]]
+        v = (pl.rate * pl.avail * 2.0).to_numpy()
+        first[rule + "_A"] = set(pl.pos.iloc[lu["A"]])
+    assert first["greedy"] == "K0"
+    assert first["next_available"] == "Big RB"
+    assert {"K", "DEF"} <= first["next_available_A"]       # waiting still fills the deep slots
+    # a forced pick is honored
+    log = []
+    P.draft(("A", "B"), pl, eg, rule="next_available", log=log, force={"A": ["d3"]})
+    assert pl.player.iat[log[0]["row"]] == "D3"

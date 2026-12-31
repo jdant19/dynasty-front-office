@@ -10,6 +10,13 @@ objective:
   # Wins with 1st clinched pay $0 (league.yaml payouts), so these moves are labeled points, never dollars.
   free_points_min: 0.5
 
+playoffs:
+  # How the simulated league-playoff draft picks (sim/playoffs.py draft). greedy = most points added now,
+  # which takes kickers and defenses in rounds 1-2; next_available = points added over what is likely left
+  # at that position by the team's next turn, so deep positions (K, DEF) wait. Stays greedy until Jordan
+  # says how owners here actually draft (asked 2026-12-30 on waivers-17 and 2026-12-31 on strat-20261231030606).
+  draft_rule: greedy
+
 brief:
   delivery: front_door_only              # Jordan
   target_read_minutes: [15, 30]

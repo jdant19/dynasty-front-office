@@ -326,7 +326,14 @@ Question: who matters for the league playoffs, and what is adding them before We
   expected playoff payout if the player is his at the end of Week 18 (keeps and draft re-run, playoffs
   simulated). A player on a non-playoff team can be drafted anyway; adding him still pays when it frees
   Jordan's pick for someone else. Rival playoff teams' players come only by trade.
-- Output: `decide_playoffs.md`, `decide_playoffs_adds.csv`, `decide_playoffs_lineups.csv`.
+- The draft rule (2026-12-31, strat-20261231030606): the original rule picks the most points added now,
+  so every team takes a kicker or defense in rounds 1-2 (an empty slot gains his whole value). The
+  `next_available` rule picks the most points added over what that position will likely still offer at
+  the team's next turn, so the deep positions wait. `config/settings.yaml playoffs.draft_rule` chooses;
+  it stays `greedy` until Jordan says how owners here draft. Under both, Jordan's best first pick is
+  Kenneth Walker III (+$16 to +$17 over Cam Little, 6,000 sims, likely seeds).
+- Output: `decide_playoffs.md`, `decide_playoffs_adds.csv`, `decide_playoffs_lineups.csv`,
+  `decide_playoffs_draft.csv` (the simulated draft pick by pick under both rules).
 
 ## Simulator calibration check (2026-11-23 correction, `sim/dial.py: calibration`)
 The check compares the simulator's week-to-week spread within a team with 2026's actual spread
