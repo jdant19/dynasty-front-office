@@ -212,18 +212,20 @@ order,rollout_seed,round,pick,team,player,pos,nfl,how,playoff_value
 "Kenneth Walker III, K, DEF, WR, QB",99,2,7,Johnny,Brock Purdy,QB,SF,draft,34.5
 "Kenneth Walker III, K, DEF, WR, QB",99,2,8,Russ,Luther Burden III,WR,CHI,draft,20.0
 "Kenneth Walker III, K, DEF, WR, QB",99,3,9,Jordan,Jaguars,DEF,JAX,draft,15.8
-"Kenneth Walker III, K, DEF, WR, QB",99,3,10,Zach,DJ Moore,WR,BUF,draft,20.7
-"Kenneth Walker III, K, DEF, WR, QB",99,3,11,Johnny,Justin Jefferson,WR,MIN,draft,19.6
+"Kenneth Walker III, K, DEF, WR, QB",99,3,10,Zach,Jaylen Waddle,WR,DEN,draft,15.6
+"Kenneth Walker III, K, DEF, WR, QB",99,3,11,Johnny,Khalil Shakir,WR,BUF,draft,19.8
 "Kenneth Walker III, K, DEF, WR, QB",99,3,12,Russ,Colston Loveland,TE,CHI,draft,14.7
-"Kenneth Walker III, K, DEF, WR, QB",99,4,13,Jordan,Rome Odunze,WR,CHI,draft,20.3
-"Kenneth Walker III, K, DEF, WR, QB",99,4,14,Zach,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, K, DEF, WR, QB",99,4,13,Jordan,DJ Moore,WR,BUF,draft,20.7
+"Kenneth Walker III, K, DEF, WR, QB",99,4,14,Zach,Rome Odunze,WR,CHI,draft,20.3
 "Kenneth Walker III, K, DEF, WR, QB",99,4,15,Johnny,Evan McPherson,K,CIN,draft,18.7
 "Kenneth Walker III, K, DEF, WR, QB",99,4,16,Russ,Jason Myers,K,SEA,draft,18.7
 "Kenneth Walker III, K, DEF, WR, QB",99,5,17,Jordan,Caleb Williams,QB,CHI,draft,33.7
-"Kenneth Walker III, K, DEF, WR, QB",99,5,18,Zach,Khalil Shakir,WR,BUF,draft,19.8
-"Kenneth Walker III, K, DEF, WR, QB",99,5,19,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
+"Kenneth Walker III, K, DEF, WR, QB",99,5,18,Zach,Sam LaPorta,TE,DET,draft,13.5
+"Kenneth Walker III, K, DEF, WR, QB",99,5,19,Johnny,Travis Kelce,TE,KC,draft,14.7
 "Kenneth Walker III, K, DEF, WR, QB",99,5,20,Russ,Bills,DEF,BUF,draft,15.2
-"Kenneth Walker III, K, DEF, WR, QB",99,6,21,Zach,Chase Brown,RB,CIN,draft,20.0
+"Kenneth Walker III, K, DEF, WR, QB",99,6,21,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+"Kenneth Walker III, K, DEF, WR, QB",99,6,22,Johnny,Justin Jefferson,WR,MIN,draft,19.6
+"Kenneth Walker III, K, DEF, WR, QB",99,7,23,Zach,Chase Brown,RB,CIN,draft,20.0
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.4
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.3
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Jordan,Parker Washington,WR,JAX,keep,23.7
@@ -233,11 +235,11 @@ order,rollout_seed,round,pick,team,player,pos,nfl,how,playoff_value
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.8
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Broncos,DEF,DEN,keep,15.3
+"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,31.0
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.1
-"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,19.6
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,49ers,DEF,SF,keep,15.9
-"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Keenan Allen,WR,SF,keep,17.4
+"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,19.6
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Russ,Joe Burrow,QB,CIN,keep,35.6
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,24.9
@@ -418,36 +420,36 @@ Jordan by the optimal rule too,7,2,6,Zach,Tyler Bass,K,BUF,draft,20.0
 Jordan by the optimal rule too,7,2,7,Johnny,Brock Purdy,QB,SF,draft,34.5
 Jordan by the optimal rule too,7,2,8,Russ,Luther Burden III,WR,CHI,draft,20.0
 Jordan by the optimal rule too,7,3,9,Jordan,DJ Moore,WR,BUF,draft,20.7
-Jordan by the optimal rule too,7,3,10,Zach,Jaguars,DEF,JAX,draft,15.8
-Jordan by the optimal rule too,7,3,11,Johnny,Evan McPherson,K,CIN,draft,18.7
-Jordan by the optimal rule too,7,3,12,Russ,Dalton Kincaid,TE,BUF,draft,14.1
-Jordan by the optimal rule too,7,4,13,Jordan,Seahawks,DEF,SEA,draft,15.1
-Jordan by the optimal rule too,7,4,14,Zach,Sam LaPorta,TE,DET,draft,13.5
-Jordan by the optimal rule too,7,4,15,Johnny,Brenton Strange,TE,JAX,draft,13.5
-Jordan by the optimal rule too,7,4,16,Russ,Colston Loveland,TE,CHI,draft,14.7
+Jordan by the optimal rule too,7,3,10,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+Jordan by the optimal rule too,7,3,11,Johnny,Sam LaPorta,TE,DET,draft,13.5
+Jordan by the optimal rule too,7,3,12,Russ,Jaguars,DEF,JAX,draft,15.8
+Jordan by the optimal rule too,7,4,13,Jordan,Bills,DEF,BUF,draft,15.2
+Jordan by the optimal rule too,7,4,14,Zach,Jaylen Waddle,WR,DEN,draft,15.6
+Jordan by the optimal rule too,7,4,15,Johnny,Evan McPherson,K,CIN,draft,18.7
+Jordan by the optimal rule too,7,4,16,Russ,Jason Myers,K,SEA,draft,18.7
 Jordan by the optimal rule too,7,5,17,Jordan,Caleb Williams,QB,CHI,draft,33.7
-Jordan by the optimal rule too,7,5,18,Zach,Jaylen Waddle,WR,DEN,draft,15.6
-Jordan by the optimal rule too,7,5,19,Johnny,Rome Odunze,WR,CHI,draft,20.3
-Jordan by the optimal rule too,7,5,20,Russ,Jason Myers,K,SEA,draft,18.7
-Jordan by the optimal rule too,7,6,21,Jordan,Bills,DEF,BUF,draft,15.2
-Jordan by the optimal rule too,7,6,22,Zach,Travis Kelce,TE,KC,draft,14.7
-Jordan by the optimal rule too,7,6,23,Johnny,Chase Brown,RB,CIN,draft,20.0
-Jordan by the optimal rule too,7,6,24,Russ,Bears,DEF,CHI,draft,14.8
-Jordan by the optimal rule too,7,7,25,Zach,Khalil Shakir,WR,BUF,draft,19.8
-Jordan by the optimal rule too,7,7,26,Johnny,Justin Jefferson,WR,MIN,draft,19.6
+Jordan by the optimal rule too,7,5,18,Zach,Khalil Shakir,WR,BUF,draft,19.8
+Jordan by the optimal rule too,7,5,19,Johnny,Travis Kelce,TE,KC,draft,14.7
+Jordan by the optimal rule too,7,5,20,Russ,Rome Odunze,WR,CHI,draft,20.3
+Jordan by the optimal rule too,7,6,21,Zach,Colston Loveland,TE,CHI,draft,14.7
+Jordan by the optimal rule too,7,6,22,Johnny,Justin Jefferson,WR,MIN,draft,19.6
+Jordan by the optimal rule too,7,6,23,Russ,Brenton Strange,TE,JAX,draft,13.5
+Jordan by the optimal rule too,7,7,24,Zach,Chase Brown,RB,CIN,draft,20.0
 Jordan by the optimal rule too,7,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.4
 Jordan by the optimal rule too,7,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.3
 Jordan by the optimal rule too,7,0,0,Jordan,Parker Washington,WR,JAX,keep,23.7
 Jordan by the optimal rule too,7,0,0,Jordan,George Kittle,TE,SF,keep,17.1
 Jordan by the optimal rule too,7,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,25.1
 Jordan by the optimal rule too,7,0,0,Zach,Josh Allen,QB,BUF,keep,40.2
-Jordan by the optimal rule too,7,0,0,Zach,RJ Harvey,RB,DEN,keep,18.7
 Jordan by the optimal rule too,7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
 Jordan by the optimal rule too,7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.8
+Jordan by the optimal rule too,7,0,0,Zach,Broncos,DEF,DEN,keep,15.3
 Jordan by the optimal rule too,7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
 Jordan by the optimal rule too,7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,31.0
 Jordan by the optimal rule too,7,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.1
+Jordan by the optimal rule too,7,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,19.6
 Jordan by the optimal rule too,7,0,0,Johnny,49ers,DEF,SF,keep,15.9
+Jordan by the optimal rule too,7,0,0,Johnny,Keenan Allen,WR,SF,keep,17.4
 Jordan by the optimal rule too,7,0,0,Russ,Joe Burrow,QB,CIN,keep,35.6
 Jordan by the optimal rule too,7,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 Jordan by the optimal rule too,7,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,24.9

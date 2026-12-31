@@ -38,11 +38,11 @@ Change in your title chance and expected playoff payout if he is on your roster 
 | Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.1 | +4.2% | $+13 |
 | James Cook | RB | BUF | Matt | 100% | 2.1 | +3.2% | $+13 |
 | Kenneth Walker III | RB | KC | Ben | 100% | 1.9 | +3.2% | $+13 |
-| Tee Higgins | WR | CIN | Russ (playoff rival) | 100% | 2.0 | +6.8% | $+9 |
+| Tee Higgins | WR | CIN | Russ (playoff rival) | 100% | 2.0 | +6.7% | $+9 |
 | Pat Bryant | WR | DEN | Zach (playoff rival) | 100% | 2.0 | +3.8% | $+6 |
-| Travis Kelce | TE | KC | Qasim | 100% | 1.9 | +2.6% | $+6 |
+| Travis Kelce | TE | KC | Qasim | 100% | 1.9 | +2.5% | $+6 |
 | Colston Loveland | TE | CHI | Ryan | 100% | 2.0 | +2.2% | $+6 |
-| Jameson Williams | WR | DET | Russ (playoff rival) | 100% | 1.9 | +4.7% | $+6 |
+| Jameson Williams | WR | DET | Russ (playoff rival) | 100% | 1.9 | +4.6% | $+6 |
 | Dalton Kincaid | TE | BUF | Qasim | 100% | 2.1 | +3.2% | $+6 |
 | DJ Moore | WR | BUF | Mike | 100% | 2.1 | +3.0% | $+5 |
 | Chase Brown | RB | CIN | Max | 100% | 2.0 | +2.1% | $+5 |

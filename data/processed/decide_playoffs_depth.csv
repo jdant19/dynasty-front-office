@@ -1,7 +1,7 @@
 pos,best,best_pts,left_at_2nd,left_pts,left_rank,if_first,backstop_n,backstop_max,backstop,backstop_pts,backstop_kept_by,drop_to_backstop,drop_by_2nd,starters,order
 RB,Kenneth Walker III,31.6,Jonah Coleman,22.5,9,Cam Little,7,12,Emanuel Wilson,15.6,,16.0,9.1,10,Cam Little (K) first
-QB,Brock Purdy,34.5,Brock Purdy,34.5,3,Kenneth Walker III,2,4,Caleb Williams,33.7,,0.7,0.0,4,"Kenneth Walker III, QB, WR, K, DEF"
-WR,DJ Moore,20.7,DJ Moore,20.7,8,Kenneth Walker III,7,16,Jaylen Waddle,15.6,,5.1,0.0,14,"Kenneth Walker III, QB, WR, K, DEF"
-TE,Travis Kelce,14.7,Travis Kelce,14.7,2,Kenneth Walker III,7,8,Mike Gesicki,12.5,,2.2,0.0,4,"Kenneth Walker III, QB, WR, K, DEF"
-K,Cam Little,21.6,Cam Little,21.6,1,Kenneth Walker III,4,4,Jason Myers,18.7,,2.9,0.0,4,"Kenneth Walker III, QB, WR, K, DEF"
-DEF,Jaguars,15.8,Jaguars,15.8,2,Kenneth Walker III,3,4,Bills,15.2,,0.6,0.0,4,"Kenneth Walker III, QB, WR, K, DEF"
+QB,Brock Purdy,34.5,Brock Purdy,34.5,3,Kenneth Walker III,2,4,Caleb Williams,33.7,,0.7,0.0,4,"Kenneth Walker III, K, DEF, WR, QB"
+WR,DJ Moore,20.7,DJ Moore,20.7,8,Kenneth Walker III,7,16,Jaylen Waddle,15.6,,5.1,0.0,14,"Kenneth Walker III, K, DEF, WR, QB"
+TE,Travis Kelce,14.7,Travis Kelce,14.7,2,Kenneth Walker III,7,8,Mike Gesicki,12.5,,2.2,0.0,4,"Kenneth Walker III, K, DEF, WR, QB"
+K,Cam Little,21.6,Cam Little,21.6,1,Kenneth Walker III,4,4,Jason Myers,18.7,,2.9,0.0,4,"Kenneth Walker III, K, DEF, WR, QB"
+DEF,Jaguars,15.8,Jaguars,15.8,2,Kenneth Walker III,2,4,Bills,15.2,,0.6,0.0,4,"Kenneth Walker III, K, DEF, WR, QB"
