@@ -106,7 +106,7 @@ tr:last-child td { border-bottom: 0 }
 .wbar { display: flex; align-items: center; gap: 6px }
 .wbar span.b { display: inline-block; height: 8px; border-radius: 0 4px 4px 0; background: var(--bar) }
 .pos-up { color: var(--good) } .pos-down { color: var(--bad) }
-#tab-data section, #calib { min-width: 0; max-width: 100% }
+#tab-data section, #calib, #tab-playoffs section > * { min-width: 0; max-width: 100% }
 #calib .tw table { min-width: 560px }
 .flags { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 6px; font-size: 13px }
 /* chart */
@@ -141,6 +141,8 @@ tr:last-child td { border-bottom: 0 }
 .h-era { display: flex; flex-wrap: wrap; gap: 6px }
 .h-pick { display: flex; align-items: center; gap: 8px } .h-pick select { width: auto; min-width: 140px }
 th.sort { cursor: pointer }
+.po-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px }
+.po-grid .po-me { border-color: var(--accent) }
 td.hwrap { white-space: normal; min-width: 170px; max-width: 280px; font-size: 13px; line-height: 1.35 }
 .hsticky th:first-child, .hsticky td:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1 }
 .hscroll { overflow-x: auto } .hscroll svg { min-width: 560px } th.sort[aria-sort] { color: var(--ink) }
@@ -195,6 +197,7 @@ td.hwrap { white-space: normal; min-width: 170px; max-width: 280px; font-size: 1
     <button role="tab" data-tab="strategy" aria-selected="false">Strategy</button>
     <button role="tab" data-tab="season" aria-selected="false">Season</button>
     <button role="tab" data-tab="future" aria-selected="false">Future</button>
+    <button role="tab" data-tab="playoffs" aria-selected="false" hidden>Playoffs</button>
     <button role="tab" data-tab="history" aria-selected="false">History</button>
     <button role="tab" data-tab="data" aria-selected="false">Data</button>
   </nav>
@@ -321,6 +324,17 @@ td.hwrap { white-space: normal; min-width: 170px; max-width: 280px; font-size: 1
     </section>
   </div>
 
+  <div class="tab" id="tab-playoffs" role="tabpanel" hidden>
+    <section><h2>Playoff draft</h2><div id="po-rec" class="card pad">Loads with the playoff data.</div></section>
+    <section><h2>The four playoff teams</h2><div id="po-teams" class="card"></div></section>
+    <section><h2>Your pick orders, priced</h2><div id="po-orders" class="card"></div></section>
+    <section><h2>Who keeps whom</h2><div id="po-keeps"></div></section>
+    <section><h2>Simulated draft</h2><div id="po-board"></div></section>
+    <section><h2>How fast each position thins out</h2><div id="po-depth" class="card"></div></section>
+    <section><h2>Worth adding before Week 18</h2><div id="po-adds" class="card"></div></section>
+    <section><div id="po-notes" class="meta"></div></section>
+  </div>
+
   <div class="tab" id="tab-history" role="tabpanel" hidden>
     <section>
       <h2>Search the league's history</h2>
@@ -414,7 +428,7 @@ const openRows = new Set(), openChats = new Set(), threads = {}, pending = {}, c
 const B = () => window._brief || {};
 
 // ---------------------------------------------------------------- tabs (#today, #season, #future, #data)
-const TABS = ["today", "strategy", "season", "future", "history", "data"];
+const TABS = ["today", "strategy", "season", "future", "playoffs", "history", "data"];
 function showTab(name) {
   if (!TABS.includes(name)) name = "today";
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === name));
@@ -783,6 +797,67 @@ function hOwnerRecord() {
     </tbody></table></div>
     <details class="pad"><summary>${tr.length} trades</summary><div class="meta" style="margin-top:6px">Each trade's payout is graded on its own (the seasons re-run without that one trade), so trades that helped the same title each get credit for it and the amounts don't add up to a total.</div><div class="trades" style="margin-top:8px">${tr.map(t => tradeCard(t, o)).join("") || '<div class="meta">None recorded.</div>'}</div></details>`;
 }
+// ---------------------------------------------------------------- playoffs tab (Jordan 2026-12-31)
+// The league-playoff draft from playoffs/draft (dfo.frontdoor.playoff_draft). The tab appears only once his
+// playoff spot is clinched in 99.5% of simulated seasons; before that the doc says open: false and it stays hidden.
+let PO = null, poView = "optimal";
+function poSetOpen(open) {
+  const b = document.querySelector('.tabs button[data-tab="playoffs"]');
+  if (b) b.hidden = !open;
+  if (!open && location.hash.slice(1) === "playoffs") showTab("today");
+}
+const $$d = n => "$" + Math.round(n);
+function poBoard(rows, seeds) {
+  const rounds = Math.max(0, ...rows.map(r => r.round));
+  const cell = (rd, o) => { const r = rows.find(x => x.round === rd && x.team === o);
+    return r ? `<td class="hwrap"><b>${esc(r.player)}</b> <span class="meta">${esc(r.pos)}${r.nfl ? " " + esc(r.nfl) : ""} · ${r.pts}</span></td>` : `<td class="meta">–</td>`; };
+  return `<div class="tw"><table class="hsticky"><thead><tr><th class="n">Rd</th>${seeds.map((o, i) => `<th>${i + 1}. ${esc(o)}</th>`).join("")}</tr></thead><tbody>
+    ${Array.from({ length: rounds }, (_, k) => `<tr><td class="n">${k + 1}</td>${seeds.map(o => cell(k + 1, o)).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function poLineups(L, seeds) {
+  return `<div class="po-grid">${seeds.filter(o => L[o]).map(o => `<div class="card pad${o === ME() ? " po-me" : ""}"><div><b>${esc(o)}</b> <span class="num">${L[o].points}</span> <span class="meta">expected pts</span></div>
+    <div class="meta" style="margin-top:4px;line-height:1.6">${L[o].players.map(p => `${esc(p.player)} <span class="num">${esc(p.pos)} ${p.pts}</span>${p.how === "draft" ? "*" : ""}`).join("<br>")}</div></div>`).join("")}</div>
+    <div class="meta" style="margin-top:6px">* drafted; the rest are keeps. Points: expected league-playoff points (rate × chance he plays × expected NFL playoff games).</div>`;
+}
+function renderPlayoffs() {
+  const d = PO; if (!d) return;
+  poSetOpen(!!d.open);
+  if (!d.open) return;
+  const seeds = d.seeds || [], me = ME();
+  const r = d.rec || {};
+  $("#po-rec").innerHTML = `<div class="stands"><div><b>Do:</b> ${esc(r.do || "")}</div><div><b>By:</b> ${esc(r.by || "")}</div><div><b>Why:</b> ${esc(r.why || "")}</div></div>
+    <div class="meta" style="margin-top:8px">Open because your playoff spot is clinched in ${pct(d.p_top4)} of simulated seasons (the tab opens at ${(d.clinch * 100).toFixed(1)}%). Built ${esc(when(d.made_at))}; rival-optimal draft run ${esc(when(d.optimal_as_of))}.</div>`;
+  const lo = d.lineups_optimal || {}, ld = d.lineups_default || {};
+  $("#po-teams").innerHTML = `<div class="tw"><table class="hsticky"><thead><tr><th>Seed</th><th>Team</th><th class="n">Title</th><th class="n">2nd</th><th class="n">Expected payout</th><th class="n">Lineup pts (optimal)</th><th class="n">Lineup pts (K/DEF last)</th></tr></thead><tbody>
+    ${(d.teams || []).map(t => `<tr class="${t.owner === me ? "me" : ""}"><td class="n">${t.seed}</td><td>${esc(t.owner)}</td><td class="n">${pct(t.p_title)}</td><td class="n">${pct(t.p_second)}</td><td class="n">${$$d(t.payout)}</td><td class="n">${lo[t.owner] ? lo[t.owner].points : "–"}</td><td class="n">${ld[t.owner] ? ld[t.owner].points : "–"}</td></tr>`).join("")}</tbody></table></div>
+    <div class="pad meta">Seeds and odds from the daily season simulation (most likely top four, ${esc(when(d.sim_as_of))}); title odds and payouts there use the K/DEF-last rule. Draft order is the seed order, no snake: you pick 1st, 5th, 9th…</div>`;
+  const oo = d.orders_optimal || [];
+  $("#po-orders").innerHTML = oo.length ? `<div class="tw"><table class="hsticky"><thead><tr><th>Your order</th><th class="n">Your pts</th>${seeds.map(o => `<th class="n">${esc(o)}</th>`).join("")}</tr></thead><tbody>
+    ${oo.map(x => `<tr class="${x.order === d.best_order ? "me" : ""}"><td class="hwrap">${esc(x.order)}<div class="meta">${esc(x.picks || "")}</div></td><td class="n">${x.points}</td>${seeds.map(o => `<td class="n">${x.payout[o] == null ? "–" : $$d(x.payout[o])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+    <div class="pad meta">Expected league-playoff payout to each team when every rival drafts optimally (each tries every useful pick, plays the draft out, takes the one worth the most to itself), averaged over two samples of rival picks and judged on 40,000 separate sims. Differences of a couple of dollars are noise. "Jordan by the optimal rule too" lets the rule pick for you as well.${d.orders_default ? ` If rivals instead leave K/DEF to the end, your ${d.orders_default.n} orders score ${d.orders_default.bottom}–${d.orders_default.top} lineup points.` : ""}</div>` : `<div class="pad meta">The rival-optimal run hasn't been made yet.</div>`;
+  const K = d.keeps || {};
+  $("#po-keeps").innerHTML = `<div class="po-grid">${seeds.map(o => `<div class="card pad${o === me ? " po-me" : ""}"><b>${esc(o)}</b> <span class="meta">keeps ${(K[o] || []).length}, drafts ${10 - (K[o] || []).length}</span>
+    <div class="meta" style="margin-top:4px;line-height:1.6">${(K[o] || []).map(p => `${esc(p.player)} <span class="num">${esc(p.pos)} ${p.pts}</span>`).join("<br>") || "–"}</div></div>`).join("")}</div>
+    <div class="meta" style="margin-top:6px">Each team keeps only the players the draft can't beat for that slot; it drafts the rest of its 10 starters. Keeps came out the same under every rule tested.</div>`;
+  const tog = `<div class="h-era" role="group" aria-label="How rivals draft">${[["optimal", "Rivals draft optimally"], ["default", "Owners' habit: K/DEF last"]].map(([k, n]) => `<button class="${poView === k ? "on" : ""}" aria-pressed="${poView === k}" data-pv="${k}">${n}</button>`).join("")}</div>`;
+  const board = poView === "optimal" ? d.board_optimal : d.board_default, L = poView === "optimal" ? lo : ld;
+  $("#po-board").innerHTML = tog + `<div class="card" style="margin-top:8px">${board && board.length ? poBoard(board, seeds) : '<div class="pad meta">Not run yet.</div>'}
+    <div class="pad meta">${poView === "optimal" ? `One sample of rival picks with your best order (${esc(d.best_order || "")}); rival picks after round 1 can swap between samples.` : "The system's default rule: value over what's likely left at each team's next turn, K/DEF only once nothing else adds a point."} Each pick: expected playoff points.</div></div>
+    <h3 style="margin:14px 0 6px;font-size:14px">Final lineups</h3>${poLineups(L, seeds)}`;
+  $("#po-board").querySelectorAll("[data-pv]").forEach(b => b.addEventListener("click", () => { poView = b.dataset.pv; renderPlayoffs(); }));
+  const dp = d.depth || [];
+  $("#po-depth").innerHTML = dp.length ? `<div class="tw"><table class="hsticky"><thead><tr><th>Pos</th><th>Best available</th><th>Left at your 2nd pick</th><th>Backstop</th><th class="n">Drop to backstop</th><th class="n">Drop by your 2nd pick</th></tr></thead><tbody>
+    ${dp.map(x => `<tr><td>${esc(x.pos)}</td><td>${esc(x.best)} <span class="num">${x.best_pts}</span></td><td>${esc(x.left_at_2nd)} <span class="num">${x.left_pts}</span></td><td>${x.backstop_n}th: ${esc(x.backstop || "–")} <span class="num">${x.backstop_pts ?? ""}</span>${x.backstop_kept_by ? ` <span class="meta">(${esc(x.backstop_kept_by)} keeps)</span>` : ""}</td><td class="n">${x.drop_to_backstop ?? "–"}</td><td class="n">${x.drop_by_2nd}</td></tr>`).join("")}</tbody></table></div>
+    <div class="pad meta">Expected playoff points. Backstop: the Nth best of all players at the position, kept or not (4th QB/TE/K/DEF, 8th RB, 12th WR). "Left at your 2nd pick" is from the rival-optimal draft above. A big drop by your 2nd pick is why a position goes first.</div>` : `<div class="pad meta">Not run yet.</div>`;
+  const ad = (d.adds || []).slice().sort((a, b) => (b.owner === "free agent") - (a.owner === "free agent") || b.payout - a.payout);
+  const nFA = ad.filter(x => x.owner === "free agent").length;
+  $("#po-adds").innerHTML = ad.length ? `<div class="tw"><table class="hsticky"><thead><tr><th>Player</th><th>Pos</th><th>NFL</th><th>Now with</th><th class="n">Title chance</th><th class="n">Payout</th></tr></thead><tbody>
+    ${ad.map(x => `<tr><td>${esc(x.player)}</td><td>${esc(x.pos)}</td><td>${esc(x.nfl)}</td><td>${x.owner === "free agent" ? "<b>Free agent: add now</b>" : `${esc(x.owner)} <span class="meta">(rostered${x.rival ? ", playoff rival" : ""}: out of reach after the trade deadline)</span>`}</td><td class="n">${x.title > 0 ? "+" : ""}${(x.title * 100).toFixed(1)} pts</td><td class="n">${sgn(x.payout)}</td></tr>`).join("")}</tbody></table></div>
+    <div class="pad meta">Change in your league-playoff title chance and expected payout if he is on your roster at the end of Week 18 (a free keep), with keeps and the draft re-run. The trade deadline has passed, so only free agents can still be added${nFA ? "" : ": none is worth a dollar right now; the rostered names show what the draft and rivals' keeps take from you"}.</div>` : `<div class="pad meta">No add is worth a dollar or more.</div>`;
+  $("#po-notes").innerHTML = `<details><summary>How this is built</summary><ul>${(d.notes || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>
+    <div class="meta">Sources: decide_playoffs_*.csv (dfo.decide.playoffs; --optimal for the rival-optimal run), sim_2026.csv; rosters as of ${esc(when((d.as_of || {}).rosters))}. Strategy conversation: "Can we sim the playoff draft…" (strat-20261231030606).</div></details>`;
+}
+
 // ---- ranked questions in the search box (Jordan 2026-12-23: "10 best trades", "best 3 season run by an owner")
 // Seasons and runs rank on net profit at today's prize table so eras compare (the same rule as trade payouts);
 // the dollars actually paid are shown beside it. Trades rank on each side's graded payout.
@@ -1390,6 +1465,8 @@ function renderRequests() {
   db.collection("requests").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v && v.id) requests[v.id] = v; }); renderRequests(); }, () => {});
   db.collection("notes").onSnapshot(s => renderSent(s.docs.map(d => d.data()).filter(Boolean)), () => {});
   db.collection("answers").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v) answers[v.id] = v; }); if (window._brief) renderQuestions(B().questions || []); }, () => {});
+  db.doc("playoffs/draft").onSnapshot(s => { const v = s.data(); if (!v || !v.json) { safely("playoffs", () => poSetOpen(false)); return; }
+    try { PO = parseLoose(v.json); } catch (e) { console.error("playoffs", e); return; } safely("playoffs", renderPlayoffs); }, () => {});
   db.doc("history/all").onSnapshot(s => { const v = s.data(); if (v && v.json) { try { H = parseLoose(v.json); } catch (e) { console.error("history", e); return; } safely("history", renderHistory); } }, () => {});
   db.doc("pff/weekly").onSnapshot(s => { const v = s.data(); pff = v || null; if (window._brief) { safely("decisions", () => renderDecisions(B().decisions || [])); safely("data health", renderHealth); } }, () => {});
   db.doc("brief/today").onSnapshot(s => {

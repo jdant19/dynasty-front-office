@@ -178,17 +178,49 @@ def optimal_orders(seeds: list[str] | None = None, rollout_seeds=(7, 99), n_roll
                              jordan_picks=", ".join(pl.player.iat[r["row"]] for r in log if r["team"] == ME)))
             for r in log:
                 picks.append(dict(order=name, rollout_seed=sd, round=r["round"], pick=r["pick"], team=r["team"],
-                                  player=pl.player.iat[r["row"]], pos=pl.pos.iat[r["row"]], how="draft",
+                                  player=pl.player.iat[r["row"]], pos=pl.pos.iat[r["row"]], nfl=pl.team.iat[r["row"]], how="draft",
                                   playoff_value=round(pl.playoff_value.iat[r["row"]], 1)))
             for o in seeds:
                 for i in lu[o]:
                     if pl.owner.iat[i] == o:
                         picks.append(dict(order=name, rollout_seed=sd, round=0, pick=0, team=o, player=pl.player.iat[i],
-                                          pos=pl.pos.iat[i], how="keep", playoff_value=round(pl.playoff_value.iat[i], 1)))
+                                          pos=pl.pos.iat[i], nfl=pl.team.iat[i], how="keep", playoff_value=round(pl.playoff_value.iat[i], 1)))
     out = pd.DataFrame(rows)
     out.to_csv(PROCESSED / "decide_playoffs_optimal.csv", index=False)
     pd.DataFrame(picks).to_csv(PROCESSED / "decide_playoffs_optimal_draft.csv", index=False)
+    depth(pl, pd.DataFrame(picks), out).to_csv(PROCESSED / "decide_playoffs_depth.csv", index=False)
     return out.groupby("order", sort=False)[["jordan_points", f"payout_{ME}"]].mean().round(1)
+
+
+BACKSTOP = {"QB": 4, "TE": 4, "K": 4, "DEF": 4, "RB": 8, "WR": 12}   # Jordan 2026-12-31: 4th, RBs 8th, WRs 12th
+
+
+def depth(pl: pd.DataFrame, picks: pd.DataFrame, orders: pd.DataFrame) -> pd.DataFrame:
+    """By position: the best player in the draft pool, the best still there at Jordan's 2nd pick (in the
+    optimal draft of his best order), and the backstop (the Nth best of all players, kept or not), in
+    expected playoff points. Strat-20261231030606: compare with the next available, not only the 4th."""
+    best = orders[orders.order != "Jordan by the optimal rule too"].groupby("order", sort=False)[f"payout_{ME}"].mean().idxmax()
+    sd = orders.rollout_seed.iloc[0]
+    p = picks[(picks.order == best) & (picks.rollout_seed == sd)]
+    kept = set(p[p.how == "keep"].player)
+    dr = p[p.how == "draft"].sort_values("pick")
+    mine = dr[dr.team == ME].pick.tolist()
+    before = set(dr[dr.pick < mine[1]].player) if len(mine) > 1 else set(dr.player)
+    keeper = dict(zip(p[p.how == "keep"].player, p[p.how == "keep"].team))
+    rows = []
+    for pos, n in BACKSTOP.items():
+        allp = pl[pl.pos == pos].sort_values("playoff_value", ascending=False)
+        pool = allp[~allp.player.isin(kept)]
+        left = pool[~pool.player.isin(before)]
+        b = allp.iloc[n - 1] if len(allp) >= n else None
+        rows.append(dict(pos=pos, best=pool.player.iat[0], best_pts=round(pool.playoff_value.iat[0], 1),
+                         left_at_2nd=left.player.iat[0], left_pts=round(left.playoff_value.iat[0], 1),
+                         backstop_n=n, backstop=None if b is None else b.player,
+                         backstop_pts=None if b is None else round(b.playoff_value, 1),
+                         backstop_kept_by=None if b is None else keeper.get(b.player, ""),
+                         drop_to_backstop=None if b is None else round(pool.playoff_value.iat[0] - b.playoff_value, 1),
+                         drop_by_2nd=round(pool.playoff_value.iat[0] - left.playoff_value.iat[0], 1), order=best))
+    return pd.DataFrame(rows).sort_values("drop_to_backstop", ascending=False)
 
 
 if __name__ == "__main__":

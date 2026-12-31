@@ -17,6 +17,9 @@ playoffs:
   # taken only once no other pick adds a point. kdef_last since 2026-12-31: Jordan says owners here leave
   # K/DEF to the end (strat-20261231030606; was greedy).
   draft_rule: kdef_last
+  # The Playoffs tab (playoff draft) opens, and the optimal-rivals draft runs, once Jordan's playoff spot is
+  # "statistically clinched": in this share of simulated seasons or more (sim_2026.csv p_top4). Jordan 2026-12-31.
+  clinch_p_top4: 0.995
 
 brief:
   delivery: front_door_only              # Jordan

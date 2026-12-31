@@ -24,7 +24,20 @@ from dfo.common import PROCESSED
 from dfo.sources.fetch import SourceUnavailable
 
 DEADLINE_WEEKS = range(10, 15)
+def _clinch() -> float:
+    from dfo.common import load_config
+    return float(load_config("settings").get("playoffs", {}).get("clinch_p_top4", 0.995))
 PLAYOFF_PREP_WEEKS = range(10, 19)
+PLAYOFF_DRAFT_WEEKS = range(10, 21)      # through the draft after Week 18
+
+
+def _p_top4(owner: str = "Jordan") -> float:
+    """His chance of a playoff spot in the daily season simulation (sim_2026.csv)."""
+    try:
+        s = pd.read_csv(PROCESSED / "sim_2026.csv").set_index("owner")
+        return float(s.p_top4[owner])
+    except Exception:
+        return 0.0
 SEASON_WEEKS = range(1, 19)
 
 
@@ -59,7 +72,12 @@ def plan(job: str) -> list[tuple]:
         # waivers too: after Tuesday's claims, free agents are added any time, so the card must follow the roster
         steps = refresh + [("dfo.sim.dial",), ("dfo.sim.future",), ("dfo.decide.lineup",), ("dfo.decide.waivers",), ("dfo.decide.bench",)]
         steps += [("dfo.decide.deadline",)] if _week() in DEADLINE_WEEKS else []
-        steps += [("dfo.decide.playoffs",)] if _week() in PLAYOFF_PREP_WEEKS else []
+        # the league playoffs: the adds card while Jordan can still make them; the playoff draft (optimal
+        # rivals, ~4 min) only once he has clinched a spot (Jordan 2026-12-31: no need to run it otherwise)
+        p4 = _p_top4()
+        steps += [("dfo.decide.playoffs",)] if _week() in PLAYOFF_PREP_WEEKS and p4 > 0 else []
+        steps += [("dfo.decide.playoffs", "--optimal")] if _week() in PLAYOFF_DRAFT_WEEKS and p4 >= _clinch() else []
+        steps += [("dfo.frontdoor.playoff_draft",)]
         return steps + [("dfo.frontdoor.views",), ("dfo.frontdoor.pack",), ("dfo.frontdoor.export",)]
     if job == "waivers":
         return refresh + [("dfo.decide.waivers",), ("dfo.decide.bench",), ("dfo.frontdoor.export",)]

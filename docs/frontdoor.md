@@ -31,6 +31,7 @@ is a replay cached in `data/processed/sim_2026_trend.csv` (one row per finished 
 | `strategy_notes/{id}` | the Strategy tab | something Jordan asked to remember or a conclusion he confirmed: `{id, at, source, topic, note, status}`; journaled to `data/journal/strategy_notes.csv` |
 | `pack/players`, `pack/teams`, `pack/memory`, `pack/rules` | the sync, the analyst | the league data pack and the strategy memory (`dfo.frontdoor.pack`), each `{json: <file as a string>}` |
 | `requests/R<YYYYMMDDhhmmss>` | the page, then the refresh session | an on-demand re-run: `{id, job: everything / lineup / waivers / trades, card, card_title, note, status: starting / started / queued / running / done / failed, at, started_at, finished_at, summary, why}` |
+| `playoffs/draft` | the sync | `{json, made_at}`; `json` is `data/frontdoor/playoff_draft.json` (`dfo.frontdoor.playoff_draft`): the Playoffs tab, shown only when `open` |
 | `history/all` | the sync | `{json, made_at}`; `json` is `data/frontdoor/history.json` (`dfo.frontdoor.history`) as a string: the History tab |
 | `notes/{auto id}` | the page, then the sync | `{id, kind, text, asset_id, asset_ids, filename, at, status}`; the page writes `status: waiting`; the sync sets `status` (saved, entered, question) and a one-line `result`, which the page shows under "Recently sent" |
 
@@ -76,6 +77,8 @@ is a replay cached in `data/processed/sim_2026_trend.csv` (one row per finished 
    just read).
 5b. If results, trades or grades changed, run `PYTHONPATH=src python -m dfo.frontdoor.history` and write
    `history/all` as `{json: <history.json as a string>, made_at}` (pinned to the version read).
+5c. Playoffs tab: run `PYTHONPATH=src python -m dfo.frontdoor.playoff_draft` and write `playoffs/draft` as
+   `{json: <playoff_draft.json as a string>, made_at}` (pinned). It is `open: false` until Jordan clinches.
 6. Commit `data/journal`, `data/frontdoor`, `data/raw` and any processed tables with a message saying
    what came in; push.
 
@@ -191,3 +194,20 @@ finishes, and to compare owners on results ("who's the best owner we've had and 
   titles; the dollars actually paid show beside it. A run is N straight seasons by one owner; an owner's
   overlapping runs show once. Parsing is plain rules in the page (`hParseRank`), no model call.
 - Gaps shown on the page: no 2017 trades in the records; trades from the last two seasons are not graded yet.
+
+## Playoffs tab: the league-playoff draft (2026-12-31)
+
+Jordan asked for the playoff draft on the page, opening once he has (statistically) clinched a playoff spot
+and not run otherwise, with what strat-20261231030606 covered. Gate: his `p_top4` in sim_2026.csv at or
+above `config/settings.yaml` playoffs.clinch_p_top4 (0.995). Below it `dfo.run daily` skips the
+rival-optimal draft (`dfo.decide.playoffs --optimal`, about 8 minutes) and `playoff_draft.json` is
+`{open: false}`, so the tab button stays hidden. (The gate reads the previous run's simulation, so it opens a
+day after the clinch at most.) The adds card (`dfo.decide.playoffs`) runs while he can still make the playoffs.
+
+The tab: Do/By/Why (his best pick order against rivals who all draft optimally; orders within $3 after the
+same first pick are called a wash); the four teams' seeds, title odds and lineup points; his pick orders
+priced for all four teams; each team's keeps; the simulated draft board and final lineups, switchable
+between rivals drafting optimally and the owners' habit (K/DEF last); how fast each position thins out
+(best available, left at his 2nd pick, backstop: 4th QB/TE/K/DEF, 8th RB, 12th WR,
+`decide_playoffs_depth.csv`); players worth adding before Week 18 (free agents first; rostered names are out
+of reach after the trade deadline).
