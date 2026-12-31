@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-31T21:52:56+00:00",
+ "made_at": "2026-12-31T23:56:02+00:00",
  "week": 17,
  "decisions": [
   {
@@ -8,12 +8,12 @@
    "deadline": "first kickoff of each game window",
    "title": "Week 17 lineup vs Zach",
    "recommendation": "QB Patrick Mahomes, RB Jahmyr Gibbs, RB Chuba Hubbard, WR Ja'Marr Chase, WR Parker Washington, WR Xavier Hutchinson, TE George Kittle, FLEX Sean Tucker, K Matt Gay, DEF Saints",
-   "value": "win probability 45%",
+   "value": "win probability 47%",
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges.",
-   "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank fell 31 places since last week), CeeDee Lamb (FantasyPros rank fell 83 places since last week)",
-   "made_at": "2026-12-31T21:45:28+00:00",
-   "headline": "Win chance 45%",
+   "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank fell 32 places since last week), CeeDee Lamb (FantasyPros rank fell 81 places since last week), Bucky Irving (FantasyPros rank fell 20 places since last week)",
+   "made_at": "2026-12-31T23:55:24+00:00",
+   "headline": "Win chance 47%",
    "detail": {
     "type": "lineup",
     "note": "",
@@ -26,13 +26,13 @@
       "pos": "QB",
       "team": "KC",
       "opp": "LAC",
-      "proj": 18.8,
+      "proj": 18.9,
       "low": 9.0,
-      "high": 28.4,
+      "high": 28.5,
       "inj": "",
       "played": false,
       "kickoff": "Sat 7:00pm",
-      "fp": "QB7"
+      "fp": "QB6"
      },
      {
       "slot": "RB",
@@ -54,13 +54,13 @@
       "pos": "RB",
       "team": "CAR",
       "opp": "SEA",
-      "proj": 14.3,
-      "low": 5.6,
-      "high": 26.5,
+      "proj": 15.9,
+      "low": 6.3,
+      "high": 28.2,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
-      "fp": "RB6"
+      "fp": "RB5"
      },
      {
       "slot": "WR",
@@ -68,7 +68,7 @@
       "pos": "WR",
       "team": "CIN",
       "opp": "BAL",
-      "proj": 16.3,
+      "proj": 16.4,
       "low": 4.9,
       "high": 26.3,
       "inj": "",
@@ -96,9 +96,9 @@
       "pos": "WR",
       "team": "HOU",
       "opp": "GB",
-      "proj": 5.7,
+      "proj": 5.8,
       "low": 0.0,
-      "high": 13.3,
+      "high": 13.5,
       "inj": "",
       "played": false,
       "kickoff": "Mon 7:15pm",
@@ -124,7 +124,7 @@
       "pos": "RB",
       "team": "TB",
       "opp": "LA",
-      "proj": 12.0,
+      "proj": 12.1,
       "low": 3.9,
       "high": 23.1,
       "inj": "",
@@ -138,9 +138,9 @@
       "pos": "K",
       "team": "LV",
       "opp": "ARI",
-      "proj": 9.1,
+      "proj": 9.0,
       "low": 4.0,
-      "high": 15.7,
+      "high": 15.6,
       "inj": "",
       "played": false,
       "kickoff": "Sun 3:05pm",
@@ -152,9 +152,9 @@
       "pos": "DEF",
       "team": "NO",
       "opp": "ATL",
-      "proj": 6.7,
+      "proj": 6.6,
       "low": 2.0,
-      "high": 15.8,
+      "high": 15.7,
       "inj": "",
       "played": false,
       "kickoff": "Sun 12:00pm",
@@ -169,18 +169,18 @@
    "kind": "Waivers",
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
-   "recommendation": "no claim worth making",
-   "value": "",
+   "recommendation": "add Steelers, drop Saints",
+   "value": "+0.5 pts, $0, free points",
    "confidence": "medium",
    "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2026-12-31T21:42:16+00:00",
-   "headline": "No claim worth making",
+   "made_at": "2026-12-31T23:52:07+00:00",
+   "headline": "Add Steelers, drop Saints",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Bucky Irving (Out, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +101 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-56.01).",
+     "Bucky Irving (Out, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +101 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-56.02).",
      "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.69).",
      "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.4 (vs 3.2 usually; your next-best fill 10.2). Rest of season he adds 0.0 lineup points ($0.00); on your roster."
     ],
@@ -504,8 +504,8 @@
  "health": [
   {
    "source": "league_site",
-   "as_of": "2026-12-31T21:42:16+00:00",
-   "age_hours": 0.2,
+   "as_of": "2026-12-31T23:52:07+00:00",
+   "age_hours": 0.1,
    "limit": "24h",
    "stale": false
   },
@@ -519,15 +519,15 @@
   },
   {
    "source": "nflverse",
-   "as_of": "2026-12-31T12:45:00+00:00",
-   "age_hours": 9.1,
+   "as_of": "2026-12-31T23:53:50+00:00",
+   "age_hours": 0.0,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 17 (scraped 2026-12-31)",
-   "age_hours": 21.9,
+   "age_hours": 23.9,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -535,7 +535,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-31T21:50:59+00:00",
-   "age_hours": 0.0,
+   "age_hours": 2.1,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -778,7 +778,7 @@
    }
   ],
   "flags": [],
-  "made_at": "2026-12-31T21:45:33+00:00",
+  "made_at": "2026-12-31T23:55:30+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
