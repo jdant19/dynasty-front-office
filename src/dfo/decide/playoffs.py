@@ -74,6 +74,16 @@ def pick_orders(seeds: list[str], players: pd.DataFrame, eg: dict[str, float]) -
     return pd.DataFrame(rows).sort_values("lineup_points", ascending=False)
 
 
+def past_deadline() -> bool:
+    """True once the trade deadline week is over (config/league.yaml season.trade_deadline; proj_week.csv)."""
+    from dfo.frontdoor.export import trade_deadline_week
+    try:
+        wk = int(pd.read_csv(PROCESSED / "proj_week.csv").week.iloc[0])
+    except Exception:
+        return False
+    return wk > trade_deadline_week()
+
+
 def run() -> str:
     seeds = likely_seeds()
     eg, mk = exp_games()
@@ -107,6 +117,8 @@ def run() -> str:
     lu = pd.DataFrame(rows_lu)
     # candidates: the most valuable players not already Jordan's, best few per position
     cand = players[(players.owner != ME) & (players.playoff_value > 0)].sort_values("playoff_value", ascending=False)
+    if past_deadline():      # after the trade deadline only free agents can be added (Jordan 2026-12-31)
+        cand = cand[cand.owner.fillna("").astype(str).isin(["", "nan"])]
     cand = cand.groupby("pos").head(8)
     adds = []
     for r in cand.itertuples():
@@ -134,7 +146,8 @@ def run() -> str:
         f"{r.player} {r.playoff_value:.0f}" for r in mine.head(12).itertuples()) + ".", "",
           "## Who is worth adding before the end of the regular season", "",
           "Change in your title chance and expected playoff payout if he is on your roster at the end of Week 18 "
-          "(keeps and draft re-run). Rival playoff teams' players come only by trade.", "",
+          + ("(keeps and draft re-run). Past the trade deadline: free agents only." if past_deadline() else
+             "(keeps and draft re-run). Rival playoff teams' players come only by trade."), "",
           "| Player | Pos | NFL | Now with | NFL playoff chance | Expected games | Title change | Payout change |",
           "|---|---|---|---|---|---|---|---|"]
     for r in adds[adds.payout_change > 0.5].head(15).itertuples():

@@ -121,6 +121,9 @@ def build() -> dict:
     if len(dep):
         out["depth"] = [{k: (None if pd.isna(v) else v) for k, v in r.items() if k != "order"} for r in dep.to_dict("records")]
     ad = _read("decide_playoffs_adds.csv")
+    from dfo.decide.playoffs import past_deadline
+    if len(ad) and past_deadline():      # Jordan 2026-12-31: after the deadline, never other teams' players
+        ad = ad[ad.owner.astype(str) == "free agent"]
     if len(ad):
         ad = ad[ad.payout_change > 0.5].head(10)
         out["adds"] = [dict(player=r.player, pos=r.pos, nfl=r.nfl, owner=r.owner, rival=bool(r.on_playoff_rival),

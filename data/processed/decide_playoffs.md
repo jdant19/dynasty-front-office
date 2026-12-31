@@ -28,24 +28,9 @@ Your players by playoff value (whose NFL teams go deep): Jahmyr Gibbs 38, Patric
 
 ## Who is worth adding before the end of the regular season
 
-Change in your title chance and expected playoff payout if he is on your roster at the end of Week 18 (keeps and draft re-run). Rival playoff teams' players come only by trade.
+Change in your title chance and expected playoff payout if he is on your roster at the end of Week 18 (keeps and draft re-run). Past the trade deadline: free agents only.
 
 | Player | Pos | NFL | Now with | NFL playoff chance | Expected games | Title change | Payout change |
 |---|---|---|---|---|---|---|---|
-| Jaxon Smith-Njigba | WR | SEA | Zach (playoff rival) | 98% | 2.0 | +12.7% | $+23 |
-| Christian McCaffrey | RB | SF | Johnny (playoff rival) | 100% | 2.0 | +8.0% | $+14 |
-| Amon-Ra St. Brown | WR | DET | Johnny (playoff rival) | 100% | 1.9 | +7.6% | $+13 |
-| Josh Allen | QB | BUF | Zach (playoff rival) | 100% | 2.1 | +4.2% | $+13 |
-| James Cook | RB | BUF | Matt | 100% | 2.1 | +3.2% | $+13 |
-| Kenneth Walker III | RB | KC | Ben | 100% | 1.9 | +3.2% | $+13 |
-| Tee Higgins | WR | CIN | Russ (playoff rival) | 100% | 2.0 | +6.7% | $+9 |
-| Pat Bryant | WR | DEN | Zach (playoff rival) | 100% | 2.0 | +3.8% | $+6 |
-| Travis Kelce | TE | KC | Qasim | 100% | 1.9 | +2.5% | $+6 |
-| Colston Loveland | TE | CHI | Ryan | 100% | 2.0 | +2.2% | $+6 |
-| Jameson Williams | WR | DET | Russ (playoff rival) | 100% | 1.9 | +4.6% | $+6 |
-| Dalton Kincaid | TE | BUF | Qasim | 100% | 2.1 | +3.2% | $+6 |
-| DJ Moore | WR | BUF | Mike | 100% | 2.1 | +3.0% | $+5 |
-| Chase Brown | RB | CIN | Max | 100% | 2.0 | +2.1% | $+5 |
-| Brock Purdy | QB | SF | Matt | 100% | 2.0 | +3.0% | $+5 |
 
 Known limits: the seeds are the most likely four in the most likely order; trades and waivers by other teams before Week 18 are not modeled; the league's injury replacement (next player on the depth chart) is not, so injured starters score 0 here.
