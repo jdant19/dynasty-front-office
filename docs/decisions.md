@@ -332,8 +332,27 @@ Question: who matters for the league playoffs, and what is adding them before We
   the team's next turn, so the deep positions wait. `config/settings.yaml playoffs.draft_rule` chooses;
   it stays `greedy` until Jordan says how owners here draft. Under both, Jordan's best first pick is
   Kenneth Walker III (+$16 to +$17 over Cam Little, 6,000 sims, likely seeds).
+- Settled 2026-12-31 (Jordan, same thread): owners here take K/DEF at the end, and each team drafts just
+  enough to fill its 10 starters after keeps. Rule `kdef_last` (next_available, but K/DEF only once no
+  other pick adds `KDEF_WAIT_MIN` = 1 point) is now the default for every team. Pick counts: the draft
+  already ran while a pick adds points, which is the same thing if each team keeps only the players the
+  draft won't beat (the keep choice is made with the draft in view); written into config/league.yaml.
+- Is K/DEF's value over the 4th-best really low? This pool (2026-12-30): DEF top to 4th 15.8 -> 14.8
+  (1.0 point), K 21.6 -> 18.7 (2.9; Cam Little's JAX games), WR 0.9, TE 1.1, QB 34.5 -> 33.7 among the
+  three that two needy teams would take, RB 31.6 -> 22.5 (9.1). So yes for DEF, mostly for K, and WR/TE
+  are as flat this year; RB is the only scarce position.
+- Jordan's own order: `pick_orders()` tries every order of the positions he fills (best available at each
+  when its turn comes, rivals by the default rule) and writes `decide_playoffs_orders.csv`. With Walker
+  first, every order lands within about a point and the payouts within simulation noise (20,000 sims,
+  two seeds: $111-113); a K or DEF first costs $14-17. Jordan's "QB last when no one else needs one"
+  holds whenever at most one rival needs a QB and two near-equal QBs are left (here only Johnny does,
+  and Purdy, C. Williams and Lawrence are within a point).
+- Injury replacement (league: next player on the NFL depth chart): `simulate(replace_frac=...)` scores a
+  missed game at that share of the starter's rate. At 0.5 Jordan's payout moves +$2 (all four teams
+  gain) and no pick changes, so the default stays 0.
 - Output: `decide_playoffs.md`, `decide_playoffs_adds.csv`, `decide_playoffs_lineups.csv`,
-  `decide_playoffs_draft.csv` (the simulated draft pick by pick under both rules).
+  `decide_playoffs_draft.csv` (the simulated draft pick by pick under greedy and the default rule),
+  `decide_playoffs_orders.csv` (Jordan's pick orders by lineup points).
 
 ## Simulator calibration check (2026-11-23 correction, `sim/dial.py: calibration`)
 The check compares the simulator's week-to-week spread within a team with 2026's actual spread

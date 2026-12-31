@@ -151,7 +151,8 @@ playoffs:
   contracts_ignored: true
   lineup: starters_only_no_bench
   keep: any_own_regular_season_players
-  draft: {pool: all_unkept_players_including_free_agents, order: seed, snake: false, regular_season_champion_picks_first: true}
+  draft: {pool: all_unkept_players_including_free_agents, order: seed, snake: false, regular_season_champion_picks_first: true,
+          picks: just_enough_to_fill_the_starters_after_keeps}   # picks: Jordan 2026-12-31
   injury_replacement: next player on the NFL depth chart not on another playoff roster   # Jordan
   eliminated_players_stop_scoring: true
 

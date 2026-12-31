@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-31T03:13:47+00:00",
+ "made_at": "2026-12-31T03:29:37+00:00",
  "week": 17,
  "decisions": [
   {
@@ -238,64 +238,24 @@
    "kind": "Playoff prep",
    "deadline": "end of Week 18 (waivers only)",
    "title": "Worth adding for the league playoffs",
-   "recommendation": "Wil Lutz (free agent); Jason Myers (free agent)",
-   "value": "title +2%, $+11; title +2%, $+11",
+   "recommendation": "Nothing: no free agent adds $1 or more to your expected playoff payout",
+   "value": "",
    "confidence": "low",
-   "reason": "Keeps are free; owning a player also frees your first draft pick.",
+   "reason": "Past the trade deadline only free agents can be added.",
    "change": "NFL playoff odds moving, or the seeds changing.",
-   "headline": "Wil Lutz: title +2%",
+   "headline": "No waiver add worth $1+",
    "detail": {
     "type": "playoffs",
     "rows": [
      {
-      "player": "Wil Lutz",
-      "pos": "K",
-      "nfl": "DEN",
-      "owner": "free agent",
-      "rival": false,
-      "games": 2.0,
-      "title": 0.018,
-      "payout": 11
-     },
-     {
-      "player": "Jason Myers",
-      "pos": "K",
-      "nfl": "SEA",
-      "owner": "free agent",
-      "rival": false,
-      "games": 2.0,
-      "title": 0.018,
-      "payout": 11
-     },
-     {
-      "player": "Jake Bates",
-      "pos": "K",
-      "nfl": "DET",
-      "owner": "free agent",
-      "rival": false,
-      "games": 1.9,
-      "title": 0.018,
-      "payout": 11
-     },
-     {
-      "player": "Cairo Santos",
-      "pos": "K",
-      "nfl": "CHI",
-      "owner": "free agent",
-      "rival": false,
-      "games": 2.0,
-      "title": 0.014,
-      "payout": 10
-     },
-     {
-      "player": "Jaguars",
-      "pos": "DEF",
+      "player": "Brenton Strange",
+      "pos": "TE",
       "nfl": "JAX",
       "owner": "free agent",
       "rival": false,
       "games": 2.1,
-      "title": 0.023,
-      "payout": 5
+      "title": 0.0,
+      "payout": 0
      },
      {
       "player": "Bengals",
@@ -304,8 +264,8 @@
       "owner": "free agent",
       "rival": false,
       "games": 2.0,
-      "title": 0.023,
-      "payout": 5
+      "title": 0.0,
+      "payout": 0
      },
      {
       "player": "Kyle Allen",
@@ -318,9 +278,49 @@
       "payout": 0
      },
      {
+      "player": "Jake Bates",
+      "pos": "K",
+      "nfl": "DET",
+      "owner": "free agent",
+      "rival": false,
+      "games": 1.9,
+      "title": 0.0,
+      "payout": 0
+     },
+     {
       "player": "Mike Gesicki",
       "pos": "TE",
       "nfl": "CIN",
+      "owner": "free agent",
+      "rival": false,
+      "games": 2.0,
+      "title": 0.0,
+      "payout": 0
+     },
+     {
+      "player": "AJ Barner",
+      "pos": "TE",
+      "nfl": "SEA",
+      "owner": "free agent",
+      "rival": false,
+      "games": 2.0,
+      "title": 0.0,
+      "payout": 0
+     },
+     {
+      "player": "Wil Lutz",
+      "pos": "K",
+      "nfl": "DEN",
+      "owner": "free agent",
+      "rival": false,
+      "games": 2.0,
+      "title": 0.0,
+      "payout": 0
+     },
+     {
+      "player": "Cairo Santos",
+      "pos": "K",
+      "nfl": "CHI",
       "owner": "free agent",
       "rival": false,
       "games": 2.0,
@@ -545,35 +545,13 @@
    "status": "open",
    "answer": "",
    "answered_at": ""
-  },
-  {
-   "id": "Q2026-12-31-01",
-   "asked_at": "2026-12-31",
-   "topic": "playoff draft",
-   "question": "In the league playoff draft, do owners here leave kickers and defenses for their last picks (or grab them early)?",
-   "why_it_matters": "Decides the draft rule the playoff model uses (settings playoffs.draft_rule). With K/DEF waiting your title odds read 41% / $108; with the old grab-early rule 29% / $88. Walker first is right either way.",
-   "deadline": "before the playoff draft",
-   "status": "open",
-   "answer": "",
-   "answered_at": ""
-  },
-  {
-   "id": "Q2026-12-31-02",
-   "asked_at": "2026-12-31",
-   "topic": "playoff draft",
-   "question": "How many picks does each playoff team get: just enough to fill the 10 starting slots after the keeps you choose, or a fixed number of rounds?",
-   "why_it_matters": "The model drafts until no team gains (5-6 rounds); a fixed count or a 10-player cap changes who is left for later picks.",
-   "deadline": "before the playoff draft",
-   "status": "open",
-   "answer": "",
-   "answered_at": ""
   }
  ],
  "health": [
   {
    "source": "league_site",
    "as_of": "2026-12-30T22:04:19+00:00",
-   "age_hours": 5.2,
+   "age_hours": 5.4,
    "limit": "24h",
    "stale": false
   },
@@ -588,14 +566,14 @@
   {
    "source": "nflverse",
    "as_of": "2026-12-30T12:44:56+00:00",
-   "age_hours": 14.5,
+   "age_hours": 14.7,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 17 (scraped 2026-12-30)",
-   "age_hours": 27.2,
+   "age_hours": 27.5,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -603,7 +581,7 @@
   {
    "source": "engine runs",
    "as_of": "2026-12-30T21:47:42+00:00",
-   "age_hours": 5.4,
+   "age_hours": 5.7,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"

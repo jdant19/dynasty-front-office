@@ -103,3 +103,19 @@ def test_playoff_draft_rules():
     log = []
     P.draft(("A", "B"), pl, eg, rule="next_available", log=log, force={"A": ["d3"]})
     assert pl.player.iat[log[0]["row"]] == "D3"
+
+
+def test_playoff_draft_kdef_last_and_position_force():
+    """kdef_last (owners here, Jordan 2026-12-31) takes the RB upgrade before any K/DEF and still fills
+    K and DEF; a forced "pos:DEF" pick takes the best defense left."""
+    from dfo.sim import playoffs as P
+    pl = _draft_players()
+    eg = {"T1": 2.0}
+    log = []
+    lu = P.draft(("A", "B"), pl, eg, rule="kdef_last", log=log)
+    first_kdef = min(k for k, r in enumerate(log) if pl.pos.iat[r["row"]] in ("K", "DEF"))
+    assert pl.player.iat[log[0]["row"]] == "Big RB" and first_kdef >= 1
+    assert {"K", "DEF"} <= set(pl.pos.iloc[lu["A"]]) and {"K", "DEF"} <= set(pl.pos.iloc[lu["B"]])
+    log = []
+    P.draft(("A", "B"), pl, eg, rule={"A": "next_available", "B": "kdef_last"}, log=log, force={"A": ["pos:DEF"]})
+    assert pl.player.iat[log[0]["row"]] == "D0"

@@ -13,9 +13,10 @@ objective:
 playoffs:
   # How the simulated league-playoff draft picks (sim/playoffs.py draft). greedy = most points added now,
   # which takes kickers and defenses in rounds 1-2; next_available = points added over what is likely left
-  # at that position by the team's next turn, so deep positions (K, DEF) wait. Stays greedy until Jordan
-  # says how owners here actually draft (asked 2026-12-30 on waivers-17 and 2026-12-31 on strat-20261231030606).
-  draft_rule: greedy
+  # at that position by the team's next turn, so deep positions wait; kdef_last = next_available with K/DEF
+  # taken only once no other pick adds a point. kdef_last since 2026-12-31: Jordan says owners here leave
+  # K/DEF to the end (strat-20261231030606; was greedy).
+  draft_rule: kdef_last
 
 brief:
   delivery: front_door_only              # Jordan

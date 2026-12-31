@@ -59,8 +59,11 @@ def _best_lineup(idx: list[int], v: np.ndarray, pos: np.ndarray) -> tuple[float,
 _slots_cache = None
 
 
+KDEF_WAIT_MIN = 1.0   # kdef_last: a team takes K/DEF once no other pick adds this many points
+
+
 def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, float],
-          rule: str | None = None, log: list | None = None,
+          rule: str | dict | None = None, log: list | None = None,
           force: dict[str, list[str]] | None = None) -> dict[str, list]:
     """Starting lineups (player row positions) after keeps and the seed-order draft.
 
@@ -71,12 +74,18 @@ def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, fl
     team's next turn (each other team that would gain from that position takes one first). Positions that
     run deep (K, DEF) wait. Rounds continue while anyone gains, so a team that still gains always gets
     another turn; the order of picks changes, not how many.
+    rule "kdef_last": next_available, except that kickers and defenses are taken only once no other pick
+    adds KDEF_WAIT_MIN points: how owners here draft (Jordan, 2026-12-31: K/DEF go at the end).
+    rule may be a dict {team: rule}; teams not in it use the default.
+    Picks: a team drafts while a pick adds points, which is the league's "just enough to fill the 10
+    starters after keeps" with each team keeping only the players the draft will not beat (Jordan, 2026-12-31).
     log, if given, receives one dict per pick: round, pick, team, row, gain.
     force: {team: [player_id, ...]}: that team's next picks, in order, whatever the rule says (to price
-    a pick choice)."""
+    a pick choice); an entry "pos:QB" is the best available at that position for that team.)"""
     global _slots_cache
     _slots_cache = _slots_cache or _slots()
-    rule = rule or load_config("settings").get("playoffs", {}).get("draft_rule", "greedy")
+    default = load_config("settings").get("playoffs", {}).get("draft_rule", "greedy")
+    rules = {o: (rule.get(o, default) if isinstance(rule, dict) else (rule or default)) for o in seeds}
     fixed, n_flex, _ = _slots_cache
     n_slots = sum(k for _, k in fixed) + n_flex
     v = (players.rate * players.avail * players.team.map(exp_games).fillna(0)).to_numpy()
@@ -103,7 +112,12 @@ def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, fl
             cand = candidates(len(seeds) + 2)
             gains = {i: gain(o, i) for i in cand}
             score = dict(gains)
-            if rule == "next_available":
+            rule_o = rules[o]
+            if rule_o == "kdef_last" and any(gains[i] >= KDEF_WAIT_MIN for i in cand if pos[i] not in ("K", "DEF")):
+                for i in cand:
+                    if pos[i] in ("K", "DEF"):
+                        gains[i] = 0.0
+            if rule_o in ("next_available", "kdef_last"):
                 for i in cand:
                     if gains[i] <= 1e-9:
                         continue
@@ -116,9 +130,14 @@ def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, fl
             queue = (force or {}).get(o)
             if queue:
                 want = queue.pop(0)
-                hit = [i for i in pool if players.player_id.iat[i] == want]
+                if want.startswith("pos:"):
+                    at = [i for i in pool if pos[i] == want[4:]]
+                    hit = [max(at, key=lambda i: gain(o, i))] if at else []
+                else:
+                    hit = [i for i in pool if players.player_id.iat[i] == want]
                 best_i = hit[0] if hit else best_i
-                gains.setdefault(best_i, gain(o, best_i) if best_i is not None else 0.0)
+                if best_i is not None:
+                    gains[best_i] = gain(o, best_i)
             if best_i is not None:
                 pick_no += 1
                 if log is not None:
@@ -133,9 +152,11 @@ def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, fl
 
 def simulate(rank: np.ndarray, owners: list[str], seed: int = 11, boost: dict[str, float] | None = None,
              moves: dict[str, str] | None = None, inputs: dict | None = None,
-             rule: str | None = None, force: dict[str, list[str]] | None = None) -> pd.DataFrame:
+             rule: str | dict | None = None, force: dict[str, list[str]] | None = None,
+             replace_frac: float = 0.0) -> pd.DataFrame:
     """rank: (sims, teams) final regular-season places. Returns per sim the playoff place (1, 2 or 0)
-    of each team."""
+    of each team. replace_frac: a game a starter misses scores this share of his rate (the league's
+    depth-chart replacement; 0 = scores nothing, the default)."""
     n = rank.shape[0]
     rng = np.random.default_rng(seed)
     teams, played = nfl.simulate(n, rng)
@@ -163,6 +184,9 @@ def simulate(rank: np.ndarray, owners: list[str], seed: int = 11, boost: dict[st
                 draws = pools.draw(p.pos, np.full((len(sims), 4), p.rate), late=False, played_only=True, rng=rng)
                 plays = (rng.random((len(sims), 4)) < p.avail) & (np.arange(4) < g[:, None])
                 totals[:, k] += (draws * plays).sum(axis=1)
+                if replace_frac:
+                    missed = (~plays) & (np.arange(4) < g[:, None])
+                    totals[:, k] += replace_frac * p.rate * missed.sum(axis=1)
         for k, o in enumerate(seeds):          # the dial's probe: extra points per week over ~2 playoff games
             totals[:, k] += 2 * (boost or {}).get(o, 0.0)
         order = np.argsort(-totals, axis=1)

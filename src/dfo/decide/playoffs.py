@@ -43,12 +43,28 @@ def exp_games(n: int = 4000) -> dict[str, float]:
     return dict(zip(teams, played.mean(axis=0))), dict(zip(teams, (played > 0).mean(axis=0)))
 
 
-def title_odds(seeds: list[str], moves: dict[str, str] | None = None, n: int = N, rule: str | None = None,
-               force: dict[str, list[str]] | None = None) -> pd.DataFrame:
+def title_odds(seeds: list[str], moves: dict[str, str] | None = None, n: int = N, rule: str | dict | None = None,
+               force: dict[str, list[str]] | None = None, replace_frac: float = 0.0) -> pd.DataFrame:
     owners = list(pd.read_csv(PROCESSED / "sim_2026.csv").owner)
     rank = np.tile(np.array([seeds.index(o) + 1 if o in seeds else 10 for o in owners]), (n, 1))
-    place = P.simulate(rank, owners, seed=31, moves=moves, rule=rule, force=force)
+    place = P.simulate(rank, owners, seed=31, moves=moves, rule=rule, force=force, replace_frac=replace_frac)
     return P.summarize(place, owners).set_index("owner").loc[seeds]
+
+
+def pick_orders(seeds: list[str], players: pd.DataFrame, eg: dict[str, float]) -> pd.DataFrame:
+    """Every order of the positions Jordan fills in the draft (best available at each when its turn comes;
+    rivals by the default rule), with his lineup's expected points. Ties within a point are a wash."""
+    import itertools
+    log: list = []
+    P.draft(tuple(seeds), players, eg, log=log)
+    need = [players.pos.iat[r["row"]] for r in log if r["team"] == ME]
+    rows = []
+    for perm in sorted(set(itertools.permutations(need))):
+        log = []
+        lu = P.draft(tuple(seeds), players, eg, log=log, force={ME: ["pos:" + p for p in perm]})
+        rows.append(dict(order=" > ".join(perm), lineup_points=round(players.playoff_value.iloc[lu[ME]].sum(), 1),
+                         picks=", ".join(players.player.iat[r["row"]] for r in log if r["team"] == ME)))
+    return pd.DataFrame(rows).sort_values("lineup_points", ascending=False)
 
 
 def run() -> str:
@@ -60,7 +76,8 @@ def run() -> str:
     players["playoff_value"] = players.rate * players.avail * players.exp_playoff_games
     lineups = P.draft(tuple(seeds), players, eg)
     picks = []
-    for rule in ("greedy", "next_available"):
+    default = load_config("settings").get("playoffs", {}).get("draft_rule", "greedy")
+    for rule in dict.fromkeys(("greedy", default)):
         log = []
         P.draft(tuple(seeds), players, eg, rule=rule, log=log)
         for r in log:
@@ -69,6 +86,7 @@ def run() -> str:
                               nfl=p.team, from_owner=p.owner or "free agent", playoff_value=round(p.playoff_value, 1),
                               gain=round(r["gain"], 1)))
     pd.DataFrame(picks).to_csv(PROCESSED / "decide_playoffs_draft.csv", index=False)
+    pick_orders(seeds, players, eg).to_csv(PROCESSED / "decide_playoffs_orders.csv", index=False)
     base = title_odds(seeds)
     rows_lu = []
     for o in seeds:
