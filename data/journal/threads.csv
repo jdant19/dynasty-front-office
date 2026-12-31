@@ -1158,3 +1158,62 @@ If Johnny passes Zach for the 2 seed (31% chance), Walker is still your pick and
 **Method:** sim/playoffs.py draft. The new rule takes the player whose gain now most exceeds what that position will still offer at your next turn (value over next available). config/settings.yaml playoffs.draft_rule picks the rule, and it stays on the old one until you answer Question 1. A test covers both rules. Sims hold the seeds fixed, so differences of a few dollars are noise.
 
 **Sources:** site_rosters.csv and proj_ros.csv, committed 2026-12-30 22:04 UTC (before any Week 17 waiver moves). Seeds from sim_2026.csv: you are 1st at 100%, and Zach, Johnny and Russ are all in at 100%. decide_playoffs_draft.csv holds every pick under both rules.",2026-12-31T03:13:00Z,answered
+strat-20261231030606@2026-12-31T03:23:57.746Z@you,strat-20261231030606,you,"Question 1: typically they go at the end because their value above replacement top 4 is believed to be low (is that true or not).
+Question 2: Yes, just enought to fill out the 10 starters after keeps, so some teams draft more or less than others. This is also something to consider in strategy if 3 QBs are kept, we should take our QB last because no one else needs a QB so we will not lose our target over the course of the draft.
+I dont know that we need to account for the injured started part. That seems like overkill (or unlikely to have meaningful value, but you tell me).",2026-12-31T03:23:57.746Z,answered
+strat-20261231030606@2026-12-31T03:40:00Z@analyst,strat-20261231030606,analyst,"**Do:** Draft Kenneth Walker III first. After him, QB, K and DEF can all wait.
+**By:** Playoff draft after Week 18.
+**Why:** Walker first is worth about $112 to you, vs $95-98 with a K or DEF first (+$14-17).
+
+Changed since last time: the model now drafts K/DEF last, so the kicker stash card (+$11) is gone.
+
+- Q1: True for DEF (the top 4 are within 1 point) and mostly for K (3 points). RB is the only scarce spot.
+- Your QB rule holds: only Johnny needs a QB, and three are within a point. Going QB last costs nothing.
+- Injury replacement: skip it. It's worth about $2 and changes no pick.
+- Re-check once keeps are set after Week 18.
+
+---
+**Your pick orders, priced** (rivals draft K/DEF last; 20,000 sims at each of two seeds, expected playoff payout to you)
+
+| Your order | Lineup points | Payout (seed A / B) |
+|---|---|---|
+| Walker, QB, WR, K, DEF | 256.0 | $114 / $112 |
+| Walker, QB, K, DEF, WR | 255.4 | $114 / $112 |
+| Walker, WR, K, DEF, QB (QB last) | 255.9 | $111 / $112 |
+| Model's own pick order | 255.4 | $114 / $109 |
+| Little (K) first | 244-246 | $99 / $97 |
+| Jaguars (DEF) first | 242-243 | $96 / $95 |
+
+All 120 orders are in decide_playoffs_orders.csv. With Walker first, every order scores 255-256.
+
+**Simulated draft, everyone K/DEF last** (now the system default)
+
+| Rd | Jordan | Zach | Johnny | Russ |
+|---|---|---|---|---|
+| 1 | K. Walker (RB KC) | J. Cook (RB BUF) | Z. Charbonnet (RB SEA) | J. Coleman (RB DEN) |
+| 2 | DJ Moore (WR BUF) | C. Brown (RB CIN) | B. Purdy (QB SF) | T. Kelce (TE KC) |
+| 3 | C. Williams (QB CHI) | C. Loveland (TE CHI) | R. Odunze (WR CHI) | L. Burden (WR CHI) |
+| 4 | C. Little (K JAX) | K. Shakir (WR BUF) | D. Kincaid (TE BUF) | T. Bass (K BUF) |
+| 5 | Jaguars DEF | E. McPherson (K CIN) | J. Jefferson (WR MIN) | Bills DEF |
+| 6 | | | J. Myers (K SEA) | |
+
+Lineups: Jordan 256, Zach 231, Johnny 224, Russ 224. Title odds (6,000 sims): Jordan 40% / $108, Zach 26% / $75, Johnny 18% / $59, Russ 17% / $58. Little still reaches you in round 4, because Russ is the only rival who has no kicker on his roster.
+
+**How much each position drops from the best to the 4th-best available (expected playoff points)**
+
+| Pos | Best | 4th | Drop |
+|---|---|---|---|
+| RB | Walker 31.6 | Coleman 22.5 | 9.1 |
+| QB | Purdy 34.5 | Nix 28.7 | 5.8 (but only 2 teams draft one: 34.5 to 33.5 for the 3rd) |
+| K | Little 21.6 | Myers 18.7 | 2.9 |
+| TE | Kelce 14.7 | LaPorta 13.6 | 1.1 |
+| DEF | Jaguars 15.8 | Bears 14.8 | 1.0 |
+| WR | Moore 20.7 | Shakir 19.8 | 0.9 |
+
+**Pick counts (Q2):** the model already drafted just enough to fill the starters. Each team keeps only the players the draft won't beat, then drafts the rest. That rule is now in config/league.yaml. Your QB rule follows from it: when the other three keep their QBs, no one takes yours before your last pick.
+
+**Injury replacement:** sim/playoffs.py simulate(replace_frac). If a missed game scored 0.5 of the starter's points, your payout goes from $106 to $109, and all four teams gain. At 0.7 it's $109. The default stays 0.
+
+**Method:** sim/playoffs.py draft, rule kdef_last: value over next available, with K/DEF taken only once no other pick adds 1 point. config/settings.yaml playoffs.draft_rule switched from greedy to kdef_last. Your pick orders come from decide/playoffs.py pick_orders(). Tested in tests/test_sim.py. Commit d30f5eb.
+
+**Sources:** site_rosters.csv and proj_ros.csv, committed 2026-12-30 22:04 UTC (before any Week 17 waiver moves). Seeds from sim_2026.csv (Jordan 1, Zach 2, Johnny 3, Russ 4). Re-run 2026-12-31 03:30 UTC.",2026-12-31T03:40:00Z,answered
