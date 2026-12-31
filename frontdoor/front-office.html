@@ -855,9 +855,9 @@ function renderPlayoffs() {
     <h3 style="margin:14px 0 6px;font-size:14px">Final lineups</h3>${poLineups(L, seeds)}`;
   $("#po-board").querySelectorAll("[data-pv]").forEach(b => b.addEventListener("click", () => { poView = b.dataset.pv; renderPlayoffs(); }));
   const dp = d.depth || [];
-  $("#po-depth").innerHTML = dp.length ? `<div class="tw"><table class="hsticky"><thead><tr><th>Pos</th><th>Best available</th><th>Best left at your 2nd pick if you wait on it</th><th>Backstop</th><th class="n">Start in the playoffs</th><th class="n">Drop if you wait</th><th class="n">Drop to backstop</th></tr></thead><tbody>
-    ${dp.map(x => `<tr><td>${esc(x.pos)}</td><td>${esc(x.best)} <span class="num">${x.best_pts}</span></td><td>${esc(x.left_at_2nd)} <span class="num">${x.left_pts}</span>${x.left_rank ? ` <span class="meta">(${x.left_rank}${["th", "st", "nd", "rd"][(x.left_rank % 100 > 10 && x.left_rank % 100 < 14) ? 0 : x.left_rank % 10] || "th"} ${esc(x.pos)})</span>` : ""}</td><td>${x.backstop_n}th: ${esc(x.backstop || "–")} <span class="num">${x.backstop_pts ?? ""}</span>${x.backstop_kept_by ? ` <span class="meta">(${esc(x.backstop_kept_by)} keeps)</span>` : ""}</td><td class="n">${x.starters ?? "–"}</td><td class="n">${x.drop_by_2nd}</td><td class="n">${x.drop_to_backstop ?? "–"}</td></tr>`).join("")}</tbody></table></div>
-    <div class="pad meta">Expected playoff points. "If you wait on it": the best at that position still there at your 2nd pick (pick 5) in the rival-optimal draft where your first pick is something else (for RB, the kicker-first draft). Backstop: the Nth best of all players at the position, kept or not, N = the most that can start across the four lineups if every FLEX went to that position (4th QB/K/DEF, 8th TE, 12th RB, 16th WR). The four FLEX spots are shared, so RB, WR and TE can't all reach their backstop at once: "Start in the playoffs" is how many actually start in the simulated draft. "Drop if you wait" decides the pick; the backstop is the worst case.</div>` : `<div class="pad meta">Not run yet.</div>`;
+  $("#po-depth").innerHTML = dp.length ? `<div class="tw"><table class="hsticky"><thead><tr><th>Pos</th><th>Best available</th><th>Best left at your 2nd pick if you wait on it</th><th>Backstop after keeps</th><th class="n">Start in the playoffs</th><th class="n">Drop if you wait</th><th class="n">Drop to backstop</th></tr></thead><tbody>
+    ${dp.map(x => `<tr><td>${esc(x.pos)}</td><td>${esc(x.best)} <span class="num">${x.best_pts}</span></td><td>${esc(x.left_at_2nd)} <span class="num">${x.left_pts}</span>${x.left_rank ? ` <span class="meta">(${x.left_rank}${["th", "st", "nd", "rd"][(x.left_rank % 100 > 10 && x.left_rank % 100 < 14) ? 0 : x.left_rank % 10] || "th"} ${esc(x.pos)})</span>` : ""}</td><td>${x.backstop_n ? ordinal(x.backstop_n) : "–"} left: ${esc(x.backstop || "–")} <span class="num">${x.backstop_pts ?? ""}</span>${x.backstop_max ? ` <span class="meta">(of ${x.backstop_max} possible)</span>` : ""}</td><td class="n">${x.starters ?? "–"}</td><td class="n">${x.drop_by_2nd}</td><td class="n">${x.drop_to_backstop ?? "–"}</td></tr>`).join("")}</tbody></table></div>
+    <div class="pad meta">Expected playoff points. "If you wait on it": the best at that position still there at your 2nd pick (pick 5) in the rival-optimal draft where your first pick is something else (for RB, the kicker-first draft). Backstop after keeps: the Nth best player still in the draft pool, N = the starts at that position the keeps leave open across the four teams, with every open FLEX counted for RB, WR and TE ("of 12 possible" is the most that could ever start: 4 teams' slots plus all 4 FLEX). The FLEX spots are shared, so RB, WR and TE can't all reach it at once: "Start in the playoffs" is how many actually start in the simulated draft. "Drop if you wait" decides the pick; the backstop is the worst case. On draft day the helper above recounts it after every pick.</div>` : `<div class="pad meta">Not run yet.</div>`;
   const ad = (d.adds || []).slice().sort((a, b) => (b.owner === "free agent") - (a.owner === "free agent") || b.payout - a.payout);
   const nFA = ad.filter(x => x.owner === "free agent").length;
   $("#po-adds").innerHTML = ad.length ? `<div class="tw"><table class="hsticky"><thead><tr><th>Player</th><th>Pos</th><th>NFL</th><th>Now with</th><th class="n">Title chance</th><th class="n">Payout</th></tr></thead><tbody>
@@ -935,6 +935,9 @@ function liveAdvice() {
   const goneBefore = playOut(st, rivalsBefore);
   const st2 = { ...st, avail: st.avail.filter(p => !goneBefore.includes(p)) };
   const between = afterMine > 0 ? seq.slice(firstMine + 1, afterMine).filter(o => o !== me) : [];
+  // backstop now: the starts still open at each position across the four teams, every open FLEX counted
+  const opens = st.seeds.map(o => fill(st.roster[o] || [], st.by).open);
+  const nOpen = pos => opens.reduce((a, op) => a + (op[pos] || 0) + (PO.slots.flex.includes(pos) ? op.FLEX || 0 : 0), 0);
   const rows = [];
   for (const pos of ["QB", "RB", "WR", "TE", "K", "DEF"]) {
     if (!canTake(myOpen, pos)) continue;
@@ -942,7 +945,8 @@ function liveAdvice() {
     // if you wait on this position: rivals between your picks choose from the pool as it is (him included)
     const gone = afterMine > 0 ? playOut(st2, between) : [];
     const later = afterMine > 0 && needs(myOpen) > 1 ? st2.avail.filter(p => p.pos === pos && !gone.includes(p))[0] : null;
-    rows.push({ pos, now, later, drop: now.pts - (later ? later.pts : 0), lastPick: !(afterMine > 0 && needs(myOpen) > 1) });
+    const nb = nOpen(pos), back = st.avail.filter(p => p.pos === pos)[nb - 1] || null;
+    rows.push({ pos, now, later, drop: now.pts - (later ? later.pts : 0), lastPick: !(afterMine > 0 && needs(myOpen) > 1), nb, back });
   }
   rows.sort((a, b) => b.drop - a.drop || b.now.pts - a.now.pts);
   return { onClock, seq, rows, picksAway: firstMine, rivalsBefore, myOpen };
@@ -959,8 +963,9 @@ function renderLive() {
     const top = adv.rows[0];
     rec = `<div class="pad"><div class="stands"><div><b>${adv.onClock === me ? "Take" : "Your pick when it comes"}:</b> ${esc(top.now.player)} (${esc(top.pos)}, ${top.now.pts} pts)</div>
       <div class="meta">${top.lastPick ? "Your last open slot this draft." : `If you wait on ${esc(top.pos)}, the best likely left at your next turn is ${top.later ? esc(top.later.player) + " " + top.later.pts : "none"} (drop ${top.drop.toFixed(1)}).`}${adv.picksAway > 0 ? ` Assumes ${adv.rivalsBefore.join(", ")} pick before you by value over next available.` : ""}</div></div></div>
-      <div class="tw"><table><thead><tr><th>Pos you need</th><th>Best available</th><th>Best likely left at your next turn if you wait</th><th class="n">Drop</th></tr></thead><tbody>
-      ${adv.rows.map((r, i) => `<tr class="${i === 0 ? "me" : ""}"><td>${esc(r.pos)}</td><td>${esc(r.now.player)} <span class="num">${r.now.pts}</span></td><td>${r.lastPick ? '<span class="meta">last pick</span>' : r.later ? `${esc(r.later.player)} <span class="num">${r.later.pts}</span>` : "–"}</td><td class="n">${r.drop.toFixed(1)}</td></tr>`).join("")}</tbody></table></div>`;
+      <div class="tw"><table><thead><tr><th>Pos you need</th><th>Best available</th><th>Best likely left at your next turn if you wait</th><th class="n">Drop</th><th>Backstop now</th></tr></thead><tbody>
+      ${adv.rows.map((r, i) => `<tr class="${i === 0 ? "me" : ""}"><td>${esc(r.pos)}</td><td>${esc(r.now.player)} <span class="num">${r.now.pts}</span></td><td>${r.lastPick ? '<span class="meta">last pick</span>' : r.later ? `${esc(r.later.player)} <span class="num">${r.later.pts}</span>` : "–"}</td><td class="n">${r.drop.toFixed(1)}</td><td>${r.back ? `${ordinal(r.nb)} left: ${esc(r.back.player)} <span class="num">${r.back.pts}</span>` : "–"}</td></tr>`).join("")}</tbody></table></div>
+      <div class="pad meta">Backstop now: the Nth best still available, N = the starts at that position still open across the four teams (its open slots plus every open FLEX for RB/WR/TE). It tightens as lineups fill. A position no rival can still start (say every rival has a QB) shows no drop if you wait, so it can go last.</div>`;
   }
   const lineupCard = o => { const f = fill(st.roster[o] || [], st.by);
     const open = Object.entries(f.open).filter(([, v]) => v > 0).map(([k, v]) => v > 1 ? `${k}×${v}` : k).join(", ");

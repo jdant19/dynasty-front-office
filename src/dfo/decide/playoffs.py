@@ -210,6 +210,32 @@ def backstop() -> dict[str, int]:
     return {p: teams * (k + (st.get("FLEX", 0) if p in flex else 0)) for p, k in st.items() if p != "FLEX"}
 
 
+def open_slots(positions: list[str]) -> dict[str, int]:
+    """A team's starting slots still empty after these players (best fit: own position first, then FLEX)."""
+    lg = load_config("league")["roster"]
+    left, flex = dict(lg["starters"]), set(lg["flex_eligible"])
+    for p in positions:
+        if left.get(p, 0) > 0:
+            left[p] -= 1
+        elif p in flex and left.get("FLEX", 0) > 0:
+            left["FLEX"] -= 1
+    return left
+
+
+def backstop_after(open_by_team: dict[str, dict[str, int]]) -> dict[str, int]:
+    """How many more players at each position can still start: its open slots across the teams, plus every
+    open FLEX for RB/WR/TE (Jordan 2026-12-31: "as flex spots fill ... adjust the backstop")."""
+    flex = set(load_config("league")["roster"]["flex_eligible"])
+    tot = {}
+    for left in open_by_team.values():
+        for p, k in left.items():
+            if p != "FLEX":
+                tot[p] = tot.get(p, 0) + k
+        for p in flex:
+            tot[p] = tot.get(p, 0) + left.get("FLEX", 0)
+    return tot
+
+
 def depth(pl: pd.DataFrame, picks: pd.DataFrame, orders: pd.DataFrame) -> pd.DataFrame:
     """By position, in expected playoff points: the best player in the draft pool; the best still there at
     Jordan's 2nd pick if he does NOT take that position first (from the best-paying priced order whose
@@ -228,7 +254,10 @@ def depth(pl: pd.DataFrame, picks: pd.DataFrame, orders: pd.DataFrame) -> pd.Dat
 
     keeper = {}
     rows = []
-    for pos, n in backstop().items():
+    bp0 = picks[(picks.order == ranked[0]) & (picks.rollout_seed == sd) & (picks.how == "keep")]
+    after = backstop_after({o: open_slots(list(bp0[bp0.team == o].pos)) for o in bp0.team.unique()})
+    ceiling = backstop()
+    for pos in ceiling:
         # the best order whose first pick is not this position
         order = next((o for o in ranked if pos_of.get(draft_of(o)[1].query("team == @ME").player.iat[0]) != pos), ranked[0])
         p, dr = draft_of(order)
@@ -239,14 +268,16 @@ def depth(pl: pd.DataFrame, picks: pd.DataFrame, orders: pd.DataFrame) -> pd.Dat
         allp = pl[pl.pos == pos].sort_values("playoff_value", ascending=False)
         pool = allp[~allp.player.isin(kept)]
         left = pool[~pool.player.isin(before)]
-        b = allp.iloc[n - 1] if len(allp) >= n else None
+        # backstop after keeps: the Nth best still in the pool, N = the starts at this position still open
+        n = int(after.get(pos, 0))
+        b = pool.iloc[n - 1] if 0 < n <= len(pool) else None
         best_order = ranked[0]
         bp, _ = draft_of(best_order)
         rows.append(dict(pos=pos, best=pool.player.iat[0], best_pts=round(pool.playoff_value.iat[0], 1),
                          left_at_2nd=left.player.iat[0], left_pts=round(left.playoff_value.iat[0], 1),
                          left_rank=int((allp.playoff_value > left.playoff_value.iat[0]).sum() + 1),
                          if_first=dr[dr.team == ME].player.iat[0],
-                         backstop_n=n, backstop=None if b is None else b.player,
+                         backstop_n=n, backstop_max=ceiling[pos], backstop=None if b is None else b.player,
                          backstop_pts=None if b is None else round(b.playoff_value, 1),
                          backstop_kept_by=None if b is None else keeper.get(b.player, ""),
                          drop_to_backstop=None if b is None else round(pool.playoff_value.iat[0] - b.playoff_value, 1),

@@ -729,3 +729,14 @@ be any one of those positions"): 4 QB/K/DEF, 8 TE, 12 RB, 16 WR. Now derived fro
 worst case: the four FLEX spots are shared, and in the simulated draft 10 RBs, 14 WRs and 4 TEs start. The
 rival draft rules (next_available, kdef_last, optimal) and the draft-day helper already counted FLEX demand
 through each team's lineup, so only the backstop changed.
+Same day, two more from Jordan:
+- "Does the simulation de-prioritize positions without competition (all three rivals have a QB)?" Yes: the
+  next_available rule counts as takers only the rivals that would start the best player left at that position;
+  with none, waiting costs nothing and the position goes last (optimal's rollouts and kdef_last use the same
+  rule). New test test_playoff_draft_waits_on_a_position_no_rival_can_use. A rival who keeps a QB but whose QB is
+  worse than the best one left still counts: he would draft the better one. Right now Johnny is the only rival
+  who can start a QB (Allen and Burrow beat the pool), which is why QB last costs about $2, not $0.
+- "As flex spots fill, adjust the backstop at RB, WR and TE": the depth table's backstop is now after keeps (the
+  Nth best still in the pool, N = open slots at the position plus every open FLEX across the four teams:
+  `decide.playoffs.open_slots`, `backstop_after`), with the most possible (4/8/12/16) beside it; the draft-day
+  helper recounts it after every pick ("Backstop now").

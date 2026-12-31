@@ -132,3 +132,33 @@ def test_playoff_draft_optimal_rule():
     lu = P.draft(("A", "B"), pl, eg, rule="optimal", log=log, payout=P._Payout(pl, n=2000, seed=1))
     assert pl.player.iat[log[0]["row"]] == "Big RB"
     assert {"K", "DEF"} <= set(pl.pos.iloc[lu["A"]]) and {"K", "DEF"} <= set(pl.pos.iloc[lu["B"]])
+
+
+def test_playoff_draft_waits_on_a_position_no_rival_can_use():
+    """Jordan 2026-12-31: if every rival already has a QB, nobody can take ours, so it waits to the end.
+    A needs a QB and a WR; B and C have QBs better than any in the pool and each need a WR. Greedy takes the bigger gain (QB); the
+    next_available rule (and so optimal's rollouts and kdef_last) takes the contested WR first and still
+    ends with the best QB."""
+    import pandas as pd
+    from dfo.sim import playoffs as P
+    rows = []
+    for o in ("A", "B", "C"):
+        need = {"A": {"QB": 0, "WR": 2}, "B": {"QB": 1, "WR": 2}, "C": {"QB": 1, "WR": 2}}[o]
+        for p, k in (("QB", need["QB"]), ("RB", 3), ("WR", need["WR"]), ("TE", 1), ("K", 1), ("DEF", 1)):
+            for j in range(k):
+                # strong RBs hold the FLEX, so a WR only fills a WR slot; B's and C's QBs beat any in the pool
+                rate = 20.0 if p == "RB" else 40.0 if p == "QB" else 5.0
+                rows.append(dict(player_id=f"{o}{p}{j}", player=f"{o} {p}{j}", pos=p, team="T1", rate=rate, owner=o, avail=1.0))
+    for pid, p, r in (("qb1", "QB", 30.0), ("qb2", "QB", 29.0), ("wr1", "WR", 15.0), ("wr2", "WR", 10.0), ("wr3", "WR", 6.0)):
+        rows.append(dict(player_id=pid, player=pid, pos=p, team="T1", rate=r, owner="", avail=1.0))
+    pl = pd.DataFrame(rows)
+    eg = {"T1": 1.0}
+    first = {}
+    for rule in ("greedy", "next_available", "kdef_last"):
+        log = []
+        lu = P.draft(("A", "B", "C"), pl, eg, rule=rule, log=log)
+        first[rule] = pl.player.iat[log[0]["row"]]
+        first[rule + "_A"] = set(pl.player.iloc[lu["A"]])
+    assert first["greedy"] == "qb1"
+    assert first["next_available"] == "wr1" and first["kdef_last"] == "wr1"
+    assert {"wr1", "qb1"} <= first["next_available_A"]
