@@ -143,6 +143,8 @@ tr:last-child td { border-bottom: 0 }
 th.sort { cursor: pointer }
 .po-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px }
 .po-grid .po-me { border-color: var(--accent) }
+.po-add { display: flex; flex-wrap: wrap; gap: 8px; align-items: center } .po-add input[type=text], .po-add input:not([type]) { flex: 1 1 200px; min-width: 0 }
+.po-add select { width: auto } button.linkish { background: none; border: 0; padding: 0 4px; color: var(--muted); font-size: 12px; cursor: pointer; min-width: 0; width: auto }
 td.hwrap { white-space: normal; min-width: 170px; max-width: 280px; font-size: 13px; line-height: 1.35 }
 .hsticky th:first-child, .hsticky td:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1 }
 .hscroll { overflow-x: auto } .hscroll svg { min-width: 560px } th.sort[aria-sort] { color: var(--ink) }
@@ -216,6 +218,7 @@ td.hwrap { white-space: normal; min-width: 170px; max-width: 280px; font-size: 1
             <option value="lineup">This week's lineup</option>
             <option value="waivers">Waivers</option>
             <option value="trades">Trade ideas (slower, about 15 min)</option>
+            <option value="playoffs">Playoff draft sim (about 15 min)</option>
           </select>
           <span class="meta" id="rcard"></span>
         </div>
@@ -291,6 +294,7 @@ td.hwrap { white-space: normal; min-width: 170px; max-width: 280px; font-size: 1
   </div>
 
   <div class="tab" id="tab-season" role="tabpanel" hidden>
+    <div class="meta" id="po-link" hidden><a href="#playoffs">Playoff draft</a> <span id="po-linknote"></span></div>
     <section>
       <h2>The rest of the regular season</h2>
       <div id="path" class="empty">Appears with the brief.</div>
@@ -325,7 +329,9 @@ td.hwrap { white-space: normal; min-width: 170px; max-width: 280px; font-size: 1
   </div>
 
   <div class="tab" id="tab-playoffs" role="tabpanel" hidden>
-    <section><h2>Playoff draft</h2><div id="po-rec" class="card pad">Loads with the playoff data.</div></section>
+    <section><h2>Playoff draft</h2><div id="po-banner"></div><div id="po-rec" class="card pad">Loads with the playoff data.</div>
+      <div class="po-add"><button id="po-rerun">Re-run the playoff sim</button><span class="meta" id="po-rerunst">Refreshes rosters, the season odds and both draft sims (about 15 minutes).</span></div></section>
+    <section><h2>Draft day</h2><div id="po-live" class="card"><div class="pad meta">Loads with the playoff data.</div></div></section>
     <section><h2>The four playoff teams</h2><div id="po-teams" class="card"></div></section>
     <section><h2>Your pick orders, priced</h2><div id="po-orders" class="card"></div></section>
     <section><h2>Who keeps whom</h2><div id="po-keeps"></div></section>
@@ -804,7 +810,9 @@ let PO = null, poView = "optimal";
 function poSetOpen(open) {
   const b = document.querySelector('.tabs button[data-tab="playoffs"]');
   if (b) b.hidden = !open;
-  if (!open && location.hash.slice(1) === "playoffs") showTab("today");
+  // hidden but reachable (Jordan 2026-12-31): a link on the Season tab while he hasn't clinched
+  $("#po-link").hidden = !!open;
+  $("#po-linknote").textContent = open ? "" : PO ? `(you haven't clinched: a playoff spot in ${pct(PO.p_top4)} of simulated seasons)` : "";
 }
 const $$d = n => "$" + Math.round(n);
 function poBoard(rows, seeds) {
@@ -822,7 +830,8 @@ function poLineups(L, seeds) {
 function renderPlayoffs() {
   const d = PO; if (!d) return;
   poSetOpen(!!d.open);
-  if (!d.open) return;
+  $("#po-banner").innerHTML = d.note ? `<div class="card pad" style="border-color:var(--bad);margin-bottom:8px">${esc(d.note)}</div>` : "";
+  if (!d.seeds) return;
   const seeds = d.seeds || [], me = ME();
   const r = d.rec || {};
   $("#po-rec").innerHTML = `<div class="stands"><div><b>Do:</b> ${esc(r.do || "")}</div><div><b>By:</b> ${esc(r.by || "")}</div><div><b>Why:</b> ${esc(r.why || "")}</div></div>
@@ -854,8 +863,130 @@ function renderPlayoffs() {
   $("#po-adds").innerHTML = ad.length ? `<div class="tw"><table class="hsticky"><thead><tr><th>Player</th><th>Pos</th><th>NFL</th><th>Now with</th><th class="n">Title chance</th><th class="n">Payout</th></tr></thead><tbody>
     ${ad.map(x => `<tr><td>${esc(x.player)}</td><td>${esc(x.pos)}</td><td>${esc(x.nfl)}</td><td>${x.owner === "free agent" ? "<b>Free agent: add now</b>" : `${esc(x.owner)} <span class="meta">(rostered${x.rival ? ", playoff rival" : ""}: out of reach after the trade deadline)</span>`}</td><td class="n">${x.title > 0 ? "+" : ""}${(x.title * 100).toFixed(1)} pts</td><td class="n">${sgn(x.payout)}</td></tr>`).join("")}</tbody></table></div>
     <div class="pad meta">Change in your league-playoff title chance and expected payout if he is on your roster at the end of Week 18 (a free keep), with keeps and the draft re-run. The trade deadline has passed, so only free agents can still be added${nFA ? "" : ": none is worth a dollar right now; the rostered names show what the draft and rivals' keeps take from you"}.</div>` : `<div class="pad meta">No add is worth a dollar or more.</div>`;
+  safely("draft day", renderLive);
   $("#po-notes").innerHTML = `<details><summary>How this is built</summary><ul>${(d.notes || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>
     <div class="meta">Sources: decide_playoffs_*.csv (dfo.decide.playoffs; --optimal for the rival-optimal run), sim_2026.csv; rosters as of ${esc(when((d.as_of || {}).rosters))}. Strategy conversation: "Can we sim the playoff draft…" (strat-20261231030606).</div></details>`;
+}
+
+// ---- draft day (Jordan 2026-12-31): mark picks as they happen; the page suggests his pick from what is left.
+// Rivals between now and his next turn are played out by value over next available (points now minus the
+// best at that position still there at the team's next turn, counting the other teams that still need it),
+// the engine's next_available rule. Picks and keep edits live in playoffs/live so they survive a reload.
+let LIVE = { picks: [], keeps: null, at: null }, liveVer = 0;
+const poPos = p => p === "DST" ? "DEF" : p;
+function liveKeeps() { return LIVE.keeps || Object.fromEntries(Object.entries((PO && PO.keeps) || {}).map(([o, l]) => [o, l.map(x => x.player)])); }
+function poolBy() { const m = {}; ((PO && PO.pool) || []).forEach(p => { m[p.player] = { ...p, pos: poPos(p.pos) }; }); return m; }
+function fill(names, by) {
+  const S = { ...PO.slots.starters }, flex = new Set(PO.slots.flex), used = [];
+  names.map(n => by[n]).filter(Boolean).sort((a, b) => b.pts - a.pts).forEach(p => {
+    if ((S[p.pos] || 0) > 0) { S[p.pos]--; used.push(p); } else if (flex.has(p.pos) && S.FLEX > 0) { S.FLEX--; used.push(p); }
+  });
+  return { open: S, pts: used.reduce((a, p) => a + p.pts, 0), used };
+}
+const canTake = (open, pos) => (open[pos] || 0) > 0 || (PO.slots.flex.includes(pos) && open.FLEX > 0);
+const needs = open => Object.values(open).reduce((a, b) => a + b, 0);
+function liveState(extra = []) {
+  const by = poolBy(), K = liveKeeps(), seeds = PO.seeds;
+  const roster = Object.fromEntries(seeds.map(o => [o, [...(K[o] || [])]]));
+  const gone = new Set(Object.values(K).flat());
+  [...LIVE.picks, ...extra].forEach(p => { (roster[p.team] ||= []).push(p.player); gone.add(p.player); });
+  const avail = Object.values(by).filter(p => !gone.has(p.player)).sort((a, b) => b.pts - a.pts);
+  return { by, roster, avail, seeds };
+}
+function nextTeams(st, count) {      // who picks next: seed order, no snake, each team until its starters are full
+  const K = liveKeeps(), need = Object.fromEntries(st.seeds.map(o => [o, needs(fill(K[o] || [], st.by).open)]));
+  const order = [];
+  for (let k = 0; k < 600 && order.length < LIVE.picks.length + count; k++) {
+    if (Object.values(need).every(v => v <= 0)) break;
+    const t = st.seeds[k % st.seeds.length];
+    if (need[t] > 0) { order.push(t); need[t]--; }
+  }
+  return order.slice(LIVE.picks.length);
+}
+function vona(st, team, open, nAfter) {
+  let best = null;
+  for (const p of st.avail.slice(0, 120)) {
+    if (!canTake(open, p.pos)) continue;
+    const later = st.avail.filter(x => x.pos === p.pos && x !== p)[nAfter[p.pos] || 0];
+    const score = p.pts - (later ? later.pts : 0);
+    if (!best || score > best.score + 1e-9) best = { p, score };
+  }
+  return best && best.p;
+}
+function playOut(st, upto) {   // rivals pick until Jordan's next turn; returns the players they take
+  const taken = []; const opens = Object.fromEntries(st.seeds.map(o => [o, { ...fill(st.roster[o], st.by).open }]));
+  for (const t of upto) {
+    const others = st.seeds.filter(o => o !== t);
+    const nAfter = {}; ["QB", "RB", "WR", "TE", "K", "DEF"].forEach(pos => { nAfter[pos] = others.filter(o => canTake(opens[o], pos)).length; });
+    const p = vona({ ...st, avail: st.avail.filter(x => !taken.includes(x)) }, t, opens[t], nAfter);
+    if (!p) continue;
+    taken.push(p);
+    const o = opens[t]; if ((o[p.pos] || 0) > 0) o[p.pos]--; else o.FLEX--;
+  }
+  return taken;
+}
+function liveAdvice() {
+  const st = liveState(), me = ME(), seq = nextTeams(st, 40);
+  if (!seq.length) return { done: true };
+  const onClock = seq[0], myOpen = fill(st.roster[me] || [], st.by).open;
+  if (needs(myOpen) === 0) return { onClock, mineDone: true, seq };
+  const firstMine = seq.indexOf(me), afterMine = seq.indexOf(me, firstMine + 1);
+  const rivalsBefore = seq.slice(0, firstMine);            // before my pick now
+  const goneBefore = playOut(st, rivalsBefore);
+  const st2 = { ...st, avail: st.avail.filter(p => !goneBefore.includes(p)) };
+  const between = afterMine > 0 ? seq.slice(firstMine + 1, afterMine).filter(o => o !== me) : [];
+  const rows = [];
+  for (const pos of ["QB", "RB", "WR", "TE", "K", "DEF"]) {
+    if (!canTake(myOpen, pos)) continue;
+    const now = st2.avail.find(p => p.pos === pos); if (!now) continue;
+    const gone = afterMine > 0 ? playOut({ ...st2, avail: st2.avail.filter(p => p !== now) }, between) : [];
+    const later = afterMine > 0 && needs(myOpen) > 1 ? st2.avail.filter(p => p.pos === pos && p !== now && !gone.includes(p))[0] : null;
+    rows.push({ pos, now, later, drop: now.pts - (later ? later.pts : 0), lastPick: !(afterMine > 0 && needs(myOpen) > 1) });
+  }
+  rows.sort((a, b) => b.drop - a.drop || b.now.pts - a.now.pts);
+  return { onClock, seq, rows, picksAway: firstMine, rivalsBefore, myOpen };
+}
+function renderLive() {
+  if (!PO || !PO.pool || !PO.slots) { $("#po-live").innerHTML = '<div class="pad meta">The draft pool appears after the next playoff sim.</div>'; return; }
+  const st = liveState(), me = ME(), adv = liveAdvice(), K = liveKeeps();
+  const n = LIVE.picks.length;
+  const clock = adv.done ? "Draft complete: every lineup is full." : `Pick ${n + 1}: <b>${esc(adv.onClock)}</b> on the clock${adv.onClock === me ? " — <b>your pick</b>" : adv.picksAway > 0 ? ` · you pick in ${adv.picksAway}` : ""}`;
+  const names = st.avail.map(p => `<option value="${esc(p.player)}">${esc(p.pos)} ${esc(p.nfl)} · ${p.pts}${p.owner ? " · " + esc(p.owner) : " · free agent"}</option>`).join("");
+  let rec = "";
+  if (adv.mineDone) rec = `<div class="pad meta">Your lineup is full.</div>`;
+  else if (adv.rows && adv.rows.length) {
+    const top = adv.rows[0];
+    rec = `<div class="pad"><div class="stands"><div><b>${adv.onClock === me ? "Take" : "Your pick when it comes"}:</b> ${esc(top.now.player)} (${esc(top.pos)}, ${top.now.pts} pts)</div>
+      <div class="meta">${top.lastPick ? "Your last open slot this draft." : `Best ${esc(top.pos)} likely left at your next turn: ${top.later ? esc(top.later.player) + " " + top.later.pts : "none"} (drop ${top.drop.toFixed(1)}).`}${adv.picksAway > 0 ? ` Assumes ${adv.rivalsBefore.join(", ")} pick before you by value over next available.` : ""}</div></div></div>
+      <div class="tw"><table><thead><tr><th>Pos you need</th><th>Best available</th><th>Likely left at your next turn</th><th class="n">Drop</th></tr></thead><tbody>
+      ${adv.rows.map((r, i) => `<tr class="${i === 0 ? "me" : ""}"><td>${esc(r.pos)}</td><td>${esc(r.now.player)} <span class="num">${r.now.pts}</span></td><td>${r.lastPick ? '<span class="meta">last pick</span>' : r.later ? `${esc(r.later.player)} <span class="num">${r.later.pts}</span>` : "–"}</td><td class="n">${r.drop.toFixed(1)}</td></tr>`).join("")}</tbody></table></div>`;
+  }
+  const lineupCard = o => { const f = fill(st.roster[o] || [], st.by);
+    const open = Object.entries(f.open).filter(([, v]) => v > 0).map(([k, v]) => v > 1 ? `${k}×${v}` : k).join(", ");
+    return `<div class="card pad${o === me ? " po-me" : ""}"><b>${esc(o)}</b> <span class="num">${f.pts.toFixed(1)}</span> <span class="meta">pts${open ? " · needs " + esc(open) : " · full"}</span>
+      <div class="meta" style="margin-top:4px;line-height:1.6">${(st.roster[o] || []).map(nm => { const p = st.by[nm]; const kept = (K[o] || []).includes(nm);
+        return `${esc(nm)} <span class="num">${p ? esc(p.pos) + " " + p.pts : ""}</span>${kept ? `<button class="linkish" data-unkeep="${esc(o)}|${esc(nm)}" title="Not kept after all: remove" aria-label="Remove keep ${esc(nm)}">×</button>` : "*"}`; }).join("<br>")}</div></div>`; };
+  $("#po-live").innerHTML = `<div class="pad"><div>${clock}</div>
+    <div class="po-add" style="margin-top:8px"><input list="po-names" id="po-who" placeholder="Player taken…" autocomplete="off" aria-label="Player">
+      <select id="po-team" aria-label="Team">${PO.seeds.map(o => `<option${o === adv.onClock ? " selected" : ""}>${esc(o)}</option>`).join("")}</select>
+      <label class="meta"><input type="checkbox" id="po-keep"> a keep, not a pick</label>
+      <button id="po-addbtn">Add</button><button id="po-undo"${n ? "" : " disabled"}>Undo last</button><button id="po-reset">Start over</button></div>
+    <datalist id="po-names">${names}</datalist><div class="meta" id="po-livestatus" style="margin-top:4px">${LIVE.at ? "Saved " + esc(when(LIVE.at)) : "Keeps start from the model; fix them with “a keep, not a pick” or keep ×."}</div></div>
+    ${rec}
+    <h3 style="margin:12px 14px 6px;font-size:14px">Lineups so far <span class="meta">(* drafted; × removes a keep)</span></h3><div class="po-grid" style="padding:0 14px 14px">${PO.seeds.map(lineupCard).join("")}</div>`;
+  const save = async () => { LIVE.at = new Date().toISOString(); renderLive();
+    if (!db) return; try { await db.doc("playoffs/live").set({ picks: LIVE.picks, keeps: LIVE.keeps, at: LIVE.at }); } catch (e) { $("#po-livestatus").textContent = "Not saved: " + (e.message || e.code); } };
+  $("#po-addbtn").addEventListener("click", () => { const nm = $("#po-who").value.trim(), by = poolBy();
+    if (!by[nm]) { $("#po-livestatus").textContent = "Pick a name from the list."; return; }
+    const team = $("#po-team").value;
+    if ($("#po-keep").checked) { LIVE.keeps = liveKeeps(); (LIVE.keeps[team] ||= []).includes(nm) || LIVE.keeps[team].push(nm); }
+    else LIVE.picks.push({ team, player: nm, pos: by[nm].pos, at: new Date().toISOString() });
+    save(); });
+  $("#po-undo").addEventListener("click", () => { LIVE.picks.pop(); save(); });
+  $("#po-reset").addEventListener("click", e => { const b = e.target;
+    if (b.dataset.sure) { LIVE = { picks: [], keeps: null, at: null }; save(); } else { b.dataset.sure = 1; b.textContent = "Tap again to clear every pick and keep edit"; setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = "Start over"; } }, 4000); } });
+  $("#po-live").querySelectorAll("[data-unkeep]").forEach(b => b.addEventListener("click", () => { const [o, nm] = b.dataset.unkeep.split("|");
+    LIVE.keeps = liveKeeps(); LIVE.keeps[o] = (LIVE.keeps[o] || []).filter(x => x !== nm); save(); }));
 }
 
 // ---- ranked questions in the search box (Jordan 2026-12-23: "10 best trades", "best 3 season run by an owner")
@@ -1397,6 +1528,15 @@ $("#sremember").addEventListener("click", async () => {
 });
 
 
+$("#po-rerun").addEventListener("click", async () => {
+  const st = $("#po-rerunst");
+  if (!db) { st.textContent = "Needs the claude.ai viewer."; return; }
+  $("#po-rerun").disabled = true;
+  try { const { started, why } = await startRerun("playoffs", "Re-run from the Playoffs tab", null);
+    st.textContent = started ? "Started (about 15 minutes). This tab updates when it is done." : `Couldn't start a session (${why}); queued for the next sync.`; }
+  catch (e) { st.textContent = "Not started: " + (e.message || e.code); }
+  finally { $("#po-rerun").disabled = false; }
+});
 // ---------------------------------------------------------------- Re-run now: a Code session refreshes the data and re-runs the models
 const REFRESH = "trig_01KEU8RQEGqjHMSidZi4ssoJ";   // the "Front office refresh" scheduled task
 const requests = {}; let rerunCard = null;
@@ -1411,23 +1551,27 @@ function openRerun(d) {
 }
 $("#rerunbtn").addEventListener("click", () => $("#rerun").hidden ? openRerun(null) : ($("#rerun").hidden = true));
 $("#rcancel").addEventListener("click", () => { $("#rerun").hidden = true; rerunCard = null; });
+// start a refresh session for a job; returns {started, why}. Used by Re-run now… and the Playoffs tab.
+async function startRerun(job, note, card) {
+  const id = "R" + new Date().toISOString().replace(/[-:T.Z]/g, "").slice(0, 14);
+  const req = { id, job, card: card ? card.id : "", card_title: card ? card.title : "", note: note || "", status: "starting", at: new Date().toISOString() };
+  await db.doc("requests/" + id).set(req); requests[id] = req; renderRequests();
+  let started = false, why = "";
+  if (mcp) {
+    try { await mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: REFRESH, text: `Request id: ${id}. Read it with ArtifactData: requests/${id}.` }); started = true; }
+    catch (e) { why = { needs_reauth: "the Claude Code connection needs signing in again", server_not_connected: "the Claude Code connector is not connected here",
+                        approval_required: "it needs your approval", not_granted: "it was not allowed" }[e.code] || (e.code || "error"); }
+  } else why = "this view cannot start sessions";
+  req.status = started ? "started" : "queued"; if (why) req.why = why;
+  await db.doc("requests/" + id).set(req); requests[id] = req; renderRequests();
+  return { started, why };
+}
 $("#rgo").addEventListener("click", async () => {
   const st = $("#rstatus");
   if (!db) { st.textContent = "Needs the claude.ai viewer."; return; }
-  const id = "R" + new Date().toISOString().replace(/[-:T.Z]/g, "").slice(0, 14);
-  const req = { id, job: $("#rjob").value, card: rerunCard ? rerunCard.id : "", card_title: rerunCard ? rerunCard.title : "",
-                note: $("#rnote").value.trim(), status: "starting", at: new Date().toISOString() };
   $("#rgo").disabled = true;
   try {
-    await db.doc("requests/" + id).set(req); requests[id] = req; renderRequests();
-    let started = false, why = "";
-    if (mcp) {
-      try { await mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: REFRESH, text: `Request id: ${id}. Read it with ArtifactData: requests/${id}.` }); started = true; }
-      catch (e) { why = { needs_reauth: "the Claude Code connection needs signing in again", server_not_connected: "the Claude Code connector is not connected here",
-                          approval_required: "it needs your approval", not_granted: "it was not allowed" }[e.code] || (e.code || "error"); }
-    } else why = "this view cannot start sessions";
-    req.status = started ? "started" : "queued"; if (why) req.why = why;
-    await db.doc("requests/" + id).set(req); requests[id] = req; renderRequests();
+    const { started, why } = await startRerun($("#rjob").value, $("#rnote").value.trim(), rerunCard);
     st.textContent = started ? "Started. This page updates when it is done." : `Couldn't start a session (${why}); queued for the next sync.`;
     $("#rnote").value = ""; if (started) setTimeout(() => { $("#rerun").hidden = true; }, 1500);
   } catch (e) { st.textContent = "Not started: " + (e.message || e.code); }
@@ -1465,6 +1609,7 @@ function renderRequests() {
   db.collection("requests").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v && v.id) requests[v.id] = v; }); renderRequests(); }, () => {});
   db.collection("notes").onSnapshot(s => renderSent(s.docs.map(d => d.data()).filter(Boolean)), () => {});
   db.collection("answers").onSnapshot(s => { s.docs.forEach(d => { const v = d.data(); if (v) answers[v.id] = v; }); if (window._brief) renderQuestions(B().questions || []); }, () => {});
+  db.doc("playoffs/live").onSnapshot(s => { const v = s.data(); if (v) { LIVE = { picks: v.picks || [], keeps: v.keeps || null, at: v.at || null }; if (PO) safely("draft day", renderLive); } }, () => {});
   db.doc("playoffs/draft").onSnapshot(s => { const v = s.data(); if (!v || !v.json) { safely("playoffs", () => poSetOpen(false)); return; }
     try { PO = parseLoose(v.json); } catch (e) { console.error("playoffs", e); return; } safely("playoffs", renderPlayoffs); }, () => {});
   db.doc("history/all").onSnapshot(s => { const v = s.data(); if (v && v.json) { try { H = parseLoose(v.json); } catch (e) { console.error("history", e); return; } safely("history", renderHistory); } }, () => {});

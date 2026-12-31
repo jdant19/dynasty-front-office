@@ -8,8 +8,10 @@ pick orders priced against rivals who all draft optimally, each team's keeps, th
 final lineups, how fast each position thins out (best available, what is left at his 2nd pick, the
 backstop: 4th QB/TE/K/DEF, 8th RB, 12th WR), and who is worth adding before Week 18.
 
-Gate: sim_2026.csv p_top4 for Jordan >= settings playoffs.clinch_p_top4 (0.995). Below it the file says
-open: false and nothing else; dfo.run skips the optimal draft too.
+Gate: sim_2026.csv p_top4 for Jordan >= settings playoffs.clinch_p_top4 (0.995) sets open: true (the tab
+button shows). Below it the content is still built from the last run, marked open: false, so the tab can be
+reached from the Season tab (Jordan 2026-12-31); dfo.run daily skips the optimal draft, and the Playoffs tab's
+Re-run (engine job "playoffs") runs it on demand.
 Inputs: decide_playoffs_optimal.csv / _optimal_draft.csv / _depth.csv (python -m dfo.decide.playoffs
 --optimal), decide_playoffs_draft.csv / _lineups.csv / _orders.csv / _adds.csv (dfo.decide.playoffs),
 sim_2026.csv (dfo.sim.dial). Money in whole dollars.
@@ -49,15 +51,17 @@ def build() -> dict:
     clinch = float(load_config("settings").get("playoffs", {}).get("clinch_p_top4", 0.995))
     p4 = float(sim.p_top4.get(ME, 0)) if len(sim) else 0.0
     base = dict(made_at=now, p_top4=round(p4, 4), clinch=clinch, sim_as_of=_stamp("sim_2026.csv"))
-    if p4 < clinch:
-        return dict(base, open=False, note=f"Opens once your playoff spot is clinched in {clinch:.1%} of simulated seasons (now {p4:.1%}).")
+    base["note"] = ("" if p4 >= clinch else
+                    f"You haven't clinched: a playoff spot in {p4:.1%} of simulated seasons (the tab opens at {clinch:.1%}). "
+                    "Shown as if you get in; the rival-optimal draft runs only when you clinch or press Re-run.")
 
     opt, optd, dep = _read("decide_playoffs_optimal.csv"), _read("decide_playoffs_optimal_draft.csv"), _read("decide_playoffs_depth.csv")
-    seeds = list(sim.sort_values(["p_top4", "p_first"], ascending=False).head(4).sort_values("p_first", ascending=False).index)
+    from dfo.decide.playoffs import likely_seeds
+    seeds = likely_seeds()
     teams = [dict(owner=o, seed=k + 1, p_first=round(float(sim.p_first[o]), 3), p_top4=round(float(sim.p_top4[o]), 3),
                   p_title=round(float(sim.p_playoff_champ[o]), 3), p_second=round(float(sim.p_playoff_second[o]), 3),
                   payout=_d(sim.exp_playoff_payout[o])) for k, o in enumerate(seeds)]
-    out = dict(base, open=True, seeds=seeds, teams=teams)
+    out = dict(base, open=p4 >= clinch, seeds=seeds, teams=teams)
 
     # pick orders against rivals who all draft optimally (mean of the rollout samples)
     if len(opt):
@@ -121,6 +125,14 @@ def build() -> dict:
         ad = ad[ad.payout_change > 0.5].head(10)
         out["adds"] = [dict(player=r.player, pos=r.pos, nfl=r.nfl, owner=r.owner, rival=bool(r.on_playoff_rival),
                             title=round(r.title_change, 3), payout=_d(r.payout_change)) for r in ad.itertuples()]
+    # draft-day helper: the pool and the starting slots (config/league.yaml)
+    pool = _read("decide_playoffs_pool.csv")
+    if len(pool):
+        pool = pool.groupby("pos").head(60)
+        out["pool"] = [dict(player=r.player, pos=r.pos, nfl=r.team, owner=r.owner if isinstance(r.owner, str) else "",
+                            pts=round(float(r.playoff_value), 1)) for r in pool.itertuples()]
+    lg = load_config("league")["roster"]
+    out["slots"] = dict(starters=lg["starters"], flex=list(lg["flex_eligible"]))
     out["as_of"] = dict(rosters=_stamp("decide_playoffs_draft.csv"), optimal=out.get("optimal_as_of", ""), sim=base["sim_as_of"])
     out["notes"] = [
         "Each playoff team keeps any of its own players, then drafts just enough to fill its 10 starters, in seed order, no snake (config/league.yaml).",

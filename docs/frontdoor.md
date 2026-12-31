@@ -119,7 +119,7 @@ cannot start a session (no connector, no consent) the conversation waits for the
 "Re-run now…" (top of Today) and "Re-run this" (each decision card) write a `requests/*` document and start
 the "Front office refresh" scheduled task (trigger `trig_01KEU8RQEGqjHMSidZi4ssoJ`) through the Claude Code
 connector. That session refreshes the league site and runs the engine job (`daily` for everything, else
-`lineup`, `waivers` or `trades`), checks the optional "what looks off" note against the data (fixing the
+`lineup`, `waivers`, `trades` or `playoffs`), checks the optional "what looks off" note against the data (fixing the
 system with a test when it is at fault), rebuilds views, pack and brief, writes them to the page, and
 marks the request done with a short summary (also posted to the card's thread). If the page cannot start
 a session the request is `queued` and the next sync runs it (step 4c).
@@ -211,3 +211,19 @@ between rivals drafting optimally and the owners' habit (K/DEF last); how fast e
 (best available, left at his 2nd pick, backstop: 4th QB/TE/K/DEF, 8th RB, 12th WR,
 `decide_playoffs_depth.csv`); players worth adding before Week 18 (free agents first; rostered names are out
 of reach after the trade deadline).
+
+Changes the same day (Jordan: "make the tab hidden but accessible ... rerun the sim on demand", and yes to a
+draft-day helper):
+- Hidden but reachable: before the clinch the tab button is hidden, and the Season tab shows a "Playoff draft"
+  link with his playoff chance; the tab then shows a banner and the last run, drafted as if he gets in
+  (`decide.playoffs.likely_seeds` puts him in the 4th seed when he is not in the most likely four).
+- Re-run: "Re-run the playoff sim" on the tab (and "Playoff draft sim" in Re-run now…) starts the Front office
+  refresh session with job `playoffs` (`dfo.run playoffs`: rosters, season odds, both draft sims, the tab data),
+  whether or not he has clinched; that session writes `playoffs/draft`.
+- Draft day: he marks each pick (and fixes keeps) as the real draft happens; state is in `playoffs/live`
+  ({picks: [{team, player, pos, at}], keeps, at}) so it survives a reload and follows him across devices. The
+  page works out who is on the clock (seed order, no snake, a team stops when its starters are full) and his
+  best pick: for each position he still needs, the best available now vs the best likely left at his next turn,
+  with rivals in between played out by value over next available (the engine's next_available rule). The pool
+  is `decide_playoffs_pool.csv` (top 60 per position, expected playoff points). This is a quick heuristic; the
+  priced pick orders above come from the full rival-optimal simulation.

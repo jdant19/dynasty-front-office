@@ -34,9 +34,15 @@ N = 3000
 
 
 def likely_seeds() -> list[str]:
+    """The simulator's most likely top four, in order of chance of finishing 1st. If Jordan is not among
+    them, he replaces the 4th (the draft is then shown as if he gets in: Jordan 2026-12-31 wants it
+    viewable even when he hasn't made the playoffs)."""
     s = pd.read_csv(PROCESSED / "sim_2026.csv")
-    s = s.sort_values(["p_top4", "p_first"], ascending=False).head(4)
-    return list(s.sort_values("p_first", ascending=False).owner)
+    top = s.sort_values(["p_top4", "p_first"], ascending=False)
+    four = top.head(4)
+    if ME not in set(four.owner):
+        four = pd.concat([four.head(3), top[top.owner == ME]])
+    return list(four.sort_values("p_first", ascending=False).owner)
 
 
 def exp_games(n: int = 4000) -> dict[str, float]:
@@ -75,6 +81,9 @@ def run() -> str:
     players["exp_playoff_games"] = players.team.map(eg).fillna(0)
     players["p_nfl_playoffs"] = players.team.map(mk).fillna(0)
     players["playoff_value"] = players.rate * players.avail * players.exp_playoff_games
+    # the draft pool for the page's draft-day helper: every player with playoff value, and whose he is now
+    players[players.playoff_value > 0.05][["player_id", "player", "pos", "team", "owner", "playoff_value"]].round(
+        {"playoff_value": 1}).sort_values("playoff_value", ascending=False).to_csv(PROCESSED / "decide_playoffs_pool.csv", index=False)
     lineups = P.draft(tuple(seeds), players, eg)
     picks = []
     default = load_config("settings").get("playoffs", {}).get("draft_rule", "greedy")

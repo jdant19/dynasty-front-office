@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "daily, waivers, lineup or trades"
+        description: "daily, waivers, lineup, trades or playoffs"
         default: daily
 
 permissions:

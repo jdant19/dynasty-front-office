@@ -10,18 +10,30 @@ def _sim(p4):
                              p_playoff_second=[.2, .3, .3, .2, 0], exp_playoff_payout=[100.4, 60.6, 50, 50, 0]))
 
 
-def test_closed_until_clinched(monkeypatch):
+def test_hidden_until_clinched_but_still_built(monkeypatch):
+    """Jordan 2026-12-31: hidden (open false) until clinched, but reachable, so the content is still built."""
     real = PD._read
     monkeypatch.setattr(PD, "_read", lambda n: _sim(0.98) if n == "sim_2026.csv" else real(n))
     d = PD.build()
-    assert d["open"] is False and "board_optimal" not in d and "keeps" not in d
+    assert d["open"] is False and "haven't clinched" in d["note"] and d["seeds"]
+
+
+def test_jordan_seeded_when_not_in_likely_four(monkeypatch, tmp_path):
+    from dfo.decide import playoffs as DP
+    s = _sim(0.3)
+    s.loc[s.owner == "Max", ["p_top4", "p_first"]] = [0.9, 0.05]
+    s.to_csv(tmp_path / "sim_2026.csv", index=False)
+    monkeypatch.setattr(DP, "PROCESSED", tmp_path)
+    seeds = DP.likely_seeds()
+    assert "Jordan" in seeds and len(seeds) == 4
 
 
 def test_open_when_clinched(monkeypatch):
     real = PD._read
     monkeypatch.setattr(PD, "_read", lambda n: _sim(0.999) if n == "sim_2026.csv" else real(n))
     d = PD.build()
-    assert d["open"] is True
+    assert d["open"] is True and d["note"] == ""
+    assert d.get("slots", {}).get("starters", {}).get("FLEX") == 1
     assert [t["payout"] for t in d["teams"]] == [100, 61, 50, 50]          # whole dollars
     for o in d.get("orders_optimal", []):
         assert all(isinstance(v, int) for v in o["payout"].values())

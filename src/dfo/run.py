@@ -79,6 +79,10 @@ def plan(job: str) -> list[tuple]:
         steps += [("dfo.decide.playoffs", "--optimal")] if _week() in PLAYOFF_DRAFT_WEEKS and p4 >= _clinch() else []
         steps += [("dfo.frontdoor.playoff_draft",)]
         return steps + [("dfo.frontdoor.views",), ("dfo.frontdoor.pack",), ("dfo.frontdoor.export",)]
+    if job == "playoffs":
+        # on demand from the Playoffs tab (Jordan 2026-12-31): the playoff draft sims whether or not he has clinched
+        return refresh + [("dfo.sim.dial",), ("dfo.decide.playoffs",), ("dfo.decide.playoffs", "--optimal"),
+                          ("dfo.frontdoor.playoff_draft",), ("dfo.frontdoor.export",)]
     if job == "waivers":
         return refresh + [("dfo.decide.waivers",), ("dfo.decide.bench",), ("dfo.frontdoor.export",)]
     if job == "lineup":
@@ -93,7 +97,7 @@ def plan(job: str) -> list[tuple]:
         return refresh + [("dfo.valuation.build",), ("dfo.sim.dial",), ("dfo.sim.future",), ("dfo.decide.owner_plans",),
                           ("dfo.decide.trade_search", "--top", "6", "--sims", "3000"), ("dfo.frontdoor.views",),
                           ("dfo.frontdoor.pack",), ("dfo.frontdoor.export",)]
-    raise SystemExit(f"unknown job {job!r}: daily, waivers, lineup, gameday, trades")
+    raise SystemExit(f"unknown job {job!r}: daily, waivers, lineup, gameday, trades, playoffs")
 
 
 def main(job: str) -> int:
