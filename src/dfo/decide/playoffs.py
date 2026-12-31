@@ -201,15 +201,21 @@ def optimal_orders(seeds: list[str] | None = None, rollout_seeds=(7, 99), n_roll
     return out.groupby("order", sort=False)[["jordan_points", f"payout_{ME}"]].mean().round(1)
 
 
-BACKSTOP = {"QB": 4, "TE": 4, "K": 4, "DEF": 4, "RB": 8, "WR": 12}   # Jordan 2026-12-31: 4th, RBs 8th, WRs 12th
+def backstop() -> dict[str, int]:
+    """The deepest each position can go among the playoff lineups: teams x starters, plus every FLEX for the
+    positions that can fill it (config/league.yaml). Jordan 2026-12-31: "the flex spot could technically be any
+    one of those positions" -> 4 QB/K/DEF, 8 TE, 12 RB, 16 WR (was 4th, RB 8th, WR 12th the same day)."""
+    lg = load_config("league")
+    st, flex, teams = lg["roster"]["starters"], set(lg["roster"]["flex_eligible"]), int(lg["playoffs"]["teams"])
+    return {p: teams * (k + (st.get("FLEX", 0) if p in flex else 0)) for p, k in st.items() if p != "FLEX"}
 
 
 def depth(pl: pd.DataFrame, picks: pd.DataFrame, orders: pd.DataFrame) -> pd.DataFrame:
     """By position, in expected playoff points: the best player in the draft pool; the best still there at
     Jordan's 2nd pick if he does NOT take that position first (from the best-paying priced order whose
     first pick is another position; 2026-12-31: it was read from the draft where he did take it, so the
-    RB row showed the 10th RB after he'd taken Walker); the backstop (Nth best of all players, kept or not:
-    4 QB/TE/K/DEF, 8 RB, 12 WR, Jordan 2026-12-31); and how many of the position start across the four
+    RB row showed the 10th RB after he'd taken Walker); the backstop (Nth best of all players, kept or not,
+    N from backstop(): 4 QB/K/DEF, 8 TE, 12 RB, 16 WR); and how many of the position start across the four
     playoff lineups in that draft (FLEX makes RB/WR demand deeper than the backstop)."""
     sd = orders.rollout_seed.iloc[0]
     ranked = (orders[orders.order != "Jordan by the optimal rule too"].groupby("order", sort=False)[f"payout_{ME}"]
@@ -222,7 +228,7 @@ def depth(pl: pd.DataFrame, picks: pd.DataFrame, orders: pd.DataFrame) -> pd.Dat
 
     keeper = {}
     rows = []
-    for pos, n in BACKSTOP.items():
+    for pos, n in backstop().items():
         # the best order whose first pick is not this position
         order = next((o for o in ranked if pos_of.get(draft_of(o)[1].query("team == @ME").player.iat[0]) != pos), ranked[0])
         p, dr = draft_of(order)

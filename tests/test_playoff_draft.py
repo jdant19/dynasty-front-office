@@ -40,3 +40,9 @@ def test_open_when_clinched(monkeypatch):
     if d.get("orders_optimal"):
         assert d["orders_optimal"][-1]["order"] == PD.OPT_RULE            # the rule's own picks shown last
         assert d["rec"]["do"].startswith("Draft ")
+
+
+def test_backstop_counts_every_flex():
+    """Jordan 2026-12-31: the FLEX can be any of RB/WR/TE, so the backstop is 4 teams x starters + 4 FLEX."""
+    from dfo.decide.playoffs import backstop
+    assert backstop() == {"QB": 4, "RB": 12, "WR": 16, "TE": 8, "K": 4, "DEF": 4}

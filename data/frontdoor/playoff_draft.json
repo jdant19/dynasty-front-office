@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-31T16:29+00:00",
+ "made_at": "2026-12-31T17:20+00:00",
  "p_top4": 1.0,
  "clinch": 0.995,
  "sim_as_of": "2026-12-31T14:58+00:00",
@@ -1221,11 +1221,11 @@
    "left_pts": 22.5,
    "left_rank": 9,
    "if_first": "Cam Little",
-   "backstop_n": 8,
-   "backstop": "Zach Charbonnet",
-   "backstop_pts": 23.4,
+   "backstop_n": 12,
+   "backstop": "Emanuel Wilson",
+   "backstop_pts": 15.6,
    "backstop_kept_by": null,
-   "drop_to_backstop": 8.1,
+   "drop_to_backstop": 16.0,
    "drop_by_2nd": 9.1,
    "starters": 10
   },
@@ -1246,6 +1246,22 @@
    "starters": 4
   },
   {
+   "pos": "WR",
+   "best": "DJ Moore",
+   "best_pts": 20.7,
+   "left_at_2nd": "DJ Moore",
+   "left_pts": 20.7,
+   "left_rank": 8,
+   "if_first": "Kenneth Walker III",
+   "backstop_n": 16,
+   "backstop": "Jaylen Waddle",
+   "backstop_pts": 15.6,
+   "backstop_kept_by": null,
+   "drop_to_backstop": 5.1,
+   "drop_by_2nd": 0.0,
+   "starters": 14
+  },
+  {
    "pos": "TE",
    "best": "Travis Kelce",
    "best_pts": 14.7,
@@ -1253,11 +1269,11 @@
    "left_pts": 14.7,
    "left_rank": 2,
    "if_first": "Kenneth Walker III",
-   "backstop_n": 4,
-   "backstop": "Dalton Kincaid",
-   "backstop_pts": 14.1,
+   "backstop_n": 8,
+   "backstop": "Mike Gesicki",
+   "backstop_pts": 12.5,
    "backstop_kept_by": null,
-   "drop_to_backstop": 0.6,
+   "drop_to_backstop": 2.2,
    "drop_by_2nd": 0.0,
    "starters": 4
   },
@@ -1292,22 +1308,6 @@
    "drop_to_backstop": 0.6,
    "drop_by_2nd": 0.0,
    "starters": 4
-  },
-  {
-   "pos": "WR",
-   "best": "DJ Moore",
-   "best_pts": 20.7,
-   "left_at_2nd": "DJ Moore",
-   "left_pts": 20.7,
-   "left_rank": 8,
-   "if_first": "Kenneth Walker III",
-   "backstop_n": 12,
-   "backstop": "Jakobi Meyers",
-   "backstop_pts": 19.8,
-   "backstop_kept_by": "Zach",
-   "drop_to_backstop": 1.0,
-   "drop_by_2nd": 0.0,
-   "starters": 14
   }
  ],
  "adds": [

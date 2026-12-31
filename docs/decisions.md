@@ -723,3 +723,9 @@ he'd skip from the rivals' pool. Both now answer "if you take something else fir
 is Coleman 22.5 (the 9th RB), drop 9.1. That still sits below the 8th because 5 RBs are kept and 3 go in round 1
 (Walker, Cook, Charbonnet); with FLEX, 10 RBs start across the four lineups (14 WRs), so the 8th/12th backstop is
 shallower than playoff demand. The table now shows each player's rank at his position and how many start.
+Same day, Jordan: the backstop should count every FLEX for each FLEX position ("the flex spot could technically
+be any one of those positions"): 4 QB/K/DEF, 8 TE, 12 RB, 16 WR. Now derived from config/league.yaml
+(`decide.playoffs.backstop()`: playoff teams x starters, plus the FLEX for RB/WR/TE), not hard-coded. It is the
+worst case: the four FLEX spots are shared, and in the simulated draft 10 RBs, 14 WRs and 4 TEs start. The
+rival draft rules (next_available, kdef_last, optimal) and the draft-day helper already counted FLEX demand
+through each team's lineup, so only the backstop changed.

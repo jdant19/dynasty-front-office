@@ -208,7 +208,7 @@ The tab: Do/By/Why (his best pick order against rivals who all draft optimally; 
 same first pick are called a wash); the four teams' seeds, title odds and lineup points; his pick orders
 priced for all four teams; each team's keeps; the simulated draft board and final lineups, switchable
 between rivals drafting optimally and the owners' habit (K/DEF last); how fast each position thins out
-(best available, left at his 2nd pick, backstop: 4th QB/TE/K/DEF, 8th RB, 12th WR,
+(best available, left at his 2nd pick, backstop: 4th QB/K/DEF, 8th TE, 12th RB, 16th WR, every FLEX counted,
 `decide_playoffs_depth.csv`); players worth adding before Week 18 (free agents first; rostered names are out
 of reach after the trade deadline).
 

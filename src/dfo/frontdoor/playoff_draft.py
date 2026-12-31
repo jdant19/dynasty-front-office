@@ -6,7 +6,7 @@ Jordan (2026-12-31) asked for the playoff draft on his front door page, opening 
 not run otherwise, with what the strategy conversation strat-20261231030606 covered: the pick to make, his
 pick orders priced against rivals who all draft optimally, each team's keeps, the simulated draft board and
 final lineups, how fast each position thins out (best available, what is left at his 2nd pick, the
-backstop: 4th QB/TE/K/DEF, 8th RB, 12th WR), and who is worth adding before Week 18.
+backstop: 4th QB/K/DEF, 8th TE, 12th RB, 16th WR, every FLEX counted), and who is worth adding before Week 18.
 
 Gate: sim_2026.csv p_top4 for Jordan >= settings playoffs.clinch_p_top4 (0.995) sets open: true (the tab
 button shows). Below it the content is still built from the last run, marked open: false, so the tab can be
