@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-31T21:50:59+00:00",
+ "made_at": "2026-12-31T21:52:56+00:00",
  "week": 17,
  "decisions": [
   {
@@ -304,7 +304,7 @@
  "posture": {
   "p_first": 1.0,
   "p_top4": 1.0,
-  "p_title": 0.42,
+  "p_title": 0.423,
   "exp_payout": 511,
   "mean_wins": 14.3,
   "stance": "push",
@@ -319,7 +319,7 @@
     "owner": "Jordan",
     "p_first": 1.0,
     "p_top4": 1.0,
-    "p_title": 0.42,
+    "p_title": 0.423,
     "exp_payout": 511,
     "posture": "push"
    },
@@ -327,24 +327,24 @@
     "owner": "Zach",
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.25,
-    "exp_payout": 217,
+    "p_title": 0.253,
+    "exp_payout": 219,
     "posture": "push"
    },
    {
     "owner": "Johnny",
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.141,
-    "exp_payout": 178,
+    "p_title": 0.131,
+    "exp_payout": 176,
     "posture": "push"
    },
    {
     "owner": "Russ",
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.188,
-    "exp_payout": 93,
+    "p_title": 0.194,
+    "exp_payout": 94,
     "posture": "push"
    },
    {
@@ -505,7 +505,7 @@
   {
    "source": "league_site",
    "as_of": "2026-12-31T21:42:16+00:00",
-   "age_hours": 0.1,
+   "age_hours": 0.2,
    "limit": "24h",
    "stale": false
   },
@@ -527,15 +527,15 @@
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 17 (scraped 2026-12-31)",
-   "age_hours": 21.8,
+   "age_hours": 21.9,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
   },
   {
    "source": "engine runs",
-   "as_of": "2026-12-31T21:28:26+00:00",
-   "age_hours": 0.4,
+   "as_of": "2026-12-31T21:50:59+00:00",
+   "age_hours": 0.0,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -782,7 +782,7 @@
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2026-12-31T21:50:58+00:00",
+  "made_at": "2026-12-31T21:52:53+00:00",
   "weeks_left": [
    17,
    18
@@ -823,7 +823,7 @@
     "wins": 14.3,
     "p_first": 1.0,
     "p_top4": 1.0,
-    "p_title": 0.42,
+    "p_title": 0.423,
     "exp_payout": 511,
     "posture": "push"
    },
@@ -837,8 +837,8 @@
     "wins": 12.2,
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.251,
-    "exp_payout": 217,
+    "p_title": 0.253,
+    "exp_payout": 219,
     "posture": "push"
    },
    {
@@ -851,8 +851,8 @@
     "wins": 12.3,
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.141,
-    "exp_payout": 178,
+    "p_title": 0.131,
+    "exp_payout": 176,
     "posture": "push"
    },
    {
@@ -865,8 +865,8 @@
     "wins": 10.9,
     "p_first": 0.0,
     "p_top4": 1.0,
-    "p_title": 0.188,
-    "exp_payout": 93,
+    "p_title": 0.194,
+    "exp_payout": 94,
     "posture": "push"
    },
    {
@@ -1056,7 +1056,7 @@
      "week": 16,
      "p_first": 1.0,
      "p_top4": 1.0,
-     "p_title": 0.42
+     "p_title": 0.423
     }
    ],
    "as_run": [
@@ -1963,7 +1963,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2026-12-31T21:50:59+00:00",
+  "made_at": "2026-12-31T21:52:54+00:00",
   "years": [
    {
     "season": 2027,

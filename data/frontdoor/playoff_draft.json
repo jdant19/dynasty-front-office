@@ -1,8 +1,8 @@
 {
- "made_at": "2026-12-31T21:50+00:00",
+ "made_at": "2026-12-31T21:52+00:00",
  "p_top4": 1.0,
  "clinch": 0.995,
- "sim_as_of": "2026-12-31T21:45+00:00",
+ "sim_as_of": "2026-12-31T21:52+00:00",
  "note": "",
  "open": true,
  "seeds": [
@@ -17,8 +17,8 @@
    "seed": 1,
    "p_first": 1.0,
    "p_top4": 1.0,
-   "p_title": 0.42,
-   "p_second": 0.274,
+   "p_title": 0.423,
+   "p_second": 0.267,
    "payout": 111
   },
   {
@@ -26,27 +26,27 @@
    "seed": 2,
    "p_first": 0.0,
    "p_top4": 1.0,
-   "p_title": 0.251,
-   "p_second": 0.207,
-   "payout": 71
+   "p_title": 0.253,
+   "p_second": 0.215,
+   "payout": 72
   },
   {
    "owner": "Johnny",
    "seed": 3,
    "p_first": 0.0,
    "p_top4": 1.0,
-   "p_title": 0.141,
-   "p_second": 0.294,
-   "payout": 58
+   "p_title": 0.131,
+   "p_second": 0.291,
+   "payout": 55
   },
   {
    "owner": "Russ",
    "seed": 4,
    "p_first": 0.0,
    "p_top4": 1.0,
-   "p_title": 0.188,
-   "p_second": 0.225,
-   "payout": 60
+   "p_title": 0.194,
+   "p_second": 0.228,
+   "payout": 61
   }
  ],
  "orders_optimal": [
@@ -716,7 +716,7 @@
    ]
   }
  },
- "optimal_as_of": "2026-12-31T21:50+00:00",
+ "optimal_as_of": "2026-12-31T21:52+00:00",
  "default_rule": "kdef_last",
  "board_default": [
   {
@@ -3196,9 +3196,9 @@
   ]
  },
  "as_of": {
-  "rosters": "2026-12-31T21:46+00:00",
-  "optimal": "2026-12-31T21:50+00:00",
-  "sim": "2026-12-31T21:45+00:00"
+  "rosters": "2026-12-31T21:52+00:00",
+  "optimal": "2026-12-31T21:52+00:00",
+  "sim": "2026-12-31T21:52+00:00"
  },
  "notes": [
   "Each playoff team keeps any of its own players, then drafts just enough to fill its 10 starters, in seed order, no snake (config/league.yaml).",
