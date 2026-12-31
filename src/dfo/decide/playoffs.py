@@ -1,6 +1,7 @@
 """Playoff prep: who matters for the league playoffs, and what adding them now is worth.
 
     PYTHONPATH=src python -m dfo.decide.playoffs      # decide_playoffs.md / .csv
+    PYTHONPATH=src python -m dfo.decide.playoffs --optimal   # orders vs rivals who all draft optimally (~4 min)
 
 The league playoffs (config/league.yaml): the four playoff teams keep any of their own regular-season
 players, then draft every other player in seed order (the regular-season champion first, no snake),
@@ -141,7 +142,57 @@ def run() -> str:
     return md
 
 
+def optimal_orders(seeds: list[str] | None = None, rollout_seeds=(7, 99), n_rollout: int = 20000,
+                   n_judge: int = 40000) -> pd.DataFrame:
+    """Jordan's pick orders against rivals who all draft by rule "optimal" (no assumption about this
+    league's habits: each rival tries every useful pick, plays the draft out and takes the one worth the
+    most expected payout to itself). Each order is run with two rollout samples (rival picks within a
+    dollar swap between them) and judged on a separate, larger sample. Writes decide_playoffs_optimal.csv
+    (orders) and decide_playoffs_optimal_draft.csv (every pick and each team's keeps).
+    Strat-20261231030606 (Jordan, 2026-12-31): "a pure simulation assuming all teams follow optimal strategy"."""
+    seeds = tuple(seeds or likely_seeds())
+    eg, _ = exp_games()
+    pl = P.player_table().reset_index(drop=True)
+    pl["playoff_value"] = pl.rate * pl.avail * pl.team.map(eg).fillna(0)
+    judge = P._Payout(pl, n=n_judge, seed=2027)
+    pid = lambda name: pl.player_id[pl.player == name].iat[0]
+    log0: list = []
+    P.draft(seeds, pl, eg, rule="next_available", log=log0)
+    first = pl.player.iat[log0[0]["row"]]
+    k_best = pl[(pl.pos == "K") & (~pl.owner.isin(seeds))].sort_values("playoff_value").player.iat[-1]
+    orders = {f"{first}, QB, WR, K, DEF": [pid(first), "pos:QB", "pos:WR", "pos:K", "pos:DEF"],
+              f"{first}, WR, QB, K, DEF": [pid(first), "pos:WR", "pos:QB", "pos:K", "pos:DEF"],
+              f"{first}, K, DEF, WR, QB": [pid(first), "pos:K", "pos:DEF", "pos:WR", "pos:QB"],
+              f"{first}, WR, K, DEF, QB (QB last)": [pid(first), "pos:WR", "pos:K", "pos:DEF", "pos:QB"],
+              f"{k_best} (K) first": [pid(k_best), "pos:RB", "pos:QB", "pos:WR", "pos:DEF"],
+              "Jordan by the optimal rule too": None}
+    rows, picks = [], []
+    for name, f in orders.items():
+        for sd in rollout_seeds:
+            log: list = []
+            lu = P.draft(seeds, pl, eg, rule="optimal", log=log, payout=P._Payout(pl, n=n_rollout, seed=sd),
+                         force={ME: list(f)} if f else None)
+            pay = judge(lu)
+            rows.append(dict(order=name, rollout_seed=sd, jordan_points=round(pl.playoff_value.iloc[lu[ME]].sum(), 1),
+                             **{f"payout_{o}": round(pay[o], 1) for o in seeds},
+                             jordan_picks=", ".join(pl.player.iat[r["row"]] for r in log if r["team"] == ME)))
+            for r in log:
+                picks.append(dict(order=name, rollout_seed=sd, round=r["round"], pick=r["pick"], team=r["team"],
+                                  player=pl.player.iat[r["row"]], pos=pl.pos.iat[r["row"]], how="draft",
+                                  playoff_value=round(pl.playoff_value.iat[r["row"]], 1)))
+            for o in seeds:
+                for i in lu[o]:
+                    if pl.owner.iat[i] == o:
+                        picks.append(dict(order=name, rollout_seed=sd, round=0, pick=0, team=o, player=pl.player.iat[i],
+                                          pos=pl.pos.iat[i], how="keep", playoff_value=round(pl.playoff_value.iat[i], 1)))
+    out = pd.DataFrame(rows)
+    out.to_csv(PROCESSED / "decide_playoffs_optimal.csv", index=False)
+    pd.DataFrame(picks).to_csv(PROCESSED / "decide_playoffs_optimal_draft.csv", index=False)
+    return out.groupby("order", sort=False)[["jordan_points", f"payout_{ME}"]].mean().round(1)
+
+
 if __name__ == "__main__":
     import warnings
     warnings.filterwarnings("ignore")
-    print(run())
+    import sys
+    print(optimal_orders() if "--optimal" in sys.argv else run())

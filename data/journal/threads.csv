@@ -1217,3 +1217,63 @@ Lineups: Jordan 256, Zach 231, Johnny 224, Russ 224. Title odds (6,000 sims): Jo
 **Method:** sim/playoffs.py draft, rule kdef_last: value over next available, with K/DEF taken only once no other pick adds 1 point. config/settings.yaml playoffs.draft_rule switched from greedy to kdef_last. Your pick orders come from decide/playoffs.py pick_orders(). Tested in tests/test_sim.py. Commit d30f5eb.
 
 **Sources:** site_rosters.csv and proj_ros.csv, committed 2026-12-30 22:04 UTC (before any Week 17 waiver moves). Seeds from sim_2026.csv (Jordan 1, Zach 2, Johnny 3, Russ 4). Re-run 2026-12-31 03:30 UTC.",2026-12-31T03:40:00Z,answered
+strat-20261231030606@2026-12-31T03:36:29.040Z@you,strat-20261231030606,you,"Can you reconfirm the QB thing? I was only using that as an example of analyzing what other teams would do. I didnt use any exisiting knowledge of what teams will do for that. We should do a pure simulation assuming all teams follow optimal strategy. Then we can adjust from there as team's don't follow optimal strategy. We should also not just look at the drop from available to 4th. For RBs its 8th and WRs its 12th. And that i just the backstop. We should also be comparing to next best available. Can you also include in the responses, a quick view of who each team is keeping in these scenarios.",2026-12-31T03:36:29.040Z,answered
+strat-20261231030606@2026-12-31T03:55:00Z@analyst,strat-20261231030606,analyst,"**Do:** Draft Walker first, then Purdy (QB) at your 2nd or 3rd pick if he's there. The order of K, DEF and WR doesn't matter.
+**By:** Playoff draft after Week 18.
+**Why:** Against optimal rivals, Walker first pays you $106 vs $96 with Little first. QB in rounds 2-3 pays $105-106 vs $104 for QB last.
+
+Changed since last time: QB last now costs about $2. With no league habits assumed, Johnny (Goff) needs a QB too and takes Purdy if you wait.
+
+- Only you and Johnny need a QB; Allen and Burrow beat the pool.
+- Drop to the 8th RB / 12th WR / 4th other: RB 8.1, K 2.9, WR 1.2, QB 0.7, TE and DEF 0.6.
+- DEF can wait. K partly: optimal rivals take 1-2 kickers in round 1.
+- Keeps are the same in every scenario (below).
+
+---
+**Your pick orders vs rivals who all draft optimally** (expected playoff payout to you; two samples of rival picks, judged on 40,000 separate sims)
+
+| Your order | Your points | You | Zach | Johnny | Russ |
+|---|---|---|---|---|---|
+| Walker, WR, QB, K, DEF | 254 | $106 | $79 | $51 | $64 |
+| Walker, QB, WR, K, DEF | 254 | $105 | $80 | $51 | $64 |
+| Walker, K, DEF, WR, QB | 254 | $105 | $75 | $62 | $58 |
+| Walker, WR, K, DEF, QB (QB last) | 254 | $104 | $75 | $62 | $60 |
+| Little (K) first | 247 | $96 | $74 | $68 | $63 |
+
+Your points are nearly the same in every Walker order. What moves the money is who ends up with Purdy: taking him costs Johnny about $10. If rivals instead leave K/DEF to the end (the system default), you get $110. If they play optimally, you get about $5 less.
+
+**Simulated draft, everyone optimal** (you: Walker, WR, QB, K, DEF; picks after round 1 swap between samples)
+
+| Rd | Jordan | Zach | Johnny | Russ |
+|---|---|---|---|---|
+| 1 | K. Walker (RB) | J. Cook (RB) | J. Myers (K) | C. Little (K) |
+| 2 | DJ Moore (WR) | Z. Charbonnet (RB) | J. Coleman (RB) | L. Burden (WR) |
+| 3 | B. Purdy (QB) | T. Bass (K) | T. Kelce (TE) | R. Odunze (WR) |
+| 4 | E. McPherson (K) | J. Jefferson (WR) | K. Shakir (WR) | C. Loveland (TE) |
+| 5 | Jaguars DEF | D. Kincaid (TE) | C. Williams (QB) | Bills DEF |
+| 6 | | C. Brown (RB) | | |
+
+Lineups: Jordan 254, Zach 235, Russ 224, Johnny 220.
+
+**Keeps** (the same under optimal, K/DEF-last and next-available drafting)
+- Jordan: Gibbs, Hubbard (RB); Chase, P. Washington (WR); Kittle (TE). Drafts QB, RB, WR, K, DEF.
+- Zach: Allen (QB); Smith-Njigba, Bryant, Meyers (WR); Broncos (DEF)
+- Johnny: McCaffrey (RB); St. Brown, McMillan (WR); 49ers (DEF); plus K. Allen (WR) when rivals play optimally
+- Russ: Burrow (QB); Swift, Tuten (RB); Higgins, J. Williams (WR)
+
+**Depth: best available vs next available vs the backstop** (expected playoff points; backstop = Nth best of all players, kept or not: 4 QB/TE/K/DEF, 8 RB, 12 WR)
+
+| Pos | Best available | Left at your 2nd pick | Backstop | Drop to backstop | Drop by your 2nd pick |
+|---|---|---|---|---|---|
+| RB | Walker 31.6 | Charbonnet 23.4 | 8th: Charbonnet 23.4 | 8.1 | 8.1 |
+| K | Little 21.6 | Bass 20.0 | 4th: Myers 18.7 | 2.9 | 1.6 |
+| WR | Moore 20.7 | Moore 20.7 | 12th: McMillan 19.6 (Johnny keeps) | 1.2 | 0 |
+| QB | Purdy 34.5 | Purdy 34.5 | 4th: C. Williams 33.7 (Allen, Burrow kept) | 0.7 | 0 |
+| TE | Loveland 14.7 | Loveland 14.7 | 4th: Kincaid 14.1 | 0.6 | 0 |
+| DEF | Jaguars 15.8 | Jaguars 15.8 | 4th: Bills 15.2 | 0.6 | 0 |
+
+FLEX adds one more RB/WR/TE per team, so the real RB floor is a little lower (Coleman 22.5, C. Brown 19.9). On Q1: low value over replacement is true for DEF, TE and WR. For K it is only partly true: K is the second-scarcest position after RB.
+
+**Method:** sim/playoffs.py now has rule ""optimal"", which assumes nothing about how this league drafts. At each turn a team tries every player who would start for it. It plays the rest of the draft out with next-available picking and takes the player worth the most expected payout to itself, from 20,000 simulated playoffs. So taking a player a rival needs counts, not only points. This is a one-step approximation of everyone drafting their best. The orders above come from `python -m dfo.decide.playoffs --optimal` (decide_playoffs_optimal.csv, every pick and keep in decide_playoffs_optimal_draft.csv). When your picks also follow the rule, you get $102, below the plain orders, so read the orders table, not the rule's own picks. Season-wide sims keep the K/DEF-last default because the optimal rule takes about 17 seconds per draft. Tested in tests/test_sim.py.
+
+**Sources:** site_rosters.csv and proj_ros.csv, committed 2026-12-30 22:04 UTC (before any Week 17 waiver moves). Seeds from sim_2026.csv: Jordan 1, Zach 2, Johnny 3, Russ 4. Run 2026-12-31 03:50 UTC.",2026-12-31T03:55:00Z,answered

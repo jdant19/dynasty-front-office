@@ -119,3 +119,16 @@ def test_playoff_draft_kdef_last_and_position_force():
     log = []
     P.draft(("A", "B"), pl, eg, rule={"A": "next_available", "B": "kdef_last"}, log=log, force={"A": ["pos:DEF"]})
     assert pl.player.iat[log[0]["row"]] == "D0"
+
+
+def test_playoff_draft_optimal_rule():
+    """rule "optimal" (no league habits; each pick played out and priced in payout): A takes the scarce RB
+    upgrade, not the kicker an empty slot would value most, and every team still fills K and DEF."""
+    from dfo.sim import playoffs as P
+    pl = _draft_players()
+    pl["team"] = "KC"
+    eg = {"KC": 2.0}
+    log = []
+    lu = P.draft(("A", "B"), pl, eg, rule="optimal", log=log, payout=P._Payout(pl, n=2000, seed=1))
+    assert pl.player.iat[log[0]["row"]] == "Big RB"
+    assert {"K", "DEF"} <= set(pl.pos.iloc[lu["A"]]) and {"K", "DEF"} <= set(pl.pos.iloc[lu["B"]])

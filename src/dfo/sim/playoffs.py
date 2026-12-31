@@ -62,20 +62,87 @@ _slots_cache = None
 KDEF_WAIT_MIN = 1.0   # kdef_last: a team takes K/DEF once no other pick adds this many points
 
 
+def _choose(o, rule_o, rosters, pool, seeds, v, pos):
+    """The pick of team o under a heuristic rule (greedy, next_available, kdef_last): (row or None, gains)."""
+    seen, cand = {}, []
+    for i in pool:                       # only the best few left at each position can matter to anyone
+        if seen.get(pos[i], 0) < len(seeds) + 2:
+            seen[pos[i]] = seen.get(pos[i], 0) + 1
+            cand.append(i)
+
+    def gain(q, i):
+        return _best_lineup(rosters[q] + [i], v, pos)[0] - _best_lineup(rosters[q], v, pos)[0]
+
+    gains = {i: gain(o, i) for i in cand}
+    score = dict(gains)
+    if rule_o == "kdef_last" and any(gains[i] >= KDEF_WAIT_MIN for i in cand if pos[i] not in ("K", "DEF")):
+        for i in cand:
+            if pos[i] in ("K", "DEF"):
+                gains[i] = 0.0
+    if rule_o in ("next_available", "kdef_last"):
+        for i in cand:
+            if gains[i] <= 1e-9:
+                continue
+            # at this position, best first (i included); the teams picking before my next turn
+            # that would gain from it each take one; what is left then is what waiting gets me
+            at_pos = [j for j in cand if pos[j] == pos[i]]
+            takers = sum(1 for q in seeds if q != o and gain(q, at_pos[0]) > 1e-9)
+            score[i] = gains[i] - (gain(o, at_pos[takers]) if takers < len(at_pos) else 0.0)
+    best_i = max((i for i in cand if gains[i] > 1e-9), key=lambda i: (score[i], gains[i]), default=None)
+    return best_i, gains, gain
+
+
+class _Payout:
+    """Expected league-playoff payout to each team from final lineups: per-player point draws over the same
+    NFL playoff brackets (common random numbers), so lineups are compared on the same games."""
+
+    def __init__(self, players: pd.DataFrame, n: int = 2000, seed: int = 7):
+        rng = np.random.default_rng(seed)
+        self.teams, self.played = nfl.simulate(n, rng)
+        self.tix = {t: i for i, t in enumerate(self.teams)}
+        self.players, self.n, self.rng, self.pools, self.cache = players, n, rng, Pools(), {}
+        pay = load_config("league")["payouts"]["playoffs"]
+        self.pay = (pay[1], pay[2])
+
+    def pts(self, i: int) -> np.ndarray:
+        if i not in self.cache:
+            p = self.players.iloc[i]
+            if p.team not in self.tix or p.rate <= 0:
+                self.cache[i] = np.zeros(self.n)
+            else:
+                g = self.played[:, self.tix[p.team]]
+                d = self.pools.draw(p.pos, np.full((self.n, 4), p.rate), late=False, played_only=True, rng=self.rng)
+                plays = (self.rng.random((self.n, 4)) < p.avail) & (np.arange(4) < g[:, None])
+                self.cache[i] = (d * plays).sum(axis=1)
+        return self.cache[i]
+
+    def __call__(self, lineups: dict[str, list[int]]) -> dict[str, float]:
+        owners = list(lineups)
+        tot = np.stack([sum((self.pts(i) for i in lineups[o]), np.zeros(self.n)) for o in owners])
+        order = np.argsort(-tot, axis=0)
+        return {o: self.pay[0] * (order[0] == k).mean() + self.pay[1] * (order[1] == k).mean()
+                for k, o in enumerate(owners)}
+
+
 def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, float],
           rule: str | dict | None = None, log: list | None = None,
-          force: dict[str, list[str]] | None = None) -> dict[str, list]:
+          force: dict[str, list[str]] | None = None, payout: "_Payout | None" = None) -> dict[str, list]:
     """Starting lineups (player row positions) after keeps and the seed-order draft.
 
     rule "greedy": each pick is the player who adds the most expected points now. That takes a kicker or
     defense in the first rounds (an empty slot gains his whole value), which no sensible drafter does.
-    rule "next_available" (config/settings.yaml playoffs.draft_rule picks the default): each pick is the
-    player whose gain now most exceeds the gain from the best player at his position likely left at that
-    team's next turn (each other team that would gain from that position takes one first). Positions that
-    run deep (K, DEF) wait. Rounds continue while anyone gains, so a team that still gains always gets
-    another turn; the order of picks changes, not how many.
+    rule "next_available": each pick is the player whose gain now most exceeds the gain from the best
+    player at his position likely left at that team's next turn (each other team that would gain from
+    that position takes one first). Positions that run deep (K, DEF) wait.
     rule "kdef_last": next_available, except that kickers and defenses are taken only once no other pick
     adds KDEF_WAIT_MIN points: how owners here draft (Jordan, 2026-12-31: K/DEF go at the end).
+    rule "optimal": no assumption about how anyone drafts. At each turn the team tries each player who
+    would start for it, plays the rest of the draft out (every later pick by next_available, which knows
+    nothing of this league's habits), and takes the one with the highest expected playoff payout to
+    itself ($200 / $100 from simulated games: so taking a player a rival needs counts, not only points).
+    It is a one-step improvement on next_available, i.e. an approximation to everyone drafting their best
+    (Jordan, 2026-12-31: "a pure simulation assuming all teams follow optimal strategy"). payout: a
+    _Payout to reuse (built from players if not given).
     rule may be a dict {team: rule}; teams not in it use the default.
     Picks: a team drafts while a pick adds points, which is the league's "just enough to fill the 10
     starters after keeps" with each team keeping only the players the draft will not beat (Jordan, 2026-12-31).
@@ -86,48 +153,46 @@ def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, fl
     _slots_cache = _slots_cache or _slots()
     default = load_config("settings").get("playoffs", {}).get("draft_rule", "greedy")
     rules = {o: (rule.get(o, default) if isinstance(rule, dict) else (rule or default)) for o in seeds}
-    fixed, n_flex, _ = _slots_cache
-    n_slots = sum(k for _, k in fixed) + n_flex
     v = (players.rate * players.avail * players.team.map(exp_games).fillna(0)).to_numpy()
     pos = players.pos.to_numpy()
     owner = players.owner.to_numpy()
     rosters = {o: list(np.where(owner == o)[0]) for o in seeds}
     pool = [i for i in np.argsort(-v) if owner[i] not in seeds and v[i] > 0]
-    # only the best few left at each position can matter to anyone
-    def candidates(depth=3):
-        seen, out = {}, []
-        for i in pool:
-            if seen.get(pos[i], 0) < depth:
-                seen[pos[i]] = seen.get(pos[i], 0) + 1
-                out.append(i)
-        return out
+    if "optimal" in rules.values() and payout is None:
+        payout = _Payout(players)
+    force = {k: list(q) for k, q in (force or {}).items()}
+    _loop(seeds, rosters, pool, rules, v, pos, players, log, force, payout, 0, 0, 0)
+    return {o: _best_lineup(rosters[o], v, pos)[1] for o in seeds}
 
-    def gain(o, i):
-        return _best_lineup(rosters[o] + [i], v, pos)[0] - _best_lineup(rosters[o], v, pos)[0]
 
-    pick_no = 0
-    for rnd in range(n_slots):
-        gained = False
-        for o in seeds:
-            cand = candidates(len(seeds) + 2)
-            gains = {i: gain(o, i) for i in cand}
-            score = dict(gains)
+def _loop(seeds, rosters, pool, rules, v, pos, players, log, force, payout, rnd0, k0, pick_no):
+    fixed, n_flex, _ = _slots_cache
+    n_slots = sum(k for _, k in fixed) + n_flex
+    gained = k0 > 0
+    for rnd in range(rnd0, n_slots):
+        if rnd > rnd0:
+            gained = False
+        for k, o in enumerate(seeds):
+            if rnd == rnd0 and k < k0:
+                continue
             rule_o = rules[o]
-            if rule_o == "kdef_last" and any(gains[i] >= KDEF_WAIT_MIN for i in cand if pos[i] not in ("K", "DEF")):
-                for i in cand:
-                    if pos[i] in ("K", "DEF"):
-                        gains[i] = 0.0
-            if rule_o in ("next_available", "kdef_last"):
-                for i in cand:
-                    if gains[i] <= 1e-9:
-                        continue
-                    # at this position, best first (i included); the teams picking before my next turn
-                    # that would gain from it each take one; what is left then is what waiting gets me
-                    at_pos = [j for j in cand if pos[j] == pos[i]]
-                    takers = sum(1 for q in seeds if q != o and gain(q, at_pos[0]) > 1e-9)
-                    score[i] = gains[i] - (gain(o, at_pos[takers]) if takers < len(at_pos) else 0.0)
-            best_i = max((i for i in cand if gains[i] > 1e-9), key=lambda i: (score[i], gains[i]), default=None)
-            queue = (force or {}).get(o)
+            best_i, gains, gain = _choose(o, "next_available" if rule_o == "optimal" else rule_o,
+                                          rosters, pool, seeds, v, pos)
+            if rule_o == "optimal":
+                opts = [i for i in gains if gains[i] > 1e-9]
+                if len(opts) > 1:
+                    base = {q: "next_available" for q in seeds}
+                    val = {}
+                    for i in opts:
+                        r2 = {q: list(x) for q, x in rosters.items()}
+                        r2[o].append(i)
+                        p2 = [j for j in pool if j != i]
+                        nk, nr = (k + 1, rnd) if k + 1 < len(seeds) else (0, rnd + 1)
+                        _loop(seeds, r2, p2, base, v, pos, players, None, {}, None, nr, nk, 0)
+                        lu = {q: _best_lineup(r2[q], v, pos)[1] for q in seeds}
+                        val[i] = (round(payout(lu)[o], 2), gains[i])
+                    best_i = max(val, key=val.get)
+            queue = force.get(o)
             if queue:
                 want = queue.pop(0)
                 if want.startswith("pos:"):
@@ -147,7 +212,6 @@ def draft(seeds: tuple[str, ...], players: pd.DataFrame, exp_games: dict[str, fl
                 gained = True
         if not gained:
             break
-    return {o: _best_lineup(rosters[o], v, pos)[1] for o in seeds}
 
 
 def simulate(rank: np.ndarray, owners: list[str], seed: int = 11, boost: dict[str, float] | None = None,
