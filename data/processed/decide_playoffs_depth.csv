@@ -1,7 +1,7 @@
 pos,best,best_pts,left_at_2nd,left_pts,left_rank,if_first,backstop_n,backstop_max,backstop,backstop_pts,backstop_kept_by,drop_to_backstop,drop_by_2nd,starters,order
-RB,Kenneth Walker III,31.8,Jonah Coleman,22.1,8,Cam Little,7,12,Emanuel Wilson,15.6,,16.1,9.6,10,Cam Little (K) first
-QB,Brock Purdy,34.1,Brock Purdy,34.1,3,Kenneth Walker III,2,4,Caleb Williams,33.7,,0.4,0.0,5,"Kenneth Walker III, K, DEF, WR, QB"
-WR,Rome Odunze,20.3,Rome Odunze,20.3,9,Kenneth Walker III,6,16,Rashee Rice,16.3,,4.0,0.0,15,"Kenneth Walker III, K, DEF, WR, QB"
-TE,Travis Kelce,14.7,Travis Kelce,14.7,2,Kenneth Walker III,7,8,T.J. Hockenson,12.1,,2.6,0.0,4,"Kenneth Walker III, K, DEF, WR, QB"
-K,Cam Little,21.8,Cam Little,21.8,1,Kenneth Walker III,4,4,Cairo Santos,18.8,,3.0,0.0,4,"Kenneth Walker III, K, DEF, WR, QB"
-DEF,Jaguars,15.9,Jaguars,15.9,1,Kenneth Walker III,3,4,Seahawks,15.0,,0.9,0.0,4,"Kenneth Walker III, K, DEF, WR, QB"
+RB,Kenneth Walker III,31.7,Jonah Coleman,22.1,8,Cam Little,6,12,Kaelon Black,15.9,,15.8,9.6,11,Cam Little (K) first
+QB,Brock Purdy,34.1,Brock Purdy,34.1,3,Kenneth Walker III,2,4,Caleb Williams,33.7,,0.4,0.0,4,"Kenneth Walker III, QB, WR, K, DEF"
+WR,Rome Odunze,20.3,Rome Odunze,20.3,9,Kenneth Walker III,7,16,Rashee Rice,16.3,,4.0,0.0,13,"Kenneth Walker III, QB, WR, K, DEF"
+TE,Travis Kelce,14.7,Travis Kelce,14.7,2,Kenneth Walker III,7,8,T.J. Hockenson,12.1,,2.6,0.0,4,"Kenneth Walker III, QB, WR, K, DEF"
+K,Cam Little,21.8,Cam Little,21.8,1,Kenneth Walker III,4,4,Cairo Santos,18.8,,3.0,0.0,4,"Kenneth Walker III, QB, WR, K, DEF"
+DEF,Jaguars,15.9,Jaguars,15.9,1,Kenneth Walker III,3,4,Seahawks,15.0,,0.9,0.0,4,"Kenneth Walker III, QB, WR, K, DEF"

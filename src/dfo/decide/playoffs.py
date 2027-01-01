@@ -36,13 +36,22 @@ N = 3000
 def likely_seeds() -> list[str]:
     """The simulator's most likely top four, in order of chance of finishing 1st. If Jordan is not among
     them, he replaces the 4th (the draft is then shown as if he gets in: Jordan 2026-12-31 wants it
-    viewable even when he hasn't made the playoffs)."""
+    viewable even when he hasn't made the playoffs).
+    Ties in the chance of 1st go to the chance of 2nd, then 3rd, then the owner's name (2027-01-01: once
+    Jordan clinched 1st every rival's p_first was 0, so seeds 2-4 followed the simulation file's row order,
+    which changes from run to run, and the draft put Johnny ahead of Zach, who is likelier to finish 2nd)."""
     s = pd.read_csv(PROCESSED / "sim_2026.csv")
-    top = s.sort_values(["p_top4", "p_first"], ascending=False)
+    return seed_order(s)
+
+
+def seed_order(s: pd.DataFrame) -> list[str]:
+    """likely_seeds on a given simulation table (owner, p_top4, p_first and, when present, p_second, p_third)."""
+    keys = [c for c in ("p_first", "p_second", "p_third") if c in s.columns]
+    top = s.sort_values(["p_top4", *keys, "owner"], ascending=[False] * (1 + len(keys)) + [True])
     four = top.head(4)
     if ME not in set(four.owner):
         four = pd.concat([four.head(3), top[top.owner == ME]])
-    return list(four.sort_values("p_first", ascending=False).owner)
+    return list(four.sort_values([*keys, "owner"], ascending=[False] * len(keys) + [True]).owner)
 
 
 def exp_games(n: int = 4000) -> dict[str, float]:

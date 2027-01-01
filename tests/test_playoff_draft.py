@@ -29,8 +29,11 @@ def test_jordan_seeded_when_not_in_likely_four(monkeypatch, tmp_path):
 
 
 def test_open_when_clinched(monkeypatch):
+    from dfo.decide import playoffs as DP
     real = PD._read
     monkeypatch.setattr(PD, "_read", lambda n: _sim(0.999) if n == "sim_2026.csv" else real(n))
+    # seeds from the same fake simulation, not the live sim_2026.csv (2027-01-01: the live file made this fail)
+    monkeypatch.setattr(DP, "likely_seeds", lambda: DP.seed_order(_sim(0.999)))
     d = PD.build()
     assert d["open"] is True and d["note"] == ""
     assert d.get("slots", {}).get("starters", {}).get("FLEX") == 1
@@ -46,3 +49,12 @@ def test_backstop_counts_every_flex():
     """Jordan 2026-12-31: the FLEX can be any of RB/WR/TE, so the backstop is 4 teams x starters + 4 FLEX."""
     from dfo.decide.playoffs import backstop
     assert backstop() == {"QB": 4, "RB": 12, "WR": 16, "TE": 8, "K": 4, "DEF": 4}
+
+
+def test_seed_ties_break_on_chance_of_second():
+    """2027-01-01: Jordan clinched 1st, every rival had p_first 0, and seeds 2-4 followed the file's row order."""
+    from dfo.decide.playoffs import seed_order
+    s = pd.DataFrame(dict(owner=["Jordan", "Johnny", "Zach", "Russ", "Ben"], p_top4=[1, 1, 1, 1, 0],
+                          p_first=[1, 0, 0, 0, 0], p_second=[0, .379, .467, .154, 0], p_third=[0, .478, .284, .239, 0]))
+    assert seed_order(s) == ["Jordan", "Zach", "Johnny", "Russ"]
+    assert seed_order(s.iloc[::-1]) == ["Jordan", "Zach", "Johnny", "Russ"]      # row order no longer matters
