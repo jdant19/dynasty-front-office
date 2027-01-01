@@ -1,5 +1,5 @@
 {
- "made_at": "2027-01-01T12:53:08+00:00",
+ "made_at": "2027-01-01T18:57:38+00:00",
  "week": 17,
  "decisions": [
   {
@@ -12,7 +12,7 @@
    "confidence": "medium",
    "reason": "Highest win probability from this week's projections and 80% ranges; games already played count at actual points.",
    "change": "An injury or inactive report, or a rank jump flagged below. Flagged: Deebo Samuel Sr. (FantasyPros rank fell 47 places since last week), CeeDee Lamb (FantasyPros rank fell 88 places since last week), Bucky Irving (FantasyPros rank fell 24 places since last week)",
-   "made_at": "2027-01-01T12:45:49+00:00",
+   "made_at": "2027-01-01T18:50:36+00:00",
    "headline": "Win chance 71%",
    "detail": {
     "type": "lineup",
@@ -171,22 +171,32 @@
    "kind": "Waivers",
    "deadline": "waivers ran Tuesday night; now a $0 add by waiver priority, before the added player's (or dropped player's) game kicks off",
    "title": "Waiver claims",
-   "recommendation": "no claim worth making",
-   "value": "",
+   "recommendation": "add Cairo Santos, drop Matt Gay",
+   "value": "+-0.8 pts, $0.98",
    "confidence": "medium",
-   "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap).",
+   "reason": "Rest-of-season lineup gain priced at today's odds; kickers and defenses count for the coming week only (streamed after). Bids $0 (over the cap). Includes the league-playoff keep value from the playoff prep card (a free agent on your roster at the end of Week 18 is a free keep), counted when the drop's NFL team is out of the playoffs.",
    "change": "A player's role changing, or a better free agent after the weekend.",
-   "made_at": "2027-01-01T12:42:05+00:00",
-   "headline": "No claim worth making",
+   "made_at": "2027-01-01T12:45:56+00:00",
+   "headline": "Add Cairo Santos, drop Matt Gay",
    "detail": {
     "type": "waivers",
     "bid": "$0 (over the cap)",
     "spots": [
-     "Bucky Irving (Out, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +101 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-56.01).",
-     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-2.69).",
+     "Bucky Irving (Out, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +101 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-55.02).",
+     "Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.70).",
      "Sione Vaki backs up Jahmyr Gibbs (DET): if Jahmyr Gibbs misses a game, Sione Vaki projects about 9.5 (vs 3.2 usually; your next-best fill 10.2). Rest of season he adds 0.0 lineup points ($0.00); on your roster."
     ],
-    "rows": []
+    "rows": [
+     {
+      "add": "Cairo Santos",
+      "add_pos": "K",
+      "drop": "Matt Gay",
+      "drop_pos": "K",
+      "pts": -0.8,
+      "net": 0.98,
+      "before": "Sun 3:05pm"
+     }
+    ]
    }
   },
   {
@@ -507,7 +517,7 @@
   {
    "source": "league_site",
    "as_of": "2027-01-01T12:45:56+00:00",
-   "age_hours": 0.1,
+   "age_hours": 6.2,
    "limit": "24h",
    "stale": false
   },
@@ -522,14 +532,14 @@
   {
    "source": "nflverse",
    "as_of": "2027-01-01T12:44:48+00:00",
-   "age_hours": 0.1,
+   "age_hours": 6.2,
    "limit": "36h",
    "stale": false
   },
   {
    "source": "fantasypros_weekly_ranks",
    "as_of": "Week 17 (scraped 2027-01-01)",
-   "age_hours": 12.9,
+   "age_hours": 19.0,
    "limit": "the coming week's ranks by Saturday",
    "stale": false,
    "note": "current week ranked"
@@ -537,7 +547,7 @@
   {
    "source": "engine runs",
    "as_of": "2027-01-01T12:51:37+00:00",
-   "age_hours": 0.0,
+   "age_hours": 6.1,
    "limit": "24h",
    "stale": false,
    "note": "all recent steps ok"
@@ -780,11 +790,11 @@
    }
   ],
   "flags": [],
-  "made_at": "2027-01-01T12:45:53+00:00",
+  "made_at": "2027-01-01T18:50:41+00:00",
   "source": "proj_week_frozen.csv (last projection before each player's game) vs points_2026.csv; drift limits from the 2021-2025 back-test (docs/projections.md)"
  },
  "season": {
-  "made_at": "2027-01-01T12:53:04+00:00",
+  "made_at": "2027-01-01T18:57:37+00:00",
   "weeks_left": [
    17,
    18
@@ -1965,7 +1975,7 @@
   "note": "Win chances from the season simulator (rest-of-season projections, injuries, byes); odds and payouts from the daily simulation including the league playoffs."
  },
  "future": {
-  "made_at": "2027-01-01T12:53:05+00:00",
+  "made_at": "2027-01-01T18:57:38+00:00",
   "years": [
    {
     "season": 2027,

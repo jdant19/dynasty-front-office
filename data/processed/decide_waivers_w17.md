@@ -1,10 +1,12 @@
 # Waivers, Week 17 (Jordan)
 
-Rest-of-season projections made 2027-01-01T12:45:49+00:00. A lineup point is worth $0.02 of expected payout to you this season (your finish odds from today's standings) and $0.53 in later seasons (league average: 0.011 places a point x $47.50 a place). A free agent on your roster at the end of the regular season is also a free keep for the league playoffs (his value from the playoff prep card, counted only when the drop's NFL team has no playoff chance).
+Rest-of-season projections made 2027-01-01T18:50:36+00:00. A lineup point is worth $0.02 of expected payout to you this season (your finish odds from today's standings) and $0.53 in later seasons (league average: 0.011 places a point x $47.50 a place). A free agent on your roster at the end of the regular season is also a free keep for the league playoffs (his value from the playoff prep card, counted only when the drop's NFL team has no playoff chance).
 
-Cap room: $-15 (salary $306, dead money $9, traded cap $0; site as of 2027-01-01T12:42:05+00:00). At or over the cap, only $0 adds are allowed, so every claim below is $0 and goes by waiver priority.
+Cap room: $-15 (salary $306, dead money $9, traded cap $0; site as of 2027-01-01T12:45:56+00:00). At or over the cap, only $0 adds are allowed, so every claim below is $0 and goes by waiver priority.
 
-No add beats your current roster by enough to be worth a move this week.
+| Add | Drop | Lineup points rest of season | Payout now | League playoffs (keep) | Later seasons | Net | Bid | Do it before |
+|---|---|---|---|---|---|---|---|---|
+| Cairo Santos (K) | Matt Gay (K) | -0.8 | $-0.02 | $+1.00 | $+0.00 | $+0.98 | $0 | Sun 3:05pm |
 
 Next best free agents (with the drop each would need):
 
@@ -17,4 +19,4 @@ Next best free agents (with the drop each would need):
 | Justin Tucker (K) | Matt Gay | -0.4 | $-0.01 |
 | Raiders (DEF) | Saints | -0.5 | $-0.01 |
 | Packers (DEF) | Saints | -0.7 | $-0.01 |
-| Cairo Santos (K) | Matt Gay | -0.8 | $-0.02 |
+| Bengals (DEF) | Saints | -0.8 | $-0.02 |
