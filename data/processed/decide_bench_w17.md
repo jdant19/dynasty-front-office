@@ -1,6 +1,6 @@
 # Roster spots, Week 17 (Jordan)
 
-Rosters as of 2027-01-01T12:45:56+00:00.
+Rosters as of 2027-01-01T21:42:20+00:00.
 
 - Bucky Irving (Out, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: worth keeping (surplus +101 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-55.02).
 - Wan'Dale Robinson (IR, not expected back this season) is taking an active spot because IR is full (Jaxson Dart, Chris Brazzell). Later seasons: no surplus value (surplus -8 lineup points 2027-29). No free agent is worth more than keeping him (the waiver card's best for his spot nets $-1.70).

@@ -1,493 +1,488 @@
 order,rollout_seed,round,pick,team,player,pos,nfl,how,playoff_value
 "Kenneth Walker III, QB, WR, K, DEF",7,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-"Kenneth Walker III, QB, WR, K, DEF",7,1,2,Zach,James Cook,RB,BUF,draft,30.7
-"Kenneth Walker III, QB, WR, K, DEF",7,1,3,Johnny,Khalil Shakir,WR,BUF,draft,19.8
-"Kenneth Walker III, QB, WR, K, DEF",7,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, QB, WR, K, DEF",7,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+"Kenneth Walker III, QB, WR, K, DEF",7,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, QB, WR, K, DEF",7,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
 "Kenneth Walker III, QB, WR, K, DEF",7,2,5,Jordan,Brock Purdy,QB,SF,draft,34.1
-"Kenneth Walker III, QB, WR, K, DEF",7,2,6,Zach,Cam Little,K,JAX,draft,21.8
-"Kenneth Walker III, QB, WR, K, DEF",7,2,7,Johnny,Colston Loveland,TE,CHI,draft,14.7
-"Kenneth Walker III, QB, WR, K, DEF",7,2,8,Russ,Rome Odunze,WR,CHI,draft,20.3
-"Kenneth Walker III, QB, WR, K, DEF",7,3,9,Jordan,DJ Moore,WR,BUF,draft,20.7
-"Kenneth Walker III, QB, WR, K, DEF",7,3,10,Zach,Jaguars,DEF,JAX,draft,15.9
-"Kenneth Walker III, QB, WR, K, DEF",7,3,11,Johnny,Caleb Williams,QB,CHI,draft,33.7
-"Kenneth Walker III, QB, WR, K, DEF",7,3,12,Russ,Travis Kelce,TE,KC,draft,14.7
-"Kenneth Walker III, QB, WR, K, DEF",7,4,13,Jordan,Tyler Bass,K,BUF,draft,20.2
-"Kenneth Walker III, QB, WR, K, DEF",7,4,14,Zach,Jonah Coleman,RB,DEN,draft,22.1
-"Kenneth Walker III, QB, WR, K, DEF",7,4,15,Johnny,Cairo Santos,K,CHI,draft,18.8
-"Kenneth Walker III, QB, WR, K, DEF",7,4,16,Russ,Evan McPherson,K,CIN,draft,18.9
-"Kenneth Walker III, QB, WR, K, DEF",7,5,17,Jordan,Bills,DEF,BUF,draft,15.3
-"Kenneth Walker III, QB, WR, K, DEF",7,5,18,Zach,Dalton Kincaid,TE,BUF,draft,14.1
-"Kenneth Walker III, QB, WR, K, DEF",7,5,19,Johnny,Luther Burden III,WR,CHI,draft,20.0
-"Kenneth Walker III, QB, WR, K, DEF",7,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
-"Kenneth Walker III, QB, WR, K, DEF",7,6,21,Zach,Chase Brown,RB,CIN,draft,21.2
+"Kenneth Walker III, QB, WR, K, DEF",7,2,6,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+"Kenneth Walker III, QB, WR, K, DEF",7,2,7,Zach,Cam Little,K,JAX,draft,21.8
+"Kenneth Walker III, QB, WR, K, DEF",7,2,8,Russ,Colston Loveland,TE,CHI,draft,14.7
+"Kenneth Walker III, QB, WR, K, DEF",7,3,9,Jordan,Rome Odunze,WR,CHI,draft,20.3
+"Kenneth Walker III, QB, WR, K, DEF",7,3,10,Johnny,Tyler Bass,K,BUF,draft,20.2
+"Kenneth Walker III, QB, WR, K, DEF",7,3,11,Zach,Khalil Shakir,WR,BUF,draft,19.8
+"Kenneth Walker III, QB, WR, K, DEF",7,3,12,Russ,Luther Burden III,WR,CHI,draft,20.0
+"Kenneth Walker III, QB, WR, K, DEF",7,4,13,Jordan,Evan McPherson,K,CIN,draft,18.9
+"Kenneth Walker III, QB, WR, K, DEF",7,4,14,Johnny,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, QB, WR, K, DEF",7,4,15,Zach,Jaguars,DEF,JAX,draft,15.9
+"Kenneth Walker III, QB, WR, K, DEF",7,4,16,Russ,Bills,DEF,BUF,draft,15.3
+"Kenneth Walker III, QB, WR, K, DEF",7,5,17,Jordan,Seahawks,DEF,SEA,draft,15.0
+"Kenneth Walker III, QB, WR, K, DEF",7,5,18,Johnny,Caleb Williams,QB,CHI,draft,33.7
+"Kenneth Walker III, QB, WR, K, DEF",7,5,19,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+"Kenneth Walker III, QB, WR, K, DEF",7,5,20,Russ,Cairo Santos,K,CHI,draft,18.8
+"Kenneth Walker III, QB, WR, K, DEF",7,6,21,Johnny,Justin Jefferson,WR,MIN,draft,19.5
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
-"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
-"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
-"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Johnny,Emanuel Wilson,RB,SEA,keep,15.6
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Johnny,49ers,DEF,SF,keep,15.8
+"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
+"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
+"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+"Kenneth Walker III, QB, WR, K, DEF",7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 "Kenneth Walker III, QB, WR, K, DEF",7,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 "Kenneth Walker III, QB, WR, K, DEF",99,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-"Kenneth Walker III, QB, WR, K, DEF",99,1,2,Zach,James Cook,RB,BUF,draft,30.7
-"Kenneth Walker III, QB, WR, K, DEF",99,1,3,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
-"Kenneth Walker III, QB, WR, K, DEF",99,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, QB, WR, K, DEF",99,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+"Kenneth Walker III, QB, WR, K, DEF",99,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, QB, WR, K, DEF",99,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
 "Kenneth Walker III, QB, WR, K, DEF",99,2,5,Jordan,Brock Purdy,QB,SF,draft,34.1
-"Kenneth Walker III, QB, WR, K, DEF",99,2,6,Zach,Khalil Shakir,WR,BUF,draft,19.8
-"Kenneth Walker III, QB, WR, K, DEF",99,2,7,Johnny,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, QB, WR, K, DEF",99,2,6,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+"Kenneth Walker III, QB, WR, K, DEF",99,2,7,Zach,Cam Little,K,JAX,draft,21.8
 "Kenneth Walker III, QB, WR, K, DEF",99,2,8,Russ,Colston Loveland,TE,CHI,draft,14.7
-"Kenneth Walker III, QB, WR, K, DEF",99,3,9,Jordan,DJ Moore,WR,BUF,draft,20.7
-"Kenneth Walker III, QB, WR, K, DEF",99,3,10,Zach,Jonah Coleman,RB,DEN,draft,22.1
-"Kenneth Walker III, QB, WR, K, DEF",99,3,11,Johnny,Caleb Williams,QB,CHI,draft,33.7
-"Kenneth Walker III, QB, WR, K, DEF",99,3,12,Russ,Cam Little,K,JAX,draft,21.8
-"Kenneth Walker III, QB, WR, K, DEF",99,4,13,Jordan,Tyler Bass,K,BUF,draft,20.2
-"Kenneth Walker III, QB, WR, K, DEF",99,4,14,Zach,Chase Brown,RB,CIN,draft,21.2
-"Kenneth Walker III, QB, WR, K, DEF",99,4,15,Johnny,Travis Kelce,TE,KC,draft,14.7
-"Kenneth Walker III, QB, WR, K, DEF",99,4,16,Russ,Luther Burden III,WR,CHI,draft,20.0
-"Kenneth Walker III, QB, WR, K, DEF",99,5,17,Jordan,Jaguars,DEF,JAX,draft,15.9
-"Kenneth Walker III, QB, WR, K, DEF",99,5,18,Zach,Rome Odunze,WR,CHI,draft,20.3
-"Kenneth Walker III, QB, WR, K, DEF",99,5,19,Johnny,Cairo Santos,K,CHI,draft,18.8
+"Kenneth Walker III, QB, WR, K, DEF",99,3,9,Jordan,Rome Odunze,WR,CHI,draft,20.3
+"Kenneth Walker III, QB, WR, K, DEF",99,3,10,Johnny,Tyler Bass,K,BUF,draft,20.2
+"Kenneth Walker III, QB, WR, K, DEF",99,3,11,Zach,Jaguars,DEF,JAX,draft,15.9
+"Kenneth Walker III, QB, WR, K, DEF",99,3,12,Russ,Luther Burden III,WR,CHI,draft,20.0
+"Kenneth Walker III, QB, WR, K, DEF",99,4,13,Jordan,Evan McPherson,K,CIN,draft,18.9
+"Kenneth Walker III, QB, WR, K, DEF",99,4,14,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
+"Kenneth Walker III, QB, WR, K, DEF",99,4,15,Zach,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, QB, WR, K, DEF",99,4,16,Russ,Cairo Santos,K,CHI,draft,18.8
+"Kenneth Walker III, QB, WR, K, DEF",99,5,17,Jordan,Bills,DEF,BUF,draft,15.3
+"Kenneth Walker III, QB, WR, K, DEF",99,5,18,Johnny,Caleb Williams,QB,CHI,draft,33.7
+"Kenneth Walker III, QB, WR, K, DEF",99,5,19,Zach,Travis Kelce,TE,KC,draft,14.7
 "Kenneth Walker III, QB, WR, K, DEF",99,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
-"Kenneth Walker III, QB, WR, K, DEF",99,6,21,Zach,Bills,DEF,BUF,draft,15.3
-"Kenneth Walker III, QB, WR, K, DEF",99,6,22,Johnny,Evan McPherson,K,CIN,draft,18.9
-"Kenneth Walker III, QB, WR, K, DEF",99,7,23,Zach,Sam LaPorta,TE,DET,draft,13.6
-"Kenneth Walker III, QB, WR, K, DEF",99,8,24,Zach,Jason Myers,K,SEA,draft,18.8
+"Kenneth Walker III, QB, WR, K, DEF",99,6,21,Johnny,Khalil Shakir,WR,BUF,draft,19.8
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
-"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
-"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Johnny,Emanuel Wilson,RB,SEA,keep,15.6
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Johnny,49ers,DEF,SF,keep,15.8
-"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Johnny,Keenan Allen,WR,SF,keep,17.2
+"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
+"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
+"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+"Kenneth Walker III, QB, WR, K, DEF",99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 "Kenneth Walker III, QB, WR, K, DEF",99,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 "Kenneth Walker III, WR, QB, K, DEF",7,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-"Kenneth Walker III, WR, QB, K, DEF",7,1,2,Zach,James Cook,RB,BUF,draft,30.7
-"Kenneth Walker III, WR, QB, K, DEF",7,1,3,Johnny,Khalil Shakir,WR,BUF,draft,19.8
-"Kenneth Walker III, WR, QB, K, DEF",7,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
-"Kenneth Walker III, WR, QB, K, DEF",7,2,5,Jordan,DJ Moore,WR,BUF,draft,20.7
-"Kenneth Walker III, WR, QB, K, DEF",7,2,6,Zach,Cam Little,K,JAX,draft,21.8
-"Kenneth Walker III, WR, QB, K, DEF",7,2,7,Johnny,Jonah Coleman,RB,DEN,draft,22.1
-"Kenneth Walker III, WR, QB, K, DEF",7,2,8,Russ,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, WR, QB, K, DEF",7,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+"Kenneth Walker III, WR, QB, K, DEF",7,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, WR, QB, K, DEF",7,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
+"Kenneth Walker III, WR, QB, K, DEF",7,2,5,Jordan,Rome Odunze,WR,CHI,draft,20.3
+"Kenneth Walker III, WR, QB, K, DEF",7,2,6,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+"Kenneth Walker III, WR, QB, K, DEF",7,2,7,Zach,Cam Little,K,JAX,draft,21.8
+"Kenneth Walker III, WR, QB, K, DEF",7,2,8,Russ,Colston Loveland,TE,CHI,draft,14.7
 "Kenneth Walker III, WR, QB, K, DEF",7,3,9,Jordan,Brock Purdy,QB,SF,draft,34.1
-"Kenneth Walker III, WR, QB, K, DEF",7,3,10,Zach,Jaguars,DEF,JAX,draft,15.9
-"Kenneth Walker III, WR, QB, K, DEF",7,3,11,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
-"Kenneth Walker III, WR, QB, K, DEF",7,3,12,Russ,Colston Loveland,TE,CHI,draft,14.7
-"Kenneth Walker III, WR, QB, K, DEF",7,4,13,Jordan,Tyler Bass,K,BUF,draft,20.2
-"Kenneth Walker III, WR, QB, K, DEF",7,4,14,Zach,Rome Odunze,WR,CHI,draft,20.3
-"Kenneth Walker III, WR, QB, K, DEF",7,4,15,Johnny,Luther Burden III,WR,CHI,draft,20.0
-"Kenneth Walker III, WR, QB, K, DEF",7,4,16,Russ,Cairo Santos,K,CHI,draft,18.8
-"Kenneth Walker III, WR, QB, K, DEF",7,5,17,Jordan,Bills,DEF,BUF,draft,15.3
-"Kenneth Walker III, WR, QB, K, DEF",7,5,18,Zach,Travis Kelce,TE,KC,draft,14.7
-"Kenneth Walker III, WR, QB, K, DEF",7,5,19,Johnny,Evan McPherson,K,CIN,draft,18.9
-"Kenneth Walker III, WR, QB, K, DEF",7,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
-"Kenneth Walker III, WR, QB, K, DEF",7,6,21,Zach,Chase Brown,RB,CIN,draft,21.2
-"Kenneth Walker III, WR, QB, K, DEF",7,6,22,Johnny,Caleb Williams,QB,CHI,draft,33.7
+"Kenneth Walker III, WR, QB, K, DEF",7,3,10,Johnny,Tyler Bass,K,BUF,draft,20.2
+"Kenneth Walker III, WR, QB, K, DEF",7,3,11,Zach,Khalil Shakir,WR,BUF,draft,19.8
+"Kenneth Walker III, WR, QB, K, DEF",7,3,12,Russ,Luther Burden III,WR,CHI,draft,20.0
+"Kenneth Walker III, WR, QB, K, DEF",7,4,13,Jordan,Evan McPherson,K,CIN,draft,18.9
+"Kenneth Walker III, WR, QB, K, DEF",7,4,14,Johnny,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, WR, QB, K, DEF",7,4,15,Zach,Jaguars,DEF,JAX,draft,15.9
+"Kenneth Walker III, WR, QB, K, DEF",7,4,16,Russ,Bills,DEF,BUF,draft,15.3
+"Kenneth Walker III, WR, QB, K, DEF",7,5,17,Jordan,Seahawks,DEF,SEA,draft,15.0
+"Kenneth Walker III, WR, QB, K, DEF",7,5,18,Johnny,Caleb Williams,QB,CHI,draft,33.7
+"Kenneth Walker III, WR, QB, K, DEF",7,5,19,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+"Kenneth Walker III, WR, QB, K, DEF",7,5,20,Russ,Cairo Santos,K,CHI,draft,18.8
+"Kenneth Walker III, WR, QB, K, DEF",7,6,21,Johnny,Justin Jefferson,WR,MIN,draft,19.5
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
-"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
-"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Johnny,49ers,DEF,SF,keep,15.8
+"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
+"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
+"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+"Kenneth Walker III, WR, QB, K, DEF",7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 "Kenneth Walker III, WR, QB, K, DEF",7,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 "Kenneth Walker III, WR, QB, K, DEF",99,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-"Kenneth Walker III, WR, QB, K, DEF",99,1,2,Zach,James Cook,RB,BUF,draft,30.7
-"Kenneth Walker III, WR, QB, K, DEF",99,1,3,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
-"Kenneth Walker III, WR, QB, K, DEF",99,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
-"Kenneth Walker III, WR, QB, K, DEF",99,2,5,Jordan,DJ Moore,WR,BUF,draft,20.7
-"Kenneth Walker III, WR, QB, K, DEF",99,2,6,Zach,Colston Loveland,TE,CHI,draft,14.7
-"Kenneth Walker III, WR, QB, K, DEF",99,2,7,Johnny,Jonah Coleman,RB,DEN,draft,22.1
-"Kenneth Walker III, WR, QB, K, DEF",99,2,8,Russ,Cam Little,K,JAX,draft,21.8
+"Kenneth Walker III, WR, QB, K, DEF",99,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+"Kenneth Walker III, WR, QB, K, DEF",99,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, WR, QB, K, DEF",99,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
+"Kenneth Walker III, WR, QB, K, DEF",99,2,5,Jordan,Rome Odunze,WR,CHI,draft,20.3
+"Kenneth Walker III, WR, QB, K, DEF",99,2,6,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+"Kenneth Walker III, WR, QB, K, DEF",99,2,7,Zach,Cam Little,K,JAX,draft,21.8
+"Kenneth Walker III, WR, QB, K, DEF",99,2,8,Russ,Colston Loveland,TE,CHI,draft,14.7
 "Kenneth Walker III, WR, QB, K, DEF",99,3,9,Jordan,Brock Purdy,QB,SF,draft,34.1
-"Kenneth Walker III, WR, QB, K, DEF",99,3,10,Zach,Tyler Bass,K,BUF,draft,20.2
-"Kenneth Walker III, WR, QB, K, DEF",99,3,11,Johnny,Luther Burden III,WR,CHI,draft,20.0
-"Kenneth Walker III, WR, QB, K, DEF",99,3,12,Russ,Jaguars,DEF,JAX,draft,15.9
+"Kenneth Walker III, WR, QB, K, DEF",99,3,10,Johnny,Tyler Bass,K,BUF,draft,20.2
+"Kenneth Walker III, WR, QB, K, DEF",99,3,11,Zach,Jaguars,DEF,JAX,draft,15.9
+"Kenneth Walker III, WR, QB, K, DEF",99,3,12,Russ,Luther Burden III,WR,CHI,draft,20.0
 "Kenneth Walker III, WR, QB, K, DEF",99,4,13,Jordan,Evan McPherson,K,CIN,draft,18.9
-"Kenneth Walker III, WR, QB, K, DEF",99,4,14,Zach,Khalil Shakir,WR,BUF,draft,19.8
-"Kenneth Walker III, WR, QB, K, DEF",99,4,15,Johnny,Rome Odunze,WR,CHI,draft,20.3
-"Kenneth Walker III, WR, QB, K, DEF",99,4,16,Russ,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, WR, QB, K, DEF",99,4,14,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
+"Kenneth Walker III, WR, QB, K, DEF",99,4,15,Zach,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, WR, QB, K, DEF",99,4,16,Russ,Cairo Santos,K,CHI,draft,18.8
 "Kenneth Walker III, WR, QB, K, DEF",99,5,17,Jordan,Bills,DEF,BUF,draft,15.3
-"Kenneth Walker III, WR, QB, K, DEF",99,5,18,Zach,Chase Brown,RB,CIN,draft,21.2
-"Kenneth Walker III, WR, QB, K, DEF",99,5,19,Johnny,Caleb Williams,QB,CHI,draft,33.7
-"Kenneth Walker III, WR, QB, K, DEF",99,5,20,Russ,Justin Jefferson,WR,MIN,draft,19.5
-"Kenneth Walker III, WR, QB, K, DEF",99,6,21,Zach,Seahawks,DEF,SEA,draft,15.0
-"Kenneth Walker III, WR, QB, K, DEF",99,6,22,Johnny,Cairo Santos,K,CHI,draft,18.8
+"Kenneth Walker III, WR, QB, K, DEF",99,5,18,Johnny,Caleb Williams,QB,CHI,draft,33.7
+"Kenneth Walker III, WR, QB, K, DEF",99,5,19,Zach,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, WR, QB, K, DEF",99,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
+"Kenneth Walker III, WR, QB, K, DEF",99,6,21,Johnny,Khalil Shakir,WR,BUF,draft,19.8
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
+"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
+"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
+"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Johnny,49ers,DEF,SF,keep,15.8
+"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
-"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
-"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
-"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Johnny,49ers,DEF,SF,keep,15.8
-"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
+"Kenneth Walker III, WR, QB, K, DEF",99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 "Kenneth Walker III, WR, QB, K, DEF",99,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 "Kenneth Walker III, K, DEF, WR, QB",7,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-"Kenneth Walker III, K, DEF, WR, QB",7,1,2,Zach,James Cook,RB,BUF,draft,30.7
-"Kenneth Walker III, K, DEF, WR, QB",7,1,3,Johnny,Khalil Shakir,WR,BUF,draft,19.8
-"Kenneth Walker III, K, DEF, WR, QB",7,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, K, DEF, WR, QB",7,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+"Kenneth Walker III, K, DEF, WR, QB",7,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, K, DEF, WR, QB",7,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
 "Kenneth Walker III, K, DEF, WR, QB",7,2,5,Jordan,Cam Little,K,JAX,draft,21.8
-"Kenneth Walker III, K, DEF, WR, QB",7,2,6,Zach,DJ Moore,WR,BUF,draft,20.7
-"Kenneth Walker III, K, DEF, WR, QB",7,2,7,Johnny,Brock Purdy,QB,SF,draft,34.1
-"Kenneth Walker III, K, DEF, WR, QB",7,2,8,Russ,Colston Loveland,TE,CHI,draft,14.7
+"Kenneth Walker III, K, DEF, WR, QB",7,2,6,Johnny,Colston Loveland,TE,CHI,draft,14.7
+"Kenneth Walker III, K, DEF, WR, QB",7,2,7,Zach,Bills,DEF,BUF,draft,15.3
+"Kenneth Walker III, K, DEF, WR, QB",7,2,8,Russ,Luther Burden III,WR,CHI,draft,20.0
 "Kenneth Walker III, K, DEF, WR, QB",7,3,9,Jordan,Jaguars,DEF,JAX,draft,15.9
-"Kenneth Walker III, K, DEF, WR, QB",7,3,10,Zach,Rome Odunze,WR,CHI,draft,20.3
-"Kenneth Walker III, K, DEF, WR, QB",7,3,11,Johnny,Jonah Coleman,RB,DEN,draft,22.1
-"Kenneth Walker III, K, DEF, WR, QB",7,3,12,Russ,Luther Burden III,WR,CHI,draft,20.0
-"Kenneth Walker III, K, DEF, WR, QB",7,4,13,Jordan,Justin Jefferson,WR,MIN,draft,19.5
-"Kenneth Walker III, K, DEF, WR, QB",7,4,14,Zach,Tyler Bass,K,BUF,draft,20.2
-"Kenneth Walker III, K, DEF, WR, QB",7,4,15,Johnny,Chase Brown,RB,CIN,draft,21.2
-"Kenneth Walker III, K, DEF, WR, QB",7,4,16,Russ,Evan McPherson,K,CIN,draft,18.9
-"Kenneth Walker III, K, DEF, WR, QB",7,5,17,Jordan,Caleb Williams,QB,CHI,draft,33.7
-"Kenneth Walker III, K, DEF, WR, QB",7,5,18,Zach,Bills,DEF,BUF,draft,15.3
-"Kenneth Walker III, K, DEF, WR, QB",7,5,19,Johnny,Travis Kelce,TE,KC,draft,14.7
-"Kenneth Walker III, K, DEF, WR, QB",7,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
-"Kenneth Walker III, K, DEF, WR, QB",7,6,21,Zach,Dalton Kincaid,TE,BUF,draft,14.1
-"Kenneth Walker III, K, DEF, WR, QB",7,6,22,Johnny,Cairo Santos,K,CHI,draft,18.8
+"Kenneth Walker III, K, DEF, WR, QB",7,3,10,Johnny,Caleb Williams,QB,CHI,draft,33.7
+"Kenneth Walker III, K, DEF, WR, QB",7,3,11,Zach,Jonah Coleman,RB,DEN,draft,22.1
+"Kenneth Walker III, K, DEF, WR, QB",7,3,12,Russ,Rome Odunze,WR,CHI,draft,20.3
+"Kenneth Walker III, K, DEF, WR, QB",7,4,13,Jordan,Khalil Shakir,WR,BUF,draft,19.8
+"Kenneth Walker III, K, DEF, WR, QB",7,4,14,Johnny,Brock Purdy,QB,SF,draft,34.1
+"Kenneth Walker III, K, DEF, WR, QB",7,4,15,Zach,Tyler Bass,K,BUF,draft,20.2
+"Kenneth Walker III, K, DEF, WR, QB",7,4,16,Russ,Cairo Santos,K,CHI,draft,18.8
+"Kenneth Walker III, K, DEF, WR, QB",7,5,17,Jordan,Trevor Lawrence,QB,JAX,draft,33.4
+"Kenneth Walker III, K, DEF, WR, QB",7,5,18,Johnny,Evan McPherson,K,CIN,draft,18.9
+"Kenneth Walker III, K, DEF, WR, QB",7,5,19,Zach,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, K, DEF, WR, QB",7,5,20,Russ,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, K, DEF, WR, QB",7,6,21,Johnny,DJ Moore,WR,BUF,draft,16.4
+"Kenneth Walker III, K, DEF, WR, QB",7,6,22,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+"Kenneth Walker III, K, DEF, WR, QB",7,6,23,Russ,Seahawks,DEF,SEA,draft,15.0
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
-"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
-"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
+"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Johnny,Keenan Allen,WR,SF,keep,17.2
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Johnny,49ers,DEF,SF,keep,15.8
-"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
+"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+"Kenneth Walker III, K, DEF, WR, QB",7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 "Kenneth Walker III, K, DEF, WR, QB",7,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 "Kenneth Walker III, K, DEF, WR, QB",99,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-"Kenneth Walker III, K, DEF, WR, QB",99,1,2,Zach,James Cook,RB,BUF,draft,30.7
-"Kenneth Walker III, K, DEF, WR, QB",99,1,3,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
-"Kenneth Walker III, K, DEF, WR, QB",99,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, K, DEF, WR, QB",99,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+"Kenneth Walker III, K, DEF, WR, QB",99,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, K, DEF, WR, QB",99,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
 "Kenneth Walker III, K, DEF, WR, QB",99,2,5,Jordan,Cam Little,K,JAX,draft,21.8
-"Kenneth Walker III, K, DEF, WR, QB",99,2,6,Zach,Colston Loveland,TE,CHI,draft,14.7
-"Kenneth Walker III, K, DEF, WR, QB",99,2,7,Johnny,Jonah Coleman,RB,DEN,draft,22.1
-"Kenneth Walker III, K, DEF, WR, QB",99,2,8,Russ,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, K, DEF, WR, QB",99,2,6,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+"Kenneth Walker III, K, DEF, WR, QB",99,2,7,Zach,Rome Odunze,WR,CHI,draft,20.3
+"Kenneth Walker III, K, DEF, WR, QB",99,2,8,Russ,Colston Loveland,TE,CHI,draft,14.7
 "Kenneth Walker III, K, DEF, WR, QB",99,3,9,Jordan,Jaguars,DEF,JAX,draft,15.9
-"Kenneth Walker III, K, DEF, WR, QB",99,3,10,Zach,Tyler Bass,K,BUF,draft,20.2
-"Kenneth Walker III, K, DEF, WR, QB",99,3,11,Johnny,Travis Kelce,TE,KC,draft,14.7
-"Kenneth Walker III, K, DEF, WR, QB",99,3,12,Russ,Seahawks,DEF,SEA,draft,15.0
-"Kenneth Walker III, K, DEF, WR, QB",99,4,13,Jordan,DJ Moore,WR,BUF,draft,20.7
-"Kenneth Walker III, K, DEF, WR, QB",99,4,14,Zach,Chase Brown,RB,CIN,draft,21.2
-"Kenneth Walker III, K, DEF, WR, QB",99,4,15,Johnny,Brock Purdy,QB,SF,draft,34.1
-"Kenneth Walker III, K, DEF, WR, QB",99,4,16,Russ,Rome Odunze,WR,CHI,draft,20.3
+"Kenneth Walker III, K, DEF, WR, QB",99,3,10,Johnny,Tyler Bass,K,BUF,draft,20.2
+"Kenneth Walker III, K, DEF, WR, QB",99,3,11,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+"Kenneth Walker III, K, DEF, WR, QB",99,3,12,Russ,Luther Burden III,WR,CHI,draft,20.0
+"Kenneth Walker III, K, DEF, WR, QB",99,4,13,Jordan,Khalil Shakir,WR,BUF,draft,19.8
+"Kenneth Walker III, K, DEF, WR, QB",99,4,14,Johnny,Brock Purdy,QB,SF,draft,34.1
+"Kenneth Walker III, K, DEF, WR, QB",99,4,15,Zach,Bills,DEF,BUF,draft,15.3
+"Kenneth Walker III, K, DEF, WR, QB",99,4,16,Russ,Cairo Santos,K,CHI,draft,18.8
 "Kenneth Walker III, K, DEF, WR, QB",99,5,17,Jordan,Caleb Williams,QB,CHI,draft,33.7
-"Kenneth Walker III, K, DEF, WR, QB",99,5,18,Zach,Bills,DEF,BUF,draft,15.3
-"Kenneth Walker III, K, DEF, WR, QB",99,5,19,Johnny,Evan McPherson,K,CIN,draft,18.9
-"Kenneth Walker III, K, DEF, WR, QB",99,5,20,Russ,Cairo Santos,K,CHI,draft,18.8
-"Kenneth Walker III, K, DEF, WR, QB",99,6,21,Zach,Khalil Shakir,WR,BUF,draft,19.8
-"Kenneth Walker III, K, DEF, WR, QB",99,6,22,Johnny,Luther Burden III,WR,CHI,draft,20.0
-"Kenneth Walker III, K, DEF, WR, QB",99,6,23,Russ,Sam LaPorta,TE,DET,draft,13.6
+"Kenneth Walker III, K, DEF, WR, QB",99,5,18,Johnny,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, K, DEF, WR, QB",99,5,19,Zach,Jason Myers,K,SEA,draft,18.8
+"Kenneth Walker III, K, DEF, WR, QB",99,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
+"Kenneth Walker III, K, DEF, WR, QB",99,6,21,Johnny,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, K, DEF, WR, QB",99,6,22,Zach,Evan McPherson,K,CIN,draft,18.9
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
-"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
-"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,49ers,DEF,SF,keep,15.8
-"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Keenan Allen,WR,SF,keep,17.2
+"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
+"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
+"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+"Kenneth Walker III, K, DEF, WR, QB",99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 "Kenneth Walker III, K, DEF, WR, QB",99,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,1,2,Zach,James Cook,RB,BUF,draft,30.7
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,1,3,Johnny,Khalil Shakir,WR,BUF,draft,19.8
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,2,5,Jordan,DJ Moore,WR,BUF,draft,20.7
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,2,6,Zach,Cam Little,K,JAX,draft,21.8
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,2,7,Johnny,Jonah Coleman,RB,DEN,draft,22.1
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,2,8,Russ,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,2,5,Jordan,Rome Odunze,WR,CHI,draft,20.3
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,2,6,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,2,7,Zach,Cam Little,K,JAX,draft,21.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,2,8,Russ,Colston Loveland,TE,CHI,draft,14.7
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,3,9,Jordan,Tyler Bass,K,BUF,draft,20.2
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,3,10,Zach,Bills,DEF,BUF,draft,15.3
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,3,11,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,3,12,Russ,Colston Loveland,TE,CHI,draft,14.7
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,4,13,Jordan,Jaguars,DEF,JAX,draft,15.9
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,4,14,Zach,Rome Odunze,WR,CHI,draft,20.3
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,4,15,Johnny,Brock Purdy,QB,SF,draft,34.1
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,4,16,Russ,Luther Burden III,WR,CHI,draft,20.0
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,3,10,Johnny,Brock Purdy,QB,SF,draft,34.1
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,3,11,Zach,Jaguars,DEF,JAX,draft,15.9
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,3,12,Russ,Luther Burden III,WR,CHI,draft,20.0
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,4,13,Jordan,Bills,DEF,BUF,draft,15.3
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,4,14,Johnny,Evan McPherson,K,CIN,draft,18.9
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,4,15,Zach,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,4,16,Russ,Cairo Santos,K,CHI,draft,18.8
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,5,17,Jordan,Caleb Williams,QB,CHI,draft,33.7
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,5,18,Zach,Travis Kelce,TE,KC,draft,14.7
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,5,19,Johnny,Evan McPherson,K,CIN,draft,18.9
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,5,20,Russ,Cairo Santos,K,CHI,draft,18.8
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,6,21,Zach,Chase Brown,RB,CIN,draft,21.2
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,6,22,Russ,Seahawks,DEF,SEA,draft,15.0
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,5,18,Johnny,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,5,19,Zach,Khalil Shakir,WR,BUF,draft,19.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,6,21,Zach,Dalton Kincaid,TE,BUF,draft,14.1
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Johnny,49ers,DEF,SF,keep,15.8
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Johnny,Keenan Allen,WR,SF,keep,17.2
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Johnny,49ers,DEF,SF,keep,15.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",7,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,1,2,Zach,James Cook,RB,BUF,draft,30.7
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,1,3,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,2,5,Jordan,DJ Moore,WR,BUF,draft,20.7
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,2,6,Zach,Colston Loveland,TE,CHI,draft,14.7
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,2,7,Johnny,Jonah Coleman,RB,DEN,draft,22.1
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,2,8,Russ,Cam Little,K,JAX,draft,21.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,2,5,Jordan,Rome Odunze,WR,CHI,draft,20.3
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,2,6,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,2,7,Zach,Cam Little,K,JAX,draft,21.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,2,8,Russ,Colston Loveland,TE,CHI,draft,14.7
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,3,9,Jordan,Tyler Bass,K,BUF,draft,20.2
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,3,10,Zach,Luther Burden III,WR,CHI,draft,20.0
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,3,11,Johnny,Rome Odunze,WR,CHI,draft,20.3
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,3,12,Russ,Justin Jefferson,WR,MIN,draft,19.5
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,4,13,Jordan,Jaguars,DEF,JAX,draft,15.9
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,4,14,Zach,Chase Brown,RB,CIN,draft,21.2
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,4,15,Johnny,Brock Purdy,QB,SF,draft,34.1
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,4,16,Russ,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,3,10,Johnny,Brock Purdy,QB,SF,draft,34.1
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,3,11,Zach,Travis Kelce,TE,KC,draft,14.7
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,3,12,Russ,Jaguars,DEF,JAX,draft,15.9
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,4,13,Jordan,Bills,DEF,BUF,draft,15.3
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,4,14,Johnny,Cairo Santos,K,CHI,draft,18.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,4,15,Zach,Justin Jefferson,WR,MIN,draft,19.5
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,4,16,Russ,Luther Burden III,WR,CHI,draft,20.0
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,5,17,Jordan,Caleb Williams,QB,CHI,draft,33.7
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,5,18,Zach,Cairo Santos,K,CHI,draft,18.8
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,5,19,Johnny,Evan McPherson,K,CIN,draft,18.9
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,6,21,Zach,Bills,DEF,BUF,draft,15.3
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,6,22,Johnny,Khalil Shakir,WR,BUF,draft,19.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,5,18,Johnny,Evan McPherson,K,CIN,draft,18.9
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,5,19,Zach,Seahawks,DEF,SEA,draft,15.0
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,5,20,Russ,Jason Myers,K,SEA,draft,18.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,6,21,Johnny,Khalil Shakir,WR,BUF,draft,19.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,7,22,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
-"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Johnny,49ers,DEF,SF,keep,15.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+"Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 "Kenneth Walker III, WR, K, DEF, QB (QB last)",99,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 Cam Little (K) first,7,1,1,Jordan,Cam Little,K,JAX,draft,21.8
-Cam Little (K) first,7,1,2,Zach,Kenneth Walker III,RB,KC,draft,31.8
-Cam Little (K) first,7,1,3,Johnny,James Cook,RB,BUF,draft,30.7
+Cam Little (K) first,7,1,2,Johnny,Kenneth Walker III,RB,KC,draft,31.8
+Cam Little (K) first,7,1,3,Zach,James Cook,RB,BUF,draft,30.7
 Cam Little (K) first,7,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
 Cam Little (K) first,7,2,5,Jordan,Jonah Coleman,RB,DEN,draft,22.1
-Cam Little (K) first,7,2,6,Zach,Bills,DEF,BUF,draft,15.3
-Cam Little (K) first,7,2,7,Johnny,DJ Moore,WR,BUF,draft,20.7
-Cam Little (K) first,7,2,8,Russ,Colston Loveland,TE,CHI,draft,14.7
+Cam Little (K) first,7,2,6,Johnny,Travis Kelce,TE,KC,draft,14.7
+Cam Little (K) first,7,2,7,Zach,Bills,DEF,BUF,draft,15.3
+Cam Little (K) first,7,2,8,Russ,Luther Burden III,WR,CHI,draft,20.0
 Cam Little (K) first,7,3,9,Jordan,Brock Purdy,QB,SF,draft,34.1
-Cam Little (K) first,7,3,10,Zach,Travis Kelce,TE,KC,draft,14.7
-Cam Little (K) first,7,3,11,Johnny,Khalil Shakir,WR,BUF,draft,19.8
-Cam Little (K) first,7,3,12,Russ,Rome Odunze,WR,CHI,draft,20.3
-Cam Little (K) first,7,4,13,Jordan,Luther Burden III,WR,CHI,draft,20.0
-Cam Little (K) first,7,4,14,Zach,Justin Jefferson,WR,MIN,draft,19.5
-Cam Little (K) first,7,4,15,Johnny,Cairo Santos,K,CHI,draft,18.8
-Cam Little (K) first,7,4,16,Russ,Jason Myers,K,SEA,draft,18.8
+Cam Little (K) first,7,3,10,Johnny,Cairo Santos,K,CHI,draft,18.8
+Cam Little (K) first,7,3,11,Zach,Khalil Shakir,WR,BUF,draft,19.8
+Cam Little (K) first,7,3,12,Russ,Tyler Bass,K,BUF,draft,20.2
+Cam Little (K) first,7,4,13,Jordan,Rome Odunze,WR,CHI,draft,20.3
+Cam Little (K) first,7,4,14,Johnny,Chase Brown,RB,CIN,draft,21.2
+Cam Little (K) first,7,4,15,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+Cam Little (K) first,7,4,16,Russ,Colston Loveland,TE,CHI,draft,14.7
 Cam Little (K) first,7,5,17,Jordan,Jaguars,DEF,JAX,draft,15.9
-Cam Little (K) first,7,5,18,Zach,Tyler Bass,K,BUF,draft,20.2
-Cam Little (K) first,7,5,19,Johnny,Chase Brown,RB,CIN,draft,21.2
-Cam Little (K) first,7,5,20,Russ,Evan McPherson,K,CIN,draft,18.9
-Cam Little (K) first,7,6,21,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
-Cam Little (K) first,7,6,22,Russ,Seahawks,DEF,SEA,draft,15.0
-Cam Little (K) first,7,7,23,Johnny,Caleb Williams,QB,CHI,draft,33.7
+Cam Little (K) first,7,5,18,Johnny,Evan McPherson,K,CIN,draft,18.9
+Cam Little (K) first,7,5,19,Zach,Jason Myers,K,SEA,draft,18.8
+Cam Little (K) first,7,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
+Cam Little (K) first,7,6,21,Johnny,Caleb Williams,QB,CHI,draft,33.7
+Cam Little (K) first,7,7,22,Johnny,Justin Jefferson,WR,MIN,draft,19.5
 Cam Little (K) first,7,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 Cam Little (K) first,7,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
 Cam Little (K) first,7,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 Cam Little (K) first,7,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 Cam Little (K) first,7,0,0,Jordan,George Kittle,TE,SF,keep,17.0
+Cam Little (K) first,7,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
+Cam Little (K) first,7,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
+Cam Little (K) first,7,0,0,Johnny,49ers,DEF,SF,keep,15.8
+Cam Little (K) first,7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
 Cam Little (K) first,7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
 Cam Little (K) first,7,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
 Cam Little (K) first,7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
 Cam Little (K) first,7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-Cam Little (K) first,7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
-Cam Little (K) first,7,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
-Cam Little (K) first,7,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
-Cam Little (K) first,7,0,0,Johnny,49ers,DEF,SF,keep,15.8
+Cam Little (K) first,7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 Cam Little (K) first,7,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 Cam Little (K) first,7,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 Cam Little (K) first,7,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 Cam Little (K) first,7,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 Cam Little (K) first,7,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 Cam Little (K) first,99,1,1,Jordan,Cam Little,K,JAX,draft,21.8
-Cam Little (K) first,99,1,2,Zach,Kenneth Walker III,RB,KC,draft,31.8
-Cam Little (K) first,99,1,3,Johnny,James Cook,RB,BUF,draft,30.7
-Cam Little (K) first,99,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
-Cam Little (K) first,99,2,5,Jordan,Jonah Coleman,RB,DEN,draft,22.1
-Cam Little (K) first,99,2,6,Zach,Tyler Bass,K,BUF,draft,20.2
-Cam Little (K) first,99,2,7,Johnny,Jaguars,DEF,JAX,draft,15.9
-Cam Little (K) first,99,2,8,Russ,Bears,DEF,CHI,draft,14.7
+Cam Little (K) first,99,1,2,Johnny,Kenneth Walker III,RB,KC,draft,31.8
+Cam Little (K) first,99,1,3,Zach,James Cook,RB,BUF,draft,30.7
+Cam Little (K) first,99,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
+Cam Little (K) first,99,2,5,Jordan,Zach Charbonnet,RB,SEA,draft,23.5
+Cam Little (K) first,99,2,6,Johnny,Travis Kelce,TE,KC,draft,14.7
+Cam Little (K) first,99,2,7,Zach,Bills,DEF,BUF,draft,15.3
+Cam Little (K) first,99,2,8,Russ,Luther Burden III,WR,CHI,draft,20.0
 Cam Little (K) first,99,3,9,Jordan,Brock Purdy,QB,SF,draft,34.1
-Cam Little (K) first,99,3,10,Zach,Chase Brown,RB,CIN,draft,21.2
-Cam Little (K) first,99,3,11,Johnny,Rome Odunze,WR,CHI,draft,20.3
-Cam Little (K) first,99,3,12,Russ,Colston Loveland,TE,CHI,draft,14.7
-Cam Little (K) first,99,4,13,Jordan,DJ Moore,WR,BUF,draft,20.7
-Cam Little (K) first,99,4,14,Zach,Bills,DEF,BUF,draft,15.3
-Cam Little (K) first,99,4,15,Johnny,Luther Burden III,WR,CHI,draft,20.0
-Cam Little (K) first,99,4,16,Russ,Cairo Santos,K,CHI,draft,18.8
-Cam Little (K) first,99,5,17,Jordan,Seahawks,DEF,SEA,draft,15.0
-Cam Little (K) first,99,5,18,Zach,Khalil Shakir,WR,BUF,draft,19.8
-Cam Little (K) first,99,5,19,Johnny,Travis Kelce,TE,KC,draft,14.7
+Cam Little (K) first,99,3,10,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+Cam Little (K) first,99,3,11,Zach,Justin Jefferson,WR,MIN,draft,19.5
+Cam Little (K) first,99,3,12,Russ,Rome Odunze,WR,CHI,draft,20.3
+Cam Little (K) first,99,4,13,Jordan,Khalil Shakir,WR,BUF,draft,19.8
+Cam Little (K) first,99,4,14,Johnny,Tyler Bass,K,BUF,draft,20.2
+Cam Little (K) first,99,4,15,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+Cam Little (K) first,99,4,16,Russ,Colston Loveland,TE,CHI,draft,14.7
+Cam Little (K) first,99,5,17,Jordan,Jaguars,DEF,JAX,draft,15.9
+Cam Little (K) first,99,5,18,Johnny,Caleb Williams,QB,CHI,draft,33.7
+Cam Little (K) first,99,5,19,Zach,Cairo Santos,K,CHI,draft,18.8
 Cam Little (K) first,99,5,20,Russ,Evan McPherson,K,CIN,draft,18.9
-Cam Little (K) first,99,6,21,Zach,Dalton Kincaid,TE,BUF,draft,14.1
-Cam Little (K) first,99,6,22,Johnny,Caleb Williams,QB,CHI,draft,33.7
-Cam Little (K) first,99,6,23,Russ,Justin Jefferson,WR,MIN,draft,19.5
-Cam Little (K) first,99,7,24,Johnny,Jason Myers,K,SEA,draft,18.8
+Cam Little (K) first,99,6,21,Russ,Seahawks,DEF,SEA,draft,15.0
 Cam Little (K) first,99,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 Cam Little (K) first,99,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
 Cam Little (K) first,99,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 Cam Little (K) first,99,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 Cam Little (K) first,99,0,0,Jordan,George Kittle,TE,SF,keep,17.0
-Cam Little (K) first,99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-Cam Little (K) first,99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-Cam Little (K) first,99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-Cam Little (K) first,99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
-Cam Little (K) first,99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
 Cam Little (K) first,99,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 Cam Little (K) first,99,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
+Cam Little (K) first,99,0,0,Johnny,Keenan Allen,WR,SF,keep,17.2
+Cam Little (K) first,99,0,0,Johnny,49ers,DEF,SF,keep,15.8
+Cam Little (K) first,99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
+Cam Little (K) first,99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+Cam Little (K) first,99,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
+Cam Little (K) first,99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+Cam Little (K) first,99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+Cam Little (K) first,99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 Cam Little (K) first,99,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 Cam Little (K) first,99,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 Cam Little (K) first,99,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 Cam Little (K) first,99,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 Cam Little (K) first,99,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 Jordan by the optimal rule too,7,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-Jordan by the optimal rule too,7,1,2,Zach,James Cook,RB,BUF,draft,30.7
-Jordan by the optimal rule too,7,1,3,Johnny,Khalil Shakir,WR,BUF,draft,19.8
-Jordan by the optimal rule too,7,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
-Jordan by the optimal rule too,7,2,5,Jordan,Rome Odunze,WR,CHI,draft,20.3
-Jordan by the optimal rule too,7,2,6,Zach,Cam Little,K,JAX,draft,21.8
-Jordan by the optimal rule too,7,2,7,Johnny,Colston Loveland,TE,CHI,draft,14.7
-Jordan by the optimal rule too,7,2,8,Russ,Luther Burden III,WR,CHI,draft,20.0
-Jordan by the optimal rule too,7,3,9,Jordan,Tyler Bass,K,BUF,draft,20.2
-Jordan by the optimal rule too,7,3,10,Zach,Jaguars,DEF,JAX,draft,15.9
-Jordan by the optimal rule too,7,3,11,Johnny,Brock Purdy,QB,SF,draft,34.1
+Jordan by the optimal rule too,7,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+Jordan by the optimal rule too,7,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+Jordan by the optimal rule too,7,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
+Jordan by the optimal rule too,7,2,5,Jordan,Khalil Shakir,WR,BUF,draft,19.8
+Jordan by the optimal rule too,7,2,6,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+Jordan by the optimal rule too,7,2,7,Zach,Cam Little,K,JAX,draft,21.8
+Jordan by the optimal rule too,7,2,8,Russ,Rome Odunze,WR,CHI,draft,20.3
+Jordan by the optimal rule too,7,3,9,Jordan,Luther Burden III,WR,CHI,draft,20.0
+Jordan by the optimal rule too,7,3,10,Johnny,Travis Kelce,TE,KC,draft,14.7
+Jordan by the optimal rule too,7,3,11,Zach,Justin Jefferson,WR,MIN,draft,19.5
 Jordan by the optimal rule too,7,3,12,Russ,Evan McPherson,K,CIN,draft,18.9
-Jordan by the optimal rule too,7,4,13,Jordan,DJ Moore,WR,BUF,draft,20.7
-Jordan by the optimal rule too,7,4,14,Zach,Travis Kelce,TE,KC,draft,14.7
-Jordan by the optimal rule too,7,4,15,Johnny,Cairo Santos,K,CHI,draft,18.8
-Jordan by the optimal rule too,7,4,16,Russ,Dalton Kincaid,TE,BUF,draft,14.1
-Jordan by the optimal rule too,7,5,17,Jordan,Seahawks,DEF,SEA,draft,15.0
-Jordan by the optimal rule too,7,5,18,Zach,Jonah Coleman,RB,DEN,draft,22.1
-Jordan by the optimal rule too,7,5,19,Johnny,Chase Brown,RB,CIN,draft,21.2
-Jordan by the optimal rule too,7,5,20,Russ,Bears,DEF,CHI,draft,14.7
+Jordan by the optimal rule too,7,4,13,Jordan,Jaguars,DEF,JAX,draft,15.9
+Jordan by the optimal rule too,7,4,14,Johnny,Brock Purdy,QB,SF,draft,34.1
+Jordan by the optimal rule too,7,4,15,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+Jordan by the optimal rule too,7,4,16,Russ,Colston Loveland,TE,CHI,draft,14.7
+Jordan by the optimal rule too,7,5,17,Jordan,Tyler Bass,K,BUF,draft,20.2
+Jordan by the optimal rule too,7,5,18,Johnny,Cairo Santos,K,CHI,draft,18.8
+Jordan by the optimal rule too,7,5,19,Zach,Bills,DEF,BUF,draft,15.3
+Jordan by the optimal rule too,7,5,20,Russ,Seahawks,DEF,SEA,draft,15.0
 Jordan by the optimal rule too,7,6,21,Jordan,Caleb Williams,QB,CHI,draft,33.7
-Jordan by the optimal rule too,7,6,22,Zach,Justin Jefferson,WR,MIN,draft,19.5
-Jordan by the optimal rule too,7,6,23,Russ,Bills,DEF,BUF,draft,15.3
 Jordan by the optimal rule too,7,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 Jordan by the optimal rule too,7,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 Jordan by the optimal rule too,7,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 Jordan by the optimal rule too,7,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 Jordan by the optimal rule too,7,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
-Jordan by the optimal rule too,7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-Jordan by the optimal rule too,7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-Jordan by the optimal rule too,7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-Jordan by the optimal rule too,7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
-Jordan by the optimal rule too,7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
 Jordan by the optimal rule too,7,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 Jordan by the optimal rule too,7,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
-Jordan by the optimal rule too,7,0,0,Johnny,49ers,DEF,SF,keep,15.8
 Jordan by the optimal rule too,7,0,0,Johnny,Keenan Allen,WR,SF,keep,17.2
+Jordan by the optimal rule too,7,0,0,Johnny,49ers,DEF,SF,keep,15.8
+Jordan by the optimal rule too,7,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
+Jordan by the optimal rule too,7,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+Jordan by the optimal rule too,7,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
+Jordan by the optimal rule too,7,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+Jordan by the optimal rule too,7,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+Jordan by the optimal rule too,7,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 Jordan by the optimal rule too,7,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 Jordan by the optimal rule too,7,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 Jordan by the optimal rule too,7,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
 Jordan by the optimal rule too,7,0,0,Russ,Tee Higgins,WR,CIN,keep,23.1
 Jordan by the optimal rule too,7,0,0,Russ,Jameson Williams,WR,DET,keep,21.3
 Jordan by the optimal rule too,99,1,1,Jordan,Kenneth Walker III,RB,KC,draft,31.8
-Jordan by the optimal rule too,99,1,2,Zach,James Cook,RB,BUF,draft,30.7
-Jordan by the optimal rule too,99,1,3,Johnny,Dalton Kincaid,TE,BUF,draft,14.1
-Jordan by the optimal rule too,99,1,4,Russ,Zach Charbonnet,RB,SEA,draft,23.5
-Jordan by the optimal rule too,99,2,5,Jordan,Cam Little,K,JAX,draft,21.8
-Jordan by the optimal rule too,99,2,6,Zach,Colston Loveland,TE,CHI,draft,14.7
-Jordan by the optimal rule too,99,2,7,Johnny,Jonah Coleman,RB,DEN,draft,22.1
-Jordan by the optimal rule too,99,2,8,Russ,Justin Jefferson,WR,MIN,draft,19.5
-Jordan by the optimal rule too,99,3,9,Jordan,Caleb Williams,QB,CHI,draft,33.7
-Jordan by the optimal rule too,99,3,10,Zach,Tyler Bass,K,BUF,draft,20.2
-Jordan by the optimal rule too,99,3,11,Johnny,Brock Purdy,QB,SF,draft,34.1
-Jordan by the optimal rule too,99,3,12,Russ,Luther Burden III,WR,CHI,draft,20.0
-Jordan by the optimal rule too,99,4,13,Jordan,DJ Moore,WR,BUF,draft,20.7
-Jordan by the optimal rule too,99,4,14,Zach,Bills,DEF,BUF,draft,15.3
-Jordan by the optimal rule too,99,4,15,Johnny,Travis Kelce,TE,KC,draft,14.7
-Jordan by the optimal rule too,99,4,16,Russ,Rome Odunze,WR,CHI,draft,20.3
-Jordan by the optimal rule too,99,5,17,Jordan,Seahawks,DEF,SEA,draft,15.0
-Jordan by the optimal rule too,99,5,18,Zach,Jaguars,DEF,JAX,draft,15.9
-Jordan by the optimal rule too,99,5,19,Johnny,Evan McPherson,K,CIN,draft,18.9
+Jordan by the optimal rule too,99,1,2,Johnny,James Cook,RB,BUF,draft,30.7
+Jordan by the optimal rule too,99,1,3,Zach,Zach Charbonnet,RB,SEA,draft,23.5
+Jordan by the optimal rule too,99,1,4,Russ,Chase Brown,RB,CIN,draft,21.2
+Jordan by the optimal rule too,99,2,5,Jordan,Khalil Shakir,WR,BUF,draft,19.8
+Jordan by the optimal rule too,99,2,6,Johnny,Jonah Coleman,RB,DEN,draft,22.1
+Jordan by the optimal rule too,99,2,7,Zach,Cam Little,K,JAX,draft,21.8
+Jordan by the optimal rule too,99,2,8,Russ,Rome Odunze,WR,CHI,draft,20.3
+Jordan by the optimal rule too,99,3,9,Jordan,Luther Burden III,WR,CHI,draft,20.0
+Jordan by the optimal rule too,99,3,10,Johnny,Travis Kelce,TE,KC,draft,14.7
+Jordan by the optimal rule too,99,3,11,Zach,Justin Jefferson,WR,MIN,draft,19.5
+Jordan by the optimal rule too,99,3,12,Russ,Seahawks,DEF,SEA,draft,15.0
+Jordan by the optimal rule too,99,4,13,Jordan,Jaguars,DEF,JAX,draft,15.9
+Jordan by the optimal rule too,99,4,14,Johnny,Brock Purdy,QB,SF,draft,34.1
+Jordan by the optimal rule too,99,4,15,Zach,Dalton Kincaid,TE,BUF,draft,14.1
+Jordan by the optimal rule too,99,4,16,Russ,Colston Loveland,TE,CHI,draft,14.7
+Jordan by the optimal rule too,99,5,17,Jordan,Tyler Bass,K,BUF,draft,20.2
+Jordan by the optimal rule too,99,5,18,Johnny,Evan McPherson,K,CIN,draft,18.9
+Jordan by the optimal rule too,99,5,19,Zach,Bills,DEF,BUF,draft,15.3
 Jordan by the optimal rule too,99,5,20,Russ,Cairo Santos,K,CHI,draft,18.8
-Jordan by the optimal rule too,99,6,21,Zach,Khalil Shakir,WR,BUF,draft,19.8
-Jordan by the optimal rule too,99,6,22,Johnny,Chase Brown,RB,CIN,draft,21.2
-Jordan by the optimal rule too,99,6,23,Russ,Sam LaPorta,TE,DET,draft,13.6
-Jordan by the optimal rule too,99,7,24,Russ,Bears,DEF,CHI,draft,14.7
+Jordan by the optimal rule too,99,6,21,Jordan,Caleb Williams,QB,CHI,draft,33.7
 Jordan by the optimal rule too,99,0,0,Jordan,Jahmyr Gibbs,RB,DET,keep,38.6
 Jordan by the optimal rule too,99,0,0,Jordan,Ja'Marr Chase,WR,CIN,keep,28.8
 Jordan by the optimal rule too,99,0,0,Jordan,Parker Washington,WR,JAX,keep,23.8
 Jordan by the optimal rule too,99,0,0,Jordan,George Kittle,TE,SF,keep,17.0
 Jordan by the optimal rule too,99,0,0,Jordan,Chuba Hubbard,RB,CAR,keep,27.3
-Jordan by the optimal rule too,99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
-Jordan by the optimal rule too,99,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
-Jordan by the optimal rule too,99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
-Jordan by the optimal rule too,99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
-Jordan by the optimal rule too,99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,19.8
 Jordan by the optimal rule too,99,0,0,Johnny,Amon-Ra St. Brown,WR,DET,keep,27.2
 Jordan by the optimal rule too,99,0,0,Johnny,Tetairoa McMillan,WR,CAR,keep,20.0
 Jordan by the optimal rule too,99,0,0,Johnny,Keenan Allen,WR,SF,keep,17.2
 Jordan by the optimal rule too,99,0,0,Johnny,49ers,DEF,SF,keep,15.8
-Jordan by the optimal rule too,99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.9
+Jordan by the optimal rule too,99,0,0,Johnny,Christian McCaffrey,RB,SF,keep,17.8
+Jordan by the optimal rule too,99,0,0,Zach,Josh Allen,QB,BUF,keep,40.3
+Jordan by the optimal rule too,99,0,0,Zach,RJ Harvey,RB,DEN,keep,18.5
+Jordan by the optimal rule too,99,0,0,Zach,Jaxon Smith-Njigba,WR,SEA,keep,32.2
+Jordan by the optimal rule too,99,0,0,Zach,Pat Bryant,WR,DEN,keep,20.4
+Jordan by the optimal rule too,99,0,0,Zach,Jakobi Meyers,WR,JAX,keep,20.3
 Jordan by the optimal rule too,99,0,0,Russ,Joe Burrow,QB,CIN,keep,35.5
 Jordan by the optimal rule too,99,0,0,Russ,D'Andre Swift,RB,CHI,keep,27.2
 Jordan by the optimal rule too,99,0,0,Russ,Bhayshul Tuten,RB,JAX,keep,25.1
