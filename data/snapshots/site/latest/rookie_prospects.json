@@ -1,6 +1,6 @@
 {
  "table": "rookie_prospects",
- "as_of": "2027-01-01T01:23:33+00:00",
+ "as_of": "2027-01-01T12:42:05+00:00",
  "rows": [
   {
    "id": "0087ff16-4b1c-4d47-8825-a4cf4b526857",
@@ -3479,11 +3479,11 @@
    "sleeper_id": "13898",
    "name": "Corey Rucker",
    "position": "WR",
-   "nfl_team": "FA",
+   "nfl_team": "PHI",
    "years_exp": 0,
-   "status": "Inactive",
+   "status": "Active",
    "created_at": "2026-05-01T07:00:22.308821+00:00",
-   "synced_at": "2026-10-21T20:15:07.036+00:00",
+   "synced_at": "2027-01-01T07:00:05.862+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
@@ -5621,11 +5621,11 @@
    "sleeper_id": "13356",
    "name": "Trebor Pe\u00f1a",
    "position": "WR",
-   "nfl_team": "JAX",
+   "nfl_team": "FA",
    "years_exp": 0,
    "status": "Active",
    "created_at": "2026-04-16T03:03:34.656103+00:00",
-   "synced_at": "2026-11-17T07:00:10.505+00:00",
+   "synced_at": "2027-01-01T07:00:05.862+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
@@ -5943,11 +5943,11 @@
    "sleeper_id": "13313",
    "name": "Emmanuel Henderson Jr.",
    "position": "WR",
-   "nfl_team": "SEA",
+   "nfl_team": "PHI",
    "years_exp": 0,
    "status": "Active",
    "created_at": "2026-04-16T03:03:34.599741+00:00",
-   "synced_at": "2026-10-22T10:15:07.706+00:00",
+   "synced_at": "2027-01-01T07:00:05.862+00:00",
    "draft_class_year": 2026,
    "released_at": "2026-09-02T02:15:10.065+00:00",
    "drafted_at": null
