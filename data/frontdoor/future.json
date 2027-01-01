@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-31T21:52:54+00:00",
+ "made_at": "2027-01-01T12:51:37+00:00",
  "years": [
   {
    "season": 2027,
@@ -8,10 +8,10 @@
    "cap_room": 98,
    "strength": 1965,
    "rank": 7,
-   "league_median": 1982,
-   "p_first": 0.071,
-   "p_top4": 0.339,
-   "exp_payout": 78,
+   "league_median": 1981,
+   "p_first": 0.072,
+   "p_top4": 0.342,
+   "exp_payout": 79,
    "note": "",
    "released": "",
    "source": "three-year outlook"
@@ -408,8 +408,8 @@
    "year": 2027,
    "round": 2,
    "original": "Max",
-   "slot": 3.8,
-   "overall": 13.8,
+   "slot": 3.6,
+   "overall": 13.6,
    "tier": "10-30",
    "points": 44
   },

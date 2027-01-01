@@ -1,329 +1,392 @@
 player_id,player,pos,team,owner,playoff_value
-00-0034857,Josh Allen,QB,BUF,Zach,40.2
-00-0039139,Jahmyr Gibbs,RB,DET,Jordan,38.4
-00-0036442,Joe Burrow,QB,CIN,Russ,35.6
-00-0037834,Brock Purdy,QB,SF,Matt,34.5
+00-0034857,Josh Allen,QB,BUF,Zach,40.3
+00-0039139,Jahmyr Gibbs,RB,DET,Jordan,38.6
+00-0036442,Joe Burrow,QB,CIN,Russ,35.5
+00-0037834,Brock Purdy,QB,SF,Matt,34.1
 00-0039918,Caleb Williams,QB,CHI,Qasim,33.7
 00-0036971,Trevor Lawrence,QB,JAX,Qasim,33.5
 00-0038543,Jaxon Smith-Njigba,WR,SEA,Zach,32.2
-00-0038134,Kenneth Walker III,RB,KC,Ben,31.6
-00-0033280,Christian McCaffrey,RB,SF,Johnny,31.0
-00-0033106,Jared Goff,QB,DET,Johnny,29.7
-00-0037248,James Cook,RB,BUF,Matt,29.5
-00-0033873,Patrick Mahomes,QB,KC,Jordan,28.9
-00-0039732,Bo Nix,QB,DEN,Mike,28.7
-00-0036900,Ja'Marr Chase,WR,CIN,Jordan,28.3
+00-0038134,Kenneth Walker III,RB,KC,Ben,31.8
+00-0037248,James Cook,RB,BUF,Matt,30.7
+00-0033106,Jared Goff,QB,DET,Johnny,29.2
+00-0033873,Patrick Mahomes,QB,KC,Jordan,29.1
+00-0036900,Ja'Marr Chase,WR,CIN,Jordan,28.8
+00-0039732,Bo Nix,QB,DEN,Mike,27.8
+00-0036555,Chuba Hubbard,RB,CAR,Jordan,27.3
 00-0036275,D'Andre Swift,RB,CHI,Russ,27.2
-00-0036963,Amon-Ra St. Brown,WR,DET,Johnny,27.1
+00-0036963,Amon-Ra St. Brown,WR,DET,Johnny,27.2
 00-0034577,Kyle Allen,QB,BUF,,26.7
-00-0028986,Case Keenum,QB,CHI,,26.7
-00-0034869,Sam Darnold,QB,SEA,,26.2
-00-0035264,Jarrett Stidham,QB,DEN,,26.1
-00-0040673,Jalen Milroe,QB,SEA,,26.1
-00-0026158,Joe Flacco,QB,CIN,,25.7
+00-0028986,Case Keenum,QB,CHI,,26.6
+00-0034869,Sam Darnold,QB,SEA,,26.1
+00-0040673,Jalen Milroe,QB,SEA,,26.0
+00-0035264,Jarrett Stidham,QB,DEN,,25.5
+00-0026158,Joe Flacco,QB,CIN,,25.5
 00-0033949,Joshua Dobbs,QB,DET,,25.3
-00-0036555,Chuba Hubbard,RB,CAR,Jordan,25.1
-00-0040719,Bhayshul Tuten,RB,JAX,Russ,25.0
-00-0039150,Bryce Young,QB,CAR,Matt,24.7
-00-0036945,Justin Fields,QB,KC,,24.3
-00-0038606,Parker Washington,WR,JAX,Jordan,23.7
+00-0039150,Bryce Young,QB,CAR,Matt,25.2
+00-0040719,Bhayshul Tuten,RB,JAX,Russ,25.1
+00-0036945,Justin Fields,QB,KC,,24.4
+00-0038606,Parker Washington,WR,JAX,Jordan,23.8
 00-0039165,Zach Charbonnet,RB,SEA,Qasim,23.5
-00-0036410,Tee Higgins,WR,CIN,Russ,23.0
-00-0029604,Kirk Cousins,QB,MIN,Mike,22.6
-00-0041496,Jonah Coleman,RB,DEN,Ben,22.5
-00-0039409,Cam Little,K,JAX,Qasim,21.6
-00-0037240,Jameson Williams,WR,DET,Russ,21.2
-00-0034827,DJ Moore,WR,BUF,Mike,21.0
-00-0040494,Max Brosmer,QB,MIN,,20.9
-00-0040134,Pat Bryant,WR,DEN,Zach,20.8
-00-0038597,Chase Brown,RB,CIN,Max,20.6
-00-0039919,Rome Odunze,WR,CHI,Ryan,20.0
-00-0036162,Tyler Bass,K,BUF,Matt,20.0
+00-0036410,Tee Higgins,WR,CIN,Russ,23.1
+00-0038102,Kenny Pickett,QB,CAR,,22.2
+00-0041496,Jonah Coleman,RB,DEN,Ben,22.1
+00-0029604,Kirk Cousins,QB,MIN,Mike,21.8
+00-0039409,Cam Little,K,JAX,Qasim,21.8
+00-0037240,Jameson Williams,WR,DET,Russ,21.3
+00-0038597,Chase Brown,RB,CIN,Max,21.2
+00-0040494,Max Brosmer,QB,MIN,,20.8
+00-0034827,DJ Moore,WR,BUF,Mike,20.7
+00-0040134,Pat Bryant,WR,DEN,Zach,20.4
+00-0039919,Rome Odunze,WR,CHI,Ryan,20.3
+00-0036162,Tyler Bass,K,BUF,Matt,20.2
 00-0040735,Luther Burden III,WR,CHI,Matt,20.0
+00-0040124,Tetairoa McMillan,WR,CAR,Johnny,20.0
 00-0037261,Khalil Shakir,WR,BUF,Mike,19.8
-00-0034960,Jakobi Meyers,WR,JAX,Zach,19.7
-00-0036322,Justin Jefferson,WR,MIN,Qasim,19.6
-00-0040124,Tetairoa McMillan,WR,CAR,Johnny,19.6
-00-0035228,Kyler Murray,QB,MIN,,19.6
-00-0038416,Tyson Bagent,QB,CHI,,19.1
-00-0040730,RJ Harvey,RB,DEN,Zach,18.8
-00-0036854,Evan McPherson,K,CIN,Ben,18.7
-00-0031203,Cairo Santos,K,CHI,,18.7
-00-0031492,Jason Myers,K,SEA,,18.7
-00-0039851,Drake Maye,QB,NE,Mike,18.6
-00-0032569,Wil Lutz,K,DEN,,18.3
+00-0034960,Jakobi Meyers,WR,JAX,Zach,19.8
+00-0036322,Justin Jefferson,WR,MIN,Qasim,19.5
+00-0035228,Kyler Murray,QB,MIN,,19.5
+00-0038416,Tyson Bagent,QB,CHI,,19.0
+00-0036854,Evan McPherson,K,CIN,Ben,18.9
+00-0031492,Jason Myers,K,SEA,,18.8
+00-0031203,Cairo Santos,K,CHI,,18.8
+00-0040730,RJ Harvey,RB,DEN,Zach,18.5
 00-0039172,Jake Bates,K,DET,,18.1
-00-0030279,Keenan Allen,WR,SF,Johnny,17.4
-00-0034173,Eddy Pineiro,K,SF,Zach,17.4
-00-0029597,Justin Tucker,K,KC,,17.3
-00-0033288,George Kittle,TE,SF,Jordan,17.1
+00-0032569,Wil Lutz,K,DEN,,18.1
+00-0033280,Christian McCaffrey,RB,SF,Johnny,17.9
+00-0029597,Justin Tucker,K,KC,,17.7
+00-0034173,Eddy Pineiro,K,SF,Zach,17.5
+00-0030279,Keenan Allen,WR,SF,Johnny,17.2
+00-0033288,George Kittle,TE,SF,Jordan,17.0
 00-0041123,Behren Morton,QB,NE,,15.9
-DEF-SF,49ers,DEF,SF,Johnny,15.9
-DEF-JAX,Jaguars,DEF,JAX,,15.8
-00-0035704,Drew Lock,QB,SEA,,15.6
-00-0033526,Samaje Perine,RB,CIN,Jordan,15.6
+00-0041052,Kaelon Black,RB,SF,Zach,15.9
+DEF-JAX,Jaguars,DEF,JAX,,15.9
+DEF-SF,49ers,DEF,SF,Johnny,15.8
 00-0038797,Emanuel Wilson,RB,SEA,Johnny,15.6
-00-0036613,Jaylen Waddle,WR,DEN,Ryan,15.6
-00-0039067,Rashee Rice,WR,KC,Matt,15.4
-DEF-DEN,Broncos,DEF,DEN,Zach,15.3
-DEF-BUF,Bills,DEF,BUF,Ryan,15.2
+00-0039067,Rashee Rice,WR,KC,Matt,15.5
+DEF-BUF,Bills,DEF,BUF,Ryan,15.3
+00-0035704,Drew Lock,QB,SEA,,15.3
+00-0036613,Jaylen Waddle,WR,DEN,Ryan,15.2
 00-0039404,Will Reichard,K,MIN,Johnny,15.2
-DEF-SEA,Seahawks,DEF,SEA,Max,15.1
-00-0040126,Colston Loveland,TE,CHI,Ryan,14.7
+DEF-DEN,Broncos,DEF,DEN,Zach,15.0
+DEF-SEA,Seahawks,DEF,SEA,Max,15.0
+00-0039491,Jalen Coker,WR,CAR,Matt,14.9
 DEF-CHI,Bears,DEF,CHI,Matt,14.7
 00-0030506,Travis Kelce,TE,KC,Qasim,14.7
-00-0039337,Malik Nabers,WR,NYG,Qasim,14.6
-00-0039491,Jalen Coker,WR,CAR,Matt,14.6
-00-0040691,Jaxson Dart,QB,NYG,Jordan,14.5
-00-0033293,Aaron Jones,RB,MIN,Johnny,14.5
-00-0039923,J.J. McCarthy,QB,NYG,Ben,14.4
-DEF-CIN,Bengals,DEF,CIN,,14.1
-00-0038933,Dalton Kincaid,TE,BUF,Qasim,14.1
+00-0040126,Colston Loveland,TE,CHI,Ryan,14.7
+00-0033526,Samaje Perine,RB,CIN,Jordan,14.5
+00-0033293,Aaron Jones,RB,MIN,Johnny,14.4
+00-0040691,Jaxson Dart,QB,NYG,Jordan,14.3
+00-0039337,Malik Nabers,WR,NYG,Qasim,14.3
+00-0031503,Jameis Winston,QB,NYG,,14.1
+00-0039923,J.J. McCarthy,QB,NYG,Ben,14.1
 00-0041512,Jadarian Price,RB,SEA,Matt,14.1
-DEF-KC,Chiefs,DEF,KC,Russ,14.0
-00-0031503,Jameis Winston,QB,NYG,,14.0
+DEF-KC,Chiefs,DEF,KC,Russ,14.1
+00-0038933,Dalton Kincaid,TE,BUF,Qasim,14.1
+DEF-CIN,Bengals,DEF,CIN,,13.8
 00-0036158,J.K. Dobbins,RB,JAX,Max,13.8
-00-0038935,Brenton Strange,TE,JAX,,13.5
-DEF-DET,Lions,DEF,DET,,13.5
-00-0039065,Sam LaPorta,TE,DET,Max,13.5
+DEF-DET,Lions,DEF,DET,,13.6
+00-0038935,Brenton Strange,TE,JAX,,13.6
+00-0039065,Sam LaPorta,TE,DET,Max,13.6
 00-0036875,Rhamondre Stevenson,RB,NE,Zach,13.4
-00-0038997,Josh Downs,WR,KC,Russ,13.0
-00-0037228,Jaylen Warren,RB,PIT,Max,12.9
-00-0031408,Mike Evans,WR,SF,Russ,12.9
-00-0032950,Carson Wentz,QB,MIN,,12.9
-DEF-MIN,Vikings,DEF,MIN,Johnny,12.8
+00-0038997,Josh Downs,WR,KC,Russ,13.4
 00-0040236,Kyle Monangai,RB,CHI,Zach,12.8
-00-0038994,Jordan Addison,WR,MIN,Ryan,12.7
-00-0041013,Emmett Johnson,RB,KC,Johnny,12.6
+DEF-MIN,Vikings,DEF,MIN,Johnny,12.8
 00-0040234,Quinn Ewers,QB,JAX,,12.6
-00-0034829,Mike Gesicki,TE,CIN,,12.5
+00-0041013,Emmett Johnson,RB,KC,Johnny,12.6
+00-0037228,Jaylen Warren,RB,PIT,Max,12.5
 00-0039793,AJ Barner,TE,SEA,,12.5
-00-0040715,Cam Skattebo,RB,NYG,Ben,12.3
 00-0032464,Kalif Raymond,WR,CHI,,12.3
-00-0035229,T.J. Hockenson,TE,MIN,Matt,12.2
+00-0038994,Jordan Addison,WR,MIN,Ryan,12.2
+00-0040715,Cam Skattebo,RB,NYG,Ben,12.1
+00-0031408,Mike Evans,WR,SF,Russ,12.1
+DEF-CAR,Panthers,DEF,CAR,,12.1
+00-0035229,T.J. Hockenson,TE,MIN,Matt,12.1
 00-0039901,Keon Coleman,WR,BUF,Matt,12.0
-00-0041565,Drew Allar,QB,PIT,,11.9
-00-0032775,Demarcus Robinson,WR,SF,,11.8
-DEF-CAR,Panthers,DEF,CAR,,11.8
-00-0035719,Deebo Samuel Sr.,WR,SF,Jordan,11.8
-00-0037838,Isaiah Likely,TE,NYG,Zach,11.7
-00-0031136,Chris Boswell,K,PIT,,11.6
-00-0041052,Kaelon Black,RB,SF,Zach,11.4
+00-0034829,Mike Gesicki,TE,CIN,,11.8
+00-0032775,Demarcus Robinson,WR,SF,,11.7
+00-0041565,Drew Allar,QB,PIT,,11.6
+00-0037838,Isaiah Likely,TE,NYG,Zach,11.6
+00-0041100,Josh Cameron,WR,JAX,,11.5
+00-0033908,Cooper Kupp,WR,SEA,Russ,11.5
+00-0037525,Jordan Mason,RB,MIN,Mike,11.4
+00-0039851,Drake Maye,QB,NE,Mike,11.4
 00-0038476,Tommy DeVito,QB,NE,,11.3
-00-0034348,Courtland Sutton,WR,DEN,,11.3
-00-0041100,Josh Cameron,WR,JAX,,11.2
-00-0033908,Cooper Kupp,WR,SEA,Russ,11.2
-00-0037525,Jordan Mason,RB,MIN,Mike,11.1
+00-0035719,Deebo Samuel Sr.,WR,SF,Jordan,11.3
+00-0031136,Chris Boswell,K,PIT,,11.3
 00-0037197,Isiah Pacheco,RB,DET,,11.1
-00-0035640,DK Metcalf,WR,PIT,Qasim,10.9
-00-0036972,Mac Jones,QB,SF,,10.9
-00-0037005,Tommy Tremble,TE,CAR,,10.8
-00-0034771,Mason Rudolph,QB,PIT,,10.5
+00-0037005,Tommy Tremble,TE,CAR,,11.0
+00-0034348,Courtland Sutton,WR,DEN,,10.9
+00-0036972,Mac Jones,QB,SF,,10.7
+00-0035640,DK Metcalf,WR,PIT,Qasim,10.6
 00-0035537,Ty Johnson,RB,BUF,,10.1
-00-0038611,Chris Rodriguez Jr.,RB,JAX,Russ,10.0
-00-0040172,Jordan Watkins,WR,SF,,9.9
-00-0037545,Rashid Shaheed,WR,SEA,,9.8
-00-0039894,Xavier Worthy,WR,KC,Ryan,9.8
-00-0039893,Brian Thomas Jr.,WR,JAX,Max,9.8
-DEF-PIT,Steelers,DEF,PIT,,9.7
-00-0033881,Evan Engram,TE,DEN,,9.7
-00-0040203,Will Howard,QB,PIT,,9.6
-00-0034084,Mike Badgley,K,PIT,,9.5
-00-0040669,Isaac TeSlaa,WR,DET,Ryan,9.2
-00-0039344,Jonathon Brooks,RB,CAR,Qasim,8.9
+00-0034771,Mason Rudolph,QB,PIT,,10.1
+00-0038611,Chris Rodriguez Jr.,RB,JAX,Russ,10.1
+00-0040172,Jordan Watkins,WR,SF,,9.8
+00-0037545,Rashid Shaheed,WR,SEA,,9.7
+DEF-PIT,Steelers,DEF,PIT,,9.5
+00-0033881,Evan Engram,TE,DEN,,9.5
+00-0040203,Will Howard,QB,PIT,,9.3
+00-0034084,Mike Badgley,K,PIT,,9.3
+00-0032950,Carson Wentz,QB,MIN,,9.2
+00-0039344,Jonathon Brooks,RB,CAR,Qasim,9.2
+00-0040669,Isaac TeSlaa,WR,DET,Ryan,9.1
+00-0035689,Dawson Knox,TE,BUF,,8.9
+00-0038619,Andrei Iosivas,WR,CIN,,8.8
 00-0041503,Nate Boerkircher,TE,JAX,,8.8
-00-0035689,Dawson Knox,TE,BUF,,8.8
-DEF-NYG,Giants,DEF,NYG,,8.6
-00-0038619,Andrei Iosivas,WR,CIN,,8.6
+00-0040890,Cyrus Allen,WR,KC,Zach,8.7
+00-0039021,Roschon Johnson,RB,CHI,,8.6
 00-0036020,Salvon Ahmed,RB,CHI,,8.6
 00-0041558,Sam Roush,TE,CHI,,8.6
-00-0040890,Cyrus Allen,WR,KC,Zach,8.5
-DEF-NE,Patriots,DEF,NE,,8.5
 00-0035676,A.J. Brown,WR,NE,Matt,8.5
+DEF-NE,Patriots,DEF,NE,,8.5
+00-0036637,Noah Gray,TE,KC,,8.4
+00-0041116,Jack Endries,TE,CIN,,8.4
 00-0033555,Mack Hollins,WR,NE,,8.3
-00-0036637,Noah Gray,TE,KC,,8.3
-00-0039021,Roschon Johnson,RB,CHI,,8.3
-00-0041489,Germie Bernard,WR,PIT,Matt,8.3
-00-0031610,Darren Waller,TE,CAR,,8.2
-00-0041116,Jack Endries,TE,CIN,,8.2
-00-0039364,Sione Vaki,RB,DET,Jordan,8.2
-00-0035631,Drew Sample,TE,CIN,,8.2
-00-0036422,Adam Trautman,TE,DEN,,8.0
-00-0038783,Nate Adkins,TE,DEN,,8.0
-00-0041042,Malachi Fields,WR,NYG,Ryan,8.0
-00-0036139,Rico Dowdle,RB,PIT,Qasim,8.0
-00-0039384,Tyrone Tracy Jr.,RB,NYG,,7.9
+00-0031610,Darren Waller,TE,CAR,,8.3
+00-0039364,Sione Vaki,RB,DET,Jordan,8.3
+DEF-NYG,Giants,DEF,NYG,,8.2
+00-0035631,Drew Sample,TE,CIN,,8.1
+00-0040785,Dohnte Meyers,WR,CIN,,8.0
+00-0041489,Germie Bernard,WR,PIT,Matt,8.0
+00-0039894,Xavier Worthy,WR,KC,Ryan,8.0
+00-0036422,Adam Trautman,TE,DEN,,7.9
+00-0041042,Malachi Fields,WR,NYG,Ryan,7.9
 00-0039868,Troy Franklin,WR,DEN,,7.9
 00-0041084,Tanner Koziol,TE,JAX,,7.8
-00-0038621,DeMario Douglas,WR,NE,,7.8
-00-0038976,Marvin Mims Jr.,WR,DEN,,7.8
-00-0033090,Hunter Henry,TE,NE,Mike,7.7
-00-0040648,Tory Horton,WR,SEA,,7.6
-00-0037816,Romeo Doubs,WR,NE,,7.4
-00-0036988,Josh Palmer,WR,BUF,,7.4
-00-0040785,Dohnte Meyers,WR,CIN,,7.4
-00-0041051,Zavion Thomas,WR,CHI,,7.4
-00-0040187,Mitchell Evans,TE,CAR,,7.4
-00-0033869,Mitchell Trubisky,QB,BUF,,7.3
-00-0033319,Nick Mullens,QB,JAX,,7.2
-00-0037614,John Metchie III,WR,CAR,,7.2
-00-0036894,Pat Freiermuth,TE,PIT,Ryan,7.1
+00-0036139,Rico Dowdle,RB,PIT,Qasim,7.8
+00-0033090,Hunter Henry,TE,NE,Mike,7.8
+00-0038783,Nate Adkins,TE,DEN,,7.8
+00-0039384,Tyrone Tracy Jr.,RB,NYG,,7.8
+00-0039893,Brian Thomas Jr.,WR,JAX,Max,7.7
+00-0040648,Tory Horton,WR,SEA,,7.7
+00-0038621,DeMario Douglas,WR,NE,,7.6
+00-0038976,Marvin Mims Jr.,WR,DEN,,7.6
+00-0037614,John Metchie III,WR,CAR,,7.5
+00-0040363,Keleki Latu,TE,BUF,,7.5
+00-0041051,Zavion Thomas,WR,CHI,,7.5
+00-0040187,Mitchell Evans,TE,CAR,,7.5
+00-0033869,Mitchell Trubisky,QB,BUF,,7.4
+00-0036988,Josh Palmer,WR,BUF,,7.2
+00-0037816,Romeo Doubs,WR,NE,,7.2
+00-0036754,Brock Wright,TE,DET,,7.2
+00-0032104,Ameer Abdullah,RB,JAX,,7.2
 00-0041395,Eli Raridon,TE,NE,,7.1
-00-0036754,Brock Wright,TE,DET,,7.0
-00-0032104,Ameer Abdullah,RB,JAX,,7.0
-00-0038550,Hendon Hooker,QB,DET,,6.9
+00-0033319,Nick Mullens,QB,JAX,,7.1
+00-0040194,Jackson Hawes,TE,BUF,,6.9
+00-0036887,Luke Farrell,TE,SF,,6.9
+00-0034270,Tyler Conklin,TE,DET,,6.9
 00-0033576,Eric Saubert,TE,SEA,,6.9
-00-0033897,Joe Mixon,RB,SEA,,6.8
-00-0036887,Luke Farrell,TE,SF,,6.8
-00-0040194,Jackson Hawes,TE,BUF,,6.8
-00-0035100,Jake Browning,QB,CIN,,6.7
-00-0034270,Tyler Conklin,TE,DET,,6.7
-00-0031236,Brandin Cooks,WR,SF,,6.5
-00-0038558,Darnell Washington,TE,PIT,,6.5
+00-0036894,Pat Freiermuth,TE,PIT,Ryan,6.9
+00-0038550,Hendon Hooker,QB,DET,,6.8
+00-0031236,Brandin Cooks,WR,SF,,6.6
+00-0033897,Joe Mixon,RB,SEA,,6.6
 00-0036590,Quintin Morris,TE,JAX,,6.5
-00-0040058,Nick Kallerup,TE,SEA,,6.3
-00-0039875,Ray Davis,RB,BUF,,6.3
+00-0035100,Jake Browning,QB,CIN,,6.5
+00-0040058,Nick Kallerup,TE,SEA,,6.4
+00-0039875,Ray Davis,RB,BUF,,6.4
+00-0038488,Brady Russell,TE,SEA,,6.4
+00-0038558,Darnell Washington,TE,PIT,,6.3
 00-0040081,Jake Briningstool,TE,KC,,6.2
-00-0041069,Colbie Young,WR,CIN,,6.2
-00-0039631,Cam Grandy,TE,CIN,,5.9
-00-0035249,Josh Oliver,TE,MIN,,5.8
-00-0040506,Myles Price,WR,MIN,,5.7
+00-0040215,Gavin Bartholomew,TE,MIN,,6.2
+00-0041069,Colbie Young,WR,CIN,,6.0
+00-0039631,Cam Grandy,TE,CIN,,6.0
+00-0039266,Kendall Milton,RB,CIN,,5.9
+00-0040506,Myles Price,WR,MIN,,5.8
+00-0035891,Cody White,WR,MIN,,5.7
 00-0040509,Ben Yurosek,TE,MIN,,5.7
 00-0038643,Brayden Willis,TE,SF,,5.7
+00-0035249,Josh Oliver,TE,MIN,,5.6
 00-0038679,Tyrell Shavers,WR,BUF,,5.6
-00-0035891,Cody White,WR,MIN,,5.5
-00-0037085,Tyler Badie,RB,DEN,,5.5
-00-0040704,Dillon Gabriel,QB,CLE,,5.4
-00-0039356,Ja'Tavion Sanders,TE,CAR,,5.3
-00-0040208,Tahj Brooks,RB,CIN,,5.2
-00-0041443,Skyler Bell,WR,BUF,Russ,5.2
-00-0034418,Cedrick Wilson Jr.,WR,DET,,5.2
-00-0039342,Xavier Legette,WR,CAR,,5.1
-00-0040277,Jahdae Walker,WR,CHI,,5.1
+00-0037539,Lucas Krull,TE,DEN,,5.6
+00-0040556,Corey Kiner,RB,NE,Russ,5.5
+00-0040704,Dillon Gabriel,QB,CLE,,5.5
+00-0037085,Tyler Badie,RB,DEN,,5.4
+00-0039356,Ja'Tavion Sanders,TE,CAR,,5.4
+00-0037569,Peyton Hendershot,TE,KC,,5.4
+00-0040277,Jahdae Walker,WR,CHI,,5.2
+00-0040298,Andrew Armstrong,WR,KC,,5.2
+00-0040154,Tai Felton,WR,MIN,,5.2
+00-0035250,Devin Singletary,RB,NYG,Max,5.2
+00-0034418,Cedrick Wilson Jr.,WR,DET,,5.1
 00-0040238,LeQuint Allen Jr.,RB,JAX,,5.1
-00-0040556,Corey Kiner,RB,NE,Russ,5.0
-00-0035250,Devin Singletary,RB,NYG,Max,5.0
-00-0040154,Tai Felton,WR,MIN,,5.0
+00-0039342,Xavier Legette,WR,CAR,,5.1
+00-0038839,Mitchell Tinsley,WR,CIN,,5.0
+00-0040668,Shedeur Sanders,QB,CLE,Ryan,5.0
 00-0040734,TreVeyon Henderson,RB,NE,Mike,4.9
-00-0040668,Shedeur Sanders,QB,CLE,Ryan,4.9
-00-0039847,Theo Johnson,TE,NYG,,4.8
+00-0036825,Feleipe Franks,TE,CAR,,4.9
+00-0040208,Tahj Brooks,RB,CIN,,4.9
 00-0040177,Jordan James,RB,SF,,4.8
-00-0040298,Andrew Armstrong,WR,KC,,4.8
-00-0039365,Jacob Cowing,WR,SF,,4.8
-00-0040646,Jalen Royals,WR,KC,,4.6
+00-0039847,Theo Johnson,TE,NYG,,4.7
+00-0039365,Jacob Cowing,WR,SF,,4.7
+00-0039754,Devin Culp,TE,MIN,,4.7
+00-0038840,Brycen Tremayne,WR,CAR,,4.6
+00-0041106,C.J. Williams,WR,JAX,,4.6
 00-0036309,Darnell Mooney,WR,NYG,,4.6
-00-0039754,Devin Culp,TE,MIN,,4.6
-00-0039910,Jayden Daniels,QB,WAS,Max,4.4
-00-0036252,Michael Pittman,WR,PIT,,4.3
-00-0038840,Brycen Tremayne,WR,CAR,,4.3
+00-0039703,Cody Schrader,RB,DEN,,4.4
+00-0041443,Skyler Bell,WR,BUF,Russ,4.4
+00-0040646,Jalen Royals,WR,KC,,4.4
+00-0035500,Greg Dortch,WR,BUF,,4.3
 00-0040563,Efton Chism III,WR,NE,,4.3
-00-0040225,Thomas Fidone II,TE,NYG,,4.2
-00-0040644,Trevor Etienne,RB,CAR,,4.2
-00-0035500,Greg Dortch,WR,BUF,,4.2
-00-0041106,C.J. Williams,WR,JAX,,4.2
+00-0036252,Michael Pittman,WR,PIT,,4.3
+00-0040644,Trevor Etienne,RB,CAR,,4.3
+00-0037745,Velus Jones Jr.,WR,SEA,,4.2
+00-0038896,Jacob Saylors,RB,DET,,4.2
 00-0040959,Jaydn Ott,RB,KC,,4.2
-00-0033757,Robert Tonyan,TE,PIT,,4.2
-00-0038896,Jacob Saylors,RB,DET,,4.0
+00-0040225,Thomas Fidone II,TE,NYG,,4.1
+00-0033757,Robert Tonyan,TE,PIT,,4.1
+00-0036259,Jauan Jennings,WR,MIN,,4.1
+00-0040390,Jackson Meeks,WR,DET,,4.1
+00-0034854,KhaDarel Hodge,WR,SF,,4.0
+00-0035406,Lil'Jordan Humphrey,WR,DEN,,4.0
 00-0037524,Tay Martin,WR,DET,,4.0
-00-0036261,Brandon Aiyuk,WR,SF,Ben,4.0
+00-0038428,Andre Szmyt,K,CLE,,4.0
+00-0040078,Brashard Smith,RB,KC,,4.0
+00-0039471,Frank Gore Jr.,RB,BUF,,3.9
 00-0031484,Chris Manhertz,TE,NYG,,3.9
-00-0038428,Andre Szmyt,K,CLE,,3.8
-00-0040394,Anthony Tyus III,RB,CAR,,3.8
-00-0041117,Athan Kaliakmanis,QB,WAS,,3.8
+00-0040394,Anthony Tyus III,RB,CAR,,3.9
+00-0039910,Jayden Daniels,QB,WAS,Max,3.9
 00-0038496,Xavier Gipson,WR,NYG,,3.8
+00-0034386,Justin Watson,WR,KC,,3.8
 00-0036425,DeeJay Dallas,RB,MIN,,3.8
-00-0038440,Zavier Scott,RB,CHI,,3.7
-00-0040131,Kyle Williams,WR,NE,,3.6
+00-0040784,Quinshon Judkins,RB,CLE,Matt,3.7
+00-0039363,Isaac Guerendo,RB,SF,,3.7
 00-0041314,Tanner Arkin,TE,NE,,3.6
-00-0038938,Jalin Hyatt,WR,NYG,,3.6
-00-0040784,Quinshon Judkins,RB,CLE,Matt,3.6
+00-0038440,Zavier Scott,RB,CHI,,3.6
+00-0036893,Najee Harris,RB,NYG,,3.6
+00-0040131,Kyle Williams,WR,NE,,3.6
+00-0041547,KC Concepcion,WR,CLE,Qasim,3.6
+00-0033589,David Moore,WR,CAR,,3.6
 00-0038564,Cameron Latu,TE,NE,,3.5
-00-0041547,KC Concepcion,WR,CLE,Qasim,3.5
-00-0033589,David Moore,WR,CAR,,3.4
+00-0035222,Zach Gentry,TE,PIT,,3.5
+00-0038938,Jalin Hyatt,WR,NYG,,3.5
+00-0039652,Jabari Small,RB,DET,,3.5
+00-0039305,Jack Westover,TE,NE,,3.5
+00-0036841,Austin Trammell,WR,JAX,,3.4
+00-0036497,Tim Jones,WR,JAX,,3.4
+00-0041104,Demond Claiborne,RB,MIN,,3.4
+00-0039710,Jeshaun Jones,WR,MIN,,3.4
+00-0040021,Phil Mafah,RB,NYG,,3.4
+00-0034279,Equanimeous St. Brown,WR,CHI,,3.3
+00-0033282,Curtis Samuel,WR,BUF,,3.3
+00-0041037,Denzel Boston,WR,CLE,Ryan,3.3
+00-0041117,Athan Kaliakmanis,QB,WAS,,3.3
+00-0035973,Patrick Taylor,RB,SF,,3.3
+00-0040663,Harold Fannin Jr.,TE,CLE,Jordan,3.3
+DEF-CLE,Browns,DEF,CLE,Qasim,3.2
+00-0040162,Dylan Sampson,RB,CLE,Ben,3.2
 00-0040568,Lan Larison,RB,NE,,3.2
-00-0040663,Harold Fannin Jr.,TE,CLE,Jordan,3.2
-00-0041037,Denzel Boston,WR,CLE,Ryan,3.2
 00-0037156,Irvin Charles,WR,SEA,,3.2
-00-0041035,De'Zhaun Stribling,WR,SF,Mike,3.1
-DEF-CLE,Browns,DEF,CLE,Qasim,3.1
-00-0040162,Dylan Sampson,RB,CLE,Ben,3.1
-00-0040242,Jacory Croskey-Merritt,RB,WAS,Matt,2.9
+00-0040621,Montorie Foster Jr,WR,SEA,,3.2
+00-0038576,Charlie Jones,WR,NYG,,3.2
+00-0038752,Jake Bobo,WR,SEA,,3.1
+00-0040241,Dominic Lovett,WR,DET,,3.1
+00-0036775,Brandon Smith,WR,PIT,,3.1
+00-0036261,Brandon Aiyuk,WR,SF,Ben,3.1
 00-0033376,Patrick Ricard,RB,NYG,,2.9
-00-0038409,Lew Nichols III,RB,PIT,,2.9
-00-0041040,Antonio Williams,WR,WAS,Qasim,2.8
-00-0032268,Marcus Mariota,QB,WAS,,2.7
-00-0041047,Chris Brazzell II,WR,CAR,Jordan,2.7
+00-0036862,Ben Skowronek,WR,PIT,,2.9
+00-0038409,Lew Nichols III,RB,PIT,,2.8
 00-0040218,Jimmy Horn Jr.,WR,CAR,,2.7
-00-0031588,Stefon Diggs,WR,WAS,Johnny,2.6
-00-0036816,Riley Patterson,K,WAS,,2.6
-00-0039075,Puka Nacua,WR,LA,Russ,2.3
-DEF-WAS,Commanders,DEF,WAS,,2.2
+00-0041047,Chris Brazzell II,WR,CAR,Jordan,2.7
+00-0036187,Reggie Gilliam,RB,NE,,2.6
+00-0037382,Brandon Johnson,WR,PIT,,2.6
+00-0035934,Trishton Jackson,WR,MIN,,2.5
+00-0040242,Jacory Croskey-Merritt,RB,WAS,Matt,2.5
+00-0034646,Brandon Powell,WR,MIN,,2.5
+00-0032268,Marcus Mariota,QB,WAS,,2.4
+00-0041040,Antonio Williams,WR,WAS,Qasim,2.4
+00-0035594,Travis Homer,RB,PIT,,2.4
+00-0036816,Riley Patterson,K,WAS,,2.3
+00-0031588,Stefon Diggs,WR,WAS,Johnny,2.3
+00-0040466,Raheim Sanders,RB,CLE,,2.1
+00-0035924,Jonathan Ward,RB,PIT,,2.1
 00-0036407,Jerry Jeudy,WR,CLE,Ben,2.1
-00-0040466,Raheim Sanders,RB,CLE,,2.0
+00-0039757,Terrell Jennings,RB,NE,,2.1
+00-0041490,Eli Heidenreich,RB,PIT,,2.1
+00-0041397,Kaden Wetjen,WR,PIT,,1.9
+DEF-WAS,Commanders,DEF,WAS,,1.9
+00-0040431,Dalen Cambre,WR,NYG,,1.9
 00-0026498,Matthew Stafford,QB,LA,,1.8
-00-0037809,Chig Okonkwo,TE,WAS,Ben,1.8
 00-0039738,Blake Corum,RB,LA,Zach,1.7
-00-0037742,Treylon Burks,WR,WAS,,1.6
-00-0037256,Rachaad White,RB,WAS,,1.6
-00-0033699,Austin Ekeler,RB,WAS,,1.6
+00-0037809,Chig Okonkwo,TE,WAS,Ben,1.6
+00-0033699,Austin Ekeler,RB,WAS,,1.4
+00-0037256,Rachaad White,RB,WAS,,1.4
+00-0041131,Carsen Ryan,TE,CLE,,1.4
 00-0038710,Blake Whiteheart,TE,CLE,,1.4
-00-0039912,Ben Sinnott,TE,WAS,,1.3
-00-0041131,Carsen Ryan,TE,CLE,,1.3
-00-0029822,Brandon McManus,K,LA,,1.2
-00-0037840,Kyren Williams,RB,LA,Qasim,1.2
+00-0038794,Jaleel McLaughlin,RB,CLE,,1.3
+00-0037840,Kyren Williams,RB,LA,Qasim,1.3
+00-0039075,Puka Nacua,WR,LA,Russ,1.3
+00-0029822,Brandon McManus,K,LA,,1.3
 00-0037340,Zaire Mitchell-Paden,TE,CLE,,1.2
-00-0040782,Isaiah Bond,WR,CLE,,1.1
+00-0039912,Ben Sinnott,TE,WAS,,1.1
 00-0040590,Konata Mumpfield,WR,LA,Ben,1.1
-00-0036628,John Bates,TE,WAS,,1.1
-00-0036415,Van Jefferson,WR,WAS,,1.1
-00-0039686,Colson Yankoff,TE,WAS,,1.0
-00-0036630,Tylan Wallace,WR,CLE,,1.0
-DEF-LA,Rams,DEF,LA,Matt,1.0
+00-0040782,Isaiah Bond,WR,CLE,,1.1
+00-0037742,Treylon Burks,WR,WAS,,1.1
+00-0036415,Van Jefferson,WR,WAS,,1.0
 00-0031381,Davante Adams,WR,LA,Zach,1.0
+00-0036628,John Bates,TE,WAS,,1.0
+DEF-LA,Rams,DEF,LA,Matt,1.0
+00-0036630,Tylan Wallace,WR,CLE,,1.0
 00-0039920,Malachi Corley,WR,CLE,,0.9
-00-0033110,Tyler Higbee,TE,LA,,0.8
+00-0039686,Colson Yankoff,TE,WAS,,0.9
 00-0036244,Colby Parkinson,TE,LA,,0.8
+00-0033110,Tyler Higbee,TE,LA,,0.8
+00-0035291,Trayveon Williams,RB,CLE,,0.7
+00-0039379,Jamari Thrash,WR,CLE,,0.7
 00-0041510,Max Klare,TE,LA,,0.6
+00-0036849,Tutu Atwell,WR,LA,,0.6
 00-0031345,Jimmy Garoppolo,QB,LA,,0.5
-00-0036849,Tutu Atwell,WR,LA,,0.5
+00-0039163,C.J. Stroud,QB,HOU,Zach,0.5
+00-0036264,Jordan Love,QB,GB,Jordan,0.5
+00-0032975,Jonathan Williams,RB,WAS,,0.5
+00-0041178,Robert Henry Jr.,RB,WAS,,0.5
+00-0039074,Davis Allen,TE,LA,,0.5
+00-0039355,Luke McCaffrey,WR,WAS,,0.5
+00-0037557,Ronnie Rivers,RB,LA,,0.5
 00-0041399,CJ Daniels,WR,LA,,0.5
-00-0038359,Xavier Smith,WR,LA,,0.4
+00-0036898,Davis Mills,QB,HOU,,0.4
+00-0028118,Tyrod Taylor,QB,GB,,0.4
 00-0036741,Jack Stoll,TE,LA,,0.4
-00-0036264,Jordan Love,QB,GB,Jordan,0.4
-00-0039163,C.J. Stroud,QB,HOU,Zach,0.4
-00-0037557,Ronnie Rivers,RB,LA,,0.4
-00-0038124,Christian Watson,WR,GB,Zach,0.3
-00-0040667,Matthew Golden,WR,GB,Russ,0.3
-00-0035700,Josh Jacobs,RB,GB,Qasim,0.3
-00-0028118,Tyrod Taylor,QB,GB,,0.3
-00-0036898,Davis Mills,QB,HOU,,0.3
+00-0038124,Christian Watson,WR,GB,Zach,0.4
+00-0040667,Matthew Golden,WR,GB,Russ,0.4
+00-0038359,Xavier Smith,WR,LA,,0.4
+00-0035700,Josh Jacobs,RB,GB,Qasim,0.4
+00-0040583,Woody Marks,RB,HOU,Zach,0.3
 00-0036554,Nico Collins,WR,HOU,Max,0.3
-00-0035685,David Montgomery,RB,HOU,Mike,0.2
-00-0038996,Tucker Kraft,TE,GB,Johnny,0.2
-00-0040009,Savion Williams,WR,GB,,0.2
-00-0032726,Ka'imi Fairbairn,K,HOU,Max,0.2
-00-0040583,Woody Marks,RB,HOU,Zach,0.2
-00-0038618,Xavier Hutchinson,WR,HOU,Jordan,0.2
+00-0032726,Ka'imi Fairbairn,K,HOU,Max,0.3
+00-0035685,David Montgomery,RB,HOU,Mike,0.3
+00-0040597,Brennan Presley,WR,LA,,0.2
+00-0038705,Emari Demercado,RB,HOU,,0.2
+00-0038977,Tank Dell,WR,HOU,Mike,0.2
+00-0038608,Kayshon Boutte,WR,HOU,,0.2
 DEF-HOU,Texans,DEF,HOU,Mike,0.2
-DEF-GB,Packers,DEF,GB,,0.2
-00-0039849,Marvin Harrison Jr.,WR,HOU,Johnny,0.2
 00-0040138,Jaylin Noel,WR,HOU,Russ,0.2
-00-0039146,Jayden Reed,WR,GB,Ryan,0.1
-00-0034383,Dalton Schultz,TE,HOU,Mike,0.1
-00-0036556,Brevin Jordan,TE,HOU,,0.1
-00-0033858,Jonnu Smith,TE,GB,,0.1
-00-0038608,Kayshon Boutte,WR,HOU,,0.1
-00-0038977,Tank Dell,WR,HOU,Mike,0.1
-00-0038705,Emari Demercado,RB,HOU,,0.1
-00-0036232,Harrison Bryant,TE,HOU,,0.1
-00-0039405,Jawhar Jordan,RB,HOU,,0.1
-00-0034981,Foster Moreau,TE,HOU,,0.1
-00-0041472,Marlin Klein,TE,HOU,,0.1
-00-0040142,Kaleb Johnson,RB,GB,Qasim,0.1
-00-0038090,Skyy Moore,WR,GB,,0.1
-00-0037091,Bo Melton,WR,GB,,0.1
+00-0038996,Tucker Kraft,TE,GB,Johnny,0.2
+00-0039849,Marvin Harrison Jr.,WR,HOU,Johnny,0.2
+DEF-GB,Packers,DEF,GB,,0.2
+00-0033858,Jonnu Smith,TE,GB,,0.2
+00-0038618,Xavier Hutchinson,WR,HOU,Jordan,0.2
+00-0040009,Savion Williams,WR,GB,,0.2
+00-0041415,Dean Connors,RB,LA,,0.2
+00-0034383,Dalton Schultz,TE,HOU,Mike,0.2
+00-0034775,Christian Kirk,WR,HOU,,0.1
+00-0038098,Pierre Strong,RB,GB,,0.1
+00-0040628,Drake Dabney,TE,GB,,0.1
 00-0039811,MarShawn Lloyd,RB,GB,,0.1
+00-0034981,Foster Moreau,TE,HOU,,0.1
+00-0037306,John FitzPatrick,TE,GB,,0.1
+00-0037091,Bo Melton,WR,GB,,0.1
+00-0038589,Josh Whyle,TE,GB,,0.1
+00-0040130,Jayden Higgins,WR,HOU,Mike,0.1
 00-0038685,Chris Brooks,RB,GB,,0.1
+00-0039405,Jawhar Jordan,RB,HOU,,0.1
+00-0038090,Skyy Moore,WR,GB,,0.1
+00-0041472,Marlin Klein,TE,HOU,,0.1
 00-0040598,Mark Redman,TE,GB,,0.1
-00-0040948,J. Michael Sturdivant,WR,GB,,0.1
 00-0039359,Cade Stover,TE,HOU,,0.1
+00-0040948,J. Michael Sturdivant,WR,GB,,0.1
+00-0040142,Kaleb Johnson,RB,GB,Qasim,0.1
+00-0040352,Coleman Owen,WR,GB,,0.1
+00-0038519,Nikko Remigio,WR,HOU,,0.1
+00-0036556,Brevin Jordan,TE,HOU,,0.1
+00-0039146,Jayden Reed,WR,GB,Ryan,0.1
+00-0036232,Harrison Bryant,TE,HOU,,0.1

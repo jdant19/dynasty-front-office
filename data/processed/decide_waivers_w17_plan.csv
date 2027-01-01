@@ -1,2 +1,1 @@
-add,add_player,add_pos,drop,drop_player,drop_pos,lineup_points,payout_now,payout_later,payout_playoffs,net_payout,why,bid,rosters_as_of
-DEF-PIT,Steelers,DEF,DEF-NO,Saints,DEF,0.5,0.0,0.0,0.0,0.0,free points,0,2026-12-31T23:52:07+00:00
+rosters_as_of
