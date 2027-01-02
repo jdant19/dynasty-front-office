@@ -1,8 +1,8 @@
 {
- "made_at": "2027-01-02T12:51+00:00",
+ "made_at": "2027-01-02T12:52+00:00",
  "p_top4": 1.0,
  "clinch": 0.995,
- "sim_as_of": "2027-01-02T12:45+00:00",
+ "sim_as_of": "2027-01-02T12:52+00:00",
  "note": "",
  "open": true,
  "seeds": [
@@ -734,7 +734,7 @@
    ]
   }
  },
- "optimal_as_of": "2027-01-02T12:51+00:00",
+ "optimal_as_of": "2027-01-02T12:52+00:00",
  "default_rule": "kdef_last",
  "board_default": [
   {
@@ -3241,9 +3241,9 @@
   ]
  },
  "as_of": {
-  "rosters": "2027-01-02T12:46+00:00",
-  "optimal": "2027-01-02T12:51+00:00",
-  "sim": "2027-01-02T12:45+00:00"
+  "rosters": "2027-01-02T12:52+00:00",
+  "optimal": "2027-01-02T12:52+00:00",
+  "sim": "2027-01-02T12:52+00:00"
  },
  "notes": [
   "Each playoff team keeps any of its own players, then drafts just enough to fill its 10 starters, in seed order, no snake (config/league.yaml).",
