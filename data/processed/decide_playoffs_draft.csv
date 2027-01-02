@@ -1,43 +1,45 @@
 rule,round,pick,team,player,pos,nfl,from_owner,playoff_value,gain
 greedy,1,1,Jordan,Cam Little,K,JAX,Qasim,21.8,21.8
-greedy,1,2,Zach,Kenneth Walker III,RB,KC,Ben,31.7,18.3
+greedy,1,2,Zach,Kenneth Walker III,RB,KC,Ben,31.8,18.3
 greedy,1,3,Johnny,James Cook,RB,BUF,Matt,30.7,16.3
 greedy,1,4,Russ,Tyler Bass,K,BUF,Matt,20.2,20.2
 greedy,2,5,Jordan,Jaguars,DEF,JAX,free agent,15.9,15.9
-greedy,2,6,Zach,Zach Charbonnet,RB,SEA,Qasim,23.5,7.5
+greedy,2,6,Zach,Zach Charbonnet,RB,SEA,Qasim,23.5,7.4
 greedy,2,7,Johnny,Travis Kelce,TE,KC,Qasim,14.7,14.5
 greedy,2,8,Russ,Colston Loveland,TE,CHI,Ryan,14.7,14.7
-greedy,3,9,Jordan,Rome Odunze,WR,CHI,Ryan,20.3,9.0
-greedy,3,10,Zach,Jonah Coleman,RB,DEN,Ben,22.1,3.7
-greedy,3,11,Johnny,Chase Brown,RB,CIN,Max,21.2,5.6
-greedy,3,12,Russ,Luther Burden III,WR,CHI,Matt,20.0,8.0
-greedy,4,13,Jordan,Khalil Shakir,WR,BUF,Mike,19.8,5.3
-greedy,4,14,Zach,Dalton Kincaid,TE,BUF,Qasim,14.2,2.6
+greedy,3,9,Jordan,DJ Moore,WR,BUF,Mike,21.1,9.8
+greedy,3,10,Zach,Jonah Coleman,RB,DEN,Ben,22.2,3.7
+greedy,3,11,Johnny,Chase Brown,RB,CIN,Max,21.1,5.5
+greedy,3,12,Russ,Rome Odunze,WR,CHI,Ryan,20.3,8.2
+greedy,4,13,Jordan,Luther Burden III,WR,CHI,Matt,20.1,5.5
+greedy,4,14,Zach,Dalton Kincaid,TE,BUF,Qasim,14.1,2.6
 greedy,4,15,Johnny,Brock Purdy,QB,SF,Matt,34.1,4.9
-greedy,4,16,Russ,Justin Jefferson,WR,MIN,Qasim,19.5,6.1
-greedy,5,17,Jordan,Caleb Williams,QB,CHI,Qasim,33.7,4.6
+greedy,4,16,Russ,Khalil Shakir,WR,BUF,Mike,19.8,6.4
+greedy,5,17,Jordan,Caleb Williams,QB,CHI,Qasim,33.8,4.7
 greedy,5,18,Zach,Evan McPherson,K,CIN,Ben,19.0,1.5
 greedy,5,19,Johnny,Cairo Santos,K,CHI,free agent,18.8,3.6
 greedy,5,20,Russ,Bills,DEF,BUF,Ryan,15.3,1.1
 greedy,6,21,Zach,Seahawks,DEF,SEA,Max,15.0,0.0
-kdef_last,1,1,Jordan,Kenneth Walker III,RB,KC,Ben,31.7,17.2
+greedy,6,22,Johnny,Justin Jefferson,WR,MIN,Qasim,19.5,2.3
+kdef_last,1,1,Jordan,Kenneth Walker III,RB,KC,Ben,31.8,17.2
 kdef_last,1,2,Zach,James Cook,RB,BUF,Matt,30.7,17.3
 kdef_last,1,3,Johnny,Zach Charbonnet,RB,SEA,Qasim,23.5,9.1
-kdef_last,1,4,Russ,Jonah Coleman,RB,DEN,Ben,22.1,10.1
-kdef_last,2,5,Jordan,Rome Odunze,WR,CHI,Ryan,20.3,9.0
-kdef_last,2,6,Zach,Chase Brown,RB,CIN,Max,21.2,5.3
+kdef_last,1,4,Russ,Jonah Coleman,RB,DEN,Ben,22.2,10.1
+kdef_last,2,5,Jordan,DJ Moore,WR,BUF,Mike,21.1,9.8
+kdef_last,2,6,Zach,Chase Brown,RB,CIN,Max,21.1,5.0
 kdef_last,2,7,Johnny,Travis Kelce,TE,KC,Qasim,14.7,14.5
 kdef_last,2,8,Russ,Colston Loveland,TE,CHI,Ryan,14.7,14.7
 kdef_last,3,9,Jordan,Brock Purdy,QB,SF,Matt,34.1,5.0
-kdef_last,3,10,Zach,Luther Burden III,WR,CHI,Matt,20.0,1.6
-kdef_last,3,11,Johnny,Khalil Shakir,WR,BUF,Mike,19.8,4.2
-kdef_last,3,12,Russ,Justin Jefferson,WR,MIN,Qasim,19.5,6.1
+kdef_last,3,10,Zach,Rome Odunze,WR,CHI,Ryan,20.3,1.8
+kdef_last,3,11,Johnny,Luther Burden III,WR,CHI,Matt,20.1,4.4
+kdef_last,3,12,Russ,Khalil Shakir,WR,BUF,Mike,19.8,6.4
 kdef_last,4,13,Jordan,Cam Little,K,JAX,Qasim,21.8,21.8
-kdef_last,4,14,Zach,Dalton Kincaid,TE,BUF,Qasim,14.2,2.6
-kdef_last,4,15,Johnny,Caleb Williams,QB,CHI,Qasim,33.7,4.5
+kdef_last,4,14,Zach,Dalton Kincaid,TE,BUF,Qasim,14.1,2.6
+kdef_last,4,15,Johnny,Caleb Williams,QB,CHI,Qasim,33.8,4.6
 kdef_last,4,16,Russ,Tyler Bass,K,BUF,Matt,20.2,20.2
 kdef_last,5,17,Jordan,Jaguars,DEF,JAX,free agent,15.9,15.9
 kdef_last,5,18,Zach,Bills,DEF,BUF,Ryan,15.3,0.3
-kdef_last,5,19,Johnny,Evan McPherson,K,CIN,Ben,19.0,3.7
+kdef_last,5,19,Johnny,Justin Jefferson,WR,MIN,Qasim,19.5,2.3
 kdef_last,5,20,Russ,Seahawks,DEF,SEA,Max,15.0,0.8
-kdef_last,6,21,Zach,Cairo Santos,K,CHI,free agent,18.8,1.3
+kdef_last,6,21,Zach,Evan McPherson,K,CIN,Ben,19.0,1.5
+kdef_last,6,22,Johnny,Cairo Santos,K,CHI,free agent,18.8,3.6
